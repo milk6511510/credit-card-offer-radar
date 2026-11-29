@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:56:24.718Z",
+  "updatedAt": "2026-11-29T02:43:38.491Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -3101,7 +3101,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "街口支付",
@@ -3111,7 +3111,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "悠遊付",
@@ -3121,7 +3121,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3131,7 +3131,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "icash Pay",
@@ -3141,7 +3141,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3151,7 +3151,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "全盈+PAY",
@@ -3161,7 +3161,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "OPEN錢包",
@@ -3171,7 +3171,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "7-ELEVEN",
@@ -3181,7 +3181,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "台灣 Pay",
@@ -3191,7 +3191,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "全支付",
@@ -3201,7 +3201,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "橘子支付",
@@ -3211,7 +3211,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -3221,7 +3221,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -3231,7 +3231,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     }
   ],
   "source": {
@@ -3272,8 +3272,8 @@
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "status": "ok",
       "detailPagesChecked": 35,
-      "detailPagesFailed": 3,
-      "checkedAt": "2026-11-28T21:56:03.737Z"
+      "detailPagesFailed": 4,
+      "checkedAt": "2026-11-29T02:43:18.034Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -3283,7 +3283,7 @@
       "note": "2 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 16,
       "detailPagesFailed": 2,
-      "checkedAt": "2026-11-28T21:56:03.737Z"
+      "checkedAt": "2026-11-29T02:43:18.034Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
@@ -3293,7 +3293,7 @@
       "note": "1 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 48,
       "detailPagesFailed": 1,
-      "checkedAt": "2026-11-28T21:56:24.693Z"
+      "checkedAt": "2026-11-29T02:43:38.467Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -3302,7 +3302,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、5月活動已額滿、6月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-11-28T21:56:24.686Z"
+      "checkedAt": "2026-11-29T02:43:38.462Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3310,7 +3310,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 82,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3318,7 +3318,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 82,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3326,7 +3326,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 82,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3334,7 +3334,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 82,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3342,7 +3342,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 82,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3364,7 +3364,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 95,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3372,7 +3372,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 74,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3387,7 +3387,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3395,7 +3395,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3403,7 +3403,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3411,7 +3411,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3419,7 +3419,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3427,7 +3427,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3435,7 +3435,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -3443,7 +3443,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -3451,7 +3451,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 508,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -3459,7 +3459,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 508,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -3467,7 +3467,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 71,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3476,7 +3476,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3492,7 +3492,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -3507,7 +3507,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 13,
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3515,7 +3515,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3523,7 +3523,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-11-28T21:56:24.718Z"
+      "checkedAt": "2026-11-29T02:43:38.491Z"
     }
   ],
   "payments": [
@@ -9586,7 +9586,7 @@
           "status": "2026/11/1-2026/11/30",
           "sourceUrl": "https://mkt.ctbcbank.com/recent/202612/N2026060500006_01-31/index.html",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 uniopen聯名卡；活動期間：2026/11/1-2026/11/30；7-ELEVEN 消費：uniopen聯名卡於7-ELEVEN繳地價稅總額2000元以下回饋50點OPENPOINT，2000元(含)以上回饋100點OPENPOINT(每戶上限100點，10/28 15:00開放於中信APP領券，限15萬份)",
+          "rawText": "支付工具：OPEN錢包綁 uniopen聯名卡；活動期間：2026/11/1-2026/11/30；7-ELEVEN 消費：uniopen聯名卡於7-ELEVEN繳地價稅總額2000元以下回饋50點OPENPOINT，2000元(含)以上回饋100點OPENPOINT(每戶上限100點，10/28 15:00開放於中信APP領券，限15萬份)；官方活動詳情：中國信託uniopen聯名卡，繳公路養管地價稅最高回饋100點OPENPOINT",
           "startsAt": "20261101",
           "endsAt": "20261130",
           "officialOrder": 40
@@ -10312,7 +10312,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/0718sala.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/231227/2023/1222sala.jpg",
-          "rawText": "以水耕生菜及芝麻葉等生菜食材，搭配新鮮高價值主食，沙拉醬則是使用義大利PURE純橄欖油，讓您享受生活從莎拉開始~；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x���M��\u0011��\u0003��qm ZV\u0015?��\u0002��0b�@ /��\"� � \u0004�\u0003;���(�[��\u001e~岳[3�W$\u001fR���^_ �d'\u001bf�z���\u0016'\u0007nv��?�������ח�㟧���w�?�&��Ӵ����o~����~}Q���\u0001��@O��̒j�~r\u000eX$*:=��?�*��ׯ/0�~��l��\u001cf�\u001fp g\b�����\u001d'yu�����������_���Uj������\u0005�0}�)�s�&� α\u0015v���_�\u0007��\u0001pm1L߼�|9XMg �$���n�\u0003�.�¹l���ͻ�a�M�u��>����ɺ�P�.�3�Y'�P���*]�N�%��\"�Kq���$��\u0003�ݷ\u0007D�\u0015\u000e�7Fi�z�>���n_}�ڷ����\u000f�J�X�;޳Ot�b��Q̡�tN\u0013&Y�N���T��F��6��\u001d}���n9\u0016�K��sSm��)��Tlc\u00186U���ƠB�ҥY�\u001dSe\u0017���N�\u0017ZM�9 ߻ĵ���]�τ�5�Z�˒���\u0018{�\u0017g����ey�� ^� ^B��\u0007ox�F\b%i=\u0000^� �\u001b��! F�=H���dg݌Y�w�� \u0013]��� �\u001eO��.�B��n�$tg�c(*�~H2>tC�i�$�~\u001d�T � �z��z?��\u001f�0u�f�1G�'�\u001c��\u00070Gv�~8\u001f���R� ��V�сvб�.�����AG\u0007� :�\u0019t��6��+K\u000f���Bٺ\u001b� �q�0�]�\u0019� 3B}�y\u0000�Gq��\u0007`Fv�q�\u001f߼=,|oC�I�J;ڢ�� �������\\7��f�\u0011��v�9[$T?@:� ]���M�׭�\u0013�[���V��\u0005e7�A�\u0016��\u0015 �\u001fp��݀�\u0001G��G=�9*\u0002�\u001f\u0000\u001cمʓ���ȱ��C �\u0005������@�4\u0019s��;���qH�G?�7M\u0019�`�|Zv��gJ���|yl R�-;�=��씂vcu>�?9Z�\u0012���N��Y\u0005>��!�>���\u0016>�k\u0011��/�= �麹z�G�\u000e��\u0014�\u001c�\u000f�`�|\u001c٦n\u0000l�\u001f\u0017��,c�����\u0014��NT> �)D��a��ZD:>?\u0007�����N�����KyR\u001a�\u0017G��)��`\\�GS�G]����qى��Q\u0018��\u001d圷\u0012!\u0003�N�\u0011]�\u0012�ct�n\u001c-�\u0013a{Ḑ߈�wi\u0015�\u0001\"��(�QBkc\u001a�hPL��IX�S&h.�F�\u0005���[\u0015�\u0007j�Q�~�k/�\u0016��iS>9\u0019��������kJ''�53f���bpD��[��PA�|\u0013\u0006���T?���� ��X�\u0019��Uu�\u001e\\vbh�&+]\u000ek\u000f�����q\u0004d/�ӧ�t6t)\u0016��@�8��]����tS_��ި,=BO{\u0017��IgO��\u0003:W���|\u001c���CV_��**\u000fف�q\ba�N#���w�u�B����H����00�}h\u000en��K�����>\u0010�T| ]V�G'�4w>h��R�]}; 5�r�=RJ.�0쪨*O�.���B\u0013X{��\u000f����;P=\u000e֥����fd�շ��[_~n #�� �I�����\u00120��\"ch.$�{x�U=j�\u0018\u0000�|y\"\u001f($� n�\u0005��B�]}�0�\u0002R,���Brхʺ�r���G\u001ez\u0004!1 W��� r�{� �Lh dB�\u0014�*D~�Lh dB�f� !\u0003L&�\u00052!^+]UH��do�LH�z�u� ��\u0016i��2�-� 12aU�0Ov dB\u0004 �\u0006{��-� q��l\u0005w��\u0002��R�d3 � �R@ 1\u001ey�+-r�5�w![ �l���� }�6��\u0003@&]� endstream endobj 6 0 obj > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 18 0 obj > endobj 19 0 obj > endobj 20 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 21 0 R/Group >/Tabs/S/StructParents 1>> endobj 21 0 obj > stream x���[�%�\u0011��\u0007�;���`�J�+ sn&&�\u0018/�a�C\b�!�\u000eN\u001e���R_N���H%\u0005c�N���HU]�����ߟ�\u001c(��O�x;Y�7S�����������������O�������L�ӧ�t9O\u001f���O���� �_HE�\u0018��7��\u0014Z;�D3���5�\\�?O\\ >���2}��7��󷟾ZuO���>�̔��?gqM����q �*?}���I�\u000f�!��Ǡ�o�����5�9���/������TS�T �+;��V�\u0006�/\u001f����!��ܥ�W�0�/\u001f��\u0010\"�����\u0019$� ��� �0D�!4���^\b�\u0014�!���~�d�M�Ew�����_����vyZ�铿_�/��m\u001eMU���|�[ \u0017Gӈ����h:�0���\u0000\u0013�) �z\u001ag\u001f�=�=�{*�\"��\b�$�Rf�hwf��\u0019�`UWY�g&����P�LL=\u0007Յd��\u001e ��*�� MHag���g��\u001c���TK�\u001f�\u0019>�V\u001a�F\u0004ʴr;�'��Rn0���ҍ3�~e��\u001b9��PU�\u001bGA\b��\u0015� S��@��\bP�@�\u0001��S�`Շ[��U��re�¢�ż����_6!�k�a�y\u0000��.��)g�]='.� ���a�y�\u0014��'���\u0000b�֘/�u�I#�A�D6!c\"K\u0017��RM���D6�n& b&b�9� \\���2 0\u0011�B�|�|h�����ض8�9 �n�2� �1\u0011Ռ�&T���Ȇ��DA�DL�ˇ\u0018�蒥ڋ0�D| ����ԇ3\u0002�;Y��I\u0010�(%$��NH[a�\u0017TU�����ݔ\u0014Ŕ��� �!\u001a�\u001e��\u0001J�S��\u001e�����Qly��s5�RLʝkwL��\u0014�� U�~L�6vcR\u0014c\u0012S���\u0000Uު�\u0000&�)4�.�o�ѿ{${z�`�����,��G��;Osh�l��#���GI�GL}IY$�U�\u0007��O��|�/#�����\u001cd/f�GWU\u001e� \b�\u001c��\u001c��/�#�tU�\u0011\u000ebS��n���X�������'�b\u0006�Z\u0001������X�AH\u0003 ���\u001bB9\u0003�깛\u0004B2�#Y�#\u0010�����\"'��n�$e_��܀�& \u001eF��\u0016��\u0018\u0012h��j�\u00011Zw\u00141z��������s\u0018-@�U�\u0005=@>|\u0012�V�Ս���z�\u0007�p�\\ �D�R�A\u001fUڂꝻ����9\u0018� ��\u0014�\u000e���������\u0003��'Q\u000ffvc�������\u0010�R�A����\u0006e^\u0011n�\u0003\u0002\u0018h�F����\u0004-�\u001a&��\u000f\u0004\u001b�1\u001ci��h\u001d��� �\\\u0013�Ý+�y���NJ5��~�\u0012��\u0015�]C�\u001fk\u0010�V�;�'�\u001a&�6\u0010WԵ\u0007��O�s\u001f�p*�u�Ч��k�;- n�& ܑ(_m�n����~i4�U���������{\u0001L��'�tL�I4⿺�P|�\u0003�\u001e�������i���L�s�锁�iԱ\u001f����L>\u0007�\\�Z�#��&�\u0018\\\u00024�-�ێ3���ةH��\u0006��\u0011��_s���\u0014�L�;d-G��&z\u0018�6��nȒ7_3��A 1B��\u0001F���$�:�΃\u0019-e-\u0013\u001cc-\u001b�ug\u001c\u0006��M\b��%o�f�s\u0003.e��\u001eC�H�5�����s�FV�Bm\\ڑ+C���j\u001f �P\u001b\u000f��%o�f�s:��t=\u001dG���$��1��E��(n�6�2z�Ƴ���?����u�\u0014%o�f�sHs�Q��Fz��$:\u001f�x8�\u000f%P՟Ӕ2�1qg&^\u001a����D,��M�j&�t���]*0�R�'����f�p�{\\Q�\u0015�U\u001b0����K��ƛ\u0015`��ڀU�7�r\b��/���֟\\���j6��ۥ��Ur�\u001b�}Ր��0k\u001b�:�@_5%���0���w���j�z�~���MA�t\u001a6e�e+������\\�'i��{�!�v������\u0003Ru�~:����\u001e �{�w��?���\u0003a�\u0007�M�q�H>|�Q�|q�5x�]�/y�n\u001e& 4^�\u000fk\u0019��v�97��˫���\u0001\bbS��f&V�_��?��e��#�T �7S3���\u0010-6tS�I4:P�Ӟ�-C\u000f��3��V�`��Gs����;\u0017���h�\u001b��|����7��5�I�'�xT��9\u001ez�\u00057�~x~����&e�D�l�[83��p�����yBt�D�\u0002;�g}��d��&��ߧ�bO�\u0010��~��y��ӒJ\u001f��\u001f�wqf��\u0016Q�\u0012� ��s��?�h{��%%O�%���B)-�\u000f-e�W��*`P�]d���ȦP׈�# ���}�B��� 9�(dSP��f��\u0010�m�\u00142G!\u0007�\u001a���K�nX����Ο���γ;�P~�Be1\u0014*��X�B�8�8���2���q.��6\u0018 J\u0017*��P���T���B��K� -�B�X����\u0014�Be1\u0014*:��U\\J�(�U� �\u0006.D\u0015�t�B!�n^ �P\b\u00077�� ���j(��)=��l(=�\u001a !Rp�\u0011!��^ �\u0010���o �?8{1\u0014B�\u0004������������&rRd݅VC!\u0014�\u0002(�̃\u0010�\u0005[\b-�B�G�15�\u0010\u0016B��\u0010��;5�0*S\b-�B\b�¦�!Z(�\u0016C!DkSh �pp�b(��o;�&(��\u001a��M��l\u001b\\���P\b���t6-饳WC!�R�����٫�\u0010��v�5�t�j(�L\u00148\u001b����P\b�i;\u001b��CbB�� a�y���\b#U�Bh1\u0014B\u0011�i y�~��b(��S>��FД ��P\b�I7���_!�\u0018 !��6� \u001d��\u0018 !\u0002�x\u0010zXi�{\u000f�^ �\u0010���6�y,��\u001a��!N::�aD�e*��\u001a !2��\\(��\u001a !�%�\u0014\"\u0016*��\u001a !���� mj g��B�x��l����q5\u0014B�L�7F\u0004�C� �\u0006.�M�7FD;��w��b(�\b�lsD�C�\u0010Z �\u0010�Ql��R�+�\u0016C!D�d�BhJg��B\bA�l�\u0007g/�B�Lmgk88{1\u0014BZ��M4\u0014 �Z \\��(z�\u0018Q��A� Y %g��u�Q�u��?\u0015�\u0002� endstream endobj 22 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 23 0 R/Group >/Tabs/S/StructParents 2>> endobj 23 0 obj > stream x���]�$�\u0011��\u000f��Зk��*U� \u000e ��cbb��B.�\\�`/�x�����ԭ��zf��\u0004gs�d�i��*=R״�x}� �L� eh\"2¨ɂ\u0015v����/�v���2��iz{{���O�I~�0\u001dϧ�������^_`��*R8\u0017T�b\u0015/�hQqj���[\u0016� �u����������§��SA����F���wRH���z'�7�\u000f��\u001fr�VFH�hz�P;2\u0012K�ԑ3�J�M/_�KSx�J]fu�=�@x��BeC���>� �\u0016��OR\u0002}�o���?���[#�/�R�u5\u0003�R�wk\u0006�P{k�ٗ�M�F �� ��\u0006n��A�\u001e�))�\u0001\u0007�\u0001T, 0u�݌ �S���6k�o�T�\u0012��j����o��ax,E�~\b2�]k}���\u0019�\u0012�0W�v�\\��\u0000\b�C�8\u001b(\bx� Ϋ��C�j���Yw���I�ɍ��H�5�E�~P2Nu��j&�D=xL�\b|Qz\u0000��!���Y�\u0007\u001eӶ��\u001f�yL[��\u0019U�\u0001z�nE+c�V��\u000e�&��K\u0001��1�\u001b��\u0019�\u0012�P�y��d�r\u001c��t\b�-W'��F�e�� ��&'Z~�]��\u0010�Z��V�2����Wؑ���\u0016�ً�k7{a3{%��x\u0004�,=�^�\u0010j��dՑ��J\u001dI+��\u001apa+p\u0019� �½\u0017n��r?p\u0019����������\u001a�u���\u0013\u0003��\u000e�k�/�or����m��N�\u0000eQy����+j��M�ӻ� 2�\u0014�F�*\u0019�0]цU\u0011���{�+�ԌURmX��E�챨 ��G\u0000h\u001bB��o> �ᷙ��ne\u001d�V�62\u0017/�;Ձnl�^@����؛�r,�y\u0015/��H7v2�ʩ`�����I~9��\u0003\u000e�7�\u001bO�C�\u0010e�~�\u0001���� ��`o��A\u00129c��3҂� �25�Au \u0011��T\b� �u���q�˄�@&�@����� ��L�ha|mh M>\u0013Z\u0003�\u0010�dU\b��eBk \u0013B\u0012T\u0015\u0002�K�\u001aȄ\u0018��N�n�e��%{ dB���&[��1Kv �B�9i��+�\u001dS��\u0018Ȅ8$�W�m��\u0018Ȅ\u0018��*�,�%;\u00062!��j�\u0015�i�d�@&ļTO6p�K�1\u00062!F&c*W\u0004�C>\u0015��T(���\\\u0011o���7\u0011Z\u0003�\u0010#\u0013U��q�fBk \u0013b>r�+\"�~��\u001aȄ\u0018�TU\bU��\u0018Ȅ\u0010\u001a� f��5� q��l �d��LH�z���l\u0006Z1� 1\u001e9C�+��5�w!k ���_��\u0017�9n��\u000f,�\u001cG endstream endobj 24 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 25 0 R/Group >/Tabs/S",
+          "rawText": "以水耕生菜及芝麻葉等生菜食材，搭配新鮮高價值主食，沙拉醬則是使用義大利PURE純橄欖油，讓您享受生活從莎拉開始~",
           "startsAt": "20230208",
           "endsAt": "20261231",
           "officialOrder": 59
@@ -10683,7 +10683,7 @@
           "status": "2026/11/1-2026/11/30",
           "sourceUrl": "https://mkt.ctbcbank.com/recent/202612/N2026060500006_01-31/index.html",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 uniopen聯名卡；活動期間：2026/11/1-2026/11/30；7-ELEVEN 消費：uniopen聯名卡於7-ELEVEN繳地價稅總額2000元以下回饋50點OPENPOINT，2000元(含)以上回饋100點OPENPOINT(每戶上限100點，10/28 15:00開放於中信APP領券，限15萬份)",
+          "rawText": "支付工具：OPEN錢包綁 uniopen聯名卡；活動期間：2026/11/1-2026/11/30；7-ELEVEN 消費：uniopen聯名卡於7-ELEVEN繳地價稅總額2000元以下回饋50點OPENPOINT，2000元(含)以上回饋100點OPENPOINT(每戶上限100點，10/28 15:00開放於中信APP領券，限15萬份)；官方活動詳情：中國信託uniopen聯名卡，繳公路養管地價稅最高回饋100點OPENPOINT",
           "startsAt": "20261101",
           "endsAt": "20261130",
           "officialOrder": 40
