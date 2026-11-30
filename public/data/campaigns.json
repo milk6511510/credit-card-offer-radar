@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:37:32.430Z",
+  "updatedAt": "2026-11-30T01:40:58.622Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -1096,6 +1096,40 @@
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2373",
       "source": "official",
       "id": "icash Pay|https://www.icashpay.com.tw/advertMessage/view/id/2373|2026-11|國泰銀行|2026-11-27|09:50"
+    },
+    {
+      "platform": "icash Pay",
+      "month": "2026-11",
+      "campaignTitle": "icash Pay綁uniopen聯名卡 Mister Donut最高享17%",
+      "rewardLabel": "10% 回饋",
+      "rate": 0.1,
+      "cap": 100,
+      "exhaustedAt": "2026-11-28T20:19:00+08:00",
+      "exhaustedDate": "2026-11-28",
+      "exhaustedTime": "20:19",
+      "exhaustionType": "quota-full",
+      "confidence": "exact",
+      "evidence": "每月贈點上限10萬點。 2026年10月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/10/27 8:40額滿 2026 年11月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/11/28 20:19額滿 (回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，",
+      "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2534",
+      "source": "official",
+      "id": "icash Pay|https://www.icashpay.com.tw/advertMessage/view/id/2534|2026-11||2026-11-28|20:19"
+    },
+    {
+      "platform": "icash Pay",
+      "month": "2026-11",
+      "campaignTitle": "icash Pay綁uniopen聯名卡 COLD STONE最高享17%",
+      "rewardLabel": "10% 回饋",
+      "rate": 0.1,
+      "cap": 100,
+      "exhaustedAt": "2026-11-29T17:19:00+08:00",
+      "exhaustedDate": "2026-11-29",
+      "exhaustedTime": "17:19",
+      "exhaustionType": "quota-full",
+      "confidence": "exact",
+      "evidence": "，每月贈點上限4萬點。 2026年10月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/10/26 16:20額滿 2026年11月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/11/29 17:19額滿 (回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，",
+      "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2536",
+      "source": "official",
+      "id": "icash Pay|https://www.icashpay.com.tw/advertMessage/view/id/2536|2026-11||2026-11-29|17:19"
     },
     {
       "platform": "iPASS MONEY",
@@ -3101,7 +3135,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "街口支付",
@@ -3111,7 +3145,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "悠遊付",
@@ -3121,7 +3155,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3131,7 +3165,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "icash Pay",
@@ -3141,7 +3175,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3151,7 +3185,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "全盈+PAY",
@@ -3161,7 +3195,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "OPEN錢包",
@@ -3171,7 +3205,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "7-ELEVEN",
@@ -3181,7 +3215,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "台灣 Pay",
@@ -3191,7 +3225,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "全支付",
@@ -3201,7 +3235,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "橘子支付",
@@ -3211,7 +3245,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -3221,7 +3255,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -3231,7 +3265,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     }
   ],
   "source": {
@@ -3272,8 +3306,8 @@
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "status": "ok",
       "detailPagesChecked": 35,
-      "detailPagesFailed": 5,
-      "checkedAt": "2026-11-29T19:37:13.371Z"
+      "detailPagesFailed": 2,
+      "checkedAt": "2026-11-30T01:40:41.174Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -3283,17 +3317,16 @@
       "note": "2 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 16,
       "detailPagesFailed": 2,
-      "checkedAt": "2026-11-29T19:37:13.371Z"
+      "checkedAt": "2026-11-30T01:40:41.174Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
-      "status": "partial",
-      "note": "1 筆活動明細無法讀取，保留官方列表資料。",
+      "status": "ok",
       "detailPagesChecked": 47,
-      "detailPagesFailed": 1,
-      "checkedAt": "2026-11-29T19:37:32.415Z"
+      "detailPagesFailed": 0,
+      "checkedAt": "2026-11-30T01:40:58.600Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -3302,7 +3335,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、5月活動已額滿、6月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-11-29T19:37:32.410Z"
+      "checkedAt": "2026-11-30T01:40:58.594Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3310,7 +3343,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 81,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3318,7 +3351,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 81,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3326,7 +3359,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 81,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3334,7 +3367,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 81,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3342,7 +3375,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 81,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3364,7 +3397,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 95,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3372,7 +3405,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3387,7 +3420,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3395,7 +3428,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3403,7 +3436,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3411,7 +3444,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3419,7 +3452,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3427,7 +3460,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3435,7 +3468,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -3443,7 +3476,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -3451,7 +3484,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 508,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -3459,7 +3492,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 508,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -3467,7 +3500,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 71,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3476,7 +3509,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3492,7 +3525,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -3507,7 +3540,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 13,
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3515,7 +3548,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3523,7 +3556,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-11-29T19:37:32.430Z"
+      "checkedAt": "2026-11-30T01:40:58.622Z"
     }
   ],
   "payments": [
@@ -7423,7 +7456,7 @@
           "status": "2026/11/2 (一) - 2026/12/1 (二)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GM2DIMANJH6GQ64CpRQD",
           "officialId": "GM2DIMANJH6GQ64CpRQD",
-          "image": "",
+          "image": "https://downloads.intercomcdn.com/i/o/t7xm89hg/705218/8ad39ab851702a110e9f03df2dc8/789c37ddf31b492076753acef043d989.jpg",
           "rawText": "活動期間：2026/11/2 (一) - 2026/12/1 (二)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20261102",
           "endsAt": "20261201",
@@ -8442,7 +8475,7 @@
           "status": "2026/10/01–2026/12/31",
           "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2536",
           "image": "https://www.icashpay.com.tw/images/backend/advertMessage/a62301909b7bb94e9ecc2ad335ace2b6.jpg",
-          "rawText": "icash Pay綁uniopen聯名卡 COLD STONE最高享17% \n 活動期間： 自2026/10/1 起至2026/12/31\n 活動說明： \n 活動期間於COLD STONE門市使用icash Pay綁定uniopen聯名卡支付，不限金額筆筆享10% OPENPOINT，活動期間每月每戶回饋上限100點OPENPOINT，每月贈點上限4萬點。 \n 2026年10月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/10/26 16:20額滿 \n(回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，最晚於2026/12/31前匯入) \n 額滿提醒：此訊息揭露僅為提醒之用，揭露作業時間會晚於活動回饋額滿時間，實際仍依交易之時間順序為準判定符合資格，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點。 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用指定任務最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊及連結指定銀行帳戶流程【 立即下載icash Pay 】\n 流程請參考： https://pse.is/6345vx \n 注意事項： \n 如活動期間內已達活動總回饋上限，將依 icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的uniopen會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶。\n 本活動適用之店櫃需接受icash Pay之設備，並依業者現場公告為準。是否符合本活動回饋通路，以icash Pay交易紀錄內顯示之交易對象為主，如該店櫃於百貨內之icash Pay交易資訊無法判斷為該商店類型，則該筆交易不適用本活動。\n 本活動之消費認定將依各通路實際交易金額、發票為主，回饋之加碼OPENPOINT計算至小數點後第二位(依小數點後第三位四捨五入計)。交易金額僅限一般商品交易，不含OPENPOINT點數折抵金額等，且須為單筆全額使用icash Pay支付。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後退貨(包含部分退貨)，將會回扣以該筆交易計算之全額活動點數。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。\n 如遇不可抗力或不可歸責之事由，中國信託銀行、愛金卡公司及酷聖石得保留修改、變更或終止本活動及對本活動所有事宜最終解釋及決定之權利，相關事宜將依信用卡業務機構管理辦法第19條及相關規範辦理。",
+          "rawText": "icash Pay綁uniopen聯名卡 COLD STONE最高享17% \n 活動期間： 自2026/10/1 起至2026/12/31\n 活動說明： \n 活動期間於COLD STONE門市使用icash Pay綁定uniopen聯名卡支付，不限金額筆筆享10% OPENPOINT，活動期間每月每戶回饋上限100點OPENPOINT，每月贈點上限4萬點。 \n 2026年10月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/10/26 16:20額滿\n2026年11月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/11/29 17:19額滿 \n(回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，最晚於2027/1/31前匯入) \n 額滿提醒：此訊息揭露僅為提醒之用，揭露作業時間會晚於活動回饋額滿時間，實際仍依交易之時間順序為準判定符合資格，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點。 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用指定任務最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊及連結指定銀行帳戶流程【 立即下載icash Pay 】\n 流程請參考： https://pse.is/6345vx \n 注意事項： \n 如活動期間內已達活動總回饋上限，將依 icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的uniopen會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶。\n 本活動適用之店櫃需接受icash Pay之設備，並依業者現場公告為準。是否符合本活動回饋通路，以icash Pay交易紀錄內顯示之交易對象為主，如該店櫃於百貨內之icash Pay交易資訊無法判斷為該商店類型，則該筆交易不適用本活動。\n 本活動之消費認定將依各通路實際交易金額、發票為主，回饋之加碼OPENPOINT計算至小數點後第二位(依小數點後第三位四捨五入計)。交易金額僅限一般商品交易，不含OPENPOINT點數折抵金額等，且須為單筆全額使用icash Pay支付。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後退貨(包含部分退貨)，將會回扣以該筆交易計算之全額活動點數。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。\n 如遇不可抗力或不可歸責之事由，中國信託銀行、愛金卡公司及酷聖石得保留修改、變更或終止本活動及對本活動所有事宜最終解釋及決定之權利，相關事宜將依信用卡業務機構管理辦法第19條及相關規範辦理。",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -8464,7 +8497,7 @@
           "status": "2026/10/01–2026/12/31",
           "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2534",
           "image": "https://www.icashpay.com.tw/images/backend/advertMessage/6fe7cccf448c707a4abd3771264b9b87.jpg",
-          "rawText": "icash Pay綁uniopen聯名卡 Mister Donut最高享17% \n 活動期間： 自2026/10/1 起至2026/12/31\n 活動說明： \n 活動期間於Mister Donut門市使用icash Pay綁定uniopen聯名卡支付，不限金額筆筆享10% OPENPOINT，活動期間每月每戶回饋上限100點OPENPOINT，每月贈點上限10萬點。 \n 2026 年10月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/10/27 8:40額滿 \n(回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，最晚於2026/12/31前匯入) \n 額滿提醒：此訊息揭露僅為提醒之用，揭露作業時間會晚於活動回饋額滿時間，實際仍依交易之時間順序為準判定符合資格，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點。 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用指定任務最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊及連結指定銀行帳戶流程【 立即下載 icash Pay 】\n流程請參考： https://pse.is/6345vx \n 注意事項： \n 如活動期間內已達活動總回饋上限，將依 icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的uniopen會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶。\n 本活動適用之店櫃需接受icash Pay之設備，並依業者現場公告為準。是否符合本活動回饋通路，以icash Pay交易紀錄內顯示之交易對象為主，如該店櫃於百貨內之icash Pay交易資訊無法判斷為該商店類型，則該筆交易不適用本活動。\n 本活動之消費認定將依各通路實際交易金額、發票為主，回饋之加碼OPENPOINT計算至小數點後第二位(依小數點後第三位四捨五入計)。交易金額僅限一般商品交易，不含OPENPOINT點數折抵金額等，且須為單筆全額使用icash Pay支付。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後退貨(包含部分退貨)，將會回扣以該筆交易計算之全額活動點數。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。\n 如遇不可抗力或不可歸責之事由，中國信託銀行、愛金卡公司及Mister Donut得保留修改、變更或終止本活動及對本活動所有事宜最終解釋及決定之權利，相關事宜將依信用卡業務機構管理辦法第19條及相關規範辦理。",
+          "rawText": "icash Pay綁uniopen聯名卡 Mister Donut最高享17% \n 活動期間： 自2026/10/1 起至2026/12/31\n 活動說明： \n 活動期間於Mister Donut門市使用icash Pay綁定uniopen聯名卡支付，不限金額筆筆享10% OPENPOINT，活動期間每月每戶回饋上限100點OPENPOINT，每月贈點上限10萬點。 \n 2026年10月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/10/27 8:40額滿\n2026 年11月【icash Pay綁uniopen聯名卡筆筆10%】活動贈點已於2026/11/28 20:19額滿 \n(回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，最晚於2027/1/31前匯入) \n 額滿提醒：此訊息揭露僅為提醒之用，揭露作業時間會晚於活動回饋額滿時間，實際仍依交易之時間順序為準判定符合資格，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點。 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用指定任務最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊及連結指定銀行帳戶流程【 立即下載 icash Pay 】\n流程請參考： https://pse.is/6345vx \n 注意事項： \n 如活動期間內已達活動總回饋上限，將依 icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的uniopen會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶。\n 本活動適用之店櫃需接受icash Pay之設備，並依業者現場公告為準。是否符合本活動回饋通路，以icash Pay交易紀錄內顯示之交易對象為主，如該店櫃於百貨內之icash Pay交易資訊無法判斷為該商店類型，則該筆交易不適用本活動。\n 本活動之消費認定將依各通路實際交易金額、發票為主，回饋之加碼OPENPOINT計算至小數點後第二位(依小數點後第三位四捨五入計)。交易金額僅限一般商品交易，不含OPENPOINT點數折抵金額等，且須為單筆全額使用icash Pay支付。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後退貨(包含部分退貨)，將會回扣以該筆交易計算之全額活動點數。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。\n 如遇不可抗力或不可歸責之事由，中國信託銀行、愛金卡公司及Mister Donut得保留修改、變更或終止本活動及對本活動所有事宜最終解釋及決定之權利，相關事宜將依信用卡業務機構管理辦法第19條及相關規範辦理。",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -10157,7 +10190,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/251027vegstore.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/231227/2023/1222veg.jpg",
-          "rawText": "擴大引進冷凍、冷藏、常溫逾200種素、蔬食商品",
+          "rawText": "擴大引進冷凍、冷藏、常溫逾200種素、蔬食商品；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x��]M��8r�7��!��\u0003�� ~\u0003�\u00062%�\u0017��\u0001|X�`\u0018;s�\u0018\u001e_��M�ĮT*ȧ�Bi\u0017�Uө�|��\u0005_�\"C�������?�u��颾}�ܦ��?_�8=$qa��^lR��K0jP���߿~��\u001f.����_��_~�߯_��&]��C�R��ߖ���\u0012B\u001cT\\���K\u001a����\u001f�~���_.�_���\u0001�������.��\u001f������g@��|�����\u0001�� �/a0t��ׯ_�E���3���\u001034{��� �-�5-���/_���go�L㨈ƛ���ۿ_~�ǯ_�_x��\u0019PS\u0018��c�\b�-�D\b�� d���Z���3�� ���@fU�~M �����=\u0001d\u000e �iЏ�rZ �`��s\u001fh�\u0014 ��\u001a\u001c�)�Y[��DI���D�\u0002i���;7M^)m�����\u001eP\u001d?%���F\u0004I+;�@A\u0007�q1g���4�٫�Nz�h�w�\u0003$G\u0013�k��\u0004�E�Ƥ�i\u0007�J ,���M����\u001e��br4'g&D�V\u001f\u0005�\u00116��\u0011�r� +�qM�\u0006�� &\u0015�g\u001a˲���F��r����S��B��=�\u0002��o��F�����r2���\u00027�y�^ 4��\u0018ZG�\u001c6F��X �s�~O2\u0012��\u001b,\u0002�?� ߤ7�P�'YpU�-���|��n�\"��]\u0018\"3\u0013Rv,�\u000f�!���:���ϣ\u001b\u001fb�S\u0006�\u0001JFbU~�Ŧ�sAe���/�)��k�e��I\u0016_\u0015#�\u0013ďZ?�A�8�L�6\u000e��\u0018ݦɸ\u0019�Z��O\u0007�u��a�\u000f�&�z\u0004�\u001d��IFb\u0015�Ŗ��߷+���r�3�\u001aA�b��o�v��U�Őd�7qH�.路�lk0&µQ�\u0012�\u0000�N\u0002p\u0018��?im�8�zB�Ȭ �`��\u0000~���>q3ENGU��W\u0014PU}#�3T�l�\u0016'����`���)�:��@�PϨ\u0003�:j�1�NR��\u0007� �\u0014�X�γ�T� � �\u0007�ܶ _�\u0001`�� k\u00124� &��2a�;��\"�\u0006\\�\u0000�v �ؘU\u001f����~��JF�\u0001-\u0016���7vi��w�\u001f����V�HV��\"9C���3c�\u0015��H��&�j6!�\u0003�\u001au�:\u0000�#s\u000e\u001b[�G��\u001e�za�H�2o�ؒ��ErOY(\u0014\u001f\u001ab�v�]�nX����[��\u0017��ϕ �H��69�\u0006ǜ]wv:pn]�FW\u0007�ud�a�nPi�oP�NW2\u0012��y\u0016���7v�����SW���,�*�Fl\u001f\u00114rN�X�L�>��O��l�#OEF��\u000e@�\b����q5\u0016n�Gͭd$VA�,6\u0005�ݤ��Н\u0017�\u0010ԃJ\u0016PUq#�\u0013�\u0010ԅʸ�1dj�?\u001cs�|t�3x\u0015\u0012��:\u0000��v\u000e۾�V>W�P��\u0007��Īv�ŝڟ�#?�yXg�\u001d)Aͦd�U�7�;C��v��.2�[;��̢|E^'�\u001f\u001fu�:\u0000�#~\u000e\u001b#���\u0006��۔��*~�EN��C)����_U;rYQ@U퍀�P;�d���L��\u000e��X(;\u001e99�ZL\u001d��Q;��YW�F\u0005�8D�\u001eS2\u0012��\u001b,2j_���J��;i�\u00145���,���F0\u001f(�Q�(C���\u0014Ln�ܩ�.�߅АEbh\u001d\u0005s�\u0018\u0005��\u0013pq\u001c����X\u0015̳x@�\u000fg�^\u001c�Q�'Y@Uō�N\u0018�Q�'�\u0017+��]��33����Fx/\b5z:\u0000��v\u000e\u001bS�Dr ���NO2\u0012��\u001b,b�_7%��M\u0001�:8ɂ�Jo\u0004s���Q\u0007'�\u0016+�)]�A3��i�f�H�:8\u001d��Q:������2��E����Īt�EN�٥���\u001e����UJ��%\u0012��$��&@#Fy�B�3\u0013��]D¦�\u0007�\u001f���\u0015��$ԙ�\u0000���YlL�\u0012�\u0017�v�\u0010��$#q\u0015v�EN�>+7������$��.�\u0017_��\u0012j�$ zUz+�3�z��\u0014\u0017\u0017�eD \u0003�g\u001c���r� OE\u0011 \u000e�����x+\u0013.\b \u0019-���?��ѿvQ�M\u0002�z B͝\u000e@�ș���Lr����-�H�r�Ydg�~Te���\u0016���0@��ױmZ���\u0002B��d,T�7X8c�G~m\u00163���ICd�2�>Q����\u0011j�t\u0000Z'E8l�\u0014��$ wF\u0012j�$#��H���\u0014Y\u0019}~��{a���^B-�d\u0001U�7\u0002:A��ESN��AB���p��S�a��\u0018�r'j�t\u0000^O� ��cA\u0003�q\u0011�r%ԦIF�wųL>*�2�\u001eiu�=5�u�&ԚI\u0016�w��\u0001��x��z�\u001e��I ��( +'���\u00175E}#m�V�˷\u001fjD_!��$#�fN��\u00132\u0007�u\"��\u0010��\\I��X� _��y����;\u001d���\u001d\u000e �;e�=�\u001d��IHeM�\u0016�|�� \u001e��Y��C���c���`m_�\u0015�\u0000f\u001bly\u0006q����\u0004x�y�\bsV|B�M� �>?�� aֹ@C�U\u001cT��I��on_\u0013S�|��,\u0013Rm\u000eڹFն����6�k�O���wa����ڟe��}i�\u000fQ���\u001a�|�6��@����\u0007�3eW���,��4!�Op��v�\u001a��\u0001��g9?\u0018���!\u0002�Ʉ����ge�'�Y��t��5Y���?K��w�������\b�'�\u0001PX6|+\u0002\u001f��Ɣ�k�C` > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 18 0 obj > endobj 19 0 obj > endobj 20 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 21 0 R/Group >/Tabs/S/StructParents 1>> endobj 21 0 obj > stream x���O��8r�� �w���\u0002�!����\u0000�J�\u0017��\u0001|X�`\u0018;s�\u0018^_��M���T)�ǌB�.��SRgF ]����szJ�\u0014B�\u0002�lR��S�l �8�����p.��n�\u0014&C�_~��M�T��>93){ 1�fO��W9�[�^S _�����_��,4ϊh�ظ�~���/����� \u001f*}E�)L��cm\u0011�Kr�Pd�+\"�.__�EFnY��\u0016\u0010���Ȭ����\"�7\u0017\\�%&�򽪢\u0011�����ē6��\u000f_���[C�Zx�����?� �x���D[N9iU�o��ñ\\ۚAIR�zև�o��9�)ꁢ>�O�+���MR궘���*��7EM֓�F�:|>2�o \\h�\u001f��t�����\u000f��@ƥ���ǁ�/���\u0017^C2נ\u0017m��\u0016�=�Γ���/�=SR�W�L~&sI�R����?�o?�����\u001e\\��%)���I1ie�*P��9m\\�]�Yn����|#�\\i�7�$\"GW��\u001bU�K�nN�\\N�8-�@^.M�;��s[�{��7mo\u0001\u0006�| \u0006v�>\u0017�\u001e�@�\u0007\u0002�kdb\u0012\u0001\u001b���;�3�EQ\u0013Lt׫��%�į���\u001fi u��O�R#���\u0001�(Z�YK\"!��#�Pl��|Q�\u0018\u0014��td\u0007 s��\u0019VY��\u0011��\u0002E\u00126�y 9����\u0002��f�w�~�O���I�3�\u001f��(�\u0006r'�\u0017t��mm5\u0013\u0019�&�t�*����\u0002C\u001e�\u0003;�������`E\u0003� y�H��;� G{Su�}� ���\u001a6�`-�.�����\u000e��B۳�)Y�f��LR$ac�װ�>� Z2�\u0001\u0018�\u0012\u0001\u001b���]��-��M�s���j�\u0000�\u0006٭$��w'�\u0017���YU�\u0001��\"쮋?ϳ׉Pd�Sqd\u0007�s�q]|\u001e�8D8rI�� q^���F�\u0002Q�eaw\u001dϏ�\u001cU�E㻓� �\u0006��Su\u0016\u0011�>�)1I��x�P`�/\u0007\u0002���E� �mp �m�\u0001�\u0004\\��(؃;C]�ݎ����\u0000�\u0016ئ,�\u0015�\u001e\u0010_N�\u0005&�c�\u0017\u0019�ѕ�\u001f�\u0007o� ��-ṕ�\u000e0�Bc�)Ƣ^�\u0002#�I�8�5�^�u�z^A_�� ��7e�4�;��\u0000q�>T��!\u001eܔ���S�š�] �s �\u0003Ĺ�v�� ��#\u0003��`d���ɱ�=]�W\u0014\u0018�M\u001c�A;`\"c�{GٜA3��/E\u0002�f�*ȵ\u0002��~���6���z䰢T\u001a�|*_��{�Ǧ\u001a��p\u0013'��{x�G�\u0001�=��\u0015Gv�8\u0017�~W@�YJh\u0013�G�)��1�k�\u0019���w�m\u000fc]��ð���� �\u001ey�(�\u0006z'\u001fy\u001f��Ru\u0005\u0019�T6d2��\"��h�����\u000e\b�B�\u0011l����R�G6'��\u0011�ӰO0Ťڍ�͎��}�2\u000222IQZ �NZ_�e\u0007䩺x��w�&��v�{p&��9\u0013Z%\u000f�%ap\u0007�s�1�+�V�\u0003�=���x^�\u001e��w6\u0018�/�/\u0017g��}؍�6����� T�b���� �Gn�����Wir̮�[��\u0002�\u0001�&��}.���%j�?\u001f��\u001cS$a��װ\u000f����eoc�>3�B\u001f�1��.��x\u0003�_Q��\u0001t�|A\u0003\u0000f�R5&a\u0003P��'u=�r�P`�n\u0007\u0002;�\u001f\u0019�����g���\u0004|ǟU�C��3 ����&��X\u001f\u001f���ryg����\u0011���]��#Bܥz�v}��s�\u001e��\u0011x�@d}��И�I:�]\\\u0011ؤL�\u0015��!����Q�0���>:�o\u001f ��G๲4W�{i��\u00118� �U\u001e�d� v�\u001e� �kT�6�����m ��� \u001a\u0002�~W�K�\u0010\u001cM>�M��f\u0013Pdȗqd\u0007 � ���&�7&��+4l-�\u0017��\u0012�զLh>� >`\u000f+Q '\u0017e�`�d� \u001b��m5$\u0019��L�� oϗ�� ���Bf��;@���\u001b@�\b\u0007P�J}�� ���\u001d��|v6]�~O��Ç�\u001a\u0005 Y�(�F}\u000f�\u0017P���T��Qo�\u0014�)��z6n�\u0005C\u0014rU\u001c�\u0001�\\l�\u0012g\"� \u0015h��R$b#�W�G��� �dwx��-\u001b��@�-�ם�o}�e��9:�AE�d �\u0016�I�\u0015-\u0000����$k\u0001�N��l��b�C�-5��4\u0010�\u0001�\\l�Y�w�F�L2\u0011\u001b���;��>��l����1���V�\u0003��=q�) ?\u0016eۚB'�W4\u0005�ު���)(7\u00113�-O\u0007:���\u001a�j\u001a\b��)p�1MAg��\u0011�bM2\u0011[S�U�B�d�f��{���n�� �z�\u001d�O/�hT�I�tk\u0011��_�\"PQ�R>��Sa��\u0014�s\u001d���:�04��\u0003��[\u0004\u001b\u001b�\"�U\u001a\u0017�\u0004\u000e+\u0013qm\u0011\u001d\u0015�\u0016є�N�����FŜdy����z\u0005���m�\u000e%�>���:���@-\u001b��9 �v\u0000=\u0017\u001b\u0003�\"��#�\u001a�s��ؠ�UdGD���\u0006�\u000f������eI5�;I��xT�Ɇ�@2⃟\"7w�)�\u0004\\�\u00168�@h\u0007�s��g�&�\u0014Q�>� 8�Dl��T�\u0013o��\u001b7�o�;�-\u000f^�\u0019�l�ϣ��/����v9kT�I�nk �t?Qu\u0018\u0015p��\u001a��q�\u000f0s\u0016K��A�?4��4\u0010�\u0001�\\l �A9 {uT�I&bc��b��R !��{��f����&��$K���I�34#{u�Ld4�0Ef��.�X�ud���6 �w@4\u0017\u001f�k\u001b��'hT�I&d#��d��ο�]�k} �b\u000f��mc]H��� Gu�d 5�; ��v䮪������������\u0002\"*�4\u0010�\u0011�Ll �.\u0004 %�\u001e ���O>\u0011�*?�\u0012Z��%�\u0002�Q�'\u0013sB�\u0015\u0018\u0013iR��[���\u0017��D�\u0003�\u001d���Ʈ7ZX�L��O2\u0011\u001b�\u001d\u0015{+0\u0017w+��\u000fO�B鑽�\u0012j�w\u0012z\u0005�ȋC�\u001e�M�dr܌\\-檹7�oCC��C;���m_B�R�\u0001n�DŞd\"6�;*>Ҟ��9��]�Y�m����hT�I�[\u0003�G� �G~�\u0003����\u0007�fs��QM�7TQ����\u000e��bۿ\u001e�y�=\u0018��� �v@=\u0017\u001bG}�Dp(��>�Dl��*����K��Ƙ�Y�L?o^\u0019��mVT�I�jk\u0007�T?q\u001b \u00152�\u001a��ok'�LW3�#\u001b�P��\u000e��bc{��oA��O2\u0011\u001b߼�=���c�fؗ��n_D\u0005�d 5�; ��7G����F#����ss\u0012��t��0��O\u0003�\u001d��Ŷ��b����xT�I&b����#��e6��l*�nh��F\u0005�d 5�{X��vd�T�DF;�I�'\">�do\u0017��m�J4 �v@;\u0017\u001bC��=\u0011\\{G5�d\"6�y\u0015{��%H\u001b�����v9r�zd���\u001a���^A=2c]�GF�v��&\"j�t� 4�\u001e�@h\u0007�s��\u0017h�M\u0011.�\u0010��$\u0013�Q�Q����t�\u0017~����\u0005�\u0012�fI�o��\u001bk\bUg�����Q���\u0013��dTu#\u0019��O����KE�%ҨB\u0013� M\u0003!\u001e4\u0002.F�\u0011�B\u0018�\u0011 �\u0014��\u001a\u0001�f�\u0011��n�\u0000x&\u001bJ�\\W�P����+�\u0007\u001eM����zJ~��$6_\u001bs����e\u0007B�����О,\u0005��Pu&��+�\u001d\u0015{���y.��\u001d� �[���n\u001f\u0018�,ǵ\u0001�r���\u0010*�D�:� �\u0018&�ޫ0�Jq,\u0018\u001apЁ�\u000e��bc^ɝ\u0002.�G���L�\u0006vG�\u0007���y�:�V\u001f�o\u0015q�R��4��.�\u0012k4w\u0012� ��O)T\u0007��\u001c�\u0014� ���ʃ�04��\u0003�\u001d����Ь�աW(\u0010*�$\u0013���Q�Cs��U�\\�?ʜ�j�};\u0018]�\u000fe��6\u0019Z� [��u�eD��\u0005�>�VE*4�;*�`$��,��\u001e#k\">N���� :Pd�P����\u000e�\b\u0017\u001b�DT�\u0011v��ȒL��Dx\u0015{M�([~_j 8=��͏Vmo�uxt �**�2l�w2|\u0001���\u0012�jJ2�]��~~�.V-:y��\u0011VB��\u0006B \u0006\\ �",
           "startsAt": "20170926",
           "endsAt": "20261231",
           "officialOrder": 56
@@ -10179,7 +10212,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/1015cup.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/260429/2026/0427cup.jpg",
-          "rawText": "杯杯現打 現場製作! 限定門市販售中",
+          "rawText": "杯杯現打 現場製作! 限定門市販售中；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj /ExtGState >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 4 0 R/Group >/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x���I�츕�� ����V##�I\u0003\u00100\u0010c�\u001ae� �F-�Z4\u001a�{�\u0006���@I\"\u000fE��D�f.2��8\"_\u001d |��:���}]�����/ϯ�w���?\u001f_�����-���`���0���_�7��~���?��\u001f���������~}�/3~��/?���v_�k����k��V_��s�?�����_s�_�5����O�v�����p�\u0018ׇ��O;����=\u001e�����e\u001f��=\u001e�������������������������b?̯����ׯo��/��߿����)���.\u0014;��J܁o_�yE�7Qd¥\u001b\bE�&Hr��$k.ޡ��~�[�s�������� ��o�o�\u00173��L'� ����]\u0002u�I�� E�3���kN��h�M\u0014\u0019{��9\u001f\u0004E�\u000f��y;\\��E\\]�[���p��~����\u0019�;�w!=��m4M\u0017�\u0014�n��$\u0011sS\u0017?���8��1�0�\u0017�ͻj���_������w�qU��J��]���w����h.��\u001b�;0�X\u0017�mݖ5M��\u0004��\u0001t�K�󦶻�q͚Y�f�\u0019f�a�� w2�$\u0002[�ú��!\u001c�L�z&�� ӥ��1\u0004����H\u001c� eǃ8:Z�� NI�5�e\u0018@���e���(�\u001e\u000f��r'���a\u001e�\u0006� Z��J�3q\u0010���\u0001��\u0010��e�[��[��*�\u001d\u000e� �V�9�\u0016nU~p\u0017�o\u0007�Mo��1�#�C�s\u0017�%\u001f�aFD���-K�^��\u0017:{�z�\u001a �)L�-\u001d> ���\u000eG/؞\u0016�:zC\u001e\u0019��0�\u0017��Ĺ�>� �c�\u0017�W�=�\b��8\"�\u0002�ۍ\u001b�\u0006�v\u0014O��]�r�۩l���1d�\u001cbH�\u001cv\u0011~���g\u001b��\u0012C�A�\u0005�� ��O�4��!��x�ן��4d� ��l\u0001˾�c`�\u0018\u0010�cV� ��\u001f�����8�i��~\u001c��� !4�\u001b!T\u0004�ԥ�d��\u0000H�� \u0006{��b���6��;(�-PO�z�$�a� r �e�w?$���w\"B���zjx?����'E)�d�Rv�zi�g���\u0004\u0017���X��\u0014����$�2�բ\u001d�%U��i�{.���\b�*��i.!\u001bȏ�Np��\u0016(.I! �p�d\u000et����As�z�hW��\u001d�5�N�J\\\b\b�\u0010��4?�\\�^\u001a빆\u0004(�US�����Y�\u0005���zH?!\u0014�\u0004\u0017*SI�R�*���G��\u0002�����f���\u0018��@X}�QF�Im*�J�}*\\�\u001ey�g7\u0016ЄHe\u001f����� X� ��0R��za$���\u0011.��K��6\u001e�j�� ������k�� ���}Y�@�_�_N\u0001����K!�d\\Lt9s*\u0011�x\\�ՒC@\\ � �s�5�BV���M� *�`\u0015+\u0015\u00034���� %� �\u0019D#U\bkў��.�{U�\u0007��g\u0018k���\u0019�\u001a(��\u0005{nk���\u0018�a/�H���s� \u0012{�A��9: �m\u0011@�slL\u0012����\\�G�='���\u001a\u0012�w�3ʞ�כ�WgD�{5\b\u0005�Ņ�������^��\u0002��z�������\u0007���B\u0019I����!i�Rc�!��؍\u0005��3���^�ۿ�aaޥRD�\u001e�b��� {)T�ȋ�.P�\u0017\u0007*��WK\u0016�x�,jHN��Ք�\u0004���G�t4��r�OK� \"7\u001a��j{5�f\\��W_�\u00000k� �R*��5�C\u001c�|��\u0011�|�m�'͸v�9V��W�t`����Kx,\u0004 �/�Ǖ\u0007>0.�d���dt���&��{���L8�Á \u0015~(Y�J�\u0012�{��=�\u0005�al\u001er �M��az��H�v�����U�\u001f�\u0017�u\u0013yRz�Oڋ!��v\u0019�A�n&{'kH1�]\u0006e������g����F\u0015��eP�\"�� �k�6�]�dr���l�.M)��x2�(\u0019\u0000;�\u0005Ц(\u0017\u0003zs��\u00165�� d> )M$s- �g-�d]�^�V�5dA�\u0013J\u0001�p�2��.5�=ˊa��\u0005�C\u0015_��\u001fz�>�`Ȳa\u0015�HЫM&\\��O�bO��\u0018��\u0000zD2 �[��L|/�i@O�>��N�\u001e&�pD�\u001f�� 1�[����C�D25�'�\"kK� \u0006�:�2� Ⱥ��ď\u0011\u0010��0\u001fY0�Lv�on-&q�5 �l�S��q�&���x�õ\u0013�PRm���F5 N\u0016�:�\u001d��*�{U\u001f/\u001a/|�&��b\b�|L3� �&���v8�Q\u0002��M\u0015��&��rK,����,r$\u0003`�\u0000z�#\u0017\u0003zs�b�cg���(M/s- ��\u0005�\u0019f[?�_����p�\u0006� ��|�R��b�\u001aso o1M��s���c�3\u0010U�L\u0012\u0004�>e��v¢4�%\u0016H �{ ͕QM��W�\\���oɂY'�' �K�^U�\u0001�3�Hn[ ၔi�x.�ݶ�\u001d\u000eHc�\u0000�|S�c���8 MǓv�耴�E\u0000鶱1I�\u0016#�m��tn�%K�iZ\u0012�t��\u0003��!`�]���m'��ܢ\u0014�\u0014W*\u0003i�R��n:\u0012\u001f�5�ኯ�y\u001f�c��+�d�� i��V�L\u0018�b� ��\u001a�\u0012ح\u0005\u0018%��YNg��\u0005F�a �.��\u0014N�5\u0012M(�S%�Q�;(\u0015G5s��nJ�\u001b�%�TB\u001fw���%�f�J��-��R�����8\u001bݔ'� �\u0019B�I��dA�3y�fZ^:����}b��%i��N�m�'@\\��\u0000�g�C~�\";��1b� Y'�\u0003\u0001V%~����X~ �%�BX\u0002���E�-ɢ\u001d�\u0000S\u0014O�BS�ÃhIn-�\u0004\u0018�'mI�\u0001��[\u0000iI�1�7�(,��t��%+�iZ\u0012\b0��%���~+^*\\yVxG�E)\u0010 �T&�إ����,~k�\u0000Q��Ŏ\\�\\��� ���H# �6�p��>\u0015v�������\u0002\u0001\u0012�$\bpI�}:�\u0016�Y�[\u001f��\u0002ɂi\u0015�@ͷ��P|y\u001d簛r��[��j�� ��my�\u0002-K6~�q6�);����gG��Βյ�dǛaE��K\u0017��ا��s�l4�\u0012�~�v\u0004�\u001c�?�`C���N� 5V{�\u0004~k�\u0012�d�O\u0013�\u0013�s��#��| �l���ܔ�RNGfX�A\u0016�:�9o���էj\u001a^R� �t\u0010p�m�E\u001dB;�:\u0003�N\u00077�A�J\u0011Y����:u�߫�(��;�\u001d= ub\b�:L3�bq��#�:[;\u001c��(\u0001u��2p��¦P'�ġN:��yJ\u0007��/\u0002H�Iz�\u0018� H�\\1��s\u0007Y)MՔ\u0000;��xbIi�) \u0003�#>f ��OMR�vp�2��> (`R}��-l.�\u000e���G����T�ǒu�j���S�O\u0018�b���E�s \u0006jǣ%ݖ��r\u0011�R �\u0005�Υ*�]D����?\u001e���, �ӧ�#�p����^y0��/�O�t�\u001f��\u0015����x ���kw�[�`���~��,�uF �w/���I�\u0014�r �L�p�I��\u001d�\u0003S\u0014ρBS\u0005�{a\u0012}k���x@a�(�\u0016&\u0002v�HkG�O��A�9\u0007)>��m4߬�d�4MK\u0002 ���\u00113�a��eҼ]D�I;�\u0014H\u0010W*�`�R�{M� ���\u0002\u0007����m^�� �v\u0012*xk��\u0018X�L�\u0007�>5��t\\��o-@ ��\u0012\u0002]\u001f��7��~���\"�uU�'\u0019\u0010�_0`0b����tSB\u0001\u0001��S��d\u0019�S�J\u0004����ȏ��j�\u000e\u0000 q�)\u0000P��Ք\u001d���\u0016\u0006�ا�\u0004��*�lK g�5n\\K\u0002��@Ey}\u0003��\u0013��Ҳ\u001bGVO;�\u0014�\u000fW*3_�R�|\u0006Y��n-0\u001f�����\u0019�~��C\u001caɚh\u0015�H�M(�\u0002b�\u001a�3�:7vk�����o��3���[ޠ\u0019^\u000f �ź*d�̇�.�z�H5\u0016Y�֒H`> \u001f 2�W7u�R�R\u001a� \u0015PC\u0016�Ҵ�C �\u001d�s�\u0000j�K&Ne����Nh\u0007��J�^�ǜ�2\u0000 �Z a��k�x�\u0015͵�\u001d\u0006jR\u0014\u000f5BS\u0005ZJ���\u0012 5�x��\u001a\u001d\u0000;�\u0005��\u001a\u001b\u0003zs��\\ Ai����4- P3�����_�R-8�9�\u0016�\u00005�R\u0019jb�\u001a�\u0019�s���\u0002Ԡ��~�\u000f6 5X ;��V�Wʼ� t�v@����U}�\u0002� Ӓ#\u0019Cx�b�)� ّ����+F ��7U\u0000��H�X�Ǔq$�\u0000��-�v$�\u0018Лc\u0014���JGr\u0012^�f[\u0012����\u0013. 5�5!��n-�\u0017�L\u001c�� ���A�Hz�JZ�lґ�d\u0017����w�tuK\u001e����� ��Af�[�4��V�\"N;y��\u001biV�%Mޚ��u�� �n�S��d�-MK ~���+\u001d�� \u0010� � \u0018Cx\u0004d��fAP؀[;\u001c\u0002�(\u0001\u0001��2�\u0007�\u0006�-q\b�\u000ehv��C�����E\u0004�|�a����y �V`\u0011�Ɂs.TV�\u0013\u0016�q 8��-��n,���u��,��.\u0014\b\u0010\u0017*\u0013�ڣ�\u0007t�j7�%�� !��܋w��i� �� .��������\u0011N��nIU*�R}�aP]��ؓ\u000e!\u0005nc�H�L���O�g\u0017����\u000e��k,K�����,��WM�(���QgD��ǩ�4�We�4jp� 3�Mi�o�\u0010'c��(����tS��2g�$LK�$)\u0015宾b���.\u0015�$Y�K�\u0010O���.z��{ �V�,�o�� �� �� f�\u0017\\qc�G�\u0018w a�qs�\u0014V�\u001c�\u0017�.�a�q�(�\u0018��T�40G�Ÿ���b��p�F$�;�z���!�\u0010� ! \u0013r>�;;�����h�%\u0001?��Y(��\u000e\u0016�\u00143��5'LD�(\u0005�ĕ��\u0019��\u0000h\u0010J��M \u0004�˯!�p�\u001e�F\u0011������38)\u00104\b߃nJ\u00160h���\u001bS�S\u0003�\u0001\u0001\u0003vk�B�d�\u0014\u001a�a�ϻ� $�輽i(�,�V!��PLv�����\u0004�anI$p(�H b\u0005�@nJT\u0002Q��t�\u0004�$\u000e���ҔH�D�$��%M���\u0017.`@�S��A�`f[�a\u0014׾��\u0007\u0006uے�47'\u000e�dծ\u0013��F�r�W��-h3,T��h �i�i&\u001b\u0014k�@�[;\u001c��(�F���#�\u001a��hn���x 5|7 3���\u0002����\u0001\u001e�yY��\u001aB�������V!�4�0��[��hS�ȜrK\"���\u0013��Q�TnJT\u001f!����\u0001$���\u0018�\\��%\u001ecp�\u001b�8xs�CŖ O�퓌v�\u0015*��\u001c��f'�&�%�����T�o�/-�[���+����V��\u0006��Y�4 ������ԧ��Cw\\K�o�#0��\u0012��ә����;*����[� �$�\u000f�����*��\u0004��YŮ T�r1�+\u0005\u0017� �m�;�@kJ�7��G$WAƁ,�u&Qޮ�^�Y�\u0006�ԧL6�,��i�E\u001bB�~�2����hc\u0014�^0� �\u0016ىm�r�W��\u0002��Eo/��l�4���^��m�pl\u0013�\u0004��ʀ���^n�c�t > endobj 6 0 obj [ 7 0 R] endobj 7 0 obj endobj 8 0 obj > endobj 9 0 obj > endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj > endobj 15 0 obj > endobj 16 0 obj /ExtGState >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 17 0 R/Group >/Tabs/S/StructParents 1>> endobj 17 0 obj > stream x��]]��r}\u001f���\u001fg\u0002����\u00074\u0017���\u001d\u0012\u0012HȄ \u001e�}:���a��� \u0001=\u0001��� ��XnN;�\u0019��\u001cC��7���w\u0017�\u0007�\u000e:B\u0012�&1$^�]@\b��:�4L��\u001cB��K���]��16�\b�\u0002�s����J1\u00046Ǭ`�1�\u001dT��n~\u001e�p??�G��\u001a$\u001c�D@����k\u000f����ɬk|���q���?\u001e()�:P,q�&I �,���\u0010\u000f\u0006\u0012� �\u001e���'7���x r\u0014�X��J%=\u0011�6i@\u0013� ��P âWz�Bߛn�$�6q��[ ؖ��\u0002 �b�t�4��/��\u0007�R&$\u000e΀�\u001fe�\u0001��� ,�:�h� �C\u00049r?�[�,L\u001c�Uȅ�G7\u0013�jy�\u001do�qqj�4��Mb�i�\u0018E\u001eY�Ձ�\\~'��쌊\u001d�\u0013�\u0004n\u0007MB���\u001d��M�\u0005'�N�wA�q �K�C�Ӗ�\u0015r1D\u0012rB�,�\u001d�r\u000e^ȭ�L���\\���$�\u0010P Q�N��|��\u001b�5�������\u0002�Y�ԫ`�\u00164�{\u0002(ɸ:P,�b� ��t�Q/�G�J. �*�U��Y�اG���Q�\u0001^E�M���J(��ئ�u2]e-�x4�tuB����a�tDl�~ at�Y2����Т/\u0005|V�� G �~�cXts��`��Ath��)v�g\u0003�\u000e�?2�q/�9v�~����\u000eؠ{�\u001d�\u0019\u001e\u0016T���\u0018�g�Y�d`�Q̫�\u000e9��رk)��G\u0019���&v+�\u0001\u001bs�L�ȭc�D�@k��A�º�l\u0001� �I�6q�G��5w�L�a\u0019\u0017t.��p=�a�e`un �t���x�� ˜�׹� �%\u001b@g�\u0005���\u0014C`s�°�ʰ4\u0006�͕\u0012\u0001�ۍ��ܑ\u001c˼�\u0003��l���@I�ցb�����,�9��\u0015\u000f\u0006�e\u0015�=��c?M��0l1.=2ִle�:�ڤ´4�Z]��@�2L\u0016\u0012we5 :�]n\u0019XM\u0017C$M'$�\"�\u0003�e��k��� �%�;�k���.�\u0010\u0002J!ػ ��.�\u00053�b&YЅɰ�w{�fF;\u0005m� [\u0017�&E� ��.5�q/�q��|�������-s�pX\u0000\u001bx5�8Q�Lf���M�s鎋��eYǐYʺ�\u0016фE�-$�/� ì�\u0001�l�\u0006؜���.u\u001d|GrG\u0007�\u0014�ί6\u0018�cg� ɖ|���R�[�\u0013t1���=��0\u001f���s\u000ex��x�\u001f�=� ��Km*|:�ғ&�(�\u0018�{I\u0017hV�潽�s\u0007�t��� ���8ߣz�ݻ�\u0003ѧ�� ��KP��\u0003�n��j�",
           "startsAt": "20230116",
           "endsAt": "20261231",
           "officialOrder": 57
@@ -10201,7 +10234,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/0223juicebar.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/231227/2023/1222juicebar.jpg",
-          "rawText": "新鮮現打果汁，營養活力滿滿果汁在7-ELEVEN限定門市販售中~",
+          "rawText": "新鮮現打果汁，營養活力滿滿果汁在7-ELEVEN限定門市販售中~；官方活動詳情：%PDF-1.7 %���� 19 0 obj > stream ����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0001�ICC_PROFILE\u0000\u0001\u0001\u0000\u0000\u0001�\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007�\u0000\u0001\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000acsp\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000��\u0000\u0001\u0000\u0000\u0000\u0000�-\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 desc\u0000\u0000\u0000�\u0000\u0000\u0000$rXYZ\u0000\u0000\u0001\u0014\u0000\u0000\u0000\u0014gXYZ\u0000\u0000\u0001(\u0000\u0000\u0000\u0014bXYZ\u0000\u0000\u0001 �,\u0017`�n���}�>@rc�!���R���#` ���S���\u0006/\u0011:N�\\?�~�lv}Om����)��ɔ�\u001b\u0014T�\u0011�q�s�����5����Ѵ\"C>`��)攄�\u0004�g$\u0000��°}U@��\u001eb\u001d��\\��\u0001��)~^ͪQuk=�iQێRG\u0000m�85\u0007en+mܞcz\u0016�r\u001cwb�/y��%\u0007*h�-KYNRS��1���������R�k{�f����\u0016h�\b�)\u000f��\u0014��7��+\u001d D9����22cNqq_Tw\u0014�#\u001b��\u0019P㚩h\u0000��P�� �� t�c,+��q%�H�'n{�H�U���\"\\�\u001ci�8��ᨸ�BՅ����A�\u0019�\u0001뢤�4L�T�-���{��i��MA\u001eS���\u0004g�w\u0012�@!`\u0002q�xK�}�}��t��6�W� \u001b-�N�!*+;S�Q�]:�.\u00179,��ݤ�[�N9�\u001b\u0000\u000e�\u0016q��Yʟ�c��!�jO}|�H��޽>��Li�Dq� N}⦭\u0017vn��;\u0013\u001bFа��-��z`� � �'��t�|v\"�f8�&ky �R����c�:�9\u0003\u001c��n�4ݮV��n/͂\u001e�+��\u001de}\u0012H�zH)> \u0003�V�ME;\u0018�qS�җ%Î���c��+\u0003� (��(��\\�\u0000�l�$+�K�9ç��?���!�+�ѵ}�mHvR�T\"Z�5��S�(�r\u0012�����\u000e9)5�`ֶ��x�\u000e\u0016\u001f�\u001d[l-**RPNH8�8\u0019��f�� ��2W�O�K.�)O?p@r � \u0013�q�k�҂M�L1��8���>{�ֵ���y�\u0012�\u00008��Z�R_\u0005�,\u0014�q�\"F\u000f$ӝ9���]\\u3\",�:�Kn �����@`�x���\u0012��2'\"\"_C_ �n,�� ��)8\u0005Y\u0005\u0007\u001bV=$�\u000e�*���]\u001e֯�\u001c�\b\b�(�B��\u0016J[��v�*=}.qޥw%F)2�q�g8��٠��� }�M��%�\":\u0010� iN�\u0016 \u001c�\u000f\u0003N4���|�.$V���d!ŇR\u0000��\u0010O��u����_��Μ�\u001a\u001d���q�%X�\u0000�n#�jw��µ\\���b[�� [\u0005���E! ړӓ�Z���nm \\�l�k��\u001a�W��Ι��8��܈�� w%\u0001$���\u0007���L �~lϸ�ooz=��ˌ���R�zu>I&Z�:�o�h���P)QJ�J�\u0005$`���Yl�G�ju\u001e�q)\u0019$ {\u001a�>J\u0002؆�A�6���z��\b1\u0018�!�?q���V\u001d8C-�K�\u001e�\u0007?F9�ۭ��\u001cO�M��\u0018\u000f\u0007 -$�\u0000q��\u001e�k��\u000e����Z�zw���biB�g�m����\u001cʋ\"\"�e0�D��8>�^T�G\\�Ϛm7\u0007W&,�+\u001d�ܤ( �\u001e���pH'$\u001cf�:7�)�\u001e�����h�%Nn��:���qԶ�Tq�� ��V�P2�\u0005;E��\u0014K�If�\b��\u001f>���5\u0015/VZ-��� S����g \u0007�)��)�4�:�ԣǎĬ;t٨�\u001bh3\u001c ��;\u0010\u0007�=k�\u0002�\u0012n)�3r\\���V�[\u0018h( �=�\u0000]gW�����ܥ��3���[\u001eĎ)t���6{.�#8��8���0��sʏ\u0002�)��\u0000\u0016�MʵK>͗{{�\u0017��!jB�դ��x\u0011EIj4�.�H)\u000e8���$�!}�5\u001bU c�a\u0001[x-\u0002s� �OU\u001e�5�+J ���\u001a�N�\u0011$D���� S�TN\u0014�H�m\u000f� 9\u0005G�ᓜ9wUZ\u001a���!ͭ�ظ�ae�9�mS�l\u0007 \u0004U��m��~k!�T�P\u001cZ\u0018an��\u0019{\u0001�8 \u0014ݽB�ˍ�6�\u001a�\u0006���� �\u0000������)Mj��:\u000fᖿ~l�\u001ab�ݾ�\u0015��1-��%�IFxܒ�U��{��­\u0011�\u001d���R� i8�\u0000 {���w����4H�r�\u0006\u001b*J\b\u000e-���\u0005D'�m m����\u0004:��$��gj�� �����n�\u0015\u001a v���*�� 2�\u0016[\u0013/ ?,��x�\u001e\u0012^)��T��N\\m�C��\u001bY )ض� ���\u001d��o��k:\u0012]�� �ny��\u0014�ͭ�[qAg��\u001e\u0001�C�kw��\b��m|!i����\u001f�� f0p��\u000e���\u0000x\u0007$�\u0000j�M�\u00189a�,�w��m�s�Z�k�÷�A��A[�\u001f�9��^ $����g~����O���}\u001fGc�G����Z1���_�r�����\bH�\u0000\u001c��4��g�u^!0V�p�\u0015�\u0013�5*ݭ7MSuT��pc��\u001c鄅\u001e=�\u001fƛ��R�\u0007��C���\u0019�Gr|U�����k�} .��S\u0011]� Ͻ��>�X���h�Z�w-?$�5@ӝ��%\u0013� Io{|��=y�?��4la\"�D��\u0012\u0002@\u0014뺾� �����QVH���ܦ��(�f�Y������ \u0016�N�`�)H��@W��ml�U7�\u000e��z���H�����x�\u0003鮃:�k,wzx��Ssr��-�\u0014�v�K �\u0012�p\u0000��qdҷ[�a�\u0018 C�L�\u0007cx�\u001d��PM���4���B\u0012 ����dO�v�w]K�7��ۜю��\b\u0007\u0001�\u001c\u0004�cp����:\u0015����f�d�q����M�\u001alq�\u0014��1�v�+7��n�PP�G%\u0016���Tm��m+Z BT�2�\u0000q��P�TSV�ޅ�2r�������wߚ��G�˦��ȹ\\��q�\u0002ղ\u0007�0��s\u0007\u001b�\u0010\u0000\u0018\u001e�O��O,\u000f�V�N\\o*�g�˰�7\u0011\u001dM\u001f����\u0005�;�(��Zm��]i\u000fM\\�[P۰�% ��� I�\u0013�=UO���kݮ\u0013+Ra[䰉\u000e �A�Մ�'򒄕z�\u000f\u001a�/�/�J��W\u0014�w��߈��m�\"ܛ��� \u0012m˕ HSљ��D�m�z*��\u000eO ���v�\u0011��j;\u001bR��=Ǵ�\u001f\u0004\u0003�^����2\u001f�ub�1�#�+?\u0007-����JOk�jIq}?\u0015)\u001c�w�(��șΤ�4���\u001d�=���d�fi�\u0012ol7\u001e��Ao4� �@��\u001cc#�5+T�%7 ����ۼ��FS���,\u0006��\u0014R��\u0007nr;����,դ��Оzq�g\u0010��*��E\u0014P\u0005x\\\u001b[�$���mIO8䃊���5ub��,�\u001d8ݺ+ K��\u0018H�\u001c�����Jl��Q�S�NG\u0004�Y���m��ٵ3%,+�ni��4��gr����y\u0000\u0010O4��il[�E���N�E+\\\b�y��ݼ �� ��ޏ��\u000f��V�\u001b�\u001ck���e��y Y�Z/WG�[�p�pZ\u001e K�mm,!(ڽ�Q��\b�\u0019 \\Ж;L�\u001aQ�Iq�S�\\�*\u0003�o�?#��(ڌ�c5\\^�i�\u000f)�-%7�ӱ�@\u001e�[��R\u0012:\u0002S�z��VO����P��U\u0007X��\\��\u0006�:�ۖ@\u001e ei��AJ��\u0016�\u0003\u0011 \u0007�RR\u0012�O�y8�ǅ#�n$+�����\u0011]~C�\u000e7$�i@\u0005g�y�\u001d\u0007@+��z>b�?��G��|Ũw��gJşP����\u0004\u0018�@��H��㲀�h�;R8\u0003�kޫ\u001f\u001c\u001b�j ?�\u001e���_�������'\u000e��Kn���\u0000��\u0015�����Zo�%(����QE\u0014\u0006EKH)kC�B�(� ZJ�n�>�\u000f\u001a\u0003Ќ�U}I\u0014��'!C�Gq���M\\�$-Ħ#g�ߕ�����,�.���^�)Z�T\u0007B��*�Jq��v9+b��|R*\u001a��1f�jF�*y�\u0016^?\u0015���y���Zz��\u001e �U�\u001ciNB�r�d�\u0011�\u0006���#\u0000��T�ޞ�nhK��>��-Lde8�X\u001f$�k����*��'u��\u000f��B\u0012��Qw_��L^�������6=\u0017�\u001f����ox���F��G��Q!�*\u0004����t( -8�zB� A\u0019\u00075o�y-r5}���b��iW�6�@{�?Mg����\u001e�o����2�Tjq�j��\u0005��-�/E�\u001do\u0019��\"B��\u0013��'>��Cv �\u0000\b+�$��Jn��rԛә�� \u0003�\u0015�#kW�vߏ����&�*]!\u001aqP�M�\u001e�zr| �s�\u0006����4��\u001b\u001d�u��r�Ω�ӭ����9��A\u001f�*�[��G)\u0017�}R �\u0000�V��R�\u0000�2�\u0000��O̟��n��m��Q��w𨻳oZ|��\u001eKKbU�j�Z\u0016��\u0004#� �\u0012}��\u001a�(*H��\u001d�o��\u0000#G�i�^�l�5����_$\u0001�U�\u0007N���������s=��� �����\u001b_n�� g�⭲���u\u000e8�\u000ffx��Pz\u0006d{\u001c[��ceƘKq�����\\��:\u0001Vh��E\\@J��Y���\u000f�e5�LE(O$��:�_�h��:sz���\u0019RՉ:v,ƻ[M�\u000f7��X�SQ��w\u0018�*c�@�f�﫭h�z�\u0018b)OfG Z�8%'!C� \u0015 ؽ:nnȞ\u0014�W�^���{Soa����Z�� ���+W^E�I����_C�~Vz���tM\u0017G�z]{�\u001aM\u0015�J*i�\u001e�H'��0����Im���F���\u0000�}ks�E�d;��ax�>;M d4�}�\u0010w�jP1Ԛ7d#\u001c�ȑ\u0014�RF��\u0006��+�\u0016Y\u000f�c�/ d�\u001fX�Ijk�,����dL|ᦳ�VO��]W:��^\u001a�e\u0014�}��B|j�\u000fPLf�ݲ�\u0011�ϼ\u0001iƗ��z\u0003�=���2�箳j�0�\u001a \u0007�s\u001d��x\u0019\u001eʜ���杝���N\u000e��=j���\u0001��&,�� ����O�L�+��R�� 1#q�\u0019^����ǭws}��]v$c)�A��N:�u7��y^l��A�}�Q_,���k\\Q\u0015�m�.�᜞qV�\u001dD�� �2�\u0012{>� �)�2 =��-\\��1�gĽ1n�Ae�>@C�� d�\u001e���ꩫ��5�\u0018z^�)Gkm#�-^���M5r%��d�k�kq$��z6�j\u001e�*�1���mf\u001c%#(\u001d�]�\u0018��U��� � �k՗�\u000e#ʎ��\u0000��\u000f�5\u0017D9����\u001b�J~�(#�Z���n�WP3���R\u0015H�'�\u0014RP����g���(4Q@%\u0014Q@\u0014���\u0000J(4��\bk�]f�в84\u000e\u000f4\u0013\\' ㍸�B�4��\u001c�@�}\b��\u0004� Z\u0015\u0001^�\u0007�K~��\u0006���7��YlɊ(��y�J�b�N�B��!(��\u0019��9R �X.-@r0\u0012��^MBj-\u001b{��LeG�1\by\u000f\u0017XaaD�Y���\"��Tkc�xXN��T`�/�%!�aiv9\u0001ke�\u0012���\u0003��i���\u0000(\u0010.�fy�f`.:�@J��W�mRHǮ��Tu��,��k+o{�5�A�^�j���eȹ̎�\u000e�������@\u0000\u0012x�*v�//��5qv쫄k{����\u001bmH F\u0006Є��>\u0015|����߁��S\\�q�����\u0001Sj\u0003�\u0004V}�t���阰]��KmK%�c��S�\u00132z�:*�m+#iь��W�m�˸���\u0017���ü͞��\u001a����!--**�\u0001)\u0018#��z�N?v��f�� u7Ff��\u0011�$�J'�X��V�*z�t��\u0000\u001a\u0019\\9�HVI��D�^T���L\u0016�h��zI'#@�� ~P\"^�,ۣǇ ��\u0011�S�ң��b�TS�a����\u001b�� (��n\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000T.���Qi���>#�R\u0002;R��p�zdg�MQR���Y�N.2ٕ \u001aE���,�����E�1\u0016+\u0001\u0001[zv�VT� �F\u0007��\"�7mz���;��\u0005ũR����*\u0007'�j�H�\u001cg\u001e\u0000U���Y#%�����>%QX\\������Ci�H[�ANK�H)�=��\u0006��\u0016�z�����J��T�\u0002}\u00109ޕd�݁�}\u0015 m+\u0012�A��}��@hk\u0003�kN�lvH��8�ˡ;s�e]=�?E\u0015 ���!\u0005\b��d\u0014QEA`��(\u0002���+�\\�:x-h�;�zaA�S ���\u0001JZ\u0001���ƭUU�*]��i�! \\X=�3B\u0006JXp'.`rBT�\u0013���U��\u0018�>G�K�__\"CQ�E�KK\\\u0015G�Y`�0�R��\u0018B@��\u001cU\u000eF���H\u0011�[�l+i!� ��\u0004\u0004�����SGv��\u001f�hr3�b\u0002P��6\u001ew\u0002\u0002��3�2�&�Ed����HT�%Ɣ� � \u0003\u000e�����9�洧��\u0011Ɋ�s.���\u0002�/3 B�:��G\" �;R��g��4��d��Eq\u0011#8 �s�|���m� 4��r;B\u0014��0T���Ǹ�G�.�=o\\�{]�\u001f�֩��-�\u000e��\u0003K\\���\u0012�\u0012�N(!*P�R\u0014��z�#�[���d&�w��a\u0010���S. O!�[PZR�ܥ�)\u0000u�OAV��[+�4��Yv���\u0000_p��*��E\u0014P\u0005\u0014Q@WuĹ,�\"·��%ܥ7 \u000f��4\u0015���XBU�^*F ;v�����j$\b��=\u0000\u001d�Q�'�'�Q��$�m���eO˶Jnj\u0018O�t'!h\u001e��+\u001e�S�.-^�&e��e%��dT���aG\u0004��񌎕�G>�%}��w���g��U���\u000e�\u0007h�ҧ ; '#�\u0006��s�U�W���Q��;\u0019�-0��\u0005��儍�HJ����UFtU�0K)b#泌�+�\b-� K�\u0001*P!C\u0003\u001e\u0007 RN\b=H��Hk�=�\u0005j\b \b�ZP_C��դ��*�J�\u000f\u001d�\u0004T}��w��a�~\u0013�2Yu���[�w\u0014\u0010@+V~F8�Q֤5���ޭ?\u0001Awk� �9-4�\u001cy^ JI�� ��\u0017���)��9�y�h�\"Dv�h�\u0012\u0016��#\"�+�3(�\u001d�Z\u0018m��$z���J�����(��\u0012db�(�\u000f� (�����&��2�u���R\u0014�o �r�\u0012\u000f�]/䚄���+;��\u0012В}J;O�1��\u001a4�Uej�p�py�ʅ%@��h�\u001fvj�懴JR�����\u0007� ��P>\u0007���e�����tN'Em�t �\u0014=��X\u0019Ty�g���_�g���Z���ך���1����6�\u0015���\\${�W\u001d3���^���'�g�xKk�� \u001a���%v\u001b���Y\u0003�\u001feG=t�֏���ͧ��Ai�S�u���;���[������z= �n�&���e�~��OY\\�\\b��H\u001b �\u001cW\u0016�\u001fd�OL�\u0011 r\u0010\bJ��V\u0001\u0018 ����\u0000V?���W������\u0005|����#��2��\\}[O�G\u0003�\u0002��z�Φ\u001cm\u000fHʒR\u0014��FGQ��E�J��6�d�~R",
           "startsAt": "20230116",
           "endsAt": "20261231",
           "officialOrder": 58
