@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:33:33.539Z",
+  "updatedAt": "2026-12-02T11:24:54.758Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -51,6 +51,57 @@
       "sourceUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopinfo?sno=8019",
       "source": "official",
       "id": "OPEN錢包|https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopinfo?sno=8019|2026-12|玉山銀行|2026-12|"
+    },
+    {
+      "platform": "OPEN錢包",
+      "month": "2026-12",
+      "campaignTitle": "OPEN錢包綁 富邦銀行｜7-ELEVEN 回饋",
+      "merchant": "7-ELEVEN",
+      "bank": "富邦銀行",
+      "rewardLabel": "10% 回饋",
+      "rate": 0.1,
+      "cap": 50,
+      "exhaustedDate": "2026-12",
+      "exhaustionType": "quota-full",
+      "confidence": "month-only",
+      "evidence": "12月名額已額滿",
+      "sourceUrl": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
+      "source": "official",
+      "id": "OPEN錢包|https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040|2026-12|富邦銀行|2026-12|"
+    },
+    {
+      "platform": "icash Pay",
+      "month": "2026-12",
+      "campaignTitle": "週二獨享日! foodomo滿額最高回饋16%",
+      "rewardLabel": "5% 回饋",
+      "rate": 0.05,
+      "cap": 50,
+      "exhaustedAt": "2026-12-01T15:40:00+08:00",
+      "exhaustedDate": "2026-12-01",
+      "exhaustedTime": "15:40",
+      "exhaustionType": "quota-full",
+      "confidence": "exact",
+      "evidence": "026/12/31 每週二 活動期間內每週二於foodomo使用icash Pay單筆支付滿500元(含)以上，享消費金額之5% OPENPOINT回饋。活動期間每月每戶回饋上限50點，活動總贈點上限12萬點。 活動贈點已於2026/12/1 15:40額滿 (最晚於2027/2/28前匯入icash Pay所綁定之uniopen會員帳戶中)。 此訊息揭露僅為提醒之用，揭露之作業時間會晚於活動回饋額滿時間，實際",
+      "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2323",
+      "source": "official",
+      "id": "icash Pay|https://www.icashpay.com.tw/advertMessage/view/id/2323|2026-12||2026-12-01|15:40"
+    },
+    {
+      "platform": "Pi 拍錢包",
+      "month": "2026-12",
+      "campaignTitle": "PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣",
+      "bank": "第一銀行",
+      "rewardLabel": "活動回饋",
+      "cap": 3000,
+      "exhaustedAt": "2026-12-02T13:57:00+08:00",
+      "exhaustedDate": "2026-12-02",
+      "exhaustedTime": "13:57",
+      "exhaustionType": "quota-full",
+      "confidence": "exact",
+      "evidence": "購物單筆消費滿 NT$30,000 (含) 以上贈 1,500 P幣。 活動二回饋總預算 21 萬元，分兩波段開放預算，各波段額滿為止。 ⏰ 第一波 (12/1~12/9) ：預算 9 萬元 (12/1-12/9活動二預算已於12/2 下午13:57額滿) ⏰ 第二波 (12/10~12/12) ：預算 12 萬元 【注意事項】 1. 活動一、活動二擇優回饋。 2. 全活動期間 (12/1~12/12)",
+      "sourceUrl": "https://web.piapp.com.tw/2612p24/",
+      "source": "official",
+      "id": "Pi 拍錢包|https://web.piapp.com.tw/2612p24/|2026-12|第一銀行|2026-12-02|13:57"
     },
     {
       "platform": "OPEN錢包",
@@ -3220,7 +3271,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "街口支付",
@@ -3230,7 +3281,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "悠遊付",
@@ -3240,7 +3291,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3250,7 +3301,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "icash Pay",
@@ -3260,7 +3311,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3270,7 +3321,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "全盈+PAY",
@@ -3280,7 +3331,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "OPEN錢包",
@@ -3290,7 +3341,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "7-ELEVEN",
@@ -3300,7 +3351,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "台灣 Pay",
@@ -3310,7 +3361,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "全支付",
@@ -3320,7 +3371,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "橘子支付",
@@ -3330,7 +3381,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -3340,7 +3391,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -3350,7 +3401,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     }
   ],
   "source": {
@@ -3358,11 +3409,11 @@
     "url": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
     "officialSite": "https://www.7-11.com.tw/index.aspx",
     "counts": {
-      "一般回饋": 24,
-      "交通／旅遊回饋": 22,
-      "金融／綁卡回饋": 79,
+      "一般回饋": 23,
+      "交通／旅遊回饋": 21,
+      "金融／綁卡回饋": 80,
       "餐飲回饋": 18,
-      "超商回饋": 39,
+      "超商回饋": 40,
       "新戶優惠": 34,
       "加油回饋": 7,
       "購物回饋": 38,
@@ -3370,12 +3421,12 @@
       "會員回饋": 6,
       "生活服務": 2,
       "金融回饋": 16,
-      "交通活動": 23,
+      "交通活動": 22,
       "iPASS MONEY 活動": 2,
       "指定通路": 1,
       "便利生活": 14,
       "OPEN錢包回饋": 14,
-      "主題活動": 19,
+      "主題活動": 20,
       "精選美味": 9,
       "嚴選商品": 1,
       "icash Pay／icash 回饋": 13,
@@ -3390,9 +3441,9 @@
       "url": "https://www.7-11.com.tw/include/SalesPromo.xml?12",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "status": "ok",
-      "detailPagesChecked": 37,
-      "detailPagesFailed": 0,
-      "checkedAt": "2026-12-01T12:33:18.213Z"
+      "detailPagesChecked": 38,
+      "detailPagesFailed": 5,
+      "checkedAt": "2026-12-02T11:24:36.537Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -3402,16 +3453,16 @@
       "note": "2 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 2,
-      "checkedAt": "2026-12-01T12:33:18.213Z"
+      "checkedAt": "2026-12-02T11:24:36.537Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "status": "ok",
-      "detailPagesChecked": 44,
+      "detailPagesChecked": 43,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-01T12:33:33.518Z"
+      "checkedAt": "2026-12-02T11:24:54.737Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -3420,47 +3471,47 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、5月活動已額滿、6月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-01T12:33:33.509Z"
+      "checkedAt": "2026-12-02T11:24:54.731Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/svc/event/display2/ce715b92-8150-406b-bf42-c71cb56eb427",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 83,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "detailPagesChecked": 84,
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=0",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 83,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "detailPagesChecked": 84,
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=30",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 83,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "detailPagesChecked": 84,
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=60",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 83,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "detailPagesChecked": 84,
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://pay.line.me/portal/tw/customer/press",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 83,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "detailPagesChecked": 84,
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3482,7 +3533,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 92,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3490,7 +3541,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 70,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3505,7 +3556,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3513,7 +3564,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3521,7 +3572,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3529,7 +3580,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3537,7 +3588,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3545,7 +3596,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -3553,7 +3604,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 44,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -3561,25 +3612,23 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "全盈+PAY 官方活動",
       "url": "https://event2023.pluspay.com.tw/",
       "officialSite": "https://event2023.pluspay.com.tw/",
-      "status": "fallback",
-      "note": "官方活動資料 API 未取得可解析內容",
-      "detailPagesChecked": 0,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "status": "ok",
+      "detailPagesChecked": 511,
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "全盈+PAY 官方活動",
       "url": "https://event2023.pluspay.com.tw/api/weba/v3/site/publish/event2023.pluspay.com.tw",
       "officialSite": "https://event2023.pluspay.com.tw/",
-      "status": "fallback",
-      "note": "官方活動資料 API 未取得可解析內容",
-      "detailPagesChecked": 0,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "status": "ok",
+      "detailPagesChecked": 511,
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -3587,7 +3636,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 69,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3596,7 +3645,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3612,7 +3661,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -3627,7 +3676,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 13,
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3635,7 +3684,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3643,7 +3692,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-01T12:33:33.539Z"
+      "checkedAt": "2026-12-02T11:24:54.758Z"
     }
   ],
   "payments": [
@@ -3652,7 +3701,7 @@
       "logo": "/logos/line-pay.svg",
       "color": "#00c300",
       "focus": "LINE Pay、LINE Pay Money 與官方通路優惠。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【365天優惠不間斷】 天天LINE Pay，好康來配！",
@@ -3743,6 +3792,28 @@
           "officialOrder": 2
         },
         {
+          "title": "【Erwachen 醒寤官網】 LINE Pay付款單筆滿額享LINE POINTS 3%回饋！",
+          "category": "金融／綁卡回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "LINE Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0.03,
+          "cap": 0,
+          "rewardLabel": "最高 3% 回饋",
+          "status": "活動期間 2026/12/02–2026/12/31；官方發布 2026年12月02日04:00 GMT+00",
+          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/a78cf27f-4baa-43a7-961f-726329a75dd5",
+          "image": "https://linepaytw-cms.line-scdn.net/v0/62d2395253bd153787ce4fb933cea574d77a00c7ce0b97b3bddb7771ff56b7fc.png",
+          "rawText": "點數回饋\n 任一付款方法\n 【Erwachen 醒寤官網】 LINE Pay付款單筆滿額享LINE POINTS 3%回饋！\n 發布日期：2026年12月02日04:00 GMT+00\n 活動日期\n 2026/12/2 04:00 -\n 2026/12/31 15:59 (GMT+00)\n 活動店家\n Erwachen 醒寤官網\n 前往Erwachen 醒寤官網\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於Erwachen 醒寤官網消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡付款，且單筆交易實際支付金額滿新台幣3,000元(LINE POINTS及優惠券折抵金額不計入)，享LINE POINTS 3%回饋！ \n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money帳戶付款同享回饋。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
+          "startsAt": "20261202",
+          "endsAt": "20261231",
+          "publishedAt": "20261202",
+          "officialOrder": 3
+        },
+        {
           "title": "【朵茉麗蔻官網】 LINE Pay付款單筆滿 $6,000 贈 150點 / 滿 $9,000 再加碼贈 300點！",
           "category": "金融／綁卡回饋",
           "stores": [
@@ -3762,7 +3833,7 @@
           "startsAt": "20261201",
           "endsAt": "20270131",
           "publishedAt": "20261201",
-          "officialOrder": 3
+          "officialOrder": 4
         },
         {
           "title": "【LINE Pay Money】 登錄TPASS 2.0+常客優惠最高享63％回饋，再領好樂投抽獎券抽最高16,888點！",
@@ -3784,7 +3855,7 @@
           "startsAt": "20261130",
           "endsAt": "20261231",
           "publishedAt": "20261130",
-          "officialOrder": 4
+          "officialOrder": 5
         },
         {
           "title": "【富邦J POINTS卡】LINE Pay綁定富邦J POINTS卡付款，單筆滿額享最高LINE POINTS 5%回饋！",
@@ -3806,7 +3877,7 @@
           "startsAt": "20261201",
           "endsAt": "20261215",
           "publishedAt": "20261130",
-          "officialOrder": 5
+          "officialOrder": 6
         },
         {
           "title": "【LINE Pay App 精選商店】購買指定品牌兌換享30%! 精選商店全站單筆付款滿100元，再贈 50元優惠券一張！",
@@ -3828,7 +3899,7 @@
           "startsAt": "20261130",
           "endsAt": "20261231",
           "publishedAt": "20261130",
-          "officialOrder": 6
+          "officialOrder": 7
         },
         {
           "title": "【allyoung官網】LINE Pay付款享LINE POINTS 15%回饋！",
@@ -3850,28 +3921,6 @@
           "startsAt": "20261130",
           "endsAt": "20261213",
           "publishedAt": "20261130",
-          "officialOrder": 7
-        },
-        {
-          "title": "【遊韓用 LINE Pay】 OLIVE YOUNG Global 享最高10%回饋！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.2,
-          "cap": 0,
-          "rewardLabel": "最高 20% 回饋",
-          "status": "活動期間 2024/06/10–2026/12/05；官方更新 2026/11/27",
-          "sourceUrl": "https://web-tw-pay.line.me/svc/event/display2/d8611d72-80ca-44ce-91a3-ff495429aacd",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/1b33e52d78796fa1ef30f696636e57b3176e35fd4862fc6386b3cbabeec3b416.png",
-          "rawText": "期間限定優惠\n 回饋詳情及上限 \n LINE Pay 付款教學\n 注意事項\n OLIVE YOUNG Global結帳頁面金額以美金為準，頁面顯示之新台幣金額僅供預估參考。\n LINE Pay 實際交易將以韓元計價結算。顯示之韓元金額係依據 OLIVE YOUNG Global 制定之美金兌韓元匯率規範換算；最終扣款之新台幣金額將依發卡銀行之結算匯率及海外交易手續費為準，或與預估金額有所出入。\n 美金與韓元之系統換算匯率以 OLIVE YOUNG Global 規範為準，如有疑義請洽 OLIVE YOUNG Global 客服 \n 活動點數回饋計算說明\n 請參考以下說明：\n LINE Pay 點數回饋計算公式說明\n 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n 點數回饋計算範例\n Step1: LINE Pay 點數回饋計算公式說明\n Step 2: 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n ※點數回饋計算範例※\n 範例案型：韓國新羅免稅店仁川機場享LINE POINTS 20%回饋\n [優惠一] 使用LINE Pay筆筆享10%回饋\n [優惠二] 使用LINE Pay綁定富邦J卡再享10%回饋(包含原卡權益3%+活動加碼7%)\n 範例情境：熊大在2024年6月10日，於韓國新羅免稅店仁川機場店實際交易KRW 31,544元。\n 熊大將可獲得LINE Pay活動點數回饋LINE POINTS 126點，以及富邦J卡提供3%海外刷卡回饋。（※海外交易手續費計算詳洽原發卡銀行）\n Q1: 使用LINE Pay付款的海外交易手續費如何計算？\n Q2: 在此次韓國行銷活動獲得的LINE POINTS會於何時發放？\n Q3: 活動開跑時間是韓國當地時間？\n 更多問答 \n 貼心提醒\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態\n 點數回饋\n 付款教學\n 回饋算法\n 問與答",
-          "startsAt": "20240610",
-          "endsAt": "20261205",
-          "publishedAt": "20261127",
           "officialOrder": 8
         },
         {
@@ -4469,6 +4518,28 @@
           "officialOrder": 38
         },
         {
+          "title": "【遊韓用 LINE Pay】 OLIVE YOUNG Global 享最高10%回饋！",
+          "category": "金融／綁卡回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "LINE Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0.2,
+          "cap": 0,
+          "rewardLabel": "最高 20% 回饋",
+          "status": "活動期間 2024/06/10–2026/12/05；官方更新 2026/11/27",
+          "sourceUrl": "https://web-tw-pay.line.me/svc/event/display2/d8611d72-80ca-44ce-91a3-ff495429aacd",
+          "image": "https://linepaytw-cms.line-scdn.net/v0/1b33e52d78796fa1ef30f696636e57b3176e35fd4862fc6386b3cbabeec3b416.png",
+          "rawText": "期間限定優惠\n 回饋詳情及上限 \n LINE Pay 付款教學\n 注意事項\n OLIVE YOUNG Global結帳頁面金額以美金為準，頁面顯示之新台幣金額僅供預估參考。\n LINE Pay 實際交易將以韓元計價結算。顯示之韓元金額係依據 OLIVE YOUNG Global 制定之美金兌韓元匯率規範換算；最終扣款之新台幣金額將依發卡銀行之結算匯率及海外交易手續費為準，或與預估金額有所出入。\n 美金與韓元之系統換算匯率以 OLIVE YOUNG Global 規範為準，如有疑義請洽 OLIVE YOUNG Global 客服 \n 活動點數回饋計算說明\n 請參考以下說明：\n LINE Pay 點數回饋計算公式說明\n 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n 點數回饋計算範例\n Step1: LINE Pay 點數回饋計算公式說明\n Step 2: 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n ※點數回饋計算範例※\n 範例案型：韓國新羅免稅店仁川機場享LINE POINTS 20%回饋\n [優惠一] 使用LINE Pay筆筆享10%回饋\n [優惠二] 使用LINE Pay綁定富邦J卡再享10%回饋(包含原卡權益3%+活動加碼7%)\n 範例情境：熊大在2024年6月10日，於韓國新羅免稅店仁川機場店實際交易KRW 31,544元。\n 熊大將可獲得LINE Pay活動點數回饋LINE POINTS 126點，以及富邦J卡提供3%海外刷卡回饋。（※海外交易手續費計算詳洽原發卡銀行）\n Q1: 使用LINE Pay付款的海外交易手續費如何計算？\n Q2: 在此次韓國行銷活動獲得的LINE POINTS會於何時發放？\n Q3: 活動開跑時間是韓國當地時間？\n 更多問答 \n 貼心提醒\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態\n 點數回饋\n 付款教學\n 回饋算法\n 問與答",
+          "startsAt": "20240610",
+          "endsAt": "20261205",
+          "publishedAt": "20261127",
+          "officialOrder": 39
+        },
+        {
           "title": "【遊韓用 LINE Pay】 韓國Starfield購物中心 享最高30%回饋！",
           "category": "購物回饋",
           "stores": [
@@ -4488,7 +4559,7 @@
           "startsAt": "20240610",
           "endsAt": "20261222",
           "publishedAt": "20261118",
-          "officialOrder": 39
+          "officialOrder": 40
         },
         {
           "title": "【遊韓用 LINE Pay】 韓國指定商店綁指定卡種付款享最高 15%回饋！",
@@ -4510,7 +4581,7 @@
           "startsAt": "20261022",
           "endsAt": "20261211",
           "publishedAt": "20261127",
-          "officialOrder": 40
+          "officialOrder": 41
         },
         {
           "title": "[樂天線上免稅店] 歡慶 LINE Pay 上線 滿額優惠券大放送",
@@ -4532,7 +4603,7 @@
           "startsAt": "20261014",
           "endsAt": "20261231",
           "publishedAt": "20261014",
-          "officialOrder": 41
+          "officialOrder": 42
         },
         {
           "title": "【指定夜市】LINE Pay付款送5張5元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！",
@@ -4554,7 +4625,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 42
+          "officialOrder": 43
         },
         {
           "title": "【精選飯店/餐廳】用LINE Pay首筆消費滿額贈優惠券，累計滿額兩筆再贈LINE POINTS 250點！綁定中信LINE Pay卡付款，再享加碼5%點數回饋！",
@@ -4576,7 +4647,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 43
+          "officialOrder": 44
         },
         {
           "title": "【GREENGOLD美妝保健購物商城】指定日期用LINE Pay，享最高LINE POINTS 10%回饋！",
@@ -4598,7 +4669,7 @@
           "startsAt": "20261009",
           "endsAt": "20261212",
           "publishedAt": "20261009",
-          "officialOrder": 44
+          "officialOrder": 45
         },
         {
           "title": "【LINE Pay Money】 完成跨機構轉帳手機門號綁定享LINE Pay 20元優惠券！",
@@ -4620,7 +4691,7 @@
           "startsAt": "20260731",
           "endsAt": "20261231",
           "publishedAt": "20260731",
-          "officialOrder": 45
+          "officialOrder": 46
         },
         {
           "title": "【遊韓用 LINE Pay】 OLIVE YOUNG 抽最高888點！",
@@ -4642,7 +4713,7 @@
           "startsAt": "20240610",
           "endsAt": "20270531",
           "publishedAt": "20261124",
-          "officialOrder": 46
+          "officialOrder": 47
         },
         {
           "title": "【Coupang酷澎】每週三用LINE Pay綁定永豐DAWAY卡付款，享最高LINE POINTS 7%回饋！新戶再享6%回饋！",
@@ -4664,7 +4735,7 @@
           "startsAt": "20261007",
           "endsAt": "20261230",
           "publishedAt": "20261006",
-          "officialOrder": 47
+          "officialOrder": 48
         },
         {
           "title": "【星展銀行】每週三金豬食堂用LINE Pay綁定星展銀行信用卡付款，筆筆享最高LINE POINTS 5%回饋！",
@@ -4686,7 +4757,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 48
+          "officialOrder": 49
         },
         {
           "title": "【永豐DAWAY卡】LOUISA 路易莎咖啡用​LINE Pay，享最高LINE POINTS 7%回饋！新戶再享6%回饋！",
@@ -4708,7 +4779,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20250630",
-          "officialOrder": 49
+          "officialOrder": 50
         },
         {
           "title": "【LINE Pay 信用卡平台】",
@@ -4730,7 +4801,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261007",
-          "officialOrder": 50
+          "officialOrder": 51
         },
         {
           "title": "【長髮公主的秘密官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 15%回饋！",
@@ -4752,7 +4823,7 @@
           "startsAt": "20260430",
           "endsAt": "20261231",
           "publishedAt": "20260430",
-          "officialOrder": 51
+          "officialOrder": 52
         },
         {
           "title": "【PapaOligo糖老爹官網】指定日期用LINE Pay付款享LINE POINTS 5%回饋！",
@@ -4774,7 +4845,7 @@
           "startsAt": "20260331",
           "endsAt": "20270110",
           "publishedAt": "20260331",
-          "officialOrder": 52
+          "officialOrder": 53
         },
         {
           "title": "樂天 Outlet 三星物產特別優惠",
@@ -4796,7 +4867,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "20260531",
-          "officialOrder": 53
+          "officialOrder": 54
         },
         {
           "title": "樂天 Outlet 東釜山店三星物產特別優惠",
@@ -4818,7 +4889,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "20260531",
-          "officialOrder": 54
+          "officialOrder": 55
         },
         {
           "title": "【LINE Pay 貸款平台】 年末成功撥貸最高回饋1,999點！",
@@ -4840,7 +4911,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261102",
-          "officialOrder": 55
+          "officialOrder": 56
         },
         {
           "title": "三星物產時尚品牌 10% 特別優惠",
@@ -4862,7 +4933,7 @@
           "startsAt": "20260825",
           "endsAt": "20261231",
           "publishedAt": "20260824",
-          "officialOrder": 56
+          "officialOrder": 57
         },
         {
           "title": "三星物產時尚品牌 10% 特別優惠",
@@ -4884,7 +4955,7 @@
           "startsAt": "20260518",
           "endsAt": "20261231",
           "publishedAt": "20260517",
-          "officialOrder": 57
+          "officialOrder": 58
         },
         {
           "title": "樂天世界專屬優惠 現場購票享八折！",
@@ -4906,7 +4977,7 @@
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "20260131",
-          "officialOrder": 58
+          "officialOrder": 59
         },
         {
           "title": "活動額滿公告方式調整",
@@ -4928,7 +4999,7 @@
           "startsAt": "20220101",
           "endsAt": "20291231",
           "publishedAt": "20260914",
-          "officialOrder": 59
+          "officialOrder": 60
         },
         {
           "title": "LINE Pay合作通路「不適用櫃位/門市」及「回饋/折抵例外項目」",
@@ -4957,7 +5028,7 @@
           "startsAt": "20211005",
           "endsAt": "20301231",
           "publishedAt": "20260907",
-          "officialOrder": 60
+          "officialOrder": 61
         },
         {
           "title": "完成指定任務抽回饋",
@@ -4979,7 +5050,7 @@
           "startsAt": "20261201",
           "endsAt": "20261225",
           "publishedAt": "20261126",
-          "officialOrder": 61
+          "officialOrder": 62
         },
         {
           "title": "完成指定任務抽回饋",
@@ -5001,7 +5072,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "20261123",
-          "officialOrder": 62
+          "officialOrder": 63
         },
         {
           "title": "【永豐DAWAY卡】指定夜市及商圈用LINE Pay綁定永豐DAWAY卡付款，單筆滿100元且單月累計5筆享幸運轉轉樂機會，抽最高555點！",
@@ -5023,7 +5094,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 63
+          "officialOrder": 64
         },
         {
           "title": "【指定商圈】用LINE Pay付款就送總價值50元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！",
@@ -5045,7 +5116,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 64
+          "officialOrder": 65
         },
         {
           "title": "【週週領】好康地圖 早餐咖啡10元優惠券",
@@ -5067,7 +5138,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 65
+          "officialOrder": 66
         },
         {
           "title": "【週週領】好康地圖 品牌餐廳20元優惠券",
@@ -5089,7 +5160,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 66
+          "officialOrder": 67
         },
         {
           "title": "【週週領】好康地圖 生活日用40元優惠券",
@@ -5111,7 +5182,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 67
+          "officialOrder": 68
         },
         {
           "title": "【週週領】好康地圖 寵物生活80元優惠券",
@@ -5133,7 +5204,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 68
+          "officialOrder": 69
         },
         {
           "title": "【週週領】好康地圖 休閒娛樂50元優惠券",
@@ -5155,7 +5226,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 69
+          "officialOrder": 70
         },
         {
           "title": "【週週領】每週六日到好康地圖領 百貨購物優惠券，當週六日消費滿額折100元！",
@@ -5177,7 +5248,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 70
+          "officialOrder": 71
         },
         {
           "title": "【週週領】每週六日到好康地圖領 人氣OUTLET優惠券，當週六日消費滿額折120元！",
@@ -5199,7 +5270,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 71
+          "officialOrder": 72
         },
         {
           "title": "【週週領】 風格選品80元優惠券",
@@ -5221,29 +5292,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 72
-        },
-        {
-          "title": "百萬通勤族優惠！LINE Pay Money開放登錄TPASS 2.0+ 雙北公車最高享63%回饋 再抽最高16,888點",
-          "category": "交通／旅遊回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.63,
-          "cap": 16888,
-          "rewardLabel": "最高 63%／上限 16,888 點／元",
-          "status": "活動期間 2026/11/16–2026/12/01；官方發布 2026.11.16",
-          "sourceUrl": "https://pay.line.me/portal/tw/customer/press/168965?categoryId=",
-          "image": "https://static-mrc-pay.line-scdn.net/portal-resources/tw/press/editor/202611/hRlunaDnHwbtQKUf.jpg",
-          "rawText": "LINE Pay Money 持續拓展交通支付場景，即日起開放用戶透過 LINE Pay Money 帳戶登錄 TPASS 2.0+ 常客優惠，並同步推出通勤優惠大禮包！年底前完成 TPA SS 2.0+ 常客優惠登錄，透過指定連結即可領取 63 張樂投券， 抽最高 LINE POINTS 16,888 點， 12 月完成指定趟數雙北公車最高可得 63% 回饋 、台北捷運最高享 35 ％回饋，通勤使用 LINE Pay Money ，輕鬆擁有優惠隨行！ \n LINE Pay Money開放登錄TPASS 2.0+，12月起搭乘雙北公車最高享63%回饋，再抽最高16,888點。 \n LINE Pay Money 通勤回饋將從 2026/12/1 起累計搭乘趟次， 用戶即日起可完成 TPASS 2.0+ 常客優惠登錄，預先取得早鳥回饋資格，最遲需於 11/ 30 前完成，才可完整累計 12 月搭乘紀錄。 12/1 起使用 LIN E Pay Money 乘車碼搭乘雙北公車及台北捷運，前 10 趟都可獲得 LI NE POINTS 10% 回饋；當月滿 30 趟，前 30 趟車資再加碼回饋 20 ％點數。 用戶還可疊加 TPASS 2.0+ 常客優惠及綠色運輸早鳥註冊優惠，享有雙北公車最高 63 % 、台北捷運最高 35% 的回饋。 \n TPASS 2.0+ 常客優惠適用範圍涵蓋全台公共運輸，包括市區公車、 公路客運、國道客運，各運具依規定分別計算搭乘趟次及回饋， LI NE Pay Money 用戶可隨時透過 LINE Pay App 查看乘車紀錄，並了解回饋內容。 \n 除了擴大交通支付場景， LINE Pay Money 也持續擴充生活繳費的功能。用戶如欲繳交 11 月的地價 稅，不必出門或準備現金，只要進入 LINE Pay Money 「生活繳費」，點選「稅捐」，再透過「地區」的分頁， 選擇「繳稅機關與類型」，即可依指示繳交指定區域的地價稅 ，快速完成繳稅流程，體驗無紙化的支付生活。 \n 全台家長最關注的學雜費繳費功能， LINE Pay Money 也從即日起支援台北市學雜費（ 含市立中小學和臺北市立大學）的繳納，用戶可透 LINE Pay Money 「生活繳費」，點選「學雜費 - 台北市學雜費」， 再輸入銷帳編號，快速完成學雜費繳納，繳費流程安全又便利。 \n LINE Pay Money 登錄 TPASS 2.0+ 詳細活動辦法及回饋計算方式，請參考 活動 網頁 。 \n ---- \n 【 LINE Pay Money x TPASS 2.0 ＋回饋說明】 \n 1. 使用 LINE Pay Money 帳戶登錄乘車碼 TPASS 2.0+ 常客優惠，可透過指定連結立即領 抽獎券 63 張 ，抽最高 16,888 點！ \n 2. 登錄 TPASS 2.0 且使用乘車碼搭乘雙北公車滿 31 趟，最高享 63% 回饋！ \n · 63% 回饋：前 10 趟 LINE POINTS 10% 回饋＋滿 30 趟 LINE POINTS 20% 回饋＋ TPASS 2.0 搭乘雙北公車 31 次以上享 30% 回饋 + 早鳥註冊綠色運輸 3% 回饋 \n 3. 登錄 TPASS 2.0 且使用乘車碼搭乘台北捷運滿 31 趟，最高享 35% 回饋！ \n · 35% 回饋：前 10 趟 LINE POINTS 10% 回饋＋滿 30 趟 LINE POINTS 20% 回饋＋ TPASS 2.0 搭乘台北捷運 11 次以上享 2% 回饋 + 早鳥註冊綠色運輸 3% 回饋 \n * 上述台北捷運還未加上台北捷運常客回饋： 11–20 次享 5% 、 21–40 次享 10% 、 41 次以上享 15% 現金回饋。",
-          "startsAt": "20261116",
-          "endsAt": "20261201",
-          "publishedAt": "20261116",
-          "officialOrder": 1
+          "officialOrder": 73
         },
         {
           "title": "迎年底旅遊、消費旺季 第四季「天天LINE Pay」優惠延續 指定商圈夜市消費抽最高555點 找體驗最高18%點數回饋",
@@ -5362,7 +5411,7 @@
       "logo": "/logos/jkos-pay.png",
       "color": "#eb6a2a",
       "focus": "街口支付官方行銷活動、街口幣與指定通路折扣。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "2026/7/1-12/31 街口支付 x 淘寶 週四電商日",
@@ -5387,28 +5436,6 @@
           "officialOrder": 0
         },
         {
-          "title": "2026/12/1 - 12/31 週六肯德基.必勝客品牌日，領券享九折優惠! -10月",
-          "category": "一般回饋",
-          "stores": [
-            "官方指定通路"
-          ],
-          "paymentMethods": [
-            "街口支付"
-          ],
-          "audience": "not-stated",
-          "rate": 0,
-          "cap": 0,
-          "rewardLabel": "依官方條件回饋",
-          "status": "2026/12/01–2026/12/01",
-          "sourceUrl": "https://mkt.jkopay.com/zh-TW/event/kfcpizzahot202612",
-          "image": "https://img.jkos.com.tw/mofang/m-082cd40a-4a7b4.png",
-          "rawText": "2026/12/1 - 12/31 週六肯德基.必勝客品牌日，領券享九折優惠!",
-          "startsAt": "20261201",
-          "endsAt": "20261201",
-          "publishedAt": "",
-          "officialOrder": 1
-        },
-        {
           "title": "2026/10/1-12/31 週日 Klook 品牌日",
           "category": "新戶優惠",
           "stores": [
@@ -5428,7 +5455,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 2
+          "officialOrder": 1
         },
         {
           "title": "2026/7/1 - 12/31 週日萬家福、樂家康品牌日 領券採買最高享18%",
@@ -5450,7 +5477,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 3
+          "officialOrder": 2
         },
         {
           "title": "Shopline 全通路滿 $1,500折 $100、滿 $2,500折 $200",
@@ -5472,7 +5499,7 @@
           "startsAt": "20261201",
           "endsAt": "20261225",
           "publishedAt": "",
-          "officialOrder": 4
+          "officialOrder": 3
         },
         {
           "title": "2026/12/1 - 12/31 歲末送暖主題月",
@@ -5494,7 +5521,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 5
+          "officialOrder": 4
         },
         {
           "title": "2026/10/6-12/31 週一飲料主題日，最高享 40%",
@@ -5516,7 +5543,7 @@
           "startsAt": "20261006",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 6
+          "officialOrder": 5
         },
         {
           "title": "2026/12/1 - 12/31 週六百貨日，最高享 20% 優惠",
@@ -5538,7 +5565,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 7
+          "officialOrder": 6
         },
         {
           "title": "2026/10/1-12/31 週二旅遊主題日，最高享 23.5%",
@@ -5560,7 +5587,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 8
+          "officialOrder": 7
         },
         {
           "title": "2026/9/1 - 12/30 週日採買日，最高享 20% 優惠",
@@ -5582,7 +5609,7 @@
           "startsAt": "20260901",
           "endsAt": "20261230",
           "publishedAt": "",
-          "officialOrder": 9
+          "officialOrder": 8
         },
         {
           "title": "2026/10/1-12/31 週三午餐主題日，最高享30%",
@@ -5604,7 +5631,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 10
+          "officialOrder": 9
         },
         {
           "title": "2026/9/1 - 12/30 週日採買日，最高享 20% 優惠",
@@ -5626,7 +5653,7 @@
           "startsAt": "20260901",
           "endsAt": "20261230",
           "publishedAt": "",
-          "officialOrder": 11
+          "officialOrder": 10
         },
         {
           "title": "2026/12/1 - 12/31 週六百貨日，最高享 20% 優惠",
@@ -5648,7 +5675,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 12
+          "officialOrder": 11
         }
       ]
     },
@@ -5657,7 +5684,7 @@
       "logo": "/logos/easywallet.png",
       "color": "#007c70",
       "focus": "悠遊付官方優惠、交通與日常採買回饋。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "7-ELEVEN 嗶悠遊卡結帳滿$500現折$50",
@@ -7312,7 +7339,7 @@
       "logo": "/logos/ipass-money.png",
       "color": "#00a6d6",
       "focus": "iPASS MONEY 官方優惠活動與使用條件。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【客家幣再加碼】用 iPASS MONEY APP 領取客家幣，符合條件抽 50 元數位券",
@@ -7548,27 +7575,6 @@
           "officialOrder": 10
         },
         {
-          "title": "【Readmoo 讀墨電子書】註冊讀墨新會員，並使用 iPASS MONEY 付款送一卡通綠點 150 點",
-          "category": "交通活動",
-          "stores": [
-            "iPASS MONEY 官方活動"
-          ],
-          "paymentMethods": [
-            "iPASS MONEY"
-          ],
-          "audience": "new-user",
-          "rate": 0,
-          "cap": 150,
-          "status": "2026/11/2 (一) - 2026/12/1 (二)",
-          "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GM2DIMANJH6GQ64CpRQD",
-          "officialId": "GM2DIMANJH6GQ64CpRQD",
-          "image": "https://cdn.readmoo.com/store/events/7085/logo/logo.jpg?t=1792661570",
-          "rawText": "註冊認列期間：2026.11.2 (一) - 2026.12.1 (二) 交易認列期間：2026.11.2 (一) - 2026.12.15 (二) 活動內容： 活動期間內，於讀墨電子書註冊會員，並使用一卡通 iPASS MONEY 單筆消費滿 300 元（限全站電子書、雜誌、有聲書），可獲得一卡通綠點 150 點兌換碼 1 組 。（一卡通綠點 1 點價值新台幣 1 元） （每名新會員限回饋 1 次，活動總限量 600 組，數量有限送完為止） ※ 符合活動資格者，將於達成條件後 2 日內將一卡通綠點兌換碼派送至會員中心，可至「 會員中心 > 電子票券 」查看。 ※ 會員收到一卡通綠點兌換碼後，須先確認同意加入「一卡通綠點回饋」，始可依指定流程兌換一卡通綠點。 ※ 於 iPASS MONEY APP 首頁點選「一卡通綠點」> 於右上角「序號兌換」輸入對應的兌換碼或序號即可完成領取一卡通綠點 150 點。 一卡通綠點兌換碼 兌換流程 一卡通綠點使用（兌點）方式 一卡通綠點折抵說明 每筆符合規則之大眾運輸、生活繳費或綠色消費交易，均可使用點數折抵，兌換儲值金回饋。 一卡通綠點採 「事後折抵」 ，包含近 30 日內之大眾運輸、生活繳費或綠色消費之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點 於完成折抵後，可獲得 iPASS MONEY 儲值金 1 元 回饋。 兌換說明與注意事項 讀墨電子書所販售之電子書、電子雜誌、有聲書等數位內容商品，依法不適用七天猶豫期。活動贈送之「一卡通綠點兌換碼」一經兌領或使用，對應之消費訂單即不予受理退換貨；如因故辦理退款，主辦單位有權扣回或取消該筆交易所贈送之一卡通綠點。 請依照 一卡通綠點 iPASS MONEY APP 使用方式 教學完成點數兌換。 本活動期間於讀墨電子書平台所兌換之「一卡通綠點兌換碼」，可兌換期限至 2026/12/31 止 ，過期後「一卡通綠點兌換碼」將失效，如於期限前未至一卡通 iPASS MONEY APP 完成兌領，恕不補發亦不得要求賠償。 於本活動獲得之一卡通綠點，可使用期限為得到點數後 隔月起算 3 個月內 （如 2026/11/2 獲得點數，將於 2027/2/28 過期），過期後點數將自動消滅。若用戶同時擁有不同到期日之點數，系統將優先使用到期日較早之點數。恕不退換貨，逾期也不補發，請務必於指定期限內使用。 累積之一卡通綠點可至一卡通 iPASS MONEY APP ＞ 點擊右上角「一卡通綠點」，即可查看已累積之點數。 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡／iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納生活繳費、三大超商、里仁及美廉社之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。每筆交易限以一卡通綠點事後折抵一次，折抵後便不得要求取消，亦無法使用任何優惠券或點數再次兌換回饋或折抵。 其餘使用細則請詳見 iPASS MONEY APP 內說明或參考 一卡通常見問題 。 活動資格以「一卡通 iPASS MONEY APP」＞「一卡通綠點」專區 ＞「點數紀錄」內，獲得紀錄中的日期認定，如有爭議將以一卡通公司系統顯示紀錄為準。欲參加活動請儘早輸入序號兌換，如因時間差、消費者手機或操作問題或 iPASS MONEY 帳戶處於停用／異常／無法登入狀態而需額外時間重新啟用或解除鎖定、遇銀行系統或店家系統維護／異常等非一卡通公司因素導致無法於活動期間內完成指定條件，恕不得要求賠償。 為保障用戶權益，遇無法交易的情況，請至一卡通官網 聯絡我們 反映或撥打一卡通客服電話： 02-6631-5190 。 參加本活動即代表已詳細閱讀、了解並同意遵守 iPASS MONEY 服務條款、所有活動內容及注意事項，不得以任何理由要求補發活動回饋；此外，一旦發現有用戶以任何方式違反服務條款或活動公平原則的行為，一卡通公司有權取消該用戶活動資格並回收已發放的回饋。 Readmoo 讀墨電子書與 iPASS MONEY 保留活動最終解釋權。",
-          "startsAt": "20261102",
-          "endsAt": "20261201",
-          "officialOrder": 11
-        },
-        {
           "title": "【大樂購物中心】使用 iPASS MONEY 當日累積消費滿 999 元送造型一卡通！",
           "category": "交通活動",
           "stores": [
@@ -7587,7 +7593,7 @@
           "rawText": "下載一卡通 iPASS MONEY APP 活動期間： 2026/11/13 ~ 2026/12/10 活動內容： 活動期間於大樂購物中心現場消費，使用一卡通 iPASS MONEY APP 當日累積消費滿 999 元，即可憑 iPASS MONEY APP 推播通知與發票明細，前往大樂購物中心服務台兌換領取造型一卡通乙張。 每人限得 1 次，活動總限量 500 份。獎項贈送完畢將公告於此活動頁。 恕不接受截圖兌換，且限於收到推播當日兌換，若逾期未自行前往兌換視為放棄領取贈品。 建議開啟一卡通 iPASS MONEY APP 推播通知功能，以利收到滿額贈活動資格通知。 活動消費金額之計算不包含菸酒商品(葡萄酒除外)，或以現場公告之指定排除商品等交易金額。 注意事項 參加活動資格： 限透過一卡通 iPASS MONEY APP 當日累積消費滿 999 元，若有付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入活動資格計算範圍。 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 一卡通公司除透過 APP 推播外，不會以其他方式通知符合資格者，請參加者留意 APP 推播訊息，以保障自身權益。如因未查看訊息而錯過領取期限，一卡通票證公司恕不負責。 iPASS MONEY 帳戶注意事項： 註冊 iPASS MONEY 必須在 Android 8.0 以上及 iOS 15.0 以上的智慧型手機操作，並請將手機內建瀏覽器更新至最新版本。如有帳戶註冊、交易、查詢紀錄問題，請洽 iPASS MONEY 客服中心詢問：客服專線 (02)6631-5190 或至 一卡通官網聯絡我們 反映。 iPASS MONEY 付款額度限制請參考 一卡通官網 。 成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共計 30 萬元；未滿 18 歲的未成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共 3 萬元。 iPASS MONEY 帳戶服務由一卡通公司提供，提醒您妥善使用並理性消費。 活動資格以「一卡通 iPASS MONEY APP」＞「票卡與帳戶紀錄」＞「電支帳戶紀錄」內的交易完成日期的時間認定，如有爭議將以一卡通公司系統顯示紀錄為準。欲參加活動請儘早消費，如因時間差、消費者手機或操作問題或 iPASS MONEY 帳戶處於停用/異常/無法登入狀態而需額外時間重新啟用或解除鎖定、遇銀行系統或店家系統維護/異常等非一卡通公司因素導致無法於活動期間內完成指定條件，恕不得要求賠償。 一卡通並未介入商品、服務之提供或交付、或商品、服務瑕疵等買賣之實體關係，相關商品退換貨事宜，iPASS MONEY 用戶應先洽指定品牌尋求解決。 為保障用戶權益，遇無法交易的情況，請至 一卡通官網聯絡我們 反映或撥打客服電話 02-6631-5190。 如不同意本公司之商業行銷，可透過 一卡通官網聯絡我們 辦理。 參加本活動即代表已詳細閱讀、了解並同意遵守 iPASS MONEY 服務條款、所有活動內容及注意事項，不得以任何理由要求補發活動回饋；此外，一旦發現有用戶以任何方式違反服務條款或活動公平原則的行為，一卡通公司有權取消該用戶活動資格並回收已發放的回饋。 一卡通公司及大樂購物中心保留隨時修改、變更、暫停及終止本活動的權利，並得僅以本活動頁面更新調整後內容，不另行通知。 如有未盡事宜請以本活動頁面公告為準，一卡通公司與大樂購物中心保有對本活動所有事宜做出最終解釋及決定的權利。 上一則 --> 回到一覽表 下一則 -->",
           "startsAt": "20261113",
           "endsAt": "20261210",
-          "officialOrder": 12
+          "officialOrder": 11
         },
         {
           "title": "【元大銀行】輸入指定代碼領元大信用卡專屬優惠券 50 元！",
@@ -7608,7 +7614,7 @@
           "rawText": "活動期間內，持卡人於一卡通iPASS MONEY APP輸入優惠券代碼 【元大卡好刷】 或 點選指定活動連結 ，即可領取「消費滿168元兌換50元iPASS MONEY儲值金」活動優惠券1張。 成功領券後，持卡人須以iPASS MONEY綁定元大銀行信用卡，並於指定適用通路完成單筆實付金額新臺幣168元(含)以上之交易，即可依優惠券規則兌換新臺幣50元iPASS MONEY儲值金。 本活動採「先領券、後消費」方式，每一iPASS MONEY帳戶限領1張，活動總限量30,000張，依優惠券領取成功時間先後順序認定領券資格，領完即止。 成功領取優惠券不代表已取得儲值金回饋，持卡人仍須於適用交易期間內，以指定付款方式完成符合活動條件之交易，並於優惠券有效期限內完成兌換。 優惠券兌換條件 適用消費通路 摩斯漢堡（實體門市、自助點餐機、MOS Order APP及網路訂餐）、麥當勞（手機點餐及歡樂送2.0）、三商巧福指定實體門市、拿坡里指定實體門市。 適用消費金額 使用iPASS MONEY綁定元大銀行信用卡，於指定適用通路完成單筆實付金額新臺幣168元以上之交易，即可使用本活動優惠券1張兌換新臺幣50元iPASS MONEY儲值金。 適用交易期間 自優惠券領取成功後起至2026年12月31日止。 優惠券兌換期限 2026年12月31日前 活動名額 每一iPASS MONEY帳戶限領1張，活動總限量30,000張，領完即止。 單筆實付金額係指扣除指定通路提供之折扣、優惠或不適用活動之商品及服務金額後，使用iPASS MONEY綁定元大銀行信用卡實際成功支付之金額。 部分百貨、賣場、車站型門市、桃園機場相關門市、特殊櫃位、服務或商品可能不適用本活動，實際適用範圍以優惠券詳細說明頁面、各品牌公告及iPASS MONEY系統判定為準。 參加活動資格 1.持卡人參加本活動，即視為已詳閱並同意接受本活動辦法及相關注意事項。 2.本活動限已完成iPASS MONEY帳戶註冊之持卡人參加。持卡人須下載一卡通iPASS MONEY APP並更新至最新版本，且須透過一卡通iPASS MONEY APP進行領券、付款及兌換。 3.本活動限使用iPASS MONEY綁定元大銀行發行之信用卡付款，不含Visa金融卡。正卡及附卡持卡人須分別註冊iPASS MONEY帳戶並綁定元大銀行信用卡。 4.持卡人之iPASS MONEY帳戶、元大銀行信用卡及兩者之綁定狀態，於領券、消費及兌換期間內均須維持正常使用狀態。 5.如iPASS MONEY帳戶暫停使用、關閉、註銷、遭停用、無法登入，或所綁定之元大銀行信用卡逾期繳款、停用、停卡、失效、掛失不補發、到期不續卡、取消綁定或有其他異常狀態，或其他違反元大銀行信用卡約定條款或本活動辦法之情形，將不符合活動資格。 6.如持卡人之手機經系統判定安全性不足，致無法開啟或使用iPASS MONEY APP，將無法參加本活動。 活動條件說明 1.本活動採「先領券、後消費」方式。持卡人須於消費前完成優惠券領取，領券前完成之交易不得作為本活動兌換交易。 例如，本活動優惠券之兌換期限至2026年12月31日，如持卡人於2026年12月31日13時先完成新臺幣200元之消費，之後才領取優惠券，該筆消費不得用於兌換本活動優惠。持卡人須於領券後另行完成一筆符合活動條件(詳五、優惠券兌換條件)之交易。 2.符合活動條件之交易完成後，預計約5分鐘可於iPASS MONEY APP內查詢可兌換交易並兌換儲值金，實際顯示及處理時間仍以iPASS MONEY系統為準。 3.如持卡人已於交易前取得有效優惠券並開啟自動兌換功能，系統將依優惠券適用條件及APP揭露之順序，自動選取符合資格之交易進行兌換。 4.如未開啟自動兌換功能，持卡人須於優惠券有效期限內，自行至可兌換交易清單選取符合條件之交易並完成兌換。逾期未完成兌換者，恕不補發。 5.自動兌換功能僅適用於功能開啟後所完成之交易，且持卡人須於交易前已取得有效優惠券。如交易完成時尚未領取優惠券，或交易完成時尚未開啟自動兌換功能，系統不會自動兌換。 6.自動兌換完成後不得取消。如因網路、傳輸、系統處理或其他因素未完成自動兌換，持卡人應於優惠券有效期限內自行確認並完成手動兌換。 7.如發生付款失敗、交易取消、退貨、退款，",
           "startsAt": "20261008",
           "endsAt": "20261231",
-          "officialOrder": 13
+          "officialOrder": 12
         },
         {
           "title": "【SKM Park Outlets高雄草衙】使用 iPASS MONEY 當日累積消費滿 599 元抽造型一卡通！",
@@ -7629,7 +7635,7 @@
           "rawText": "下載一卡通 iPASS MONEY APP 活動期間： 2026/11/2 ~ 2026/12/31 活動內容： 活動期間新光三越會員於 SKM Park Outlets 高雄草衙現場消費，使用一卡通 iPASS MONEY APP 開啟「付款碼」付款，當日累積消費滿 599 元，可獲得 1 次造型一卡通（市值 550 元）抽獎機會。（每帳號限 1 次抽獎機會，無法累贈） 活動期間共計抽出 1,000 名得獎者，每帳號限中獎 1 次。獎項贈送完畢將公告於此活動頁。 本活動為即時抽獎，用戶累積消費滿額後 10 分鐘內，APP 將會發送「抽獎結果」推播通知，中獎用戶請憑 APP 推播通知與發票明細（恕不接受截圖兌換），前往 SKM Park Outlets 高雄草衙大道東 1F 服務中心兌換領取造型一卡通乙張。（贈品隨機贈送，恕無法挑選） 請自行點擊推播訊息查看中獎資訊，並請於獲獎當日之營業時間內完成兌換領獎，若逾期未自行前往兌換視為放棄領取獎品。 建議開啟一卡通 iPASS MONEY APP 推播通知功能，以利收到「抽獎結果」通知。 【不適用本活動之櫃位、服務及商品】 不適用活動櫃位如有異動，以 SKM Park Outlets 高雄草衙館內公告及現場人員說明為主。 ► H&M、湯姆熊、奧斯丁夢想樂園、全家便利商店、健身工廠、滾吧、肖跳、國賓影城、寶雅、藏壽司、Snowin滑雪學校、Daiso、Standard Products 及其他「非開立 SKM Park Outlets 高雄草衙發票」的櫃位。 ⁠注意事項 參加活動資格： 僅限新光三越會員於 SKM Park Outlets 高雄草衙消費參加，並於館內公告適用品牌使用一卡通 iPASS MONEY APP 付款。 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 限透過一卡通 iPASS MONEY APP 完成付款且符合活動優惠指定條件，若有付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入抽獎計算範圍。 一卡通公司除透過 APP 推播外，不會以其他方式通知中獎者，請參加者留意 APP 推播訊息，以保障自身權益。如因未查看訊息而錯過領獎期限，一卡通票證公司恕不負責。 中獎者不得要求更換本活動獎項，亦不得轉讓予他人。若遇不可抗力之因素致無法提供本活動獎項時，一卡通公司有權以其他等值商品替代。中獎者如有冒用他人身分、不符合或違反本活動規定事項者，一卡通公司保有取消其中獎資格的權利。 iPASS MONEY 帳戶注意事項： 註冊 iPASS MONEY 必須在 Android 8.0 以上及 iOS 15.0 以上的智慧型手機操作，並請將手機內建瀏覽器更新至最新版本。如有帳戶註冊、交易、查詢紀錄問題，請洽 iPASS MONEY 客服中心詢問：客服專線 (02)6631-5190 或至 一卡通官網聯絡我們 反映。 iPASS MONEY 付款額度限制請參考 一卡通官網 。 成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共計 30 萬元；未滿 18 歲的未成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共 3 萬元。 iPASS MONEY 帳戶服務由一卡通公司提供，提醒您妥善使用並理性消費。 活動資格以「一卡通 iPASS MONEY APP」＞「票卡與帳戶紀錄」＞「電支帳戶紀錄」內的交易完成日期的時間認定，如有爭議將以一卡通公司系統顯示紀錄為準。欲參加活動請儘早消費，如因時間差、消費者手機或操作問題或 iPASS MONEY 帳戶處於停用/異常/無法登入狀態而需額外時間重新啟用或解除鎖定、遇銀行系統或店家系統維護/異常等非一卡通公司因素導致無法於活動期間內完成指定條件，恕不得要求賠償。 一卡通並未介入商品、服務之提供或交付、或商品",
           "startsAt": "20261102",
           "endsAt": "20261231",
-          "officialOrder": 14
+          "officialOrder": 13
         },
         {
           "title": "【LINE Bank】綁定快點卡消費，符合條件最高享 4% 回饋！",
@@ -7650,7 +7656,7 @@
           "rawText": "活動期間：2026/9/28 (一) - 2026/12/27 (日)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260928",
           "endsAt": "20261227",
-          "officialOrder": 15
+          "officialOrder": 14
         },
         {
           "title": "【將來銀行】將來免等貸，一段式利率最低 2.72% 起，最長 10 年分期！符合資格再送一卡通綠點 700 點！",
@@ -7671,7 +7677,7 @@
           "rawText": "＊ 活動內容：活動期間申辦將來銀行信用貸款「優貸」專案，由一卡通 iPASS MONEY APP 進件且撥款金額達 50 萬者，享一卡通綠點 700 點。 一卡通綠點使用規範 一卡通綠點之可事後折抵清單，包含但不限近 30 日內使用一卡通記名卡 /iPASS MONEY 乘車碼搭乘的大眾運輸交易及使用 iPASS MONEY 繳納生活繳費、三大超商（ 7-ELEVEN 、全家便利商店、萊爾富）、搭乘 yoxi 減碳車等交易紀錄。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點使用方式係從可事後折抵清單中選取一筆交易做事後折抵，折抵成功之金額視為用戶之儲值款項，並記錄於用戶的 iPASS MONEY 帳戶， iPASS MONEY 將以 APP 畫面通知用戶完成事後折抵金額之款項。舉例來說，若用戶有一筆使用一卡通記名卡搭乘公車 20 元的交易，最多可以在該筆交易上使用一卡通綠點 20 點，事後折抵 20 元，折抵成功之 20 元將存入用戶的 iPASS MONEY 帳戶。 一卡通綠點可事後折抵之清單，將每日更新，每日取得之交易紀錄將於隔日依據一卡通綠點使用條件進入可事後折抵清單，恕不提供當日完成之交易當日進行折抵。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。 每筆交易限以一卡通綠點事後折抵一次，折抵後便無法使用任何優惠券或點數再次兌換回饋或折抵。一卡通綠點進行事後折抵完成後，不得要求取消。 若已使用一卡通綠點進行事後折抵之交易，經特約機構允許退款且退款完成後，用戶同意本公司依該退款紀錄將自動由 iPASS MONEY 帳戶餘額中扣回該筆交易折抵之金額，並將一卡通綠點退還。 本次活動點數可使用期限為得到點數後隔月起算 12 個月內（如， 2025/10/1 得到綠點，將於 2026/10/31 過期），過期後一卡通綠點將自動消滅。若用戶同時擁有不同到期日之點數，系統將優先使用到期日較早之點數。 用戶完成指定活動，若經一卡通或一卡通之點數合作夥伴認定用戶係以詐欺或和其他不當方式執行或參與該活動，則一卡通或一卡通之點數合作夥伴得自行決定不發放點數，或自用戶之 iPASS MONEY 帳戶中扣除全部或部分已發放之點數。如因一卡通處理錯誤、系統設備故障等原因致點數發放錯誤，則該已發放之點數將會自用戶之 iPASS MONEY 帳戶扣除。 詳細點數介紹及使用規則請參閱 iPASS 一卡通綠點官網 https://www.i-pass.com.tw 與一卡通綠點常見問題 https://www.i-pass.com.tw/Faq/Index/db72116b-c199-4d6f-8687-f65f71d335c2。 其他注意事項 本活動僅適用於本行信貸產品「優貸」專案，其餘專案不適用。 進件日期以本行系統登載之進件日期為準。 進件且撥款金額達 50 萬者可獲得一卡通綠點 700 點，活動期間每戶限參加一次活動。 貸款申請審核有一定作業時間，建議盡早完成貸款申請與撥款，若未符合活動時間或未登載者恕不補發。 參加者應保證所有填寫或提出之資料均為真實且正確，且未冒用或盜用任何第三人之資料。如有不實或不正確之情事，將來銀行有權取消參加者之資格 ; 若因資料不正確，而導致無法聯繫以及收取贈禮，恕無法要求補發。如有致損害於將來銀行或其他第三人權益，參加者應負一切法律責任。 本活動嚴禁參加者使用程式或其他方式進行系統干擾偽造之行為，任何破壞活動進行、破壞網站管理者運作、違反網站管理使用條款者，如經本行查證發現不法情形，本行得取消其參加活動之資格。同時，對於任何以詐騙行動或其他足以損及本活動或網站之個人行為者，本行將追究其法律責任。 本行保留隨時修改、變更、終止本活動與替換其他等值贈禮之權利。本活動如有變更或終止時，將於本行官網上公告。若有其他未盡事項，將依本行相關規定或解釋辦理，並得隨時補充公告之。 本行將於每月 15 日 前檢核上月符合資格之客戶，並於月底 前以將來銀行 APP 推播發送【一卡通綠點 700 點兌換】通知給符合資格之客戶 ( 實際作業時間以本行為準 ) ，推播以客戶所留存於本行之手機號碼為準。 收到推播發送之【兌換碼】後，請開啟 iPASS MONEY APP 進行領取，操作方式： iPASS MONEY",
           "startsAt": "20261008",
           "endsAt": "20261231",
-          "officialOrder": 16
+          "officialOrder": 15
         },
         {
           "title": "【環保集點】點點成金！好康再升級！兌換一卡通綠點就送 50 元優惠券",
@@ -7692,7 +7698,7 @@
           "rawText": "活動日期： 2026/10/20 - 2026/12/31 活動內容： 活動期間於環保集點平台，使用環保綠點兌換「一卡通綠點兌換碼」，並於一卡通 iPASS MONEY APP 完成 1 筆「一卡通綠點」兌領，送 iPASS MONEY 優惠券 50 元 1 張。（兌換流程請參考下方圖示） 活動期間每人每月限得 3 張，每月總限量 8 萬張，贈完為止。 本活動贈送之優惠券，將於成功兌領「一卡通綠點」後，次月底前發送至用戶一卡通 iPASS MONEY APP 中，如 10 月兌換「一卡通綠點兌換碼」而於 11 月在 iPASS MONEY APP 完成兌領，優惠券將於 12 月底前發送，敬請耐心等候。 當月定義係為活動期間內當月，故首月計算期間為 10/20 - 10/31，次月計算期間為 11/1 - 11/30，以此類推。 優惠券兌換條件： 適用消費通路 可使用 iPASS MONEY APP 付款之通路均可使用， 無論線上或線下消費，不含跨境消費。 適用消費金額 使用 iPASS MONEY 單筆消費滿 299 元可兌換 1 張 （不適用回饋服務及商品金額不計入） 獲券後單筆消費滿額，至遲將於隔日可進行兌換 一卡通綠點兌換碼兌領月份 2026年10月 2026年11月 2026年12月 入券月份 2026年11月 2026年12月 2027年1月 適用交易區間 2026/11/25 -12/31 2026/12/25 - 2027/1/31 2027/1/25 - 2/28 優惠券兌換期限 2027/1/1 前 2027/2/1 前 2027/3/1 前 如何使用環保綠點兌換一卡通綠點： 一卡通綠點兌換碼使用流程： 優惠券查詢與兌換步驟： ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 活動回饋資格每月重新計算，用戶每月皆須於環保集點平台使用環保綠點，兌換「一卡通綠點兌換碼」，並且於一卡通 iPASS MONEY APP 完成 1 筆一卡通綠點兌換碼入點後，始符合當月活動資格。 本活動期間於環保集點平台使用環保綠點，所兌換之「一卡通綠點兌換碼」，可兌換期限至 2027/1/14 止，過期後「一卡通綠點兌換碼」將失效， 如於期限前未至一卡通 iPASS MONEY APP 完成兌領，恕不補發亦不得要求賠償。用戶於本活動結束（2026/12/31）後，仍可於兌換期限前兌點，但將不符合優惠券贈送資格。 本活動期間優惠券每月總限量 ８ 萬張，符合領券資格者，優惠券將於指定時間前發送至用戶 iPASS MONEY APP 中，屆時請至 APP 首頁＞優惠券內查看，各項優惠券相關使用限制詳見各券之規範。額滿將公告於此活動網頁及 iPASS MONEY APP 首頁右上角小鈴鐺＞優惠活動內。如遇本活動提前額滿，則符合回饋資格者之兌換期間僅計算至公告額滿時間為止。 優惠券使用注意事項 優惠券皆發送至 iPASS MONEY APP 中，且僅限 iPASS MONEY 帳戶使用。用戶可 點此快速查詢 (請用手機點擊)，或至 iPASS MONEY APP 主頁＞「優惠券」＞查看優惠券清單。 優惠劵領取人數上限、兌換人數上限、適用交易區間、交易通路與單筆交易金額門檻、指定付款方式等適用條件，請參照每張優惠劵詳細說明頁面，相關條件判定以本公司為準，請儘早使用，以免向隅。 適用對象：僅限 iPASS MONEY 使用者領取與使用，未註冊 iPASS MONEY 者恕無法使用優惠券功能。 適用交易：僅限於優惠券指定店家單筆消費滿指定金額。「單筆消費滿指定金額」定義為扣除店家提供的優惠折扣或不可回饋商品後，依優惠券指定付款方式成功支付的金額計算，必須達指定金額且後續未退款。優惠券回饋之認定依本公司系統為準，如有應認定而未認定回饋資格之情況，請與本公司客服聯繫。 使用方式：係由使用者自行從可兌換回饋交易清單中選取一筆交易以兌換優惠劵面額之回饋。回饋",
           "startsAt": "20261020",
           "endsAt": "20261231",
-          "officialOrder": 17
+          "officialOrder": 16
         },
         {
           "title": "【手機門號轉轉樂】綁定手機門號轉帳，筆筆轉帳樂抽一卡通綠點 168 點！",
@@ -7713,7 +7719,7 @@
           "rawText": "活動期間： 2026/10/1 00:00 ~ 2026/12/31 23:59 活動內容： 活動期間內，將 iPASS MONEY 綁定為手機門號轉帳的預設帳戶，且完成任一筆手機門號轉帳，即可獲得一卡通綠點 168 點抽獎機會(每月共抽出 30 名，活動期間每人限中獎 1 次)。 獲得抽獎機會方式一：筆筆轉帳享抽獎機會 透過 iPASS MONEY APP 內手機門號轉帳功能轉帳，每完成一筆不限金額之臺幣轉帳交易，即可獲得一卡通綠點 168 點抽獎機會 1 次。 手機門號轉帳操作路徑：iPASS MONEY APP 首頁點選「錢包帳戶」＞「轉帳」＞選擇「手機轉帳」功能。 每人每月因手機門號轉帳可累積抽獎次數上限 20 次。 獲得抽獎機會方式二：當月消費滿額加碼享抽獎機會 活動期間當月使用 iPASS MONEY（含帳戶餘額或綁定信用卡付款）累積消費滿 100 元即享 1 次額外抽獎機會，滿 200 元即享 2 次額外抽獎機會，以此類推。 每月因消費金額而獲得之加碼抽獎機會無上限。 消費金額排除生活繳費、繳費類性質之付款行為（如停車費、信用卡費等）、菸品等法令不可促銷優惠之商品、使用數位券/客家幣折抵之金額、乘車碼、服務費、手續費等。 消費金額以 iPASS MONEY 系統計算金額為準，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 ✨ 推薦消費通路 ✨ 【 iPASS MONEY APP 綁定手機門號轉帳操作方式】 於一卡通 iPASS MONEY APP 首頁點選「錢包帳戶」>「手機門號轉帳設定」。 若尚未完成跨機構轉帳身分驗證，請先選擇驗證方式（信用卡／銀行帳戶）。 完成驗證後點選＞點選「立即登記綁定」完成綁定且設為預設收款帳戶。 ※參加本活動務必維持手機門號為已綁定且設定為預設收款帳戶的狀態，若於回饋前已解除綁定或未設定為預設收款帳戶，恕不符合活動資格。 【活動提醒】 請小心詐騙，轉出/收受轉帳款項前請確認轉帳對象，勿接受陌生人之轉帳、勿轉帳給身分不明之對象。 請小心詐騙，勿點選不明連結、加陌生人為好友或提供個人身分及金融文件給他人。 ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 本活動僅限透過「一卡通 iPASS MONEY APP」內「手機門號轉帳」功能完成轉帳（操作路徑：iPASS MONEY APP 首頁點選「錢包帳戶」＞「轉帳」＞選擇「手機轉帳」功能），方符合活動資格。若透過 LINE 好友轉帳、手機聯絡人轉帳、透過常用轉帳清單、跨行轉帳、轉帳掃碼等其他轉帳方式，均不符合本活動回饋資格。 僅限 iPASS MONEY 帳戶已完成手機門號轉帳綁定且設定為預設收款帳戶的用戶參加。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 本活動回饋項目為「一卡通綠點」，請至遲於當月底前加入一卡通綠點。請至一卡通 iPASS MONEY APP 首頁右上角一卡通綠點專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，或使用手機 點此快速加入 ，須同意加入一卡通綠點回饋後，方符合活動回饋資格。 抽獎說明： 參加抽獎活動資格：活動期間完成任一筆手機門號轉帳，且將 iPASS MONEY 綁定為手機門號轉帳的預設帳戶。如於抽獎日前解除解除綁定或未設定為預設收款帳戶，恕不符合抽獎資格。 舉例如下： ► 如 A 用戶於 2026/10/1 - 10/31 期間，使用手機門號轉帳功能完成 25 筆轉帳，且當月透過 iPASS MONEY（含帳戶餘額或綁定信用卡付款）消費共計 2000 元，則當月抽獎次數以轉帳 20 次（因轉帳而獲得之抽獎次數上限 20 次）+消費加碼次數 [ ( 2000 元 / 100 ) = 20 次 ]，共可獲得 40 次的抽獎機會。 ► 如 B 用戶於 2026/11/1 - 11/30 期間，使用手機門號轉帳功能完成 1 筆轉帳，且當月透過 iP",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 18
+          "officialOrder": 17
         },
         {
           "title": "【漢神百貨/漢神巨蛋購物廣場】週年慶暖身同狂歡！月月領 100 元優惠券！",
@@ -7735,7 +7741,7 @@
           "rawText": "下載一卡通 iPASS MONEY APP 活動期間： 2026/10/1- 2026/12/31 活動內容： 活動期間內，月月發放 iPASS MONEY 優惠券，請於指定月份於一卡通 iPASS MONEY APP 輸入優惠券代碼【漢神超神券】，即可領取漢神百貨/漢神巨蛋購物廣場兩館通用優惠券 100 元。領取後使用 iPASS MONEY 單筆消費滿 888 元，即可於 5 分鐘後使用優惠券兌換儲值金。（每月優惠券代碼皆相同，於指定期間輸入代碼即可領取該期間贈送的優惠券）。 本活動採「先領券、後消費」機制。請務必於消費前完成領券，若因操作順序不符或系統交易資料回傳延遲，導致超過兌換期限而無法使用，恕不另行補償。如「A券」的兌換期限至 10/31。若用戶於 10/31 13:00 先消費 1,200 元後才領取該券，則該筆 1,200 元的消費將無法折抵或兌換。用戶必須於領券後「再次消費」，方可享有優惠。 活動期間每人每月限領 1 張，活動總限量 20,000 張，數量有限送完為止，領取後可至 iPASS MONEY APP 首頁＞「優惠券專區」查看。 優惠券兌換條件： 適用消費通路 漢神百貨/漢神巨蛋購物廣場指定店鋪 適用消費金額 使用一卡通 iPASS MONEY APP 單筆消費滿 888 元可兌換 1 張 （不適用回饋服務及商品金額不計入） 獲券後單筆消費滿額，將於 5 分鐘後可進行兌換 領券月份 10 月 11 月 12 月 領取區間 2026/10/1 - 10/31 2026/11/1 - 11/30 2026/12/1 - 12/31 適用交易區間 2026/10/1 - 10/31 2026/11/1 - 11/30 2026/12/1 - 12/31 優惠券兌換期限 2026/10/31 前 2026/11/30 前 2026/12/31 前 【漢神百貨不適用本活動及優惠券兌換之櫃位、服務及商品】 不適用活動櫃位如有異動，以漢神百貨館內公告及現場人員說明為主。 ► KURA壽司、LOPIA PREMIO及其他「非開立漢神百貨發票」的櫃位。 【漢神巨蛋購物廣場不適用本活動及優惠券兌換之櫃位、服務及商品】 不適用活動櫃位如有異動，以漢神巨蛋購物廣場館內公告及現場人員說明為主。 ► ZARA、H&M、Starbucks、lululemon、HAPPY 100 、漢來海港、漢來蔬食、 KURA壽司 、星巴克、SHERIDAN、海底撈、LOPIA及其他「非開立漢神巨蛋購物廣場發票」的櫃位。 優惠券查詢與兌換步驟： ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 活動條件說明： 本活動可使用 iPASS MONEY 帳戶餘額與綁定信用卡進行付款。 本活動採「先領券、後消費」機制。請務必於消費前完成領券，若因操作順序不符或系統交易資料回傳延遲，導致超過兌換期限而無法使用，恕不另行補償。如「A券」的兌換期限至 10/31。若用戶於 10/31 13:00 先消費 1,200 元後才領取該券，則該筆 1,200 元的消費將無法折抵或兌換。用戶必須於領券後「再次消費」，方可享有優惠。 本活動限於漢神百貨/漢神巨蛋購物廣場指定店鋪使用一卡通 iPASS MONEY APP 開啟「付款碼」付款，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 本活動優惠券每人每月限領 1 張，活動總限量 20,000 張，額滿將公告於此活動網頁及 iPASS MONEY APP 首頁右上角小鈴鐺＞優惠活動內。 優惠券使用注意事項 本優惠券僅適用於漢神百貨/漢神巨蛋購物廣場指定店鋪消費。不適用優惠券兌換之櫃位、服務及商品詳見優惠券內說明。 優惠券皆發送至 iPASS MONEY APP 中，且僅限 iPASS MONEY 帳戶使用。用戶可 點此快速查詢 (",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 19
+          "officialOrder": 18
         },
         {
           "title": "【旅電科技】使用 iPASS MONEY 付款樂享 10% 回饋，累積消費滿百再送 2 小時借電券！",
@@ -7757,7 +7763,7 @@
           "rawText": "下載一卡通 iPASS MONEY APP 活動期間： 2026/9/18 - 2026/12/31 活動內容： 活動期間於旅電 APP 使用 iPASS MONEY 付款租借旅電科技行動電源，樂享以下優惠： 【優惠一】累積付款滿百送 2 小時借電券 每月累積付款金額每滿 100 元贈旅電科技 2 小時借電券一張 (市價 30 元) 每人每月限得 3 張，無總贈送量上限。 使用 iPASS MONEY 支付旅電 APP 押金將不列入累計金額計算。 借電券兌換碼將統一於次月底前發送至 iPASS MONEY App 小鈴鐺＞優惠活動訊息內，請至 iPASS MONEY App 首頁＞右上角小鈴鐺＞優惠活動＞查看借電券訊息，並依訊息內指示方式兌換借電券，請自行留意並查看訊息，並於借電券效期內完成兌換，如逾期未完成兌換恕不補發。 付款累積滿百期間 發送借電券兌換碼時間 2026/9/18 - 2026/9/30 2026/10/31 前 2026/10/1 - 2026/10/31 2026/11/30 前 2026/11/1 &ndash; 2026/11/30 2026/12/31 前 2026/12/1 &ndash; 2026/12/31 2027/1/31 前 【優惠二】消費享一卡通綠點 10% 回饋 (消費享 10% 活動回饋上限已於 2026/11/11 19:00 額滿) 2026/12/31 前使用一卡通 iPASS MONEY APP 掃描任一 TWQR 立牌 或於指定店家付款，享一卡通綠點 10% 回饋（每人每月回饋上限 200 點，活動總限量 3,000 萬點）。本優惠為原【消費享 10% 回饋】活動，活動辦法與回饋條件詳情見 活動網頁 。 ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，如有取消交易或退貨之交易金額將不納入計算。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 本活動【優惠二】回饋項目為「一卡通綠點」，請至遲於付款當月底前加入一卡通綠點。至一卡通 iPASS MONEY APP 首頁右上角一卡通綠點專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，或使用手機 點此快速加入 ，須同意加入一卡通綠點回饋後，方符合活動回饋資格。 一卡通綠點使用注意事項： 累積之一卡通綠點可 點此快速查看 ，或至一卡通 iPASS MONEY APP＞點擊右上角「一卡通綠點」，即可查看已累積一卡通綠點。 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡/ iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納生活繳費之交易、三大超商及美廉社之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。每筆交易限以一卡通綠點事後折抵一次，折抵後便無法使用任何優惠券或點數再次兌換回饋或折抵。一卡通綠點進行事後折抵完成後，不得要求取消。 於本活動獲得之一卡通綠點，可使用期限為得到點數後隔月起算 3 個月內（如，2026/8/25 獲得點數，將於 2026/11/30 過期），過期後點數將自動消滅。若用戶同時擁有不同到期日之一卡通綠點，系統將優先使用到期日較早之一卡通綠點。 其餘使用細則請請詳見 iPASS MONEY APP 內說明或參考 一卡通綠點常見問題 。 iPASS MONEY 帳戶與交易限額注意事項： 註冊 iPASS MONEY 必須在 Android 7.0 以上及 iOS 15.0 以上的智慧型手機操作，並請將手機內建瀏覽器更新至最新版本。如有帳戶註冊、交易、查詢紀錄問題，請洽 iPASS MONEY 客服中心詢問：客服專線 (02)6631-5190 或至 一卡通官網聯絡我們 反映。 iPASS MONEY 付款額度限制請參考 一卡通官網 。 成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共計 30 萬元；未滿 18 歲的未成年人使用 iPASS MONEY 帳戶轉帳（轉",
           "startsAt": "20260918",
           "endsAt": "20261231",
-          "officialOrder": 20
+          "officialOrder": 19
         },
         {
           "title": "【高雄流行音樂中心演唱會優惠券】憑演唱會門票可獲取 iPASS MONEY 優惠券！",
@@ -7780,7 +7786,7 @@
           "rawText": "※活動店家可能隨時更動，請以付款當下本頁面提供的清單為準※ 活動日期： 2026/09/01 - 2027/01/31 活動說明： 凡領取「高流應援優惠券酷卡」後，持手機相機或掃碼器掃描 「高流應援優惠券酷卡」上之優惠券 QR CODE 即可領取 iPASS MONEY 50 元「高流應援數位優惠券」，領取完成後可至一卡通 iPASS MONEY APP 首頁＞「優惠券專區」查看。 優惠券兌換條件： 適用消費通路 高雄市指定店家 適用付款方式 使用 iPASS MONEY APP 掃描一卡通 TWQR 立牌付款 適用消費金額 單筆消費滿 50 元後即可兌換 1 張 （不適用回饋服務及商品金額不計入） 適用交易區間 領券日起 ~ 2027/1/31 兌換期限 2027/2/1 前 優惠券兌換流程： ※如有開啟優惠券自動兌換功能者，即可於消費符合兌換條件後由系統自動幫您兌換優惠券；如未開啟優惠券自動兌換功能，亦可於消費後三分鐘自行點擊兌換領取回饋。 「高流應援優惠券酷卡」 領取辦法： 憑活動期間高雄流行音樂中心「海音館」當日演唱會票券（紙本／數位），即可至海音館服務台兌換 「高流應援優惠券酷卡」 1 張，每場門票張數限領 1 張，各場次數量有限，兌完為止。 各場次票券限兌換一次，持不同場次票券可依場次分別兌換。僅限場次當日至活動公告之指定地點兌換，逾期未兌換者，恕不補發，敬請見諒。 「高流應援優惠券酷卡」發放場次、日期及時間等相關資訊，詳見 高雄流行音樂中心活動官網 ，如有任何異動以高雄流行音樂中心活動網頁與公告為準。 ⁠注意事項 參加活動資格： 欲領取「高流應援數位優惠券」須先取得「高流應援優惠券酷卡」並掃描酷卡上 QRcode 方可獲得「高流應援數位優惠券」，如未於指定場次當日憑演唱會票券前往指定地點兌換酷卡者，恕無法領取「高流應援數位優惠券」。 限已註冊 iPASS MONEY 帳戶並已登入 iPASS MONEY APP 方可領取「高流應援數位優惠券」，請先登入一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 欲使用優惠券須於高雄市指定店家透過一卡通 iPASS MONEY APP 掃描一卡通 TWQR 付款，如非活動指定店家或掃描非一卡通 TWQR 立牌付款，恕不符合優惠券兌換資格。必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 優惠券使用注意事項： 本優惠券僅適用於高雄市指定店家消費，詳情請見優惠券內說明。 優惠券完成領取後皆存在 iPASS MONEY APP 中，且僅限 iPASS MONEY 帳戶使用。用戶可 點此快速查詢 (請用手機點擊)，或至 iPASS MONEY APP 主頁＞「優惠券」＞查看優惠券清單。 優惠劵領取人數上限、兌換人數上限、適用交易區間、交易通路與單筆交易金額門檻、指定付款方式等適用條件，請參照每張優惠劵詳細說明頁面，相關條件判定以本公司為準，請儘早使用，以免向隅。 適用對象：僅限 iPASS MONEY 使用者領取與使用，未註冊 iPASS MONEY 者恕無法使用優惠券功能。 適用交易：僅限於優惠券指定店家單筆消費滿指定金額。「單筆消費滿指定金額」定義為扣除店家提供的優惠折扣或不可回饋商品後，依優惠券指定付款方式成功支付的金額計算，必須達指定金額且後續未退款。優惠券回饋之認定依本公司系統為準，如有應認定而未認定回饋資格之情況，請與本公司客服聯繫。 使用方式：係由使用者自行從可兌換回饋交易清單中選取一筆交易以兌換優惠劵面額之回饋。回饋金額視為儲值款項，可至電支帳戶紀錄查看入帳資訊。如消費前已取得優惠券且使用者有開啟自動兌換功能，則將由系統自動兌換優惠券獲得儲值金回饋。 可兌換回饋交易清單：如於消費前已獲得之優惠券，⁠可兌換回饋交易將於消費後三分鐘內更新，並依顯示於清單之交易為準，當日完成之交易至遲將於隔日依據優惠券條件顯示於可兌換回饋交易清單；如於消費後方獲得之優惠券，可兌換回饋交易將於隔日更新。如有可兌換回饋交易時將不另行提醒，請使用者自行留意優惠券有效期限。 使用期限：請以每張優惠券詳細說明頁面為準，恕不",
           "startsAt": "20260828",
           "endsAt": "20270131",
-          "officialOrder": 21
+          "officialOrder": 20
         },
         {
           "title": "【WeMo】綁定 iPASS MONEY 扣款送 50 元騎乘券！再享 10% 回饋！",
@@ -7801,7 +7807,7 @@
           "rawText": "活動日期： 2026/8/14 00:00 - 2026/12/31 23:59 活動內容： 活動期間於 WeMo App 綁定 iPASS MONEY 扣款，並使用 iPASS MONEY 扣款租借 WeMo 樂享以下優惠： 優惠一：綁定 iPASS MONEY 扣款任一筆，即享 WeMo 騎乘券 50 元 活動期間每人限得一次，50 元騎乘券為面額 25 元 x 2 張，使用方式詳見騎乘券上說明。 「騎乘券」獎勵將於符合資格後 5 個工作天內，派發至 WeMo 帳戶中（查看步驟：WeMo App＞帳戶＞優惠券），且透過 WeMo App 推播發送通知。 騎乘券有效期限至 2027/1/31 23:59:59，請留意有效期限，逾期失效且不得要求補發。 優惠二：用 iPASS MONEY 扣款享一卡通綠點 10% 回饋 (消費享 10% 活動回饋上限已於 2026/11/11 19:00 額滿) 此活動原為【用 iPASS MONEY 消費，最高享 10% 回饋】活動，活動辦法、回饋條件等詳情請見 活動頁 。 符合資格者回饋之一卡通綠點，將於完成消費日之次月底前回饋至本人 iPASS MONEY APP 中，敬請耐心等候。 WeMo APP 綁定 iPASS MONEY 扣款流程 ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 優惠二之回饋項目為一卡通綠點，請至遲於消費當月底 點此同意 加入一卡通綠點計畫，或至一卡通 iPASS MONEY APP 首頁右上角「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。若未同意加入一卡通綠點計畫，視為放棄獲點資格。 活動條件說明： 請先將 WeMo App 更新到最新版本，並限於 WeMo APP 綁定 iPASS MONEY 進行付款，若付款失敗、交易取消或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 請於付款前再次留意選擇的付款方式是否正確，若選擇錯誤後續能否退款重新交易將依 WeMo 之規定為準。 【優惠一】WeMo 騎乘券使用注意事項： 騎乘券 50 元以單張面額 25 元共 2 張之形式提供，單次租借可使用 1 張，未滿租借消費金額則整張折抵。 還車時，扣款順序會以 WeMo 騎乘券(金)為優先，您可以在 WeMo APP「帳戶>騎乘券」查詢剩餘騎乘券。 僅提供單次折抵車輛租借費用，不得抵扣：購買方案、車體安心保障方案、里程費、罰單...等非車輛租金之費用。 其餘使用細則請參考 WeMo 官網幫助中心 。 【優惠二】一卡通綠點使用注意事項： 累積之一卡通綠點可 點此快速查看 ，或至一卡通 iPASS MONEY APP ＞點擊右上角「一卡通綠點」，即可查看已累積一卡通綠點。 一卡通綠點（以下簡稱「點數」）之可事後折抵項目。包含近 30 日內使用一卡通記名卡、iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納之生活繳費與三大超商、美廉社交易，可事後折抵之交易以顯示於清單之交易為準。 點數1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。 於本活動獲得之點數，可使用期限為得到點數後隔月起算 3 個月內（如，2026/9/18 得到點數，將於 2026/12/31 過期），過期後點數將自動消滅。若用戶同時擁有不同到期日之點數，系統將優先使用到期日較早之點數。 其餘使用細則請詳見 iPASS MONEY APP 內說明或參考 一卡通綠點常見問題 。 iPASS MONEY 帳戶注意事項： 註冊 iPASS MONEY 必須在 Android 7.0 以上及 iOS 15.0 以上的智慧型手機操作，並請將手機內建瀏覽器更新至最新版本。如有帳戶註冊、交易、查詢紀錄問題，請洽",
           "startsAt": "20260814",
           "endsAt": "20261231",
-          "officialOrder": 22
+          "officialOrder": 21
         },
         {
           "title": "【好禮券】好禮入手、點數到手，使用 iPASS MONEY 付款，享一卡通綠點 10% 回饋",
@@ -7822,7 +7828,7 @@
           "rawText": "下載一卡通 iPASS MONEY APP 活動期間： 2026/8/14 ~ 2026/12/31 活動內容： 活動期間內使用一卡通 iPASS MONEY APP 付款可享以下優惠： 優惠一：「好禮券」專區消費享 10% 回饋 活動期間內，當月於 iPASS MONEY APP「好禮券」專區消費，消費總額享一卡通綠點 10% 回饋。每人每月回饋上限 200 點，活動總回饋上限 1,000 萬點（一卡通綠點 1 點價值新台幣 1 元，可於事後全額折抵好禮券交易金額獲得儲值金回饋）。 「一卡通綠點」將於完成消費日之次月底前回饋至本人 iPASS MONEY APP 中，敬請耐心等候。如用戶於 2026/8/20 於 iPASS MONEY APP 的好禮券專區消費，符合回饋之一卡通綠點，將於 2026/9 月底前完成回饋，以此類推。 當月定義係為活動期間內當月，故首月計算期間為 8/14 - 8/31，次月計算期間為 9/1 - 9/30，以此類推。 優惠二：指定信用卡加碼最高享 10% 回饋 綁定聯邦信用卡消費最高享10%回饋 （每人每月回饋上限 50 點，每月總回饋上限 25 萬點，消費前請至 iPASS MONEY APP 公告與聯邦官網留意當月是否已額滿） 綁定玉山unicard消費最高享4.5%回饋 9/27前綁定 LINE BANK 快點卡消費滿額最高享4%回饋 綁定王道簽帳金融卡新卡消費最高享600元回饋 注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 活動資格每月重新計算，用戶每月皆須於 iPASS MONEY APP「好禮券」專區消費，始符合當月活動資格。 【優惠一】回饋項目為一卡通綠點，請至遲於消費當月底 點此同意 加入一卡通綠點計畫，或至一卡通 iPASS MONEY APP 首頁右上角「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。若未同意加入一卡通綠點計畫，視為放棄獲點資格。 【優惠一】活動條件說明 本活動可使用 iPASS MONEY 帳戶餘額與綁定信用卡進行付款。 本活動限於 iPASS MONEY APP 好禮券專區消費，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。回饋之一卡通綠點以「活動期間當月累積消費金額 x10%」計算，小數點後四捨五入。如用戶於 2026/8/20 於 iPASS MONEY APP 好禮券專區成功付款 700 元，於 8/31 又在好禮券專區成功付款 800 元，則回饋總點數以 1,500 元 X 10% 計算，小數點後四捨五入，所獲得之點數將於 9 月底前回饋至 iPASS MONEY 帳戶中(用戶須於 8 月底前同意加入一卡通綠點回饋）。 本活動總回饋上限 1000 萬點，額滿將公告於此活動網頁及 iPASS MONEY APP 首頁右上角小鈴鐺＞優惠活動內。如遇本活動提前額滿，則用戶之消費金額僅計算至公告額滿時間為止，例如本活動於 2026/10/15 15:00 提前額滿，則符合回饋資格者之消費計算期間均計算至 10/15 15:00 為止，於 10/15 15:00 後之消費金額即不納入回饋計算。 一卡通綠點使用注意事項 積之一卡通綠點可 點此快速查看 ，或至一卡通 iPASS MONEY APP＞點擊右上角「一卡通綠點」，即可查看已累積一卡通綠點。 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡/ iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納生活繳費或首頁捐款專區捐款、首頁好禮券交易、三大超商、里仁及美廉社之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之",
           "startsAt": "20260814",
           "endsAt": "20261231",
-          "officialOrder": 23
+          "officialOrder": 22
         },
         {
           "title": "【MeN Go/ TPASS 嘉南高屏定期票】用 iPASS MONEY APP 購票樂享雙重回饋！",
@@ -7845,7 +7851,7 @@
           "rawText": "活動日期： 2026/08/01(六) 00:00 - 2026/12/31(四) 23:59 指定定期票： MeN Go/ TPASS 嘉南高屏定期票（嘉義、臺南、高雄、屏東） MeN Go 定期票適用卡面： TPASS 嘉南高屏定期票（嘉義、台南、高雄、屏東版）、MeN Go（一般卡／學生卡）或一卡通數位學生證二代卡（卡片背面有 PLUS 字樣） 活動說明： 活動期間內，MeN Go 會員透過一卡通 iPASS MONEY APP 購買活動指定定期票且未退票，即享以下優惠： 【購買月票禮】當月購買月票樂享以下好禮雙重送： 好禮一：iPASS MONEY 儲值金 10 元 每人每月限回饋一次。 好禮二：iPASS MONEY 四大超商優惠券 50 元 每份為面額 25 元 X2 張，每人每月限得 1 份。 【購買季票禮】當月購買季票樂享以下好禮雙重送： 好禮一：iPASS MONEY 儲值金 30 元 每人每季限回饋一次。 好禮二：iPASS MONEY 四大超商優惠券 150 元 將一次獲得三個月份適用之優惠券，每月份優惠券為面額 25 元 X2 張，即共可獲得面額 25 元 X6 張，分別於不同月份消費適用。 每人每季限回饋一次(面額 25 元 X6 張)。 如何使用一卡通 iPASS MONEY APP 購買 MeN Go／TPASS 南高屏月票、季票： 先買 MeN GO／TPASS 嘉南高屏 行政院通勤月票、季票之卡片方案 將該卡片於 MeN Go APP 進行綁定 下載一卡通 iPASS MONEY APP 並登入帳戶 於一卡通 iPASS MONEY APP 首頁 > 票卡感應機 > 月票、季票購買( 購票傳送門 ) > 選取方案及開卡日期進行購買及過卡 注意事項 參加活動資格： 手機須具備 NFC 功能，並須先下載 iPASS MONEY APP 且更新至最新版本，若裝置不符合使用條件，或因系統判定手機安全性不足而無法開啟 APP，將無法參與本活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 本活動回饋僅適用於行政院通勤方案嘉南高屏定期票（嘉義、臺南、高雄、屏東），MeN Go 販售之其他票種（如 199 元月票、時數方案等）均不適用本活動。 月票/季票票卡須於購卡當月月底前成功完成一卡通記名，方符合回饋資格。 用戶至遲須於購卡當月月底前完成註冊 iPASS MONEY 帳戶方符合回饋資格，若未於當月內完成註冊、記名流程或登記個人資料不符，均將視為無效，恕不符合回饋資格亦不提供補發。 回饋發放時程： 符合資格者回饋之儲值金及優惠券，將於符合回饋資格之次月 15 號前（含 15 號當日）發放至定期票持卡人之 iPASS MONEY 帳戶（需為同一身份證字號），請登入 iPASS MONEY APP 查看。若遇假日將順延發放，敬請耐心等候。 儲值金回饋紀錄請透過 iPASS MONEY APP 首頁＞「票卡與帳戶紀錄」＞「電支帳戶紀錄」內查看，或點此快速查詢（ 請用手機點擊 ） 優惠券請至 iPASS MONEY APP 首頁＞「優惠券」查看，或 點此快速查詢（ 請用手機點擊 ）。 優惠券使用注意事項： 本優惠券僅適用於四大超商（7-ELEVEN、全家便利商店、萊爾富、OK超商、美廉社）消費。不適用優惠券兌換之門市、服務及商品詳見優惠券內說明。 優惠券皆發送至 iPASS MONEY APP 中，且本優惠券僅限使用 iPASS MONEY 付款方可兌換回饋，如使用一卡通儲值卡功能扣款恕不適用本優惠券兌換。 優惠劵領取人數上限、兌換人數上限、適用交易區間、交易通路與單筆交易金額門檻、指定付款方式等適用條件，請參照每張優惠劵詳細說明頁面，相關條件判定以本公司為準，請儘早使用，以免向隅。 適用交易：僅限於優惠券指定店家單筆消費滿指定金額。「單筆消費滿指定金額」定義為扣除店家提供的優惠折扣或不可回饋商品後，依優惠券指定付款方式成功支付的金額計算，必須達指定金額且後續未退款。優惠券回饋之認定依本公司系統為準，如有應認定而未認定回饋資格之情況，請與本公司客服聯繫。 使用方式：係由使用者自行從可兌換回饋交易清單中選取一筆交易以兌",
           "startsAt": "20260801",
           "endsAt": "20261231",
-          "officialOrder": 24
+          "officialOrder": 23
         },
         {
           "title": "【Flexii】首次選擇 iPASS MONEY 提領薪資，最高享一卡通綠點 200 點回饋！",
@@ -7866,7 +7872,7 @@
           "rawText": "一卡通綠點這樣用 活動期間： 2026/7/17 - 2026/12/31 活動內容： 活動期間於 Flexii APP 內「首次選擇」iPASS MONEY 成功提領薪資任 1 次，享以下優惠： 優惠一：iPASS MONEY 老朋友贈一卡通綠點 100 點 iPASS MONEY 用戶「首次」成功提領薪資，享一卡通綠點 100 點回饋。（一卡通綠點 1 點價值新台幣 1 元） 優惠二：iPASS MONEY 新朋友贈一卡通綠點 200 點 活動期間首次成功註冊 iPASS MONEY，並成功提領薪資之用戶，享一卡通綠點 200 點回饋。 限於 2026/7/17 00:00 前從未註冊過 iPASS MONEY 帳號者。 本活動回饋說明： 當月定義係為活動期間內當月，故首月計算期間為 7/17 - 7/31，次月計算期間為 8/1 - 8/31，以此類推。 本活動每人限得 1 次（如已符合新朋友回饋資格者，則無法再獲得舊朋友回饋資格），活動總回饋上限共 1,000 萬點。本活動額滿將公告於此活動網頁及 iPASS MONEY APP 首頁右上角小鈴鐺＞優惠活動內。如遇本活動提前額滿，則用戶之捐款金額僅計算至公告額滿時間為止。 符合資格者回饋之一卡通綠點，將於符合回饋資格之次月底前發放至用戶之 iPASS MONEY APP 中，敬請耐心等候。如用戶於 2026/7/20 首次選擇 iPASS MONEY 提領薪資，回饋之一卡通綠點將於 2026/8 月底前完成回饋，以此類推。 如何在 Flexii APP 內選用 iPASS MONEY 提領薪資 ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過 Flexii APP 內選擇 iPASS MONEY 成功提領薪資，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 本活動回饋項目為「一卡通綠點」，請至遲於提領當月底 點此同意 加入一卡通綠點計畫。或至一卡通 iPASS MONEY APP 首頁右上角「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。若未同意加入一卡通綠點計畫，導致入點失敗，視為放棄獲點資格。 一卡通綠點使用注意事項 累積之一卡通綠點可 點此快速查看 ，或至一卡通 iPASS MONEY APP＞點擊右上角「一卡通綠點」，即可查看已累積一卡通綠點。 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡/ iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納生活繳費、、三大超商、里仁、美廉社與捐款專區捐款之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。每筆交易限以一卡通綠點事後折抵一次，折抵後便不得要求取消，亦無法使用任何優惠券或點數再次兌換回饋或折抵。 於本活動獲得之一卡通綠點，可使用期限為得到點數後隔月起算 3 個月內（如，2026/8/20 得到綠點，將於 2026/11/30 過期），過期後綠點將自動消滅。若用戶同時擁有不同到期日之一卡通綠點，系統將優先使用到期日較早之一卡通綠點。 其餘使用細則請請詳見 iPASS MONEY APP 內說明或參考 一卡通綠點常見問題 。 iPASS MONEY 帳戶注意事項 註冊 iPASS MONEY 必須在 Android 7.0 以上及 iOS 15.0 以上的智慧型手機操作，並請將手機內建瀏覽器更新至最新版本。如有帳戶註冊、交易、查詢紀錄問題，請洽 iPASS MONEY 客服中心詢問：客服專線(02)6631-5190 或至一卡通官網 聯絡我們 反映。 iPASS MONEY 付款額度限制請參考 一卡通官網 。 成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共計 30 萬元；未滿 1",
           "startsAt": "20260717",
           "endsAt": "20261231",
-          "officialOrder": 25
+          "officialOrder": 24
         },
         {
           "title": "【捐款專區】透過 iPASS MONEY APP 捐款享 10% 回饋！",
@@ -7887,7 +7893,7 @@
           "rawText": "下載一卡通 iPASS MONEY APP 活動日期： 2026/7/17 - 2026/12/31 活動捐款路徑： iPASS MONEY APP 首頁 > 點選「捐款專區」 >點選「同意」>選擇「捐款機關」 >輸入捐款金額並點選「立即捐款」 > 輸入資料確認送出 > 完成捐款。 活動內容： 活動期間於 iPASS MONEY APP 首頁「捐款專區」成功捐款，捐款金額享一卡通綠點 10% 回饋。每人每月回饋上限 200 點，每月總限量上限 100 萬點。（一卡通綠點 1 點價值新台幣 1 元，可於事後全額折抵捐款金額獲得儲值金回饋） 符合資格者回饋之一卡通綠點，將於符合回饋資格之次月底前發放至用戶之 iPASS MONEY APP 中，敬請耐心等候。如用戶於 2026/7/20 於 iPASS MONEY APP「捐款專區」成功捐款，符合回饋之一卡通綠點，將於 2026/8 月底前完成回饋，以此類推。 守護浪浪。讓ｉ延續 您的愛心，一卡通幫您放大！ 活動期間一卡通加碼提撥每月累積捐款總額的 1% ， 捐助「 社團法人高雄市愛護流浪狗協會-趙媽媽狗園 」作為流浪動物糧食物資之用。 （活動結束後，將於 iPASS一卡通 Facebook 官方粉絲頁公告捐款金額） ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過 iPASS MONEY APP「捐款專區」完成捐款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 活動回饋每月重新計算，用戶每月皆須透過 iPASS MONEY APP「捐款專區」完成捐款，始符合當月活動資格。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 回饋項目為一卡通綠點，請至遲於捐款當月底 點此同意 加入一卡通綠點計畫，或至一卡通 iPASS MONEY APP 首頁右上角「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。若未同意加入一卡通綠點計畫，導致入點失敗，視為放棄獲點資格。 活動條件說明 本活動可使用 iPASS MONEY 帳戶餘額與綁定信用卡進行捐款。 本活動僅限於 iPASS MONEY APP 首頁「捐款專區」功能完成捐款，若捐款失敗、取消、退款或其他原因退還捐款款項時，該筆捐款金額將不列入回饋計算範圍。回饋之一卡通綠點以「活動期間當月累積捐款金額 x10%」計算，小數點後四捨五入。如用戶 A 於 2026/7/17 使用 iPASS MONEY APP 於首頁「捐款專區」功能成功捐款 3,000 元，則回饋總點數以 3,000 元 X 10% 計算，小數點後四捨五入，所獲得之點數 200 點（每人每月回饋上限 200 點），將於 8 月底前回饋至 iPASS MONEY 帳戶中（用戶須於 7月底前同意加入一卡通綠點回饋）。 本活動每月總回饋上限 100 萬點，本活動額滿將公告於此活動網頁及 iPASS MONEY APP 首頁右上角小鈴鐺＞優惠活動內。如遇本活動提前額滿，則用戶之捐款金額僅計算至公告額滿時間為止。 一卡通綠點使用注意事項 累積之一卡通綠點可 點此快速查看 ，或至一卡通 iPASS MONEY APP＞點擊右上角「一卡通綠點」，即可查看已累積一卡通綠點。 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡/ iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納生活繳費或首頁捐款專區捐款、三大超商、里仁及美廉社之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。每筆交易限以一卡通綠點事後折抵一次，折抵後便不得要求取消，亦無法使用任何優惠券或點數再次兌換回饋或折抵。 於本活動獲得之一卡通綠點，可使用期限為得到點數後隔月起算 3 個月內（如，2026/8/25 獲得點數，將於 2026/11/30 過期），過期後點數將自動消滅。若用戶同時擁有不同到期日",
           "startsAt": "20260717",
           "endsAt": "20261231",
-          "officialOrder": 26
+          "officialOrder": 25
         },
         {
           "title": "【聯邦銀行】指定連結開立 New New Bank 數位存款帳戶，最高享 150 元",
@@ -7908,7 +7914,7 @@
           "rawText": "活動期間：2026/7/1 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 27
+          "officialOrder": 26
         },
         {
           "title": "【信用卡費】用 iPASS MONEY 繳聯邦信用卡費，月月最高享 200 點回饋！",
@@ -7929,7 +7935,7 @@
           "rawText": "活動期間：2026/6/17 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260617",
           "endsAt": "20261231",
-          "officialOrder": 28
+          "officialOrder": 27
         },
         {
           "title": "【萊爾富】用 iPASS MONEY APP 綁定聯邦信用卡付款，樂享 10% 現折，滿額再享一卡通綠點 10% 回饋！",
@@ -7950,7 +7956,7 @@
           "rawText": "活動期間： 2026/5/1(五) - 2026/12/31 (四) 活動通路： 全台萊爾富實體門市 活動內容： 活動期間使用一卡通 iPASS MONEY APP 綁定聯邦銀行信用卡並透過「付款碼」於萊爾富便利商店結帳付款，樂享以下優惠： 優惠一：不限金額 10% 現折 萊爾富實體門市消費，天天不限金額享 10％ 現折(現折無上限)。原活動為【 萊刷聯邦不限金額 5% 現折 】活動，好評加碼多享 5% 回饋，共 10% 回饋（ 5/1 起適用）。 活動排除品項(實際依萊爾富系統設定及公告為準)：折扣商品、菸品、櫃台酒、E購卡、代收代售、服務費、手續費、服務性商品、外送平台、EC取貨付款、APP點數預購兌換、商品禮券金額、行動折抵金、現金折價券、網購(含整買零取、萊購物、簡訊團購)等，現折金額以元為單位，元以下尾數一律捨去。 結帳當下即可依折扣後金額付款，折扣後金額將以萊爾富便利商店實體門市計算金額為準。 優惠二：滿額樂享一卡通綠點 10% 回饋 活動期間綁卡消費單筆滿 200 元樂享一卡通綠點 10% 回饋。（每人每月回饋上限 50 點，每月總回饋上限 25 萬點，消費前請至 iPASS MONEY APP 公告與聯邦官網留意當月是否已額滿）。 本優惠為原【聯邦信用卡】活動，活動辦法與回饋條件詳請見 活動網頁 。 優惠三：首次消費最高享一卡通綠點 20% 回饋 2026/6/30前，首次使用 iPASS MONEY APP 付款，當月消費總額最高享一卡通綠點 20% 回饋。本優惠為原【首次使用 iPASS MONEY APP 消費】活動， 活動辦法、回饋條件等詳情請見 活動網頁 。 ⁠注意事項 參加活動資格： 須下載 iPASS MONEY APP 並更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 本活動限透過一卡通 iPASS MONEY APP 綁定聯邦銀行信用卡完成付款。使用 iPASS MONEY 帳戶餘額或透過其他支付方式，恕不符合本活動優惠條件，如有取消交易或退貨之交易金額將不納入計算。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 欲參與本活動者，須先於 iPASS MONEY APP 內登入 iPASS MONEY 帳戶，並完成綁定聯邦信用卡（建議設定為預設付款方式）。結帳時於一卡通 iPASS MONEY APP 中開啟已綁定聯邦銀行信用卡之「付款碼」進行付款。 請於付款前再次留意選擇的付款方式是否正確，若未依活動辦法而完成付款，該筆消費能否退款並重新交易將依萊爾富實體門市之規定為準。參加本活動之優惠二前須先至一卡通 iPASS MONEY APP 首頁中的「一卡通綠點」專區中完成同意「一卡通綠點使用規則」，至遲須於消費當月底前同意「一卡通綠點使用規則」，若未同意「一卡通綠點使用規則」恕不符合回饋資格，將無法獲得回饋點數，點數亦不補發。符合資格者，回饋之一卡通綠點將於消費次月月底前發送至用戶 iPASS MONEY APP 中。 iPASS MONEY 帳戶注意事項： 註冊 iPASS MONEY 必須在 Android 7.0 以上及 iOS 15.0 以上的智慧型手機操作，並請將手機內建瀏覽器更新至最新版本。如有帳戶註冊、交易、查詢紀錄問題，請洽 iPASS MONEY 客服中心詢問：客服專線 (02)6631-5190 或至 一卡通官網聯絡我們 反映。 iPASS MONEY 付款額度限制請參考 一卡通官網 。 成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共計 30 萬元；未滿 18 歲的未成年人使用 iPASS MONEY 帳戶轉帳（轉出）+付款（即包含消費、生活繳費及乘車碼）每月限額共 3 萬元。 iPASS MONEY 帳戶服務由一卡通公司提供，提醒您妥善使用並理性消費。 透過 iPASS MONEY「付款碼」於四大超商每日付款各超商交易金額上限 6 千元。 一卡通綠點使用注意事項： 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡 / iPASS MONEY 乘車碼搭乘的大眾運輸交易、iPASS M",
           "startsAt": "20260430",
           "endsAt": "20261231",
-          "officialOrder": 29
+          "officialOrder": 28
         },
         {
           "title": "[優惠二活動回饋上限已於 2026/11/23 16:00 額滿 ] [優惠三活動回饋上限已於 2026/11/11 19:00 額滿 ] TWQR 今夜留給我，高雄兩大夜市消費最高享 25% 回饋",
@@ -7972,7 +7978,7 @@
           "rawText": "一、活動期間： 民國 115/05/01 (五) ~ 115/12/31 (四) 二、活動名稱： TWQR 今夜留給我，高雄兩大夜市消費最高享 25% 回饋 三、 指定店家 四、活動內容： 活動期間於高雄六合夜市與瑞豐夜市指定 TWQR 店家消費，掃描「一卡通 TWQR 立牌」付款，樂享以下優惠： (一) 優惠一：掃「一卡通 TWQR 立牌」付款享 10% 回饋！ 活動期間於高雄六合夜市與瑞豐夜市指定 TWQR 店家消費，使用支援 TWQR 交易之金融機構支付工具，包含「台灣Pay」(行動銀行/台灣行動支付 APP ) (限金融卡/帳戶)、電子支付機構 APP (下稱指定電支機構 APP )掃描「一卡通 TWQR 立牌」付款，消費金額享 10% 現金回饋。 每人每帳戶每月回饋上限 200 元，優惠一 115 年 5 月至 115 年 11 月期間，每月總回饋上限 16 萬元，115 年 12 月回饋上限 23 萬，每月贈完為止，並公告於一卡通官網活動頁，恕不另行通知。 參與機構：指定電支機構 APP，包含 iPASS MONEY、歐付寶、橘子支付、全盈+Pay、全支付、icash Pay、街口支付、簡單付、悠遊付，如有更新則以一卡通官網活動頁公告為主，不再另行通知。 (二) 優惠二：iPASS MONEY 消費加碼享 5% 回饋 [本活動回饋上限已於 2026/11/23 16:00 額滿] 活動期間於高雄六合夜市與瑞豐夜市指定店家消費，使用 iPASS MONEY APP 掃描「一卡通 TWQR 立牌」付款，消費金額加碼享一卡通綠點 5% 回饋。一卡通綠點 1 點價值新台幣 1 元，每人每月回饋上限 50 點，優惠二每月總回饋上限 2 萬點，每月贈完為止，並公告於一卡通官網活動頁，恕不另行通知。 (三)優惠三：2026/6/1起，使用iPASS MONEY掃描任一TWQR立牌付款，或開啟付款碼於指定店家消費，享一卡通綠點10%回饋（每人每月回饋上限200點，活動總限量3,000萬點）。本優惠為原【消費享10%回饋】活動，活動辦法、回饋條件等詳請見 活動網頁 。 [本活動回饋上限已於 2026/11/11 19:00 額滿] 五、活動限制及兌領方式： (一)本活動用戶消費金額，以活動指定店家計算金額為準，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 (二)本活動【優惠一】、【優惠二】每月回饋金額如達上限，即停止回饋，並公告於一卡通官網活動頁，不另行通知（如遇本活動提前額滿，則用戶之消費金額僅計算至公告額滿時間為止，例如本活動於 115/5/20 15:00 提前額滿，則符合回饋資格者 5 月份之消費計算期間均為 5/1~5/20 15:00）。 1.【優惠一】限制說明： (1)本活動就符合活動條件之用戶將依交易時序核算回饋資格，回饋金額以「消費累積金額 x 10%」計算，小數點後四捨五入。如某用戶於當月在兩大夜市指定店家掃描「一卡通 TWQR 立牌」累積消費共 800 元，則回饋金額以 800 元 X 10% 計算，小數點後四捨五入。 (2)本活動回饋金將於核實金額後，由各參與金融機構依其作業時程 5 - 8 月份消費回饋金額，將於 115 年 10 月 31 日回饋；9 - 12 月份消費回饋金額，將於 116 年 2 月 28 日前撥付至用戶之電支帳戶或扣款帳戶。 (3)現金回饋撥入用戶之金融卡/帳戶/電支帳戶，倘帳戶有結清銷戶、警示戶、凍結、取消綁定或其他無法匯入款項之情形，視同放棄其回饋資格。 2.【優惠二】限制說明： (1)本活動就符合活動條件之用戶將依交易時序核算回饋資格，回饋一卡通綠點以「消費累積金額 x 5%」計算，小數點後四捨五入。如某用戶於 5 月份在兩大夜市指定店家掃描「一卡通 TWQR 立牌」累積消費共 500 元，則回饋點數以 500 元 X 5% 計算，小數點後四捨五入。 (2)本活動係回饋一卡通綠點，請先同意加入 一卡通綠點回饋計畫 方可獲得活動回饋。請至 iPASS MONEY APP 首頁右上方「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，至遲須於消費當月底前完成同意加入一卡通綠點回饋，若未同意加入「一卡通綠點回饋計畫",
           "startsAt": "20260423",
           "endsAt": "20261231",
-          "officialOrder": 30
+          "officialOrder": 29
         },
         {
           "title": "[活動回饋人數上限已於 2026/11/18 08:30 額滿 ]【 TWQR 掃碼繳稅】用 iPASS MONEY APP 繳地價稅即贈 50 元數位券",
@@ -7993,7 +7999,7 @@
           "rawText": "活動日期： 2026/10/27 00:00 - 2026/12/3 23:59 本活動繳地價稅指定路徑： （非透過本路徑繳納地價稅者，恕不符合回饋資格） 路徑一：於 iPASS MONEY APP 首頁 >開啟「掃碼支付」>掃描地價稅帳單上之 QR code >完成繳費。 路徑二：於 iPASS MONEY APP > 點擊「生活繳費」> 點選「QR 掃碼繳費」>掃描地價稅帳單上之 QR code >完成繳費。 活動內容： 於一卡通 iPASS MONEY APP「開通」iPASS MONEY 數位券錢包（活動前已開通之用戶亦適用），並在活動期間於 iPASS MONEY APP 透過本活動指定路徑，繳納任一筆地價稅，送「數位券」50 元 1張（每人限贈一張，限前 25, 000 名）。 本活動贈送之「數位券」將於 2027/1/31 前 發放用戶之 iPASS MONEY APP 數位券錢包內，敬請耐心等候。 「數位券」使用方式： 使用期限：自「數位券」撥入 iPASS MONEY APP 數位券錢包內日起至 2027/4/30。 使用地點：數位券專區公告之 適用店家 ，惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準。 使用說明：於使用期間至數位券適用店家消費，以 iPASS MONEY APP 開啟「掃碼支付」或「付款碼」，即可於付款當下折抵消費金額。數位券可多張同時折抵，不限單筆交易使用一張，亦可結合 iPASS MONEY 帳戶餘額或信用卡進行款券合併支付；惟是否支援綁定信用卡付款請依現場店家規範為準。 ⁠注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶並登入一卡通 iPASS MONEY APP，請將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟 APP 時，將無法參加活動，亦不得要求賠償。 本活動為回饋「數位券」，欲參加活動請先於 iPASS MONEY APP「開通」數位券錢包，若未開通數位券錢包將不符合活動資格。 限於活動期間透過一卡通 iPASS MONEY APP 掃碼 QR code 繳納任一筆地價稅，如有取消交易或退費退款之交易金額將不納入計算。請務必確認係透過 「一卡通 iPASS MONEY APP」使用指定路徑掃碼QR cdoe完成地價稅繳納，方符合活動資格。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 本活動回饋數位券總限量 25,000 張，額滿將公告於此活動網頁及 iPASS MONEY APP 首頁右上角小鈴鐺＞優惠活動內。如遇本活動提前額滿，則用戶之開通數位券狀態與地價稅繳費紀錄僅計算至公告額滿時間為止，惟活動頁面之額滿公告時間不等同於回饋名額實際額滿時間，實際回饋資格之認定與額滿時間，概以主辦單位後台系統紀錄為準。例如本活動於 2026/11/5 15:00 提前額滿，則符合回饋資格者之地價稅繳費計算期間均計算至 2026/11/5 15:00 為止，於 2026/11/5 15:00 後方使用 TWQR 掃碼繳納地價稅或開通數位券者，恕不符合回饋資格。 本活動贈送之「數位券」將於 2027/1/31 前撥入用戶之 iPASS MONEY APP 數位券錢包內，使用期限為撥入日起至 2027/4/30，請於效期內使用完畢，逾期即失效，恕無法展延或退還未使用之餘額。 活動資格以「一卡通 iPASS MONEY APP」＞「票卡與帳戶紀錄」＞「電支帳戶紀錄」內的交易完成日期的時間認定，如有爭議將以一卡通公司系統顯示紀錄為準。欲參加活動請儘早開通數位券並使用 TWQR 掃碼繳納地價稅，如因時間差、消費者手機或操作問題、iPASS MONEY 帳戶處於停用／異常／無法登入狀態而需額外時間重新啟用或解除鎖定、遇銀行系統或繳費機關系統維護／異常等非一卡通公司因素導致無法於活動期間內完成指定條件，恕不得要求賠償。 數位券使用注意事項： 數位券皆發送至 iPASS MONEY APP「數位券」錢包中，且僅限 iPASS MONEY 帳戶使用。用戶可 點此快速查詢 （請用手機點擊），或至 iPASS MONEY APP 主頁＞「數位券」＞查看數位券清單。 數位券僅限於",
           "startsAt": "20261027",
           "endsAt": "20261203",
-          "officialOrder": 31
+          "officialOrder": 30
         },
         {
           "title": "玉山e指信貸 免出門 資金即刻到位，首期貸款利率 0.01%，撥款再享一卡通綠點 2000 點！",
@@ -8014,7 +8020,7 @@
           "rawText": "【玉山e指信貸方案注意事項】 本專案自2026/9/1~2026/12/31止。於活動期間內申請，並於2027/1/15前完成撥款者，可享優惠方案。 本專案適用資格：利率優惠限二段式利率且綁約ㄧ年以上，並具明確所得者。 本行其他特殊優惠方案，不適用本優惠活動，若不符合本優惠資格者，將適用本行一般信用貸款之各項條件。 總費用年百分率說明： 試算範例：貸款金額新臺幣30萬元，貸款期間五年，貸款利率首期0.01%，第3個月起3.35%~16.00%，貸款費用3,000元，總費用年百分率約3.65%~15.86。 本廣告揭露之年百分率係按主管機關備查之標準計算範例予以計算，實際貸款條件，仍以銀行提供之產品為準，且每一顧客實際之年百分率仍以其個別貸款產品及授信條件而有所不同。 總費用年百分率不等於貸款利率。 貸款費用實際收取金額依各專案為準。 本總費用年百分率之計算基準日係依據活動專案適用起日之本行定儲利率指數調整日期訂定之，請詳閱 本行官網定儲利率指數說明 。 符合下列條件且線上申請認證通過之顧客可「免上傳財力文件」：本行存款戶 (不包含第三類數位存款帳戶)，申請玉山銀行C3軟體憑證並通過認證，並授權本行透過財團法人金融聯合徵信中心介接使用公務機關資料，查詢財政部個人最新年度所得資料、財產清單以及勞動部職業投保資料得免上傳收入文件；本行仍保留文件徵提之權利。 線上取得核貸條件限本行特定客群申辦，始有適用，本行仍保有最終審核及核貸與否之權利。 於營業日15:30前備妥相關資料完成貸款申請，最快1個工作天內便可獲得審核結果。 專人回覆為營業時間內回覆。(營業時間為週一至週五09:00~17:00，例假日除外)。 產品為一次撥付型產品且不適用於清償本行既有之貸款條件。 玉山銀行未與任何代辦或行銷公司合作辦理貸款事宜，敬請留意，以免損害自身權益。 若無註明則均以新臺幣計算。 不得以非法且未經銀行同意連結本網站做為網路行銷。 本行保有徵提文件、專案內容變更及核貸與否之權利。 【綠點回饋】 活動期間：2026/9/1~2026/12/31申請且於2027/1/15前完成撥款。 活動對象：本活動對象為透過iPASS MONEY官網或APP指定連結，前往玉山銀行申貸活動頁申辦玉山銀行指定信用貸款產品，並於2027/1/15前完成撥貸可享一卡通綠點2,000點，詳細綠點使用方式、範圍及限制依 一卡通官網 公告為準。 活動條件說明： 透過指定連結申辦玉山銀行指定信用貸款產品，並於2027/1/15前完成撥貸。 參加活動需先同意加入一卡通綠點回饋計畫方可獲得活動回饋。請至iPASS MONEY APP首頁右上方「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，至遲須於成功撥款當月30或31日前完成同意加入一卡通綠點回饋。 回饋時程與說明： 透過顧客所留存於本行之手機號碼發送簡訊【一卡通綠點2,000點兌換序號】通知給符合資格之顧客 (實際作業時間以本行為準)。 成功撥款月份 回饋綠點月份 2026/9/1~2026/12/31 2027/1/31前 序號兌換方式： 收到手機簡訊發送之【兌換碼】後，請開啟iPASS MONEY APP進行領取，操作方式：iPASS MONEY APP＞點選首頁「一卡通綠點」>點選「兌換領取」>輸入「兌換序號」並按下領取綠點，即可完成領取。序號僅限使用一次，逾期兌換序號將自動失效，恕無法延長效期或歸還。序號為不記名，任何人持本序號皆可使用，請自行妥善保管，如遭他人盜用或遺失，本序號不再補發。 一卡通綠點之可事後折抵項目，包含近30日內使用一卡通記名卡、iPASS MONEY乘車碼搭乘的大眾運輸交易，以及使用iPASS MONEY繳納之生活繳費交易，可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點活動點數可使用期限為得到點數後隔月起算12個月內 (如，2026/9/1得到綠點，將於2027/9/31過期)，過期後一卡通綠點將自動消滅，詳細點數介紹及使用規則請參閱 iPASS一卡通綠點官網 與 一卡通綠點常見問題 。 iPASS MONEY 帳戶需為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於發點前不符合任一條件，將不符合活動資格。 其他未盡事宜，悉依一卡通公司與玉山銀行規定辦理。一卡通公",
           "startsAt": "20260901",
           "endsAt": "20261231",
-          "officialOrder": 32
+          "officialOrder": 31
         },
         {
           "title": "將來免等貸，利率最低 2.38% 起，最長 10 年分期！符合資格再送一卡通綠點 700 點！",
@@ -8035,7 +8041,7 @@
           "rawText": "＊ 活動內容：活動期間申辦將來銀行信用貸款「優貸」專案，由一卡通 iPASS MONEY APP 進件且撥款金額達 50 萬者，享一卡通綠點 700 點。 一卡通綠點使用規範 一卡通綠點之可事後折抵清單，包含但不限近 30 日內使用一卡通記名卡 /iPASS MONEY 乘車碼搭乘的大眾運輸交易及使用 iPASS MONEY 繳納生活繳費、三大超商（ 7-ELEVEN 、全家便利商店、萊爾富）、搭乘 yoxi 減碳車等交易紀錄。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點使用方式係從可事後折抵清單中選取一筆交易做事後折抵，折抵成功之金額視為用戶之儲值款項，並記錄於用戶的 iPASS MONEY 帳戶， iPASS MONEY 將以 APP 畫面通知用戶完成事後折抵金額之款項。舉例來說，若用戶有一筆使用一卡通記名卡搭乘公車 20 元的交易，最多可以在該筆交易上使用一卡通綠點 20 點，事後折抵 20 元，折抵成功之 20 元將存入用戶的 iPASS MONEY 帳戶。 一卡通綠點可事後折抵之清單，將每日更新，每日取得之交易紀錄將於隔日依據一卡通綠點使用條件進入可事後折抵清單，恕不提供當日完成之交易當日進行折抵。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。 每筆交易限以一卡通綠點事後折抵一次，折抵後便無法使用任何優惠券或點數再次兌換回饋或折抵。一卡通綠點進行事後折抵完成後，不得要求取消。 若已使用一卡通綠點進行事後折抵之交易，經特約機構允許退款且退款完成後，用戶同意本公司依該退款紀錄將自動由 iPASS MONEY 帳戶餘額中扣回該筆交易折抵之金額，並將一卡通綠點退還。 本次活動點數可使用期限為得到點數後隔月起算 12 個月內（如， 2025/10/1 得到綠點，將於 2026/10/31 過期），過期後一卡通綠點將自動消滅。若用戶同時擁有不同到期日之點數，系統將優先使用到期日較早之點數。 用戶完成指定活動，若經一卡通或一卡通之點數合作夥伴認定用戶係以詐欺或和其他不當方式執行或參與該活動，則一卡通或一卡通之點數合作夥伴得自行決定不發放點數，或自用戶之 iPASS MONEY 帳戶中扣除全部或部分已發放之點數。如因一卡通處理錯誤、系統設備故障等原因致點數發放錯誤，則該已發放之點數將會自用戶之 iPASS MONEY 帳戶扣除。 詳細點數介紹及使用規則請參閱 iPASS 一卡通綠點官網 https://www.i-pass.com.tw 與一卡通綠點常見問題 https://www.i-pass.com.tw/Faq/Index/db72116b-c199-4d6f-8687-f65f71d335c2。 其他注意事項 本活動僅適用於本行信貸產品「優貸」專案，其餘專案不適用。 進件日期以本行系統登載之進件日期為準。 進件且撥款金額達 50 萬者可獲得一卡通綠點 700 點，活動期間每戶限參加一次活動。 貸款申請審核有一定作業時間，建議盡早完成貸款申請與撥款，若未符合活動時間或未登載者恕不補發。 參加者應保證所有填寫或提出之資料均為真實且正確，且未冒用或盜用任何第三人之資料。如有不實或不正確之情事，將來銀行有權取消參加者之資格 ; 若因資料不正確，而導致無法聯繫以及收取贈禮，恕無法要求補發。如有致損害於將來銀行或其他第三人權益，參加者應負一切法律責任。 本活動嚴禁參加者使用程式或其他方式進行系統干擾偽造之行為，任何破壞活動進行、破壞網站管理者運作、違反網站管理使用條款者，如經本行查證發現不法情形，本行得取消其參加活動之資格。同時，對於任何以詐騙行動或其他足以損及本活動或網站之個人行為者，本行將追究其法律責任。 本行保留隨時修改、變更、終止本活動與替換其他等值贈禮之權利。本活動如有變更或終止時，將於本行官網上公告。若有其他未盡事項，將依本行相關規定或解釋辦理，並得隨時補充公告之。 本行將於每月 15 日 前檢核上月符合資格之客戶，並於月底 前以將來銀行 APP 推播發送【一卡通綠點 700 點兌換】通知給符合資格之客戶 ( 實際作業時間以本行為準 ) ，推播以客戶所留存於本行之手機號碼為準。 收到推播發送之【兌換碼】後，請開啟 iPASS MONEY APP 進行領取，操作方式： iPASS MONEY",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 33
+          "officialOrder": 32
         },
         {
           "title": "聯邦鈔期貸，開辦費優惠 0 元起 ! 撥款再送一卡通綠點 2,000 點！",
@@ -8056,7 +8062,7 @@
           "rawText": "活動期間：2026/7/1 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 34
+          "officialOrder": 33
         },
         {
           "title": "微風集團【 TWQR 限定 5% 超回饋】活動辦法",
@@ -8078,7 +8084,7 @@
           "rawText": "活動期間： 115 年 6 月 1 日 (一) ~ 115 年 12 月 31 日 (四) 活動名稱： 微風集團【 TWQR 限定 5% 超回饋】活動辦法 活動地點： 微風南山、微風信義、微風廣場、微風南京、微風松高、微風臺大醫院、微風中研院受理「iPASS MONEY」及「台灣Pay」交易之櫃位（不適用櫃位詳見附錄，如有異動以微風集團各館公告為準）。 活動對象： 使用「iPASS MONEY」、「台灣Pay」(透過參與金融機構「行動銀行APP」或「台灣行動支付 APP」)至活動地點消費，出示付款條碼(即被掃交易，限金融卡/帳戶)進行支付之用戶(以下簡稱用戶)。 活動內容： 微風會員於活動期間在活動地點消費，出示「iPASS MONEY」或「台灣Pay」付款條碼進行支付，單筆消費滿 2,000 元(含)以上即贈【100 元微風電子酬賓券】乙份(可累贈)，每筆交易回饋上限 5 份，每日每會員限回饋乙次(不可拆付)。 參與金融機構： 「台灣Pay」參與機構(金融卡/帳戶)：透過「行動銀行」APP 或「台灣行動支付」APP 之參與機構如下，如有更新則以「台灣Pay」 官網 為準，不另行通知。 (一)「行動銀行」APP 之參與機構： 臺灣銀行、土地銀行、合作金庫、第一銀行、華南銀行、彰化銀行、上海銀行、台北富邦(Fubon+)、高雄銀行、兆豐銀行、全國農業金庫、臺灣企銀、台中銀行、京城銀行、華泰銀行、陽信銀行、板信銀行、淡水一信、台中二信、三信銀行、農金資訊「農漁行動達人」、中華郵政、元大銀行、永豐銀行(大咖DACARD)、玉山銀行(玉山Wallet)、台新銀行(Richart Life)及將來銀行，計 27 家金融機構。 (二)「台灣行動支付」APP 之參與機構： 臺灣銀行、土地銀行、合作金庫、第一銀行、華南銀行、彰化銀行、上海商銀、兆豐銀行、臺灣企銀、基隆一信、基隆二信、淡水一信、新竹一信、新竹三信、彰化六信、高雄三信、花蓮一信、花蓮二信、農金資訊、中華郵政、南農中心及南資中心，計 22 家金融卡發卡機構。 活動限制及兌領方式： (一)本活動用戶消費金額，以活動指定櫃位計算金額為準，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 (二) 每位微風會員每日限獲得乙份【100 元微風電子酬賓券】，每筆交易回饋上限5份。 (三) 微風電子酬賓券領取方式：需下載「微風積點禮遇會員」，當日單筆消費達 2,000 元(含)以上，符合活動資格之用戶將由系統將自動發送【100 元微風電子酬賓券】至用戶之會員中。 (四) 微風電子酬賓券效期說明：當月份獲得禮券效期至次月月底。 不適用本活動之櫃位 館別 櫃位名稱 微風廣場 卡氏汽車美容、摩斯漢堡(免稅)、SAOBAO自動膜膜機器人 微風台大醫院商場 誠和快照、金石堂、欣豐 微風松高 H&M、卡氏汽車美容、JORDAN限量鞋、lululemon 微風信義 S&WGRILL、SAOBAO 微風南山 i-Ride無飛行事務局、和牛47(訂金)、KXPilates、海底撈、KMONSTAR&middot;7-11、SAMSUNG中島、分分鐘手機包膜、The North Face、圈粉鋪子 *如有異動以微風集團各館公告為準 ⁠注意事項 各參與金融機構與財金資訊股份有限公司並未介入商品、服務之提供或交付、或商品服務買賣等實體法律關係，不負擔任何瑕疵擔保或賠償責任，相關商品退換貨或瑕疵擔保所衍生之爭議事宜，用戶請洽活動櫃位處理。 主辦單位就用戶之資格、交易成功與否等，保有審查之權利，經查核若有不符本活動之規定者，主辦單位得取消其參加資格，追回贈品，若有損失，並得請求損害賠償。 iPASS MONEY 使用注意事項： 限已註冊 iPASS MONEY 帳戶且透過 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 限透過 iPASS MONEY APP 完成付款，如有取消交易或退貨之交易金額將不納入計算。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 ",
           "startsAt": "20260601",
           "endsAt": "20261231",
-          "officialOrder": 35
+          "officialOrder": 34
         },
         {
           "title": "[活動回饋上限已於2026/11/11 19:00額滿 ] 用 iPASS MONEY 消費，最高享 10% 回饋！",
@@ -8100,7 +8106,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "exhaustionSourceUrl": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/index.htm",
-          "officialOrder": 36
+          "officialOrder": 35
         },
         {
           "title": "【iPASS MONEY】指定銀行貸款開辦費 0 元起",
@@ -8121,7 +8127,7 @@
           "rawText": "活動期間：2025/5/29 (四) - 2031/7/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20250529",
           "endsAt": "20310731",
-          "officialOrder": 37
+          "officialOrder": 36
         },
         {
           "title": "PayPay旅日神隊友經典優惠券領起來",
@@ -8142,7 +8148,7 @@
           "rawText": "活動期間：2024/12/31 (二) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20241231",
           "endsAt": "20261231",
-          "officialOrder": 38
+          "officialOrder": 37
         },
         {
           "title": "搭乘公共運輸，省錢又減碳 TPASS 2.0 常客回饋再升級！",
@@ -8163,7 +8169,7 @@
           "rawText": "TPASS2.0 綠色運輸平台： 綠色運輸服務平臺 活動日期： 115 年 7 月 1 日起，依照交通部公告為主 活動辦法： 原本 TPASS2.0 常客優惠，現金回饋再加碼！註冊綠色運輸服務平台會員，根據註冊時間可獲得額外加碼回饋： 方案/期程 第 1 波早鳥註冊 115/7/1 - 115/12/31 第 2 波早鳥註冊 116/1/1 - 116/6/30 常態加碼 116/7/1 起 TPASS 2.0 常客方案 加碼回饋率 +3% 加碼至 116/6/30，後續調整為 1% 總回饋 18-33% +2% 加碼至 116/6/30，後續調整為 1% 總回饋 17-32% +1% 總回饋 16-31% TPASS 定期票方案 加碼回饋金 第 1 波早鳥 50 元 首購回饋 第 2 波早鳥 30 元 首購回饋 常態方案 年度獎勵 50 元 每年購買 6 次定期票 如未註冊綠色運輸服務平台會員，則比照原先 TPASS2.0 常客回饋計算回饋金，無加碼，詳情可參考： TPASS 2.0+ 公共運輸常客優惠回饋 常見問題： 如何參加公共運輸常客回饋？ A：電子票證：至一卡通網站公共運輸常客回饋專區完成記名及登錄參與常客優惠，並同意個資使用聲明後，即可符合常客回饋資格。點選下方連結完成記名及登錄申請程序： 一卡通 TPASS2.0+ 公共運輸常客優惠 電子支付：可下載 iPASS MONEY APP 完成註冊會員，並點選加入常客優惠及同意個資使用聲明後，即可符合常客回饋資格。 使用 iPASS MONEY APP： 安卓系統 、 蘋果系統 已有完成記名的電子票證，還要記名登錄才能參與 TPASS 2.0 公共運輸常客回饋嗎？ A：曾記名的電子票證仍需在綠色運輸服務平臺-公共運輸常客回饋專區完成登錄才能參與回饋，但記名過程中如勾選「同意移轉記名資料」選項，系統將自動帶入先前記名資料。 已有完成 TPASS 2.0 記名登錄，這次還要再重新登錄才能參與 TPASS 2.0+ 常客回饋嗎? A：曾於票證公司完成 TPASS 2.0 記名登錄者，不需再登錄即可接續享有 TPASS 2.0+ 常客回饋資格。 可以同時登錄多張電子票證或電子支付參與公共運輸常客優惠嗎？ A：可以，每人於每票證公司最多可同時登錄 5 張電子票證及 1 個電子支付帳戶，但每張電子票證及電子帳戶均個別累計搭乘次數及計算回饋金。 上一則 --> 回到一覽表 下一則 -->",
           "startsAt": "20260806",
           "endsAt": "20261231",
-          "officialOrder": 39
+          "officialOrder": 38
         },
         {
           "title": "TPASS 2.0+ 公共運輸常客優惠回饋",
@@ -8184,7 +8190,7 @@
           "rawText": "【115 年度 TPASS 2.0 回饋金領取期程說明】 115 年度 TPASS 2.0 常客優惠 (包含年滿 70 歲以上自願繳回駕照 TPASS 乘車回饋)，原定 115 年 2 月 25 日起領取 115 年 1 月回饋金，因年度預算尚在審議程序，交通部公路局將另行公布 115 年回饋金領取時程，民眾每月乘車回饋情形將持續計算，權益不會受到影響。 活動日期 114年2月1日起至交通部公路局官網公告結束日期 活動辦法 電子票證 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 綁定方式及規則 持一卡通電子票證（儲值卡）至一卡通公司網站完成記名， 且至 TPASS 2.0+ 公共運輸常客優惠回饋網頁 登錄卡號， 即可參加 TPASS2.0+ 公運常客優惠活動， 每人最多可同時登錄 5 張電子票證。 二種方法進入綁定頁面 iPASS MONEY APP首頁 -> 錢包帳戶頁面 (交通服務) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 iPASS MONEY APP首頁 -> 乘車碼頁面 (下方按鈕) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 活動辦法 記名完成且登入卡號者，單月持登錄參與回饋之電子票證卡號（儲值卡） 搭乘公共運輸達 11 次以上，即可享有常客優惠回饋！ 手機APP上進行 電支帳號 綁定TPASS 2.0+常客優惠， 綁定成功後，次日生效開始累積。 使用iPASS MONEY乘車碼搭乘公共運輸達11次以上，即可享有常客回饋！ 註1：臺鐵目前無法使用iPASS MONEY乘車碼 註2：電支綁定無早鳥加碼回饋 常客優惠回饋條件及計算方式 每月計算期間：每月 1 日至月底 回饋項目及條件： 回饋項目 電子票證 電子支付帳戶 (使用 iPASS MONEY 乘車碼搭乘) 備註 回饋條件 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 符合早鳥資格 再加碼10% 活動截止日請參考交通部公路局官網 中長途公路運輸 中長途國道客運 2~3 次 15% 中長途國道客運 2~3 次 15% 4次以上 30% 4次以上 30% 短途公路運輸 短途國道客運 一般公路客運 市區公車 11~30次 15% 短途國道客運 一般公路客運 市區公車 11~30次 15% 31次以上 30% 31次以上 30% 軌道 回饋 臺鐵 11 次以上 2% 臺鐵 不適用 各運具 分開計算 臺北捷運 11 次以上 2% 臺北捷運 11 次以上 2% 新北捷運 11 次以上 2% 新北捷運 11 次以上 2% 早鳥專屬 行政院加碼回饋 1.購買 TPASS 2.0 票卡（常客）一卡通 ，並於 114 年 3 月 31 日前完成登錄參與回饋 2.持登錄參與回饋之TPASS 2.0+ 電子票證搭乘公共運輸，並達成基本回饋或軌道加碼回饋條件者 加碼10% 不適用 備註： 搭乘環狀線紀錄（含次數及金額）納入與臺北捷運併同計算。 新北捷運僅計算淡海輕軌及安坑輕軌搭乘次數及金額。 回饋金額計算方式 電子票證綁定 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 回饋金計算方式 1.114 年 2 月 1 日起，搭乘紀錄 自完成登錄次日 起算，並以單張電子票證認定。 2.回饋金額採： 各回饋項目「當月份搭乘總金額&times;回饋比例」方式計算 ；如遇小數位數，採無條件進位至整數方式計算。 3.前揭搭乘金額以電子錢包實際交易扣款金額認定（如遇轉乘或其他優惠，則以優惠後金額納入計算）。 4. 使用 TPASS 月票搭乘紀錄（含次數及金額），皆不會納入常客優惠回饋條件計算。 5.每張卡每個月總回饋金上限：2,500 元 1. iPASS MONEY 電支支付帳戶可於 114年12月1日起 開始綁定TPASS 2.0+常客優惠，綁定成功後，次日生效使用 2.回饋金額採： 各回饋項目「各別運具分別計算&times;回饋比例」 方式計算；如遇小數位數，採無條件進位至整數方式計算。 3. 前揭搭乘金額以iPASS MONEY乘車碼實際交易扣款金額認定。 4. 每電支帳戶每個月總回饋金上限：2,500 元 備註：國道客運購買票時，會先在運具業者官網或APP先訂位，付款的時候跳轉至",
           "startsAt": "20250114",
           "endsAt": "20280101",
-          "officialOrder": 40
+          "officialOrder": 39
         },
         {
           "title": "【王道銀行】綁王道卡消費，最高享 5% 回饋！",
@@ -8205,7 +8211,7 @@
           "rawText": "活動期間：2026/8/1 (六) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260801",
           "endsAt": "20261231",
-          "officialOrder": 41
+          "officialOrder": 40
         },
         {
           "title": "【聯邦銀行】綁定聯邦信用卡消費，最高享 10% 回饋！",
@@ -8226,7 +8232,7 @@
           "rawText": "活動期間：2026/7/1 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 42
+          "officialOrder": 41
         },
         {
           "title": "【2026 交通優惠】一卡通搭交通，優惠一路通！",
@@ -8247,7 +8253,7 @@
           "rawText": "注意事項 活動期間：2026.01.01 - 2026.12.31（除業者自行公告，則以業者公告為準；若優惠另行標註優惠期間，則以另行標註之時間為準）。 一卡通聯名卡加碼之「大眾運輸回饋」詳洽各發卡銀行公告，需使用聯名卡之一卡通功能方可享有，惟不適用臺灣高鐵。 若使用信用卡／簽帳卡功能支付車資，與一卡通功能無涉故不回饋。 各優惠若有異動不另行告知，依營運業者或主管單位公告為準。 如因故遭大眾運輸業者鎖卡，解卡時不給予優惠。 以上皆以普通卡計費之折扣，學生卡額外優惠請詳見「學生卡總覽」。 社福卡因已半票計算車資，故優惠依各優惠細則為準，不另行告知。 如不同意一卡通公司之商業行銷，可透過 客服中心 辦理。 各優惠內容、詳細規定依各營運業者或主管單位為準，一卡通公司保有解釋、異動權利。 上一則 --> 回到一覽表 下一則 -->",
           "startsAt": "20260625",
           "endsAt": "20261231",
-          "officialOrder": 43
+          "officialOrder": 42
         }
       ]
     },
@@ -8256,7 +8262,7 @@
       "logo": "/logos/icash-pay.png",
       "color": "#e95e22",
       "focus": "icash Pay 官方活動卡、合作通路與 OPENPOINT 回饋。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "icash Pay超強支付 綁uniopen聯名卡滿額最高回饋11%",
@@ -8832,7 +8838,7 @@
           "status": "2026/07/01–2026/12/31",
           "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2323",
           "image": "https://www.icashpay.com.tw/images/backend/advertMessage/454e66b5fad73706fcb2ecb17b3a72f6.jpg",
-          "rawText": "週二獨享日! foodomo滿額最高回饋16% \n 活動期間： 自2026/7/1起至2026/12/31 每週二\n 活動期間內每週二於foodomo使用icash Pay單筆支付滿500元(含)以上，享消費金額之5% OPENPOINT回饋。活動期間每月每戶回饋上限50點，活動總贈點上限12萬點。 \n 【icash Pay綁定uniopen聯名卡滿額加碼回饋4%】 \n 詳情請見該活動網頁 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用指定任務最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊及連結指定銀行帳戶流程 【立即下載icash Pay】 \n流程請參考： https://pse.is/6345vx \n活動適用通路：※活動以依實際現場提供icash Pay支付之櫃位為主※\n 注意事項： \n 如活動期間內已達活動總回饋上限，將依 icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的uniopen會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶。\n 本活動之消費認定將依各通路實際交易金額、發票為主，回饋之加碼OPENPOINT計算至小數點後第二位(依小數點後第三位四捨五入計)。交易金額僅限一般商品交易，不含OPENPOINT點數折抵金額等，且須為單筆全額使用icash Pay支付。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後退貨(包含部分退貨)，將會回扣以該筆交易計算之全額活動點數。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。\n 【icash Pay綁定uniopen聯名卡滿額加碼回饋4%】之點數回饋時間和活動詳情依該活動網頁公告為準。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。",
+          "rawText": "週二獨享日! foodomo滿額最高回饋16% \n 活動期間： 自2026/7/1起至2026/12/31 每週二\n 活動期間內每週二於foodomo使用icash Pay單筆支付滿500元(含)以上，享消費金額之5% OPENPOINT回饋。活動期間每月每戶回饋上限50點，活動總贈點上限12萬點。 \n 活動贈點已於2026/12/1 15:40額滿 (最晚於2027/2/28前匯入icash Pay所綁定之uniopen會員帳戶中)。 \n 此訊息揭露僅為提醒之用，揭露之作業時間會晚於活動回饋額滿時間，實際仍依交易之時間順序為準判定符合資格，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點。 \n 【icash Pay綁定uniopen聯名卡滿額加碼回饋4%】 \n 詳情請見該活動網頁 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用指定任務最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊及連結指定銀行帳戶流程 【立即下載icash Pay】 \n流程請參考： https://pse.is/6345vx \n活動適用通路：※活動以依實際現場提供icash Pay支付之櫃位為主※\n 注意事項： \n 如活動期間內已達活動總回饋上限，將依 icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的uniopen會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶。\n 本活動之消費認定將依各通路實際交易金額、發票為主，回饋之加碼OPENPOINT計算至小數點後第二位(依小數點後第三位四捨五入計)。交易金額僅限一般商品交易，不含OPENPOINT點數折抵金額等，且須為單筆全額使用icash Pay支付。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後退貨(包含部分退貨)，將會回扣以該筆交易計算之全額活動點數。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。\n 【icash Pay綁定uniopen聯名卡滿額加碼回饋4%】之點數回饋時間和活動詳情依該活動網頁公告為準。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。",
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -9021,8 +9027,30 @@
       "logo": "/logos/pi-wallet.svg",
       "color": "#ed6b31",
       "focus": "Pi 拍錢包 P 幣、電商與指定通路活動。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
+        {
+          "title": "7-ELEVEN | 聖誕購物節🎊 指定商品消費滿$999立折$100",
+          "category": "超商回饋",
+          "stores": [
+            "7-ELEVEN"
+          ],
+          "paymentMethods": [
+            "Pi 拍錢包"
+          ],
+          "audience": "not-stated",
+          "rate": 0.15,
+          "cap": 300,
+          "rewardLabel": "最高 15%／上限 300 點／元",
+          "status": "2026/12/02–2026/12/07",
+          "sourceUrl": "https://web.piapp.com.tw/events-7-eleven-202612/",
+          "image": "https://web.piapp.com.tw/wp-content/uploads/202612_711%E6%B4%BB%E5%8B%95%E9%A0%81%E5%A4%96-400x250.jpg",
+          "rawText": "2026/12/2-12/7，聖誕購物節使用 Pi 拍錢包至7-ELEVEN消費，指定商品單筆實付滿1,111元現折100元，限量額滿為止！ 7-ELEVEN | 聖誕購物節🎊 指定商品消費滿$999立折$100\n 一、活動時間 \n 2026/12/1 (二) 00:00 – 2026/12/6 (日) 23:59\n 二、指定銀行信用卡 \n 玉山銀行、台新銀行、聯邦銀行、中國信託\n 三、活動內容 \n   活動一：指定商品使用 Pi 拍錢包單筆實付滿 999 元現折 100 元 \n 活動期間內，持 Pi 拍錢包至 7-ELEVEN，購買指定商品單筆實付滿 999 元現折 100 元，限量前 1.25 萬筆訂單，單筆不可累折，總預算 125 萬元。本活動之回饋採實際支付金額計算，不含 P幣折抵。可立折商品以 7-ELEVEN 公告為準。\n 📢 本活動排除下列商品或服務：開心卡/隨取卡/菸/i珍食/i預購/i划算/InComm點數卡/虛擬商品/行動隨時取&外送服務&7-ELEVEN 線上購物中心/受託代銷商品/代收售業務/自有通訊產品/顧客服務/ibon 販售遊戲點數、影音串流儲值卡及預付門號儲值卡，若有其他品項均以 7-ELEVEN 官方公告為準。商品數量以各門市實際可販售數量為準。\n 📢本活動指定商品及額滿狀況，均以 7-ELEVEN 系統公告與認定為準。\n   活動 二 ：綁定中信ALL ME卡享最高 3% 回饋 \n 2026/12/31 前，Pi 拍錢包綁定中信ALL ME卡付款享最高 3% 點數回饋。核發點數為ALL ME點，1 ALL ME點 = 新臺幣 1 元 = 1 P幣，每戶每月回饋上限  300  點，更多詳情請見 中國信託  ALL ME  卡官網 。\n 【注意事項】\n 不支援 Pi 拍錢包付款之 7-ELEVEN 實體門市恕不適用此活動。本活動限於 Pi 拍錢包 App 內綁定指定銀行信用卡並消費成功，銀行信用卡包含玉山銀行、台新銀行、聯邦銀行、中國信託等。如非以「開啟」 Pi 拍錢包 App → 付款碼 → 出示付款碼的方式完成付款，則不符合本活動回饋資格。\n 指定活動商品。活動回饋順序與額滿公告請見 7-ELEVEN 系統公告為主。\n Pi 拍錢包不提供代收代售商品付款服務。且購買不可折抵香菸、濾嘴、及超商規範不可折抵之商品無法享回饋資格，實際折抵規範將依據通路公告為主。\n 如有其他配合政府法規或商店優惠回饋辦法不得給予消費回饋點數時，該交易整筆金額均無法使用 P幣折抵消費，整筆交易亦不享回饋資格。\n 參加本活動者若以惡意之電腦程式或其他明顯違反活動公平性之方式，意圖混淆或影響優惠活動者，一經 Pi 拍錢包、政府有關單位及參與活動通路發現或經第三人檢舉，Pi 拍錢包除得立即取消其參加本回饋活動之資格外，參加本活動者對於因違反相關規定所產生之一切法律責任，須自行承擔。任何因電腦、網路、技術或不可歸責於活動單位之事由，使參加者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況， Pi 拍錢包概不負任何法律責任，亦不接受參加者投訴或異議。\n 依個人資料保護法相關規定，本活動參加者同意主辦單位於活動期間，以電子檔或紙本形式於我國境內蒐集、處理、利用其個人資料。未經活動參加者同意前，不得利用其個人資料進行本活動以外之商業行銷行為。本活動參加者可自由選擇是否提供完整個人資料，但若資料不完整，將無法參加本活動。\n 「拍付國際資訊股份有限公司 」、「統一超商股份有限公司」保有取消本活動或更改本活動辦法之權利，修改後之活動內容將於 Pi 拍錢包官網更新及 Pi 拍錢包官方粉絲團貼文公告，恕不另行通知。\n 謹慎理財 信用至上\n信用卡循環年利率：本行ARM指數+加碼利率(5.97%~13.47%)；上限為15%，預借現金手續費為每筆預借金額X3.5%+150元，循環利率基準日為104年9月1日，其他費用請上 官網 查詢",
+          "startsAt": "20261202",
+          "endsAt": "20261207",
+          "publishedAt": "",
+          "officialOrder": 0
+        },
         {
           "title": "PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣",
           "category": "購物回饋",
@@ -9040,11 +9068,11 @@
           "status": "2026/12/01–2026/12/12",
           "sourceUrl": "https://web.piapp.com.tw/2612p24/",
           "image": "https://web.piapp.com.tw/wp-content/uploads/P24%E9%9B%9912%E6%B4%BB%E5%8B%95%E9%A0%81%E5%A4%96-400x250.jpg",
-          "rawText": "2026/12/1-12/12 Pi 拍錢包1212回饋盛典🎁PChome24h購物用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，滿額最高贈1500 P幣，活動詳情點我看👉 PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣\n 一、活動時間 \n 2026/12/1 (二) – 2026/12/12 (六) \n 活動一、單筆滿 $15,000 贈 500 P \n 活動二、單筆滿 $30,000 贈 1,500 P \n 活動期間內，使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，於 PChome 24h 購物單筆消費滿 NT$15,000  (含) 以上贈 500 P幣。\n活動一回饋總預算 9 萬元，分兩波段開放預算，各波段額滿為止。\n ⏰ 第一波 (12/1~12/9) ：預算 4 萬元\n⏰ 第二波 (12/10~12/12) ：預算 5 萬元\n 【注意事項】 \n1. 活動一、活動二擇優回饋。\n2. 全活動期間 (12/1~12/12) 每人限回饋一次。若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。\n3. 各波段預算獨立且額滿為止，第一波若提早額滿將於 Pi 拍錢包官網活動頁標示公告；12/10 起第二波將重新開放全新預算額度。\n4. PChome 儲值與電子/紙本票券不適用本活動。 \n 活動期間內，使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，於 PChome 24h 購物單筆消費滿 NT$30,000 (含) 以上贈 1,500 P幣。\n活動二回饋總預算 21 萬元，分兩波段開放預算，各波段額滿為止。\n ⏰ 第一波 (12/1~12/9) ：預算 9 萬元\n⏰ 第二波 (12/10~12/12) ：預算 12 萬元\n 【注意事項】 \n1. 活動一、活動二擇優回饋。\n2. 全活動期間 (12/1~12/12) 每人限回饋一次。若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。\n3. 各波段預算獨立且額滿為止，第一波若提早額滿將於 Pi 拍錢包官網活動頁標示公告；12/10 起第二波將重新開放全新預算額度。\n4. PChome 儲值與電子/紙本票券不適用本活動。 \n 📌活動一與活動二將擇優回饋。全活動期間 (12/1~12/12) 每人僅限獲得一次回饋，若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。 \n 📌 活動一總預算 9 萬元 (第一波 4 萬元、第二波 5 萬元)；活動二總預算 21 萬元 (第一波 9 萬元、第二波 12 萬元)。限活動期間內符合資格獲得回饋，各波段預算額滿為止，提早額滿將於 Pi 拍錢包官網活動頁公告。 \n 📌玉山 Pi 拍錢包信用卡權益請見 玉山 Pi 拍錢包信用卡回饋詳情 。 \n 📌PChome 儲值與電子/紙本票券不適用於活動一、活動二。 \n 🌟綁定玉山 Pi 拍錢包信用卡支付，單筆滿 499 元登錄享最高 5% P幣回饋 (需登錄) \n 活動期間持玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包 APP，於 Pi 拍錢包通路一般消費單筆滿 499 元，登錄享最高 5% P幣回饋 (每月每歸戶上限 300 P幣) \n 登錄辦法： \n ＊最高 5% P幣 = 基本權益 1% 無上限 + 單筆滿 499 元加碼 4% (每月每歸戶加碼 4% 回饋上限 300 P幣)。\n ＊本活動需登錄，活動期間僅需登錄 1 次即可參加每月加碼活動，自登錄當月始計算每月消費金額，不溯及既往 ( 活動登錄網址 )。\n ＊一般消費不包含項目詳見 玉山銀行官網公告 。\n ＊本活動門檻限使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，不含綁定玉山 Pi 拍兔簽帳金融卡及慢點付。\n ＊本活動需申辦玉山銀行台幣帳戶自動扣款，方符合活動資格。\n 立即申辦玉山 Pi 拍錢包信用卡 \n 前往登錄【單筆滿499享最高5%】 \n 申辦玉山銀行台幣帳戶自動扣款 \n ☝️持玉山 Pi 拍錢包信用卡消費累積滿額享加碼回饋，最高回饋 3,000 P幣 (需登錄) \n 2026/9/1~2027/2/28 使用玉山 Pi 拍錢包信用卡消費 (含綁定 Pi 拍錢包支付)，正卡人完成 活動登錄 \n 每 月國內外一般消費累積滿額加碼，最高贈 3,000 P幣 (需登錄) \n門檻 1：累積滿 10,000 元，享加碼 0.8% P幣回饋\n門檻 2：累積滿 30,000 元，享加碼 2％ P幣回饋\n ＊門檻 1、2 擇優回饋，每月每歸戶最高回饋 3,000 P幣。\n ＊2026/2/28~2026/8/31 已登錄者，無須再次登錄。\n 前往登錄【滿額加碼活動】 \n 「PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣」注意事項： \n 活動一、活動二擇優回饋，全活動期間 (12/1~12/12) 每人僅限贈點一次。活動一回饋總預算 9 萬元 (第一波 4 萬元、第二波 5 萬元)，各波段額滿為止，並公告於 Pi 拍錢包官網之活動網頁；活動二回饋總預算 21 萬元 (第一波 9 萬元、第二波 12 萬元)，各波段額滿為止，並公告於 Pi 拍錢包官網之活動網頁。\n 本活動一、活動二皆不適用 PChome 儲值與電子/紙本票券。\n 活動剩餘名額與額滿公告， 悉以官網活動頁揭露之日期或資料為準；額滿公告發佈之時間不等同於活動實際額滿時間，官網公告可能因公告作業而與實際額滿時間略有差異 ，各通路或社群網站之訊息僅供參考。\n 本活動採限量回饋機制，依拍付國際資訊股份有限公司 (下稱「主辦單位」) 系統紀錄完成交易之時序核算回饋資格，回饋額滿即止，不另行補發。\n 活動剩餘名額與額滿公告等悉以主辦單位官方網站活動頁 (下稱「官網」) 刊載之內容為準，其他通路或社群網站之訊息僅供參考。\n 額滿公告發佈之時間不等同於活動實際額滿之時間，參加者同意回饋資格及認定均以主辦單位系統紀錄為準。\n 如因系統維護、網路異常、法令變更或其他因素影響本活動之進行，主辦單位 (含合作通路及合作銀行) 得視實際情況調整活動內容、回饋名額、活動期間等，亦得暫停或終止本活動；本活動之任何調整或異動將於官網公告，不另行通知參加者。\n 參加者須符合活動資格與各項限制條件；若參加者經查證不符資格、提供不實資料或以其他不正當方式意圖受領回饋，主辦單位得取消其參加資格，並保留法律追訴權。\n 參加者已充分知悉且同意就本活動提供之個人資料，主辦單位得於此次活動範圍進行蒐集、處理及利用或國際傳輸，並遵守【個人資料保護法】相關規定辦理。\n 凡參與本活動，即視同參加者接受本活動條款及其他相關規定，如本條款與其他宣傳文案 (如其他通路或社群網站之訊息) 不一致，以官網刊載之內容為準；主辦單位 (含合作通路及合作銀行) 保留對本條款及本活動其他相關事項之最終解釋權。\n 活動一、活動二回饋採實際支付 (實付) 金額計算，不含 P幣折抵及不可折抵商品之消費金額。\n 活動回饋之 P幣將於次月底前回饋至 Pi 拍錢包 App 之 P幣帳戶，例如 12 月活動回饋將於明年 1/31 日前歸戶。P幣有效期限為自 Pi 拍錢包 App 匯入 P幣之日起計 180 天 (非自申請 Pi 拍錢包 APP 帳戶日期起)。\n 本活動須使用玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包並使用 Pi 拍錢包於指定通路消費。\n 玉山 Pi 拍錢包信用卡持卡人須註冊 Pi 拍錢包 App，並綁定於 Pi 拍錢包 App，身分驗證資料須與玉山銀行留存之資料相符，綁卡成功並申請玉山信用卡帳單e化始享 P幣回饋，正附卡人均可參加 P幣回饋計劃。\n 回饋時須持有效之玉山 Pi 拍錢包信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消或保留追回回饋之權利。\n 超過使用期限之 P幣將自動歸零失效，並依相關收回辦法於 Pi 拍錢包 P幣帳戶中顯示逾期收回，持卡人不得要求延展效期、兌換成現金、紅利點數等其他權益。\n P幣回饋採無條件捨去法計算，使用方式悉依「 什麼是 P幣？ 」說明為準。\n 一般消費回饋 Pi 拍錢包 App 的 P幣 (1 P幣 = 1 元)，恕無法享有玉山銀行紅利點數、現金回饋等活動。\n 一般消費不包含之項目請見 官網公告 。\n 若無註明則均以新臺幣計算。\n 其他注意事項請以玉山 Pi 拍錢包信用卡頁面顯示為準。\n 參加本活動者若以惡意之電腦程式或其他明顯違反活動公平性之方式，意圖混淆或影響優惠活動者，一經 Pi 拍錢包、政府有關單位及參與活動通路發現或經第三人檢舉，Pi 拍錢包除得立即取消其參加本回饋活動之資格外，參加本活動者對於因違反相關規定所產生之一切法律責任，須自行承擔。任何因電腦、網路、技術或不可歸責於活動單位之事由，使參加者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，Pi 拍錢包概不負任何法律責任，亦不接受參加者投訴或異議。\n 「拍付國際資訊股份有限公司」、「玉山商業銀行」保留活動修改、變更及終止之權利。\n 「Pi 拍錢包綁定玉山 Pi 拍錢包信用卡單筆滿 499 登錄享最高 5% 回饋」注意事項： \n 正附卡合併計算，每月一般消費累積以日曆月為準 (例如：12/1~12/31)，且消費請款後始計算每月累積金額，以授權時間為準，並將於次月 10 號起回饋至正卡人 Pi 拍錢包會員 P幣帳戶中 (2027/1 因適逢春節期間，將於 2027/2/17 起回饋)。\n 一般消費不包含項目詳見 官網公告 。\n 限使用玉山 Pi 拍錢包信用卡並登錄活動，方符合回饋資格，Pi 拍兔簽帳金融卡恕不適用。\n 滿額回饋採無條件捨去，計算至整數為止。\n 玉山 Pi 拍錢包信用卡持卡人須註冊 Pi 拍錢包 App，並綁定於 Pi 拍錢包 App，身分驗證資料須與本行留存之資料相符，綁卡成功始享 P幣回饋，正附卡人均可參加 P幣回饋計劃。\n 活動期間僅需登錄 1 次即可參加每月加碼活動，自登錄當月始計算每月消費金額，不溯及既往，例如 2026/12/15 登錄，則可參加 2026/12/1~2027/2/28 之每月加碼活動。\n P幣有效期限為自 Pi 拍錢包 App 匯入 P幣之日起計 180 天 (非自申請 Pi 拍錢包 App 帳戶日期起)。超過使用期限之 P幣將自動歸零失效，並依相關收回辦法於 Pi 拍錢包 P幣帳戶中顯示逾期收回，持卡人不得要求延展效期、兌換成現金、紅利點數等其他權益。\n 回饋時須持有效之玉山 Pi 拍錢包信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消或保留追回回饋之權利。\n 持卡人若因任何原因取消交易/退貨、刷卡爭議退還款項或帳務調整等之情事，將依其退還款項金額計算應扣回之 P幣，並於持卡人 Pi 拍錢包 App 的 P幣帳戶扣除；如 P幣不足或折抵完畢，本行得以 1 P幣換算為新臺幣 1 元後，列示為信用卡帳單之應繳金額向持卡人收取。\n 若無註明則均以新臺幣計算。\n 玉山銀行保留活動修改、變更及終止之權利。\n 「玉山 Pi 拍錢包信用卡累積滿額享加碼回饋，最高 3,000 P幣」注意事項： \n 【加碼回饋】正附卡合併計算，每月一般消費累積 (不含保險消費) 以日曆月為準 (例如：12/1~12/31)，且消費請款後始計算每月累積金額，以授權時間為準，並將於次月 10 號起回饋至正卡人 Pi 拍錢包會員 P幣帳戶中 (2027/1 因適逢春節期間，將於 2027/2/17 起回饋)。\n 【加碼回饋】活動一般消費認列含特店分期付款消費交易，分期交易以總金額計算 1 次，一般消費不包含項目詳見 官網公告 。\n 【加碼回饋】限使用玉山 Pi 拍錢包信",
+          "rawText": "2026/12/1-12/12 Pi 拍錢包1212回饋盛典🎁PChome24h購物用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，滿額最高贈1500 P幣，活動詳情點我看👉 PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣\n 一、活動時間 \n 2026/12/1 (二) – 2026/12/12 (六) \n 活動一、單筆滿 $15,000 贈 500 P \n 活動二、單筆滿 $30,000 贈 1,500 P \n 活動期間內，使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，於 PChome 24h 購物單筆消費滿 NT$15,000  (含) 以上贈 500 P幣。\n活動一回饋總預算 9 萬元，分兩波段開放預算，各波段額滿為止。\n ⏰ 第一波 (12/1~12/9) ：預算 4 萬元\n⏰ 第二波 (12/10~12/12) ：預算 5 萬元\n 【注意事項】 \n1. 活動一、活動二擇優回饋。\n2. 全活動期間 (12/1~12/12) 每人限回饋一次。若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。\n3. 各波段預算獨立且額滿為止，第一波若提早額滿將於 Pi 拍錢包官網活動頁標示公告；12/10 起第二波將重新開放全新預算額度。\n4. PChome 儲值與電子/紙本票券不適用本活動。 \n 活動期間內，使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，於 PChome 24h 購物單筆消費滿 NT$30,000 (含) 以上贈 1,500 P幣。\n活動二回饋總預算 21 萬元，分兩波段開放預算，各波段額滿為止。\n ⏰ 第一波 (12/1~12/9) ：預算 9 萬元  (12/1-12/9活動二預算已於12/2 下午13:57額滿) \n⏰ 第二波 (12/10~12/12) ：預算 12 萬元\n 【注意事項】 \n1. 活動一、活動二擇優回饋。\n2. 全活動期間 (12/1~12/12) 每人限回饋一次。若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。\n3. 各波段預算獨立且額滿為止，第一波若提早額滿將於 Pi 拍錢包官網活動頁標示公告；12/10 起第二波將重新開放全新預算額度。\n4. PChome 儲值與電子/紙本票券不適用本活動。 \n 📌活動一與活動二將擇優回饋。全活動期間 (12/1~12/12) 每人僅限獲得一次回饋，若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。 \n 📌 活動一總預算 9 萬元 (第一波 4 萬元、第二波 5 萬元)；活動二總預算 21 萬元 (第一波 9 萬元、第二波 12 萬元)。限活動期間內符合資格獲得回饋，各波段預算額滿為止，提早額滿將於 Pi 拍錢包官網活動頁公告。 \n 📌玉山 Pi 拍錢包信用卡權益請見 玉山 Pi 拍錢包信用卡回饋詳情 。 \n 📌PChome 儲值與電子/紙本票券不適用於活動一、活動二。 \n 🌟綁定玉山 Pi 拍錢包信用卡支付，單筆滿 499 元登錄享最高 5% P幣回饋 (需登錄) \n 活動期間持玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包 APP，於 Pi 拍錢包通路一般消費單筆滿 499 元，登錄享最高 5% P幣回饋 (每月每歸戶上限 300 P幣) \n 登錄辦法： \n ＊最高 5% P幣 = 基本權益 1% 無上限 + 單筆滿 499 元加碼 4% (每月每歸戶加碼 4% 回饋上限 300 P幣)。\n ＊本活動需登錄，活動期間僅需登錄 1 次即可參加每月加碼活動，自登錄當月始計算每月消費金額，不溯及既往 ( 活動登錄網址 )。\n ＊一般消費不包含項目詳見 玉山銀行官網公告 。\n ＊本活動門檻限使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，不含綁定玉山 Pi 拍兔簽帳金融卡及慢點付。\n ＊本活動需申辦玉山銀行台幣帳戶自動扣款，方符合活動資格。\n 立即申辦玉山 Pi 拍錢包信用卡 \n 前往登錄【單筆滿499享最高5%】 \n 申辦玉山銀行台幣帳戶自動扣款 \n ☝️持玉山 Pi 拍錢包信用卡消費累積滿額享加碼回饋，最高回饋 3,000 P幣 (需登錄) \n 2026/9/1~2027/2/28 使用玉山 Pi 拍錢包信用卡消費 (含綁定 Pi 拍錢包支付)，正卡人完成 活動登錄 \n 每 月國內外一般消費累積滿額加碼，最高贈 3,000 P幣 (需登錄) \n門檻 1：累積滿 10,000 元，享加碼 0.8% P幣回饋\n門檻 2：累積滿 30,000 元，享加碼 2％ P幣回饋\n ＊門檻 1、2 擇優回饋，每月每歸戶最高回饋 3,000 P幣。\n ＊2026/2/28~2026/8/31 已登錄者，無須再次登錄。\n 前往登錄【滿額加碼活動】 \n 「PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣」注意事項： \n 活動一、活動二擇優回饋，全活動期間 (12/1~12/12) 每人僅限贈點一次。活動一回饋總預算 9 萬元 (第一波 4 萬元、第二波 5 萬元)，各波段額滿為止，並公告於 Pi 拍錢包官網之活動網頁；活動二回饋總預算 21 萬元 (第一波 9 萬元、第二波 12 萬元)，各波段額滿為止，並公告於 Pi 拍錢包官網之活動網頁。\n 本活動一、活動二皆不適用 PChome 儲值與電子/紙本票券。\n 活動剩餘名額與額滿公告， 悉以官網活動頁揭露之日期或資料為準；額滿公告發佈之時間不等同於活動實際額滿時間，官網公告可能因公告作業而與實際額滿時間略有差異 ，各通路或社群網站之訊息僅供參考。\n 本活動採限量回饋機制，依拍付國際資訊股份有限公司 (下稱「主辦單位」) 系統紀錄完成交易之時序核算回饋資格，回饋額滿即止，不另行補發。\n 活動剩餘名額與額滿公告等悉以主辦單位官方網站活動頁 (下稱「官網」) 刊載之內容為準，其他通路或社群網站之訊息僅供參考。\n 額滿公告發佈之時間不等同於活動實際額滿之時間，參加者同意回饋資格及認定均以主辦單位系統紀錄為準。\n 如因系統維護、網路異常、法令變更或其他因素影響本活動之進行，主辦單位 (含合作通路及合作銀行) 得視實際情況調整活動內容、回饋名額、活動期間等，亦得暫停或終止本活動；本活動之任何調整或異動將於官網公告，不另行通知參加者。\n 參加者須符合活動資格與各項限制條件；若參加者經查證不符資格、提供不實資料或以其他不正當方式意圖受領回饋，主辦單位得取消其參加資格，並保留法律追訴權。\n 參加者已充分知悉且同意就本活動提供之個人資料，主辦單位得於此次活動範圍進行蒐集、處理及利用或國際傳輸，並遵守【個人資料保護法】相關規定辦理。\n 凡參與本活動，即視同參加者接受本活動條款及其他相關規定，如本條款與其他宣傳文案 (如其他通路或社群網站之訊息) 不一致，以官網刊載之內容為準；主辦單位 (含合作通路及合作銀行) 保留對本條款及本活動其他相關事項之最終解釋權。\n 活動一、活動二回饋採實際支付 (實付) 金額計算，不含 P幣折抵及不可折抵商品之消費金額。\n 活動回饋之 P幣將於次月底前回饋至 Pi 拍錢包 App 之 P幣帳戶，例如 12 月活動回饋將於明年 1/31 日前歸戶。P幣有效期限為自 Pi 拍錢包 App 匯入 P幣之日起計 180 天 (非自申請 Pi 拍錢包 APP 帳戶日期起)。\n 本活動須使用玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包並使用 Pi 拍錢包於指定通路消費。\n 玉山 Pi 拍錢包信用卡持卡人須註冊 Pi 拍錢包 App，並綁定於 Pi 拍錢包 App，身分驗證資料須與玉山銀行留存之資料相符，綁卡成功並申請玉山信用卡帳單e化始享 P幣回饋，正附卡人均可參加 P幣回饋計劃。\n 回饋時須持有效之玉山 Pi 拍錢包信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消或保留追回回饋之權利。\n 超過使用期限之 P幣將自動歸零失效，並依相關收回辦法於 Pi 拍錢包 P幣帳戶中顯示逾期收回，持卡人不得要求延展效期、兌換成現金、紅利點數等其他權益。\n P幣回饋採無條件捨去法計算，使用方式悉依「 什麼是 P幣？ 」說明為準。\n 一般消費回饋 Pi 拍錢包 App 的 P幣 (1 P幣 = 1 元)，恕無法享有玉山銀行紅利點數、現金回饋等活動。\n 一般消費不包含之項目請見 官網公告 。\n 若無註明則均以新臺幣計算。\n 其他注意事項請以玉山 Pi 拍錢包信用卡頁面顯示為準。\n 參加本活動者若以惡意之電腦程式或其他明顯違反活動公平性之方式，意圖混淆或影響優惠活動者，一經 Pi 拍錢包、政府有關單位及參與活動通路發現或經第三人檢舉，Pi 拍錢包除得立即取消其參加本回饋活動之資格外，參加本活動者對於因違反相關規定所產生之一切法律責任，須自行承擔。任何因電腦、網路、技術或不可歸責於活動單位之事由，使參加者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，Pi 拍錢包概不負任何法律責任，亦不接受參加者投訴或異議。\n 「拍付國際資訊股份有限公司」、「玉山商業銀行」保留活動修改、變更及終止之權利。\n 「Pi 拍錢包綁定玉山 Pi 拍錢包信用卡單筆滿 499 登錄享最高 5% 回饋」注意事項： \n 正附卡合併計算，每月一般消費累積以日曆月為準 (例如：12/1~12/31)，且消費請款後始計算每月累積金額，以授權時間為準，並將於次月 10 號起回饋至正卡人 Pi 拍錢包會員 P幣帳戶中 (2027/1 因適逢春節期間，將於 2027/2/17 起回饋)。\n 一般消費不包含項目詳見 官網公告 。\n 限使用玉山 Pi 拍錢包信用卡並登錄活動，方符合回饋資格，Pi 拍兔簽帳金融卡恕不適用。\n 滿額回饋採無條件捨去，計算至整數為止。\n 玉山 Pi 拍錢包信用卡持卡人須註冊 Pi 拍錢包 App，並綁定於 Pi 拍錢包 App，身分驗證資料須與本行留存之資料相符，綁卡成功始享 P幣回饋，正附卡人均可參加 P幣回饋計劃。\n 活動期間僅需登錄 1 次即可參加每月加碼活動，自登錄當月始計算每月消費金額，不溯及既往，例如 2026/12/15 登錄，則可參加 2026/12/1~2027/2/28 之每月加碼活動。\n P幣有效期限為自 Pi 拍錢包 App 匯入 P幣之日起計 180 天 (非自申請 Pi 拍錢包 App 帳戶日期起)。超過使用期限之 P幣將自動歸零失效，並依相關收回辦法於 Pi 拍錢包 P幣帳戶中顯示逾期收回，持卡人不得要求延展效期、兌換成現金、紅利點數等其他權益。\n 回饋時須持有效之玉山 Pi 拍錢包信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消或保留追回回饋之權利。\n 持卡人若因任何原因取消交易/退貨、刷卡爭議退還款項或帳務調整等之情事，將依其退還款項金額計算應扣回之 P幣，並於持卡人 Pi 拍錢包 App 的 P幣帳戶扣除；如 P幣不足或折抵完畢，本行得以 1 P幣換算為新臺幣 1 元後，列示為信用卡帳單之應繳金額向持卡人收取。\n 若無註明則均以新臺幣計算。\n 玉山銀行保留活動修改、變更及終止之權利。\n 「玉山 Pi 拍錢包信用卡累積滿額享加碼回饋，最高 3,000 P幣」注意事項： \n 【加碼回饋】正附卡合併計算，每月一般消費累積 (不含保險消費) 以日曆月為準 (例如：12/1~12/31)，且消費請款後始計算每月累積金額，以授權時間為準，並將於次月 10 號起回饋至正卡人 Pi 拍錢包會員 P幣帳戶中 (2027/1 因適逢春節期間，將於 2027/2/17 起回饋)。\n 【加碼回饋】活動一般消費認列含特店分期付款消費交易，分期交易以總金額計算 1 次，一般消費",
           "startsAt": "20261201",
           "endsAt": "20261212",
           "publishedAt": "",
-          "officialOrder": 0
+          "officialOrder": 1
         },
         {
           "title": "Pi 拍錢包🎉11-12月指定通路🛒單筆滿額最高贈611 P幣",
@@ -9066,7 +9094,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 1
+          "officialOrder": 2
         },
         {
           "title": "⏰限量搶！買Uber/Uber Eats抵用券滿$200 贈Uber One免費會籍兩個月💎",
@@ -9088,7 +9116,7 @@
           "startsAt": "20261123",
           "endsAt": "20261206",
           "publishedAt": "",
-          "officialOrder": 2
+          "officialOrder": 3
         },
         {
           "title": "JUJI｜30分鐘資金入袋💰成功撥款贈200Ⓟ",
@@ -9110,7 +9138,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 3
+          "officialOrder": 4
         },
         {
           "title": "Pi 拍錢包綁定中信 ALL ME 卡💰四大超商及指定通路最高享 3% 回饋！",
@@ -9134,7 +9162,7 @@
           "startsAt": "",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 4
+          "officialOrder": 5
         },
         {
           "title": "主婦聯盟生活消費合作社｜ 2027年貨年菜預購滿額最高加碼贈300 P幣",
@@ -9156,7 +9184,7 @@
           "startsAt": "20261116",
           "endsAt": "20261212",
           "publishedAt": "",
-          "officialOrder": 5
+          "officialOrder": 6
         }
       ]
     },
@@ -9165,7 +9193,7 @@
       "logo": "/logos/pluspay.png",
       "color": "#ef7d32",
       "focus": "全盈+PAY 儲值金、Fa 點與全家通路活動。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "通路活動",
@@ -9504,7 +9532,7 @@
       "logo": "/logos/open-wallet.png",
       "color": "#ef5a24",
       "focus": "OPEN錢包於 7-ELEVEN 與合作銀行的 OPENPOINT 活動。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "OPENPOINT點數加贈活動說明",
@@ -9553,7 +9581,7 @@
           "rawText": "支付工具：OPEN錢包綁 中信銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋14.1萬點) (12月名額已額滿)；官方活動詳情：【OPEN錢包】綁定中信卡享10%元回饋！",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 42
+          "officialOrder": 43
         },
         {
           "title": "OPEN錢包綁 國泰銀行｜7-ELEVEN 回饋",
@@ -9575,7 +9603,7 @@
           "rawText": "支付工具：OPEN錢包綁 國泰銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋22.2萬點) *2024/10/18起，於7-ELEVEN實體門市，暫停遊戲點數交易 (12月名額已額滿)",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 43
+          "officialOrder": 44
         },
         {
           "title": "OPEN錢包綁 富邦銀行｜7-ELEVEN 回饋",
@@ -9594,10 +9622,10 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 指定通路消費享5%回饋 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
+          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 指定通路消費享5%回饋 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 44
+          "officialOrder": 45
         },
         {
           "title": "OPEN錢包綁 玉山銀行｜7-ELEVEN 回饋",
@@ -9616,10 +9644,10 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopinfo?sno=8019",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢",
+          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢；12月活動點數已兌換完畢",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 45
+          "officialOrder": 46
         },
         {
           "title": "OPEN錢包綁 聯邦銀行｜7-ELEVEN 回饋",
@@ -9641,7 +9669,7 @@
           "rawText": "支付工具：OPEN錢包綁 聯邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$100，享OPENPOINT 10%回饋，每人每月回饋上限100點。(每月總回饋48萬點)；官方活動詳情：提醒您！；官方頁額滿狀態：7月活動已額滿；8月活動已額滿；9月活動已額滿；10月活動已額滿；11月活動已額滿",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 46
+          "officialOrder": 47
         },
         {
           "title": "OPEN錢包綁 兆豐銀行｜7-ELEVEN 回饋",
@@ -9663,7 +9691,7 @@
           "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點)；官方活動詳情：::: 首頁 個人金融 信用卡/支付 刷卡優惠 優惠總覽 OPEN錢包綁定兆豐卡最高10%回饋 展開社群列表 分享至Facebook 分享至Line OPEN錢包綁定兆豐卡最高10%回饋 活動期間：115/7/1~12/31 #行動支付 #全區 更多優惠 優惠內容 兆豐卡綁定OPEN錢包於7-ELEVEN實體門市單筆消費滿200元享 10% OPEN POINT點數回饋。 ※每OPEN POINT會員帳戶每月回饋上限OPEN POINT點數50點。 ※每月總回饋上限33,000點，額滿活動即提前結束，詳OPEN錢包官網公告。 ※11月活動已於115/11/6 PM6:48:23滿額。 注意事項 本活動需使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市消費方符合 OPEN POINT 回饋資格，不適用本行政府網路採購卡。部分門市不適用 OPEN POINT App 綁卡交易，請依各門市現場與統一超商官網說明為準。活動期間每 OPEN POINT 會員帳戶每月回饋上限 OPEN POINT 點數 50 點，活動回饋上限不含原統一超商之基本 0.33% 點數回饋。 活動期間每月總回饋上限為 OPEN POINT 點數 33,000 點，如達當月回饋總上限，即停止優惠，提前結束當月活動。 OPEN POINT 為統一超商發行之紅利點數業務， OPEN POINT 點數之累積與使用說明，請參閱 OPEN POINT 網站。 OPEN POINT 10% 回饋計算方式：四捨五入至小數點後二位；符合活動資格之點數將於消費確認後匯入消費卡片所綁定之 OPEN POINT APP 帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 OPEN POINT 恕無法指定入點時間、轉讓、折現或兌換其他商品。回饋當下符合條件之兆豐信用卡 ( 含 VISA 金融卡 ) 須為有效卡。 本活動回饋消費計算以活動期間內「消費日」為準且限於活動結束後次月 10 日前請款。信用卡一次付清或分期交易皆以交易日為準，採單筆計算回饋，幣別以新臺幣計 ( 以元為單位，元以下尾數採四捨五入 ) ，分期交易以該筆交易總額計算。 本活動每月之定義為當月 1 日起至當月最後一天。 除另行公告之消費活動外，使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市之消費，不享信用卡紅利點數、現金回饋及各產品各項消費回饋。 消費金額排除菸品、濾嘴、代收代付 ( 如雙北垃圾袋、環保兩用袋、郵票、電話卡等 ) 及受託代銷類商品 ( 如 : 遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、 21 世紀複合店等 ) 交易，其餘不適用品項請依各通路現場與統一超商官網公告為準。 參與本活動應使用具備 Android 作業系統 5.0 以上或 iOS 作業系統 12.0 以上的手機，並請將 OPEN POINT APP 應用程式及手機內建瀏覽器更新至最新版本。 本活動以實際成功交易計算，若因付款失敗、交易取消、退貨，該筆交易將不列入計算範圍。 詳細 OPEN POINT 使用方式及注意事項依 OPEN POINT 網站公告為準，本行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商店提供之商品或服務內容有任何爭議，請逕與統一超商尋求協助。 本行並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽特約商店尋求解決，如無法解決，得要求本行就該筆交易以『帳款疑義之處理程序』辦理，不得因此拒付信用卡款項。 本行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 本行及統一超商保留解釋、變更、及終止本活動的權利。 您可能有興趣 活動期間：115/7/1~12/31 icash Pay 最高11%回饋 活動期間：115/1/1~12/31 Trip.com&#183;機票/訂房最高現折7% 活動期間：115/7/1~12/31 每週三 出發期間：115/7/1~116/6/30 易遊網&#183;週三機票狂歡日滿額現折800元 活動期間：115/1/1~12/31 AsiaYo&#183;最高現折NT$800 優惠總覽 謹慎理財 信用至上 循環利率依本行「新臺幣一年期定期儲蓄存款固定利率」加碼年息1%~15%，上限15%，基準日：114/1/1。預借現金手續費：預借金額X3%+NT$150/等值之約定外幣；網路申辦：預借金額X3%，最低NT$100計。其他費用依本行網站公告。；官方頁額滿狀態：11月活動已於115/11/6 PM6:48:23滿額",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 47
+          "officialOrder": 48
         },
         {
           "title": "OPEN錢包綁 LINE Bank｜7-ELEVEN 回饋",
@@ -9685,7 +9713,7 @@
           "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點)；官方活動詳情：LINE Bank",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 48
+          "officialOrder": 49
         }
       ]
     },
@@ -9694,8 +9722,30 @@
       "logo": "/logos/7-eleven.png",
       "color": "#00a651",
       "focus": "7-ELEVEN 官方活動與支付工具回饋。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
+        {
+          "title": "✨TAEYEON《Unspecial》特別預購✨",
+          "category": "主題活動",
+          "stores": [
+            "7-ELEVEN",
+            "主題活動"
+          ],
+          "paymentMethods": [
+            "7-ELEVEN"
+          ],
+          "audience": "not-stated",
+          "rate": 0,
+          "cap": 0,
+          "status": "115/12/1 14:00－12/7 22:59",
+          "sourceUrl": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E048",
+          "officialId": "Event_E048",
+          "image": "https://www.7-11.com.tw/2week/261209/2026/1201sone.jpg",
+          "rawText": "有些歌聲，聽了很多年，依然能在某個時刻，剛好唱進心裡。 太妍的歌聲陪伴我們走過不同的日子，也讓每一次聽見她的名字，都像再次遇見熟悉而珍貴的感動。 喜歡太妍，不只是喜歡她唱歌的模樣，也喜歡她一路以來認真而閃耀的樣子。 謝謝她用音樂陪伴我們，這次就讓我們一起收藏屬於《Unspecial》的特別回憶吧 💕 ★點我看預購DM★ 📅 預購時間｜2026/12/1（二）14:00－12/7（一）22:59 🏪 預購通路｜ PopLine K-Store: https://kstore.popline.com.tw 7-ELEVEN: https://www.7-11.com.tw SOGOplus Onlne： https://www.sogo.com.tw 把這份喜歡好好收藏，期待和 「S♡NE」 一起迎接太妍的特別時刻。",
+          "startsAt": "20261202",
+          "endsAt": "20261207",
+          "officialOrder": 0
+        },
         {
           "title": "7-ELEVEN meets BEAMS DESIGN",
           "category": "主題活動",
@@ -10165,7 +10215,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/0218food.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/250219/2025/muslim.jpg",
-          "rawText": "Friendly Choice: Over 50 products are free from pork-based ingredients and alcohol.；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x��[�n��\u0011� �?�h/0��|�\u0003\u0018\b�sa� ��\u0000>,���� }������ OO�8O�\u001e\u001f4���D}.��R{�]&�c�~����\u001f?t_\u001f\u001f>����}���C�B/\u001a�t���C_J���i��r\u0017�Ǳ�ӿ����Ǉn�i꺫�Ǐ���/�\u001f���뿿���[49kO;�\u0018�������g����}���\u0001p��WX{ŇsO�}����e�\u001ei\u0003\u001f�\u001f\u001f\u001f~�D�W�i|�����Ǉ��}��`��]aT�\u0003H�\u0003R���O#^�� \u00062\\��N�� '���\u001d��@ĵ��8*�\u0007\"��\u001c �Z k 4�)հʊ���^��eHi�8/Ł.\u000et�}�f�\\��\u000eЅ+�hNK\u0012��(QU�H\u000eTu�\u0012�55C�lT���\u0012 ꪜ�D5\u0006.kM�@)Vf\u001a9-ur`'\u0007v4�7Î��?��c�\u0004 Ө\u0013���,k T�B\u0014� ��A\u001d� 9�\u0018�\u0019A�K3o�O��팠|�u��\u0004E�1+pw&|\u0015�U� Q��9&�:7\u00137቏��c\u0016��¬a\u0006�\u001cΆ���\u0004%��h!��\u000ec+�qԴ�S� 5�N�w ss1&\u0010�t$�s#�hD � ���1\u0004��\u0005�!���\"\u0012\u0002��eޅv/�N6\u001f�\u001bCls�\b0�6�\u0011�4m�= ܘF�g�:��\u0010Xj\u0016\u0003���Q 6��u/�tօx^�Q0�chl7\u0005�E��\"�ǖ��P��u��\u001e쎩1\u0004��\u0005\u0004��1�`jffk\u0016�2��*���\u001bC�K;\u0017!���f\\�X�5S\u0015�1��o�ܛ����1@��s;?!�t�'��(�lA�%.3�d�3��\u0010�\u0019%Z&�)����A�s�K;g���N�|�_��֜~��;�c�\u0004M�f�\u00124���E��r�,��7�$�u_��0;�I����Y��\u0017��&.��N�\u001c��������'Aߥ��\u0004}�\u0013\u0005�v�\b\u0005�=�\u001f����x(��6s\u0014�m 9�~!�\u0003��\u0007��� �\u0016��\u001a�K-�6-�x*.c/��$����~S�-͔up���,Q�C;W���oxo�*�xM�8\u001e�>�������r��k]h�t�;�K/\u000f�)�d����\u0019�q��B�C�\u0003 �R����\u001alu������[ ��,�\u000f9�\u0005���9\u0017��\u000efA|�\u0013gA|X�s!>�Ì��\u0013gF|�7\u0006��6\u001eF|�3/F|Ĺ\u0016��Tg^�������-\u00053�7��vL�����\u0010��\u0019����}.B|Rt��@����$u�����A|Rr΅����q�-�Nx���\u00019cl��8����\u000e�h�ڋ3\u0006�q2#ڿXx�m���=�� 'gZ��8��V2�2f�`�\u000f�I� endstream endobj 6 0 obj > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 26 0 obj > stream x���ۊ\u001cG\u0012�� ~�|���\u0001�aY��\",�f`/�^��Zi�hZ�[`���ѓ13ލ��\u0002i��3��Ȉ��\"+f�]\u001c�\u0004\u0017� >��\\(�%\u001c��\u0012~��%�\u001f�Kť\u001e\\�.�=%�;zvW2z6W\u0006zVW ڃk!��]��9\\\u000f���z��u\u0003���FGO���\u001d�\b~D�� !C�w!z�\u001e�,�\u000ey)dW\u0012>[p%��c$�!7�}��\u0005���&\u0017*N�k �U`��#N\u0015:�AV赻 �\u0011��\u0018o�\u0006�.z\\a��츚\u0004G@2���ѯ�\u0013���b�\u0003��O|i�c\u000e8��g+����K �\u0005����Jn�}\u001d\u001d~��q��\u001a�o�þcP\\J\u001c�|�x\u0003�=����\u001b=���\u00039�&gT� MMw\u0018\"%_\u001c�H���\u0005)\u0007�8>!\u0012�M\u0005s J\u0011E&Kd\u0015M�-R���Ȥ����&�\u0014[�:k+�U\u00159,�]4�Ȣ��J��v�h�\u001c�I�E���\u0010YԵ�\u0014Kd�M�U�ӶR�.^�F�Ȝb3��eNQW�j2'�Щ6t�^�Tu��&t�H�jS��NUׯjR'�ة6v�^�Tu\u0001k&v�ȝjs���NSW�fr'��i6x�^�4u k&x�H�f���%OS��f�'��i6z�^�4u �&z�Ȟn���eOW��n�'���6{�^�tu �&{�Ȟn���eOW��a?��\u00196{�^� u \u001b&{�Ȟa�g�e�P��a�'��\u00196{�^� u ���%S�ϰ�C�}:�\u001aY�ɟ(򇊉�ҽ\u0004�r�AM\u0006E�AT����Д#\u000fjr(�\u001c�R��4�%є#\u000e\u001aL\u0016E�ET����є#\u000fj�(� �&��t/��\u001cq�d\"*�� q�(���R�tF%�QIfTZ0J/�.��J&��̨�`�^Y]*�\u0019�LF%�Qi�(���T�3*��J2��Qz�u�4��&��̨�`�^h]*�\u0019�MFe�Qy�(�ںT�3����2�ʂQz�u���z���JeF�\u0005����R�Ψb�\u001aɌ* F�ץR�Q�dT�\u0019U\u0016��˯+�UgT5\u0019�eF�\u0005��\u0012�R�Ψj2*ˌ� F�eإR�Q�dT�\u0019U\u0017��K�K�:��ɨ,3�-\u0018��cWJ�Ψf2�Ȍj F�%٥R�Q�dT�\u0019�\u0016��˲K�:��ɨ\"3�/\u0018��fWJ�Ψ� ��TfT_0J/�.���&��̨�`�^�]*�\u00195��\u001bdF�\u0005��2�J��\u00195LF\u0015�Qc�(�T�T�3j��*2�ƂQz�v�Tg�0\u0019UdF �Q�z�^���m�2Y\u0019�6Os|��\u0005w�1�!�oi����F�]����|\u001fe��1ߩ�/-̷\u0002���מ\u001b�sgvn}νŹy7w�����ߙ\u001b(s�bn\u0001�\u0012;\u0017�� \\\u000e�؎\u001f���1���?\u001f��\u001e���GRH?��\u0001g8^�N\u000f���r��#\u000e�ߞ.���÷/���{\u0010y9�r�p>��������������Ӌ\u001fn��>n/�>��n���/���>};o�Z�|�����\bW3���|��\u0019�3:gp�؜�9#s\u0006��\u0019�3*gPΘ�!9#r\u0006��\u0019�3\u001ag0�X��8#q\u0006����#ޗ�]\u000f�S��=�ù�̵\\��r\u001d��|\\C� \u0015���µ � �s7?��3#?���\u000e?M�:� �}&���=\u0012߁0ߙ��&^��\u0013���� /un, endstream endobj 202 0 obj > stream x�]�Mj�0\u0010��:�,�E���t#\u0004�C���P�\u0007���+�%!� ߾#%��\u0001 \u001e����;u�&�\u001f��\u001e\u0013�֙��_�F\u0018p���\u0015\u0018��M�_�*0Np�- �΍� \u0001���K�\u001b��\u000f�g�=\u001a��M��n{��\u001a�\u0005gt *&%\u0018\u001ciЫ ojF�\u0005;t��6m\u0007b�\u001c_[@h���a�7�\u0004�1*7!\u0013\u0015�\u0004q�� ���o��0�\u001f\u0015�h����O��I�zx>\u0017�օ����=�^c�t�\"%V\u000ed\u001dޏ\u0016|�T~���r6 endstream endobj 203 0 obj > stream x��� |\u0014����gv7��d�l.\u001b�,�]�\u0000�@ \u0001\u0004\u001a!\u0012�-�\u0001�M��$�H@.1�b��U^0⭭ֻ��ZmuA�ЋRk����K[k�׊W,m�Z����� $\u001a�'�m����}�̙sfΜ��\u0004?�q�\u0010�BM\u001e�l���i���h�� \u0001�\u001d6���yO?���%�˻ER��>o�� ~W\u0012���\u001e��玮�7����O�Q�_�����s�K�\u0018�_�K��y�e�������@�\u001b��:���5������\u0017\u0016.kj;��5#$u�[��ą����^3k���\u001f�}n9�mѲ+��\u0015I�1CS����mR 1I;��_p��3O)�k\u001d-�_|ZO૭��� M?�P���z,\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0005����z ��\u0015���Y�\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000>_�w 1 џ\u0003���=����!\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��\u000f�b9h\u001c�c\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��?�Y_h�$ ��M���TI3?�4I7�H��\u0003\u0012М!\u0019�3%Ss�di\u000eJ��P�%[s��hΕ\\�y��9$!���o~ ����\u0002)0�)�R��H�4�%l�/����\u00012@�@\u0019��X�5G$�9*Q�=9L\u000e�\u001c���� �A�K�D�`\u0019�y� � \\\u000e7�!�d����wd� � ���r���n�$�d��ղZ��v>CN7_�5r��3�L�_���|Y�d>/gɗ5�-gi>G�ѼV�sr���|����+�\u0015��k��\\ �k^'\u0017h�_Y�y��7�� v�P6h� 5_$\u001d�\u001fe�l�|��/���g�R�D�er�����U�\\����\u001f���5�W�\u0015����7�J�i�J���j�J�5r��k�\u001a��r�\\��z�N� r��\u001b�\u0006�wr�ܨ��r��o�7�����-ͷ�͚o�[4�&�j�]n3��o�횿#��|�|G�r���|W���=����{��'$!wk�$ ͛e��{d��{�\u001e�q��ܫ�>���C��4o��5o�-� [5�P~��G�C�7�c���\u0007�ǚ\u001f�\u0007�_�6yP�Od���'�*\u000f���a����Ú.?����\\���+yL\u001e5)���4�R�䗚�˯�_ȯe���ȯ5�ߘ���C�\u0013��'� �Oɓ��[yJ��䷚/������|D� Ok~F������g����O����O����4� ϛ?�\u0017�\u0005�/ɋ�_��4�Y^6\u001f�W�Ϛw�+�_���_�W͟����7�u�o�\u001b�ߒ7͇d����m٥�/����\u0017�'�W٭�o�W���i~G�nn��;�ߕh~O�����g>(���5 ����|�y�|h> \u001f�\u001e͝�fS:5�>�����t�\u0016SR\u000e�\u0017Cz�վ\u001ek�O�{\u0007\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�_��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*\u0010������C�ޫ�=���\u001d�\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�c?\u001fM9�\u001d�c\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000@ed�J߾�2��j��\u0012\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���|4�v(�\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�������C�ޫ�z���;2\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�~>�rP;\u0014� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000� \u0006�5����ޫ�NK\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�����\u0000>��g=\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000>���f��\u000f=z�N�և��\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001c��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*77Csjj\u001fz�^\u001d�և��\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001c��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*\u0014�Ҝ�և\u001e�Wg�X�;-\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�w��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�� [s �\u000f=z�\u000e�XK��\u0003\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���~>�rP;\u0014� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000� �s5g\u0004�У���\u001ek}��L\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�����\u001c�\u000e�1\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0006 �Ӝ�ч\u001e�W��X�;-\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�w��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*\u0012�ל�Շ\u001e�W�z���;2\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000G�\u001e��\u0010��\u0007\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��\u0013���\u001c��wZF{��;-\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000����GS\u000ej��\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000P%%E�s��У��\u001ek}��L\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�����\u001c�\u000e�1\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�� \u001b�9/�\u000f=z�\u000e�X��wd\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��|4�v(�\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00005rdDs~�\u000f=z�\u001e�c-�S\u000f\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�_��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��,���_\u001fz�^\u001d鱖��\u0007\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�ϯ�|4�v(�\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�$���b}\u000f�[ {�\u0019��\u0014�n��a2[���.��'�����������\u0003�~���M�1usg\u001f]3k��Ӫ�\u001cU9yґ\u0015_�8a�\u0011�Ǝ)/\u001b=�t���a�\u000f\u001d2�dP�h�x����~���ܜ�`VfF =-���x�.C�\u001b\u0005�����%�ª�D 65\u0016�$\u0002��]���p4�\u001d)/m\u0018�J��\u0013�[�ȫ��$��\u001b\u0012��Ǜ\u001c�p�\u0004�\u0016�γÑꄧDb���\u0013C��Gc�߅�no�>����h4�p���Lݤ?��\"͉`��G�ɚ� ���^[̗�k���6h�[�\u0018ص���� ����>6�c���@a�Ԅ�m��K Y�v���T$��u A-�{�҄������0B�u�=\u000fau{a|/sPݼ$VݼXg��qߜ�N�h4�\u0011�[�]�E{�5�G��oJO��U��i��\u0015�)-]kҭ �E�&#0",
+          "rawText": "Friendly Choice: Over 50 products are free from pork-based ingredients and alcohol.",
           "startsAt": "20230208",
           "endsAt": "20261231",
           "officialOrder": 51
@@ -10232,7 +10282,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/251027vegstore.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/231227/2023/1222veg.jpg",
-          "rawText": "擴大引進冷凍、冷藏、常溫逾200種素、蔬食商品；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x��]M��8r�7��!��\u0003�� ~\u0003�\u00062%�\u0017��\u0001|X�`\u0018;s�\u0018\u001e_��M�ĮT*ȧ�Bi\u0017�Uө�|��\u0005_�\"C�������?�u��颾}�ܦ��?_�8=$qa��^lR��K0jP���߿~��\u001f.����_��_~�߯_��&]��C�R��ߖ���\u0012B\u001cT\\���K\u001a����\u001f�~���_.�_���\u0001�������.��\u001f������g@��|�����\u0001�� �/a0t��ׯ_�E���3���\u001034{��� �-�5-���/_���go�L㨈ƛ���ۿ_~�ǯ_�_x��\u0019PS\u0018��c�\b�-�D\b�� d���Z���3�� ���@fU�~M �����=\u0001d\u000e �iЏ�rZ �`��s\u001fh�\u0014 ��\u001a\u001c�)�Y[��DI���D�\u0002i���;7M^)m�����\u001eP\u001d?%���F\u0004I+;�@A\u0007�q1g���4�٫�Nz�h�w�\u0003$G\u0013�k��\u0004�E�Ƥ�i\u0007�J ,���M����\u001e��br4'g&D�V\u001f\u0005�\u00116��\u0011�r� +�qM�\u0006�� &\u0015�g\u001a˲���F��r����S��B��=�\u0002��o��F�����r2���\u00027�y�^ 4��\u0018ZG�\u001c6F��X �s�~O2\u0012��\u001b,\u0002�?� ߤ7�P�'YpU�-���|��n�\"��]\u0018\"3\u0013Rv,�\u000f�!���:���ϣ\u001b\u001fb�S\u0006�\u0001JFbU~�Ŧ�sAe���/�)��k�e��I\u0016_\u0015#�\u0013ďZ?�A�8�L�6\u000e��\u0018ݦɸ\u0019�Z��O\u0007�u��a�\u000f�&�z\u0004�\u001d��IFb\u0015�Ŗ��߷+���r�3�\u001aA�b��o�v��U�Őd�7qH�.路�lk0&µQ�\u0012�\u0000�N\u0002p\u0018��?im�8�zB�Ȭ �`��\u0000~���>q3ENGU��W\u0014PU}#�3T�l�\u0016'����`���)�:��@�PϨ\u0003�:j�1�NR��\u0007� �\u0014�X�γ�T� � �\u0007�ܶ _�\u0001`�� k\u00124� &��2a�;��\"�\u0006\\�\u0000�v �ؘU\u001f����~��JF�\u0001-\u0016���7vi��w�\u001f����V�HV��\"9C���3c�\u0015��H��&�j6!�\u0003�\u001au�:\u0000�#s\u000e\u001b[�G��\u001e�za�H�2o�ؒ��ErOY(\u0014\u001f\u001ab�v�]�nX����[��\u0017��ϕ �H��69�\u0006ǜ]wv:pn]�FW\u0007�ud�a�nPi�oP�NW2\u0012��y\u0016���7v�����SW���,�*�Fl\u001f\u00114rN�X�L�>��O��l�#OEF��\u000e@�\b����q5\u0016n�Gͭd$VA�,6\u0005�ݤ��Н\u0017�\u0010ԃJ\u0016PUq#�\u0013�\u0010ԅʸ�1dj�?\u001cs�|t�3x\u0015\u0012��:\u0000��v\u000e۾�V>W�P��\u0007��Īv�ŝڟ�#?�yXg�\u001d)Aͦd�U�7�;C��v��.2�[;��̢|E^'�\u001f\u001fu�:\u0000�#~\u000e\u001b#���\u0006��۔��*~�EN��C)����_U;rYQ@U퍀�P;�d���L��\u000e��X(;\u001e99�ZL\u001d��Q;��YW�F\u0005�8D�\u001eS2\u0012��\u001b,2j_���J��;i�\u00145���,���F0\u001f(�Q�(C���\u0014Ln�ܩ�.�߅АEbh\u001d\u0005s�\u0018\u0005��\u0013pq\u001c����X\u0015̳x@�\u000fg�^\u001c�Q�'Y@Uō�N\u0018�Q�'�\u0017+��]��33����Fx/\b5z:\u0000��v\u000e\u001bS�Dr ���NO2\u0012��\u001b,b�_7%��M\u0001�:8ɂ�Jo\u0004s���Q\u0007'�\u0016+�)]�A3��i�f�H�:8\u001d��Q:������2��E����Īt�EN�٥���\u001e����UJ��%\u0012��$��&@#Fy�B�3\u0013��]D¦�\u0007�\u001f���\u0015��$ԙ�\u0000���YlL�\u0012�\u0017�v�\u0010��$#q\u0015v�EN�>+7������$��.�\u0017_��\u0012j�$ zUz+�3�z��\u0014\u0017\u0017�eD \u0003�g\u001c���r� OE\u0011 \u000e�����x+\u0013.\b \u0019-���?��ѿvQ�M\u0002�z B͝\u000e@�ș���Lr����-�H�r�Ydg�~Te���\u0016���0@��ױmZ���\u0002B��d,T�7X8c�G~m\u00163���ICd�2�>Q����\u0011j�t\u0000Z'E8l�\u0014��$ wF\u0012j�$#��H���\u0014Y\u0019}~��{a���^B-�d\u0001U�7\u0002:A��ESN��AB���p��S�a��\u0018�r'j�t\u0000^O� ��cA\u0003�q\u0011�r%ԦIF�wųL>*�2�\u001eiu�=5�u�&ԚI\u0016�w��\u0001��x��z�\u001e��I ��( +'���\u00175E}#m�V�˷\u001fjD_!��$#�fN��\u00132\u0007�u\"��\u0010��\\I��X� _��y����;\u001d���\u001d\u000e �;e�=�\u001d��IHeM�\u0016�|�� \u001e��Y��C���c���`m_�\u0015�\u0000f\u001bly\u0006q����\u0004x�y�\bsV|B�M� �>?�� aֹ@C�U\u001cT��I��on_\u0013S�|��,\u0013Rm\u000eڹFն����6�k�O���wa����ڟe��}i�\u000fQ���\u001a�|�6��@����\u0007�3eW���,��4!�Op��v�\u001a��\u0001��g9?\u0018���!\u0002�Ʉ����ge�'�Y��t��5Y���?K��w�������\b�'�\u0001PX6|+\u0002\u001f��Ɣ�k�C` > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 18 0 obj > endobj 19 0 obj > endobj 20 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 21 0 R/Group >/Tabs/S/StructParents 1>> endobj 21 0 obj > stream x���O��8r�� �w���\u0002�!����\u0000�J�\u0017��\u0001|X�`\u0018;s�\u0018^_��M���T)�ǌB�.��SRgF ]����szJ�\u0014B�\u0002�lR��S�l �8�����p.��n�\u0014&C�_~��M�T��>93){ 1�fO��W9�[�^S _�����_��,4ϊh�ظ�~���/����� \u001f*}E�)L��cm\u0011�Kr�Pd�+\"�.__�EFnY��\u0016\u0010���Ȭ����\"�7\u0017\\�%&�򽪢\u0011�����ē6��\u000f_���[C�Zx�����?� �x���D[N9iU�o��ñ\\ۚAIR�zև�o��9�)ꁢ>�O�+���MR궘���*��7EM֓�F�:|>2�o \\h�\u001f��t�����\u000f��@ƥ���ǁ�/���\u0017^C2נ\u0017m��\u0016�=�Γ���/�=SR�W�L~&sI�R����?�o?�����\u001e\\��%)���I1ie�*P��9m\\�]�Yn����|#�\\i�7�$\"GW��\u001bU�K�nN�\\N�8-�@^.M�;��s[�{��7mo\u0001\u0006�| \u0006v�>\u0017�\u001e�@�\u0007\u0002�kdb\u0012\u0001\u001b���;�3�EQ\u0013Lt׫��%�į���\u001fi u��O�R#���\u0001�(Z�YK\"!��#�Pl��|Q�\u0018\u0014��td\u0007 s��\u0019VY��\u0011��\u0002E\u00126�y 9����\u0002��f�w�~�O���I�3�\u001f��(�\u0006r'�\u0017t��mm5\u0013\u0019�&�t�*����\u0002C\u001e�\u0003;�������`E\u0003� y�H��;� G{Su�}� ���\u001a6�`-�.�����\u000e��B۳�)Y�f��LR$ac�װ�>� Z2�\u0001\u0018�\u0012\u0001\u001b���]��-��M�s���j�\u0000�\u0006٭$��w'�\u0017���YU�\u0001��\"쮋?ϳ׉Pd�Sqd\u0007�s�q]|\u001e�8D8rI�� q^���F�\u0002Q�eaw\u001dϏ�\u001cU�E㻓� �\u0006��Su\u0016\u0011�>�)1I��x�P`�/\u0007\u0002���E� �mp �m�\u0001�\u0004\\��(؃;C]�ݎ����\u0000�\u0016ئ,�\u0015�\u001e\u0010_N�\u0005&�c�\u0017\u0019�ѕ�\u001f�\u0007o� ��-ṕ�\u000e0�Bc�)Ƣ^�\u0002#�I�8�5�^�u�z^A_�� ��7e�4�;��\u0000q�>T��!\u001eܔ���S�š�] �s �\u0003Ĺ�v�� ��#\u0003��`d���ɱ�=]�W\u0014\u0018�M\u001c�A;`\"c�{GٜA3��/E\u0002�f�*ȵ\u0002��~���6���z䰢T\u001a�|*_��{�Ǧ\u001a��p\u0013'��{x�G�\u0001�=��\u0015Gv�8\u0017�~W@�YJh\u0013�G�)��1�k�\u0019���w�m\u000fc]��ð���� �\u001ey�(�\u0006z'\u001fy\u001f��Ru\u0005\u0019�T6d2��\"��h�����\u000e\b�B�\u0011l����R�G6'��\u0011�ӰO0Ťڍ�͎��}�2\u000222IQZ �NZ_�e\u0007䩺x��w�&��v�{p&��9\u0013Z%\u000f�%ap\u0007�s�1�+�V�\u0003�=���x^�\u001e��w6\u0018�/�/\u0017g��}؍�6����� T�b���� �Gn�����Wir̮�[��\u0002�\u0001�&��}.���%j�?\u001f��\u001cS$a��װ\u000f����eoc�>3�B\u001f�1��.��x\u0003�_Q��\u0001t�|A\u0003\u0000f�R5&a\u0003P��'u=�r�P`�n\u0007\u0002;�\u001f\u0019�����g���\u0004|ǟU�C��3 ����&��X\u001f\u001f���ryg����\u0011���]��#Bܥz�v}��s�\u001e��\u0011x�@d}��И�I:�]\\\u0011ؤL�\u0015��!����Q�0���>:�o\u001f ��G๲4W�{i��\u00118� �U\u001e�d� v�\u001e� �kT�6�����m ��� \u001a\u0002�~W�K�\u0010\u001cM>�M��f\u0013Pdȗqd\u0007 � ���&�7&��+4l-�\u0017��\u0012�զLh>� >`\u000f+Q '\u0017e�`�d� \u001b��m5$\u0019��L�� oϗ�� ���Bf��;@���\u001b@�\b\u0007P�J}�� ���\u001d��|v6]�~O��Ç�\u001a\u0005 Y�(�F}\u000f�\u0017P���T��Qo�\u0014�)��z6n�\u0005C\u0014rU\u001c�\u0001�\\l�\u0012g\"� \u0015h��R$b#�W�G��� �dwx��-\u001b��@�-�ם�o}�e��9:�AE�d �\u0016�I�\u0015-\u0000����$k\u0001�N��l��b�C�-5��4\u0010�\u0001�\\l�Y�w�F�L2\u0011\u001b���;��>��l����1���V�\u0003��=q�) ?\u0016eۚB'�W4\u0005�ު���)(7\u00113�-O\u0007:���\u001a�j\u001a\b��)p�1MAg��\u0011�bM2\u0011[S�U�B�d�f��{���n�� �z�\u001d�O/�hT�I�tk\u0011��_�\"PQ�R>��Sa��\u0014�s\u001d���:�04��\u0003��[\u0004\u001b\u001b�\"�U\u001a\u0017�\u0004\u000e+\u0013qm\u0011\u001d\u0015�\u0016є�N�����FŜdy����z\u0005���m�\u000e%�>���:���@-\u001b��9 �v\u0000=\u0017\u001b\u0003�\"��#�\u001a�s��ؠ�UdGD���\u0006�\u000f������eI5�;I��xT�Ɇ�@2⃟\"7w�)�\u0004\\�\u00168�@h\u0007�s��g�&�\u0014Q�>� 8�Dl��T�\u0013o��\u001b7�o�;�-\u000f^�\u0019�l�ϣ��/����v9kT�I�nk �t?Qu\u0018\u0015p��\u001a��q�\u000f0s\u0016K��A�?4��4\u0010�\u0001�\\l �A9 {uT�I&bc��b��R !��{��f����&��$K���I�34#{u�Ld4�0Ef��.�X�ud���6 �w@4\u0017\u001f�k\u001b��'hT�I&d#��d��ο�]�k} �b\u000f��mc]H��� Gu�d 5�; ��v䮪������������\u0002\"*�4\u0010�\u0011�Ll �.\u0004 %�\u001e ���O>\u0011�*?�\u0012Z��%�\u0002�Q�'\u0013sB�\u0015\u0018\u0013iR��[���\u0017��D�\u0003�\u001d���Ʈ7ZX�L��O2\u0011\u001b�\u001d\u0015{+0\u0017w+��\u000fO�B鑽�\u0012j�w\u0012z\u0005�ȋC�\u001e�M�dr܌\\-檹7�oCC��C;���m_B�R�\u0001n�DŞd\"6�;*>Ҟ��9��]�Y�m����hT�I�[\u0003�G� �G~�\u0003����\u0007�fs��QM�7TQ����\u000e��bۿ\u001e�y�=\u0018��� �v@=\u0017\u001bG}�Dp(��>�Dl��*����K��Ƙ�Y�L?o^\u0019��mVT�I�jk\u0007�T?q\u001b \u00152�\u001a��ok'�LW3�#\u001b�P��\u000e��bc{��oA��O2\u0011\u001b߼�=���c�fؗ��n_D\u0005�d 5�; ��7G����F#����ss\u0012��t��0��O\u0003�\u001d��Ŷ��b����xT�I&b����#��e6��l*�nh��F\u0005�d 5�{X��vd�T�DF;�I�'\">�do\u0017��m�J4 �v@;\u0017\u001bC��=\u0011\\{G5�d\"6�y\u0015{��%H\u001b�����v9r�zd���\u001a���^A=2c]�GF�v��&\"j�t� 4�\u001e�@h\u0007�s��\u0017h�M\u0011.�\u0010��$\u0013�Q�Q����t�\u0017~����\u0005�\u0012�fI�o��\u001bk\bUg�����Q���\u0013��dTu#\u0019��O����KE�%ҨB\u0013� M\u0003!\u001e4\u0002.F�\u0011�B\u0018�\u0011 �\u0014��\u001a\u0001�f�\u0011��n�\u0000x&\u001bJ�\\W�P����+�\u0007\u001eM����zJ~��$6_\u001bs����e\u0007B�����О,\u0005��Pu&��+�\u001d\u0015{���y.��\u001d� �[���n\u001f\u0018�,ǵ\u0001�r���\u0010*�D�:� �\u0018&�ޫ0�Jq,\u0018\u001apЁ�\u000e��bc^ɝ\u0002.�G���L�\u0006vG�\u0007���y�:�V\u001f�o\u0015q�R��4��.�\u0012k4w\u0012� ��O)T\u0007��\u001c�\u0014� ���ʃ�04��\u0003�\u001d����Ь�աW(\u0010*�$\u0013���Q�Cs��U�\\�?ʜ�j�};\u0018]�\u000fe��6\u0019Z� [��u�eD��\u0005�>�VE*4�;*�`$��,��\u001e#k\">N���� :Pd�P����\u000e�\b\u0017\u001b�DT�\u0011v��ȒL��Dx\u0015{M�([~_j 8=��͏Vmo�uxt �**�2l�w2|\u0001���\u0012�jJ2�]��~~�.V-:y��\u0011VB��\u0006B \u0006\\ �",
+          "rawText": "擴大引進冷凍、冷藏、常溫逾200種素、蔬食商品",
           "startsAt": "20170926",
           "endsAt": "20261231",
           "officialOrder": 58
@@ -10254,7 +10304,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/1015cup.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/260429/2026/0427cup.jpg",
-          "rawText": "杯杯現打 現場製作! 限定門市販售中；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj /ExtGState >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 4 0 R/Group >/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x���I�츕�� ����V##�I\u0003\u00100\u0010c�\u001ae� �F-�Z4\u001a�{�\u0006���@I\"\u000fE��D�f.2��8\"_\u001d |��:���}]�����/ϯ�w���?\u001f_�����-���`���0���_�7��~���?��\u001f���������~}�/3~��/?���v_�k����k��V_��s�?�����_s�_�5����O�v�����p�\u0018ׇ��O;����=\u001e�����e\u001f��=\u001e�������������������������b?̯����ׯo��/��߿����)���.\u0014;��J܁o_�yE�7Qd¥\u001b\bE�&Hr��$k.ޡ��~�[�s�������� ��o�o�\u00173��L'� ����]\u0002u�I�� E�3���kN��h�M\u0014\u0019{��9\u001f\u0004E�\u000f��y;\\��E\\]�[���p��~����\u0019�;�w!=��m4M\u0017�\u0014�n��$\u0011sS\u0017?���8��1�0�\u0017�ͻj���_������w�qU��J��]���w����h.��\u001b�;0�X\u0017�mݖ5M��\u0004��\u0001t�K�󦶻�q͚Y�f�\u0019f�a�� w2�$\u0002[�ú��!\u001c�L�z&�� ӥ��1\u0004����H\u001c� eǃ8:Z�� NI�5�e\u0018@���e���(�\u001e\u000f��r'���a\u001e�\u0006� Z��J�3q\u0010���\u0001��\u0010��e�[��[��*�\u001d\u000e� �V�9�\u0016nU~p\u0017�o\u0007�Mo��1�#�C�s\u0017�%\u001f�aFD���-K�^��\u0017:{�z�\u001a �)L�-\u001d> ���\u000eG/؞\u0016�:zC\u001e\u0019��0�\u0017��Ĺ�>� �c�\u0017�W�=�\b��8\"�\u0002�ۍ\u001b�\u0006�v\u0014O��]�r�۩l���1d�\u001cbH�\u001cv\u0011~���g\u001b��\u0012C�A�\u0005�� ��O�4��!��x�ן��4d� ��l\u0001˾�c`�\u0018\u0010�cV� ��\u001f�����8�i��~\u001c��� !4�\u001b!T\u0004�ԥ�d��\u0000H�� \u0006{��b���6��;(�-PO�z�$�a� r �e�w?$���w\"B���zjx?����'E)�d�Rv�zi�g���\u0004\u0017���X��\u0014����$�2�բ\u001d�%U��i�{.���\b�*��i.!\u001bȏ�Np��\u0016(.I! �p�d\u000et����As�z�hW��\u001d�5�N�J\\\b\b�\u0010��4?�\\�^\u001a빆\u0004(�US�����Y�\u0005���zH?!\u0014�\u0004\u0017*SI�R�*���G��\u0002�����f���\u0018��@X}�QF�Im*�J�}*\\�\u001ey�g7\u0016ЄHe\u001f����� X� ��0R��za$���\u0011.��K��6\u001e�j�� ������k�� ���}Y�@�_�_N\u0001����K!�d\\Lt9s*\u0011�x\\�ՒC@\\ � �s�5�BV���M� *�`\u0015+\u0015\u00034���� %� �\u0019D#U\bkў��.�{U�\u0007��g\u0018k���\u0019�\u001a(��\u0005{nk���\u0018�a/�H���s� \u0012{�A��9: �m\u0011@�slL\u0012����\\�G�='���\u001a\u0012�w�3ʞ�כ�WgD�{5\b\u0005�Ņ�������^��\u0002��z�������\u0007���B\u0019I����!i�Rc�!��؍\u0005��3���^�ۿ�aaޥRD�\u001e�b��� {)T�ȋ�.P�\u0017\u0007*��WK\u0016�x�,jHN��Ք�\u0004���G�t4��r�OK� \"7\u001a��j{5�f\\��W_�\u00000k� �R*��5�C\u001c�|��\u0011�|�m�'͸v�9V��W�t`����Kx,\u0004 �/�Ǖ\u0007>0.�d���dt���&��{���L8�Á \u0015~(Y�J�\u0012�{��=�\u0005�al\u001er �M��az��H�v�����U�\u001f�\u0017�u\u0013yRz�Oڋ!��v\u0019�A�n&{'kH1�]\u0006e������g����F\u0015��eP�\"�� �k�6�]�dr���l�.M)��x2�(\u0019\u0000;�\u0005Ц(\u0017\u0003zs��\u00165�� d> )M$s- �g-�d]�^�V�5dA�\u0013J\u0001�p�2��.5�=ˊa��\u0005�C\u0015_��\u001fz�>�`Ȳa\u0015�HЫM&\\��O�bO��\u0018��\u0000zD2 �[��L|/�i@O�>��N�\u001e&�pD�\u001f�� 1�[����C�D25�'�\"kK� \u0006�:�2� Ⱥ��ď\u0011\u0010��0\u001fY0�Lv�on-&q�5 �l�S��q�&���x�õ\u0013�PRm���F5 N\u0016�:�\u001d��*�{U\u001f/\u001a/|�&��b\b�|L3� �&���v8�Q\u0002��M\u0015��&��rK,����,r$\u0003`�\u0000z�#\u0017\u0003zs�b�cg���(M/s- ��\u0005�\u0019f[?�_����p�\u0006� ��|�R��b�\u001aso o1M��s���c�3\u0010U�L\u0012\u0004�>e��v¢4�%\u0016H �{ ͕QM��W�\\���oɂY'�' �K�^U�\u0001�3�Hn[ ၔi�x.�ݶ�\u001d\u000eHc�\u0000�|S�c���8 MǓv�耴�E\u0000鶱1I�\u0016#�m��tn�%K�iZ\u0012�t��\u0003��!`�]���m'��ܢ\u0014�\u0014W*\u0003i�R��n:\u0012\u001f�5�ኯ�y\u001f�c��+�d�� i��V�L\u0018�b� ��\u001a�\u0012ح\u0005\u0018%��YNg��\u0005F�a �.��\u0014N�5\u0012M(�S%�Q�;(\u0015G5s��nJ�\u001b�%�TB\u001fw���%�f�J��-��R�����8\u001bݔ'� �\u0019B�I��dA�3y�fZ^:����}b��%i��N�m�'@\\��\u0000�g�C~�\";��1b� Y'�\u0003\u0001V%~����X~ �%�BX\u0002���E�-ɢ\u001d�\u0000S\u0014O�BS�ÃhIn-�\u0004\u0018�'mI�\u0001��[\u0000iI�1�7�(,��t��%+�iZ\u0012\b0��%���~+^*\\yVxG�E)\u0010 �T&�إ����,~k�\u0000Q��Ŏ\\�\\��� ���H# �6�p��>\u0015v�������\u0002\u0001\u0012�$\bpI�}:�\u0016�Y�[\u001f��\u0002ɂi\u0015�@ͷ��P|y\u001d簛r��[��j�� ��my�\u0002-K6~�q6�);����gG��Βյ�dǛaE��K\u0017��ا��s�l4�\u0012�~�v\u0004�\u001c�?�`C���N� 5V{�\u0004~k�\u0012�d�O\u0013�\u0013�s��#��| �l���ܔ�RNGfX�A\u0016�:�9o���էj\u001a^R� �t\u0010p�m�E\u001dB;�:\u0003�N\u00077�A�J\u0011Y����:u�߫�(��;�\u001d= ub\b�:L3�bq��#�:[;\u001c��(\u0001u��2p��¦P'�ġN:��yJ\u0007��/\u0002H�Iz�\u0018� H�\\1��s\u0007Y)MՔ\u0000;��xbIi�) \u0003�#>f ��OMR�vp�2��> (`R}��-l.�\u000e���G����T�ǒu�j���S�O\u0018�b���E�s \u0006jǣ%ݖ��r\u0011�R �\u0005�Υ*�]D����?\u001e���, �ӧ�#�p����^y0��/�O�t�\u001f��\u0015����x ���kw�[�`���~��,�uF �w/���I�\u0014�r �L�p�I��\u001d�\u0003S\u0014ρBS\u0005�{a\u0012}k���x@a�(�\u0016&\u0002v�HkG�O��A�9\u0007)>��m4߬�d�4MK\u0002 ���\u00113�a��eҼ]D�I;�\u0014H\u0010W*�`�R�{M� ���\u0002\u0007����m^�� �v\u0012*xk��\u0018X�L�\u0007�>5��t\\��o-@ ��\u0012\u0002]\u001f��7��~���\"�uU�'\u0019\u0010�_0`0b����tSB\u0001\u0001��S��d\u0019�S�J\u0004����ȏ��j�\u000e\u0000 q�)\u0000P��Ք\u001d���\u0016\u0006�ا�\u0004��*�lK g�5n\\K\u0002��@Ey}\u0003��\u0013��Ҳ\u001bGVO;�\u0014�\u000fW*3_�R�|\u0006Y��n-0\u001f�����\u0019�~��C\u001caɚh\u0015�H�M(�\u0002b�\u001a�3�:7vk�����o��3���[ޠ\u0019^\u000f �ź*d�̇�.�z�H5\u0016Y�֒H`> \u001f 2�W7u�R�R\u001a� \u0015PC\u0016�Ҵ�C �\u001d�s�\u0000j�K&Ne����Nh\u0007��J�^�ǜ�2\u0000 �Z a��k�x�\u0015͵�\u001d\u0006jR\u0014\u000f5BS\u0005ZJ���\u0012 5�x��\u001a\u001d\u0000;�\u0005��\u001a\u001b\u0003zs��\\ Ai����4- P3�����_�R-8�9�\u0016�\u00005�R\u0019jb�\u001a�\u0019�s���\u0002Ԡ��~�\u000f6 5X ;��V�Wʼ� t�v@����U}�\u0002� Ӓ#\u0019Cx�b�)� ّ����+F ��7U\u0000��H�X�Ǔq$�\u0000��-�v$�\u0018Лc\u0014���JGr\u0012^�f[\u0012����\u0013. 5�5!��n-�\u0017�L\u001c�� ���A�Hz�JZ�lґ�d\u0017����w�tuK\u001e����� ��Af�[�4��V�\"N;y��\u001biV�%Mޚ��u�� �n�S��d�-MK ~���+\u001d�� \u0010� � \u0018Cx\u0004d��fAP؀[;\u001c\u0002�(\u0001\u0001��2�\u0007�\u0006�-q\b�\u000ehv��C�����E\u0004�|�a����y �V`\u0011�Ɂs.TV�\u0013\u0016�q 8��-��n,���u��,��.\u0014\b\u0010\u0017*\u0013�ڣ�\u0007t�j7�%�� !��܋w��i� �� .��������\u0011N��nIU*�R}�aP]��ؓ\u000e!\u0005nc�H�L���O�g\u0017����\u000e��k,K�����,��WM�(���QgD��ǩ�4�We�4jp� 3�Mi�o�\u0010'c��(����tS��2g�$LK�$)\u0015宾b���.\u0015�$Y�K�\u0010O���.z��{ �V�,�o�� �� �� f�\u0017\\qc�G�\u0018w a�qs�\u0014V�\u001c�\u0017�.�a�q�(�\u0018��T�40G�Ÿ���b��p�F$�;�z���!�\u0010� ! \u0013r>�;;�����h�%\u0001?��Y(��\u000e\u0016�\u00143��5'LD�(\u0005�ĕ��\u0019��\u0000h\u0010J��M \u0004�˯!�p�\u001e�F\u0011������38)\u00104\b߃nJ\u00160h���\u001bS�S\u0003�\u0001\u0001\u0003vk�B�d�\u0014\u001a�a�ϻ� $�輽i(�,�V!��PLv�����\u0004�anI$p(�H b\u0005�@nJT\u0002Q��t�\u0004�$\u000e���ҔH�D�$��%M���\u0017.`@�S��A�`f[�a\u0014׾��\u0007\u0006uے�47'\u000e�dծ\u0013��F�r�W��-h3,T��h �i�i&\u001b\u0014k�@�[;\u001c��(�F���#�\u001a��hn���x 5|7 3���\u0002����\u0001\u001e�yY��\u001aB�������V!�4�0��[��hS�ȜrK\"���\u0013��Q�TnJT\u001f!����\u0001$���\u0018�\\��%\u001ecp�\u001b�8xs�CŖ O�퓌v�\u0015*��\u001c��f'�&�%�����T�o�/-�[���+����V��\u0006��Y�4 ������ԧ��Cw\\K�o�#0��\u0012��ә����;*����[� �$�\u000f�����*��\u0004��YŮ T�r1�+\u0005\u0017� �m�;�@kJ�7��G$WAƁ,�u&Qޮ�^�Y�\u0006�ԧL6�,��i�E\u001bB�~�2����hc\u0014�^0� �\u0016ىm�r�W��\u0002��Eo/��l�4���^��m�pl\u0013�\u0004��ʀ���^n�c�t > endobj 6 0 obj [ 7 0 R] endobj 7 0 obj endobj 8 0 obj > endobj 9 0 obj > endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj > endobj 15 0 obj > endobj 16 0 obj /ExtGState >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 17 0 R/Group >/Tabs/S/StructParents 1>> endobj 17 0 obj > stream x��]]��r}\u001f���\u001fg\u0002����\u00074\u0017���\u001d\u0012\u0012HȄ \u001e�}:���a��� \u0001=\u0001��� ��XnN;�\u0019��\u001cC��7���w\u0017�\u0007�\u000e:B\u0012�&1$^�]@\b��:�4L��\u001cB��K���]��16�\b�\u0002�s����J1\u00046Ǭ`�1�\u001dT��n~\u001e�p??�G��\u001a$\u001c�D@����k\u000f����ɬk|���q���?\u001e()�:P,q�&I �,���\u0010\u000f\u0006\u0012� �\u001e���'7���x r\u0014�X��J%=\u0011�6i@\u0013� ��P âWz�Bߛn�$�6q��[ ؖ��\u0002 �b�t�4��/��\u0007�R&$\u000e΀�\u001fe�\u0001��� ,�:�h� �C\u00049r?�[�,L\u001c�Uȅ�G7\u0013�jy�\u001do�qqj�4��Mb�i�\u0018E\u001eY�Ձ�\\~'��쌊\u001d�\u0013�\u0004n\u0007MB���\u001d��M�\u0005'�N�wA�q �K�C�Ӗ�\u0015r1D\u0012rB�,�\u001d�r\u000e^ȭ�L���\\���$�\u0010P Q�N��|��\u001b�5�������\u0002�Y�ԫ`�\u00164�{\u0002(ɸ:P,�b� ��t�Q/�G�J. �*�U��Y�اG���Q�\u0001^E�M���J(��ئ�u2]e-�x4�tuB����a�tDl�~ at�Y2����Т/\u0005|V�� G �~�cXts��`��Ath��)v�g\u0003�\u000e�?2�q/�9v�~����\u000eؠ{�\u001d�\u0019\u001e\u0016T���\u0018�g�Y�d`�Q̫�\u000e9��رk)��G\u0019���&v+�\u0001\u001bs�L�ȭc�D�@k��A�º�l\u0001� �I�6q�G��5w�L�a\u0019\u0017t.��p=�a�e`un �t���x�� ˜�׹� �%\u001b@g�\u0005���\u0014C`s�°�ʰ4\u0006�͕\u0012\u0001�ۍ��ܑ\u001c˼�\u0003��l���@I�ցb�����,�9��\u0015\u000f\u0006�e\u0015�=��c?M��0l1.=2ִle�:�ڤ´4�Z]��@�2L\u0016\u0012we5 :�]n\u0019XM\u0017C$M'$�\"�\u0003�e��k��� �%�;�k���.�\u0010\u0002J!ػ ��.�\u00053�b&YЅɰ�w{�fF;\u0005m� [\u0017�&E� ��.5�q/�q��|�������-s�pX\u0000\u001bx5�8Q�Lf���M�s鎋��eYǐYʺ�\u0016фE�-$�/� ì�\u0001�l�\u0006؜���.u\u001d|GrG\u0007�\u0014�ί6\u0018�cg� ɖ|���R�[�\u0013t1���=��0\u001f���s\u000ex��x�\u001f�=� ��Km*|:�ғ&�(�\u0018�{I\u0017hV�潽�s\u0007�t��� ���8ߣz�ݻ�\u0003ѧ�� ��KP��\u0003�n��j�",
+          "rawText": "杯杯現打 現場製作! 限定門市販售中",
           "startsAt": "20230116",
           "endsAt": "20261231",
           "officialOrder": 59
@@ -10276,7 +10326,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/0223juicebar.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/231227/2023/1222juicebar.jpg",
-          "rawText": "新鮮現打果汁，營養活力滿滿果汁在7-ELEVEN限定門市販售中~；官方活動詳情：%PDF-1.7 %���� 19 0 obj > stream ����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0001�ICC_PROFILE\u0000\u0001\u0001\u0000\u0000\u0001�\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007�\u0000\u0001\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000acsp\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000��\u0000\u0001\u0000\u0000\u0000\u0000�-\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 desc\u0000\u0000\u0000�\u0000\u0000\u0000$rXYZ\u0000\u0000\u0001\u0014\u0000\u0000\u0000\u0014gXYZ\u0000\u0000\u0001(\u0000\u0000\u0000\u0014bXYZ\u0000\u0000\u0001 �,\u0017`�n���}�>@rc�!���R���#` ���S���\u0006/\u0011:N�\\?�~�lv}Om����)��ɔ�\u001b\u0014T�\u0011�q�s�����5����Ѵ\"C>`��)攄�\u0004�g$\u0000��°}U@��\u001eb\u001d��\\��\u0001��)~^ͪQuk=�iQێRG\u0000m�85\u0007en+mܞcz\u0016�r\u001cwb�/y��%\u0007*h�-KYNRS��1���������R�k{�f����\u0016h�\b�)\u000f��\u0014��7��+\u001d D9����22cNqq_Tw\u0014�#\u001b��\u0019P㚩h\u0000��P�� �� t�c,+��q%�H�'n{�H�U���\"\\�\u001ci�8��ᨸ�BՅ����A�\u0019�\u0001뢤�4L�T�-���{��i��MA\u001eS���\u0004g�w\u0012�@!`\u0002q�xK�}�}��t��6�W� \u001b-�N�!*+;S�Q�]:�.\u00179,��ݤ�[�N9�\u001b\u0000\u000e�\u0016q��Yʟ�c��!�jO}|�H��޽>��Li�Dq� N}⦭\u0017vn��;\u0013\u001bFа��-��z`� � �'��t�|v\"�f8�&ky �R����c�:�9\u0003\u001c��n�4ݮV��n/͂\u001e�+��\u001de}\u0012H�zH)> \u0003�V�ME;\u0018�qS�җ%Î���c��+\u0003� (��(��\\�\u0000�l�$+�K�9ç��?���!�+�ѵ}�mHvR�T\"Z�5��S�(�r\u0012�����\u000e9)5�`ֶ��x�\u000e\u0016\u001f�\u001d[l-**RPNH8�8\u0019��f�� ��2W�O�K.�)O?p@r � \u0013�q�k�҂M�L1��8���>{�ֵ���y�\u0012�\u00008��Z�R_\u0005�,\u0014�q�\"F\u000f$ӝ9���]\\u3\",�:�Kn �����@`�x���\u0012��2'\"\"_C_ �n,�� ��)8\u0005Y\u0005\u0007\u001bV=$�\u000e�*���]\u001e֯�\u001c�\b\b�(�B��\u0016J[��v�*=}.qޥw%F)2�q�g8��٠��� }�M��%�\":\u0010� iN�\u0016 \u001c�\u000f\u0003N4���|�.$V���d!ŇR\u0000��\u0010O��u����_��Μ�\u001a\u001d���q�%X�\u0000�n#�jw��µ\\���b[�� [\u0005���E! ړӓ�Z���nm \\�l�k��\u001a�W��Ι��8��܈�� w%\u0001$���\u0007���L �~lϸ�ooz=��ˌ���R�zu>I&Z�:�o�h���P)QJ�J�\u0005$`���Yl�G�ju\u001e�q)\u0019$ {\u001a�>J\u0002؆�A�6���z��\b1\u0018�!�?q���V\u001d8C-�K�\u001e�\u0007?F9�ۭ��\u001cO�M��\u0018\u000f\u0007 -$�\u0000q��\u001e�k��\u000e����Z�zw���biB�g�m����\u001cʋ\"\"�e0�D��8>�^T�G\\�Ϛm7\u0007W&,�+\u001d�ܤ( �\u001e���pH'$\u001cf�:7�)�\u001e�����h�%Nn��:���qԶ�Tq�� ��V�P2�\u0005;E��\u0014K�If�\b��\u001f>���5\u0015/VZ-��� S����g \u0007�)��)�4�:�ԣǎĬ;t٨�\u001bh3\u001c ��;\u0010\u0007�=k�\u0002�\u0012n)�3r\\���V�[\u0018h( �=�\u0000]gW�����ܥ��3���[\u001eĎ)t���6{.�#8��8���0��sʏ\u0002�)��\u0000\u0016�MʵK>͗{{�\u0017��!jB�դ��x\u0011EIj4�.�H)\u000e8���$�!}�5\u001bU c�a\u0001[x-\u0002s� �OU\u001e�5�+J ���\u001a�N�\u0011$D���� S�TN\u0014�H�m\u000f� 9\u0005G�ᓜ9wUZ\u001a���!ͭ�ظ�ae�9�mS�l\u0007 \u0004U��m��~k!�T�P\u001cZ\u0018an��\u0019{\u0001�8 \u0014ݽB�ˍ�6�\u001a�\u0006���� �\u0000������)Mj��:\u000fᖿ~l�\u001ab�ݾ�\u0015��1-��%�IFxܒ�U��{��­\u0011�\u001d���R� i8�\u0000 {���w����4H�r�\u0006\u001b*J\b\u000e-���\u0005D'�m m����\u0004:��$��gj�� �����n�\u0015\u001a v���*�� 2�\u0016[\u0013/ ?,��x�\u001e\u0012^)��T��N\\m�C��\u001bY )ض� ���\u001d��o��k:\u0012]�� �ny��\u0014�ͭ�[qAg��\u001e\u0001�C�kw��\b��m|!i����\u001f�� f0p��\u000e���\u0000x\u0007$�\u0000j�M�\u00189a�,�w��m�s�Z�k�÷�A��A[�\u001f�9��^ $����g~����O���}\u001fGc�G����Z1���_�r�����\bH�\u0000\u001c��4��g�u^!0V�p�\u0015�\u0013�5*ݭ7MSuT��pc��\u001c鄅\u001e=�\u001fƛ��R�\u0007��C���\u0019�Gr|U�����k�} .��S\u0011]� Ͻ��>�X���h�Z�w-?$�5@ӝ��%\u0013� Io{|��=y�?��4la\"�D��\u0012\u0002@\u0014뺾� �����QVH���ܦ��(�f�Y������ \u0016�N�`�)H��@W��ml�U7�\u000e��z���H�����x�\u0003鮃:�k,wzx��Ssr��-�\u0014�v�K �\u0012�p\u0000��qdҷ[�a�\u0018 C�L�\u0007cx�\u001d��PM���4���B\u0012 ����dO�v�w]K�7��ۜю��\b\u0007\u0001�\u001c\u0004�cp����:\u0015����f�d�q����M�\u001alq�\u0014��1�v�+7��n�PP�G%\u0016���Tm��m+Z BT�2�\u0000q��P�TSV�ޅ�2r�������wߚ��G�˦��ȹ\\��q�\u0002ղ\u0007�0��s\u0007\u001b�\u0010\u0000\u0018\u001e�O��O,\u000f�V�N\\o*�g�˰�7\u0011\u001dM\u001f����\u0005�;�(��Zm��]i\u000fM\\�[P۰�% ��� I�\u0013�=UO���kݮ\u0013+Ra[䰉\u000e �A�Մ�'򒄕z�\u000f\u001a�/�/�J��W\u0014�w��߈��m�\"ܛ��� \u0012m˕ HSљ��D�m�z*��\u000eO ���v�\u0011��j;\u001bR��=Ǵ�\u001f\u0004\u0003�^����2\u001f�ub�1�#�+?\u0007-����JOk�jIq}?\u0015)\u001c�w�(��șΤ�4���\u001d�=���d�fi�\u0012ol7\u001e��Ao4� �@��\u001cc#�5+T�%7 ����ۼ��FS���,\u0006��\u0014R��\u0007nr;����,դ��Оzq�g\u0010��*��E\u0014P\u0005x\\\u001b[�$���mIO8䃊���5ub��,�\u001d8ݺ+ K��\u0018H�\u001c�����Jl��Q�S�NG\u0004�Y���m��ٵ3%,+�ni��4��gr����y\u0000\u0010O4��il[�E���N�E+\\\b�y��ݼ �� ��ޏ��\u000f��V�\u001b�\u001ck���e��y Y�Z/WG�[�p�pZ\u001e K�mm,!(ڽ�Q��\b�\u0019 \\Ж;L�\u001aQ�Iq�S�\\�*\u0003�o�?#��(ڌ�c5\\^�i�\u000f)�-%7�ӱ�@\u001e�[��R\u0012:\u0002S�z��VO����P��U\u0007X��\\��\u0006�:�ۖ@\u001e ei��AJ��\u0016�\u0003\u0011 \u0007�RR\u0012�O�y8�ǅ#�n$+�����\u0011]~C�\u000e7$�i@\u0005g�y�\u001d\u0007@+��z>b�?��G��|Ũw��gJşP����\u0004\u0018�@��H��㲀�h�;R8\u0003�kޫ\u001f\u001c\u001b�j ?�\u001e���_�������'\u000e��Kn���\u0000��\u0015�����Zo�%(����QE\u0014\u0006EKH)kC�B�(� ZJ�n�>�\u000f\u001a\u0003Ќ�U}I\u0014��'!C�Gq���M\\�$-Ħ#g�ߕ�����,�.���^�)Z�T\u0007B��*�Jq��v9+b��|R*\u001a��1f�jF�*y�\u0016^?\u0015���y���Zz��\u001e �U�\u001ciNB�r�d�\u0011�\u0006���#\u0000��T�ޞ�nhK��>��-Lde8�X\u001f$�k����*��'u��\u000f��B\u0012��Qw_��L^�������6=\u0017�\u001f����ox���F��G��Q!�*\u0004����t( -8�zB� A\u0019\u00075o�y-r5}���b��iW�6�@{�?Mg����\u001e�o����2�Tjq�j��\u0005��-�/E�\u001do\u0019��\"B��\u0013��'>��Cv �\u0000\b+�$��Jn��rԛә�� \u0003�\u0015�#kW�vߏ����&�*]!\u001aqP�M�\u001e�zr| �s�\u0006����4��\u001b\u001d�u��r�Ω�ӭ����9��A\u001f�*�[��G)\u0017�}R �\u0000�V��R�\u0000�2�\u0000��O̟��n��m��Q��w𨻳oZ|��\u001eKKbU�j�Z\u0016��\u0004#� �\u0012}��\u001a�(*H��\u001d�o��\u0000#G�i�^�l�5����_$\u0001�U�\u0007N���������s=��� �����\u001b_n�� g�⭲���u\u000e8�\u000ffx��Pz\u0006d{\u001c[��ceƘKq�����\\��:\u0001Vh��E\\@J��Y���\u000f�e5�LE(O$��:�_�h��:sz���\u0019RՉ:v,ƻ[M�\u000f7��X�SQ��w\u0018�*c�@�f�﫭h�z�\u0018b)OfG Z�8%'!C� \u0015 ؽ:nnȞ\u0014�W�^���{Soa����Z�� ���+W^E�I����_C�~Vz���tM\u0017G�z]{�\u001aM\u0015�J*i�\u001e�H'��0����Im���F���\u0000�}ks�E�d;��ax�>;M d4�}�\u0010w�jP1Ԛ7d#\u001c�ȑ\u0014�RF��\u0006��+�\u0016Y\u000f�c�/ d�\u001fX�Ijk�,����dL|ᦳ�VO��]W:��^\u001a�e\u0014�}��B|j�\u000fPLf�ݲ�\u0011�ϼ\u0001iƗ��z\u0003�=���2�箳j�0�\u001a \u0007�s\u001d��x\u0019\u001eʜ���杝���N\u000e��=j���\u0001��&,�� ����O�L�+��R�� 1#q�\u0019^����ǭws}��]v$c)�A��N:�u7��y^l��A�}�Q_,���k\\Q\u0015�m�.�᜞qV�\u001dD�� �2�\u0012{>� �)�2 =��-\\��1�gĽ1n�Ae�>@C�� d�\u001e���ꩫ��5�\u0018z^�)Gkm#�-^���M5r%��d�k�kq$��z6�j\u001e�*�1���mf\u001c%#(\u001d�]�\u0018��U��� � �k՗�\u000e#ʎ��\u0000��\u000f�5\u0017D9����\u001b�J~�(#�Z���n�WP3���R\u0015H�'�\u0014RP����g���(4Q@%\u0014Q@\u0014���\u0000J(4��\bk�]f�в84\u000e\u000f4\u0013\\' ㍸�B�4��\u001c�@�}\b��\u0004� Z\u0015\u0001^�\u0007�K~��\u0006���7��YlɊ(��y�J�b�N�B��!(��\u0019��9R �X.-@r0\u0012��^MBj-\u001b{��LeG�1\by\u000f\u0017XaaD�Y���\"��Tkc�xXN��T`�/�%!�aiv9\u0001ke�\u0012���\u0003��i���\u0000(\u0010.�fy�f`.:�@J��W�mRHǮ��Tu��,��k+o{�5�A�^�j���eȹ̎�\u000e�������@\u0000\u0012x�*v�//��5qv쫄k{����\u001bmH F\u0006Є��>\u0015|����߁��S\\�q�����\u0001Sj\u0003�\u0004V}�t���阰]��KmK%�c��S�\u00132z�:*�m+#iь��W�m�˸���\u0017���ü͞��\u001a����!--**�\u0001)\u0018#��z�N?v��f�� u7Ff��\u0011�$�J'�X��V�*z�t��\u0000\u001a\u0019\\9�HVI��D�^T���L\u0016�h��zI'#@�� ~P\"^�,ۣǇ ��\u0011�S�ң��b�TS�a����\u001b�� (��n\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000T.���Qi���>#�R\u0002;R��p�zdg�MQR���Y�N.2ٕ \u001aE���,�����E�1\u0016+\u0001\u0001[zv�VT� �F\u0007��\"�7mz���;��\u0005ũR����*\u0007'�j�H�\u001cg\u001e\u0000U���Y#%�����>%QX\\������Ci�H[�ANK�H)�=��\u0006��\u0016�z�����J��T�\u0002}\u00109ޕd�݁�}\u0015 m+\u0012�A��}��@hk\u0003�kN�lvH��8�ˡ;s�e]=�?E\u0015 ���!\u0005\b��d\u0014QEA`��(\u0002���+�\\�:x-h�;�zaA�S ���\u0001JZ\u0001���ƭUU�*]��i�! \\X=�3B\u0006JXp'.`rBT�\u0013���U��\u0018�>G�K�__\"CQ�E�KK\\\u0015G�Y`�0�R��\u0018B@��\u001cU\u000eF���H\u0011�[�l+i!� ��\u0004\u0004�����SGv��\u001f�hr3�b\u0002P��6\u001ew\u0002\u0002��3�2�&�Ed����HT�%Ɣ� � \u0003\u000e�����9�洧��\u0011Ɋ�s.���\u0002�/3 B�:��G\" �;R��g��4��d��Eq\u0011#8 �s�|���m� 4��r;B\u0014��0T���Ǹ�G�.�=o\\�{]�\u001f�֩��-�\u000e��\u0003K\\���\u0012�\u0012�N(!*P�R\u0014��z�#�[���d&�w��a\u0010���S. O!�[PZR�ܥ�)\u0000u�OAV��[+�4��Yv���\u0000_p��*��E\u0014P\u0005\u0014Q@WuĹ,�\"·��%ܥ7 \u000f��4\u0015���XBU�^*F ;v�����j$\b��=\u0000\u001d�Q�'�'�Q��$�m���eO˶Jnj\u0018O�t'!h\u001e��+\u001e�S�.-^�&e��e%��dT���aG\u0004��񌎕�G>�%}��w���g��U���\u000e�\u0007h�ҧ ; '#�\u0006��s�U�W���Q��;\u0019�-0��\u0005��儍�HJ����UFtU�0K)b#泌�+�\b-� K�\u0001*P!C\u0003\u001e\u0007 RN\b=H��Hk�=�\u0005j\b \b�ZP_C��դ��*�J�\u000f\u001d�\u0004T}��w��a�~\u0013�2Yu���[�w\u0014\u0010@+V~F8�Q֤5���ޭ?\u0001Awk� �9-4�\u001cy^ JI�� ��\u0017���)��9�y�h�\"Dv�h�\u0012\u0016��#\"�+�3(�\u001d�Z\u0018m��$z���J�����(��\u0012db�(�\u000f� (�����&��2�u���R\u0014�o �r�\u0012\u000f�]/䚄���+;��\u0012В}J;O�1��\u001a4�Uej�p�py�ʅ%@��h�\u001fvj�懴JR�����\u0007� ��P>\u0007���e�����tN'Em�t �\u0014=��X\u0019Ty�g���_�g���Z���ך���1����6�\u0015���\\${�W\u001d3���^���'�g�xKk�� \u001a���%v\u001b���Y\u0003�\u001feG=t�֏���ͧ��Ai�S�u���;���[������z= �n�&���e�~��OY\\�\\b��H\u001b �\u001cW\u0016�\u001fd�OL�\u0011 r\u0010\bJ��V\u0001\u0018 ����\u0000V?���W������\u0005|����#��2��\\}[O�G\u0003�\u0002��z�Φ\u001cm\u000fHʒR\u0014��FGQ��E�J��6�d�~R",
+          "rawText": "新鮮現打果汁，營養活力滿滿果汁在7-ELEVEN限定門市販售中~",
           "startsAt": "20230116",
           "endsAt": "20261231",
           "officialOrder": 60
@@ -10298,7 +10348,7 @@
           "sourceUrl": "https://www.7-11.com.tw/form/0718sala.pdf",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/231227/2023/1222sala.jpg",
-          "rawText": "以水耕生菜及芝麻葉等生菜食材，搭配新鮮高價值主食，沙拉醬則是使用義大利PURE純橄欖油，讓您享受生活從莎拉開始~；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x���M��\u0011��\u0003��qm ZV\u0015?��\u0002��0b�@ /��\"� � \u0004�\u0003;���(�[��\u001e~岳[3�W$\u001fR���^_ �d'\u001bf�z���\u0016'\u0007nv��?�������ח�㟧���w�?�&��Ӵ����o~����~}Q���\u0001��@O��̒j�~r\u000eX$*:=��?�*��ׯ/0�~��l��\u001cf�\u001fp g\b�����\u001d'yu�����������_���Uj������\u0005�0}�)�s�&� α\u0015v���_�\u0007��\u0001pm1L߼�|9XMg �$���n�\u0003�.�¹l���ͻ�a�M�u��>����ɺ�P�.�3�Y'�P���*]�N�%��\"�Kq���$��\u0003�ݷ\u0007D�\u0015\u000e�7Fi�z�>���n_}�ڷ����\u000f�J�X�;޳Ot�b��Q̡�tN\u0013&Y�N���T��F��6��\u001d}���n9\u0016�K��sSm��)��Tlc\u00186U���ƠB�ҥY�\u001dSe\u0017���N�\u0017ZM�9 ߻ĵ���]�τ�5�Z�˒���\u0018{�\u0017g����ey�� ^� ^B��\u0007ox�F\b%i=\u0000^� �\u001b��! F�=H���dg݌Y�w�� \u0013]��� �\u001eO��.�B��n�$tg�c(*�~H2>tC�i�$�~\u001d�T � �z��z?��\u001f�0u�f�1G�'�\u001c��\u00070Gv�~8\u001f���R� ��V�сvб�.�����AG\u0007� :�\u0019t��6��+K\u000f���Bٺ\u001b� �q�0�]�\u0019� 3B}�y\u0000�Gq��\u0007`Fv�q�\u001f߼=,|oC�I�J;ڢ�� �������\\7��f�\u0011��v�9[$T?@:� ]���M�׭�\u0013�[���V��\u0005e7�A�\u0016��\u0015 �\u001fp��݀�\u0001G��G=�9*\u0002�\u001f\u0000\u001cمʓ���ȱ��C �\u0005������@�4\u0019s��;���qH�G?�7M\u0019�`�|Zv��gJ���|yl R�-;�=��씂vcu>�?9Z�\u0012���N��Y\u0005>��!�>���\u0016>�k\u0011��/�= �麹z�G�\u000e��\u0014�\u001c�\u000f�`�|\u001c٦n\u0000l�\u001f\u0017��,c�����\u0014��NT> �)D��a��ZD:>?\u0007�����N�����KyR\u001a�\u0017G��)��`\\�GS�G]����qى��Q\u0018��\u001d圷\u0012!\u0003�N�\u0011]�\u0012�ct�n\u001c-�\u0013a{Ḑ߈�wi\u0015�\u0001\"��(�QBkc\u001a�hPL��IX�S&h.�F�\u0005���[\u0015�\u0007j�Q�~�k/�\u0016��iS>9\u0019��������kJ''�53f���bpD��[��PA�|\u0013\u0006���T?���� ��X�\u0019��Uu�\u001e\\vbh�&+]\u000ek\u000f�����q\u0004d/�ӧ�t6t)\u0016��@�8��]����tS_��ި,=BO{\u0017��IgO��\u0003:W���|\u001c���CV_��**\u000fف�q\ba�N#���w�u�B����H����00�}h\u000en��K�����>\u0010�T| ]V�G'�4w>h��R�]}; 5�r�=RJ.�0쪨*O�.���B\u0013X{��\u000f����;P=\u000e֥����fd�շ��[_~n #�� �I�����\u00120��\"ch.$�{x�U=j�\u0018\u0000�|y\"\u001f($� n�\u0005��B�]}�0�\u0002R,���Brхʺ�r���G\u001ez\u0004!1 W��� r�{� �Lh dB�\u0014�*D~�Lh dB�f� !\u0003L&�\u00052!^+]UH��do�LH�z�u� ��\u0016i��2�-� 12aU�0Ov dB\u0004 �\u0006{��-� q��l\u0005w��\u0002��R�d3 � �R@ 1\u001ey�+-r�5�w![ �l���� }�6��\u0003@&]� endstream endobj 6 0 obj > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 18 0 obj > endobj 19 0 obj > endobj 20 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 21 0 R/Group >/Tabs/S/StructParents 1>> endobj 21 0 obj > stream x���[�%�\u0011��\u0007�;���`�J�+ sn&&�\u0018/�a�C\b�!�\u000eN\u001e���R_N���H%\u0005c�N���HU]�����ߟ�\u001c(��O�x;Y�7S�����������������O�������L�ӧ�t9O\u001f���O���� �_HE�\u0018��7��\u0014Z;�D3���5�\\�?O\\ >���2}��7��󷟾ZuO���>�̔��?gqM����q �*?}���I�\u000f�!��Ǡ�o�����5�9���/������TS�T �+;��V�\u0006�/\u001f����!��ܥ�W�0�/\u001f��\u0010\"�����\u0019$� ��� �0D�!4���^\b�\u0014�!���~�d�M�Ew�����_����vyZ�铿_�/��m\u001eMU���|�[ \u0017Gӈ����h:�0���\u0000\u0013�) �z\u001ag\u001f�=�=�{*�\"��\b�$�Rf�hwf��\u0019�`UWY�g&����P�LL=\u0007Յd��\u001e ��*�� MHag���g��\u001c���TK�\u001f�\u0019>�V\u001a�F\u0004ʴr;�'��Rn0���ҍ3�~e��\u001b9��PU�\u001bGA\b��\u0015� S��@��\bP�@�\u0001��S�`Շ[��U��re�¢�ż����_6!�k�a�y\u0000��.��)g�]='.� ���a�y�\u0014��'���\u0000b�֘/�u�I#�A�D6!c\"K\u0017��RM���D6�n& b&b�9� \\���2 0\u0011�B�|�|h�����ض8�9 �n�2� �1\u0011Ռ�&T���Ȇ��DA�DL�ˇ\u0018�蒥ڋ0�D| ����ԇ3\u0002�;Y��I\u0010�(%$��NH[a�\u0017TU�����ݔ\u0014Ŕ��� �!\u001a�\u001e��\u0001J�S��\u001e�����Qly��s5�RLʝkwL��\u0014�� U�~L�6vcR\u0014c\u0012S���\u0000Uު�\u0000&�)4�.�o�ѿ{${z�`�����,��G��;Osh�l��#���GI�GL}IY$�U�\u0007��O��|�/#�����\u001cd/f�GWU\u001e� \b�\u001c��\u001c��/�#�tU�\u0011\u000ebS��n���X�������'�b\u0006�Z\u0001������X�AH\u0003 ���\u001bB9\u0003�깛\u0004B2�#Y�#\u0010�����\"'��n�$e_��܀�& \u001eF��\u0016��\u0018\u0012h��j�\u00011Zw\u00141z��������s\u0018-@�U�\u0005=@>|\u0012�V�Ս���z�\u0007�p�\\ �D�R�A\u001fUڂꝻ����9\u0018� ��\u0014�\u000e���������\u0003��'Q\u000ffvc�������\u0010�R�A����\u0006e^\u0011n�\u0003\u0002\u0018h�F����\u0004-�\u001a&��\u000f\u0004\u001b�1\u001ci��h\u001d��� �\\\u0013�Ý+�y���NJ5��~�\u0012��\u0015�]C�\u001fk\u0010�V�;�'�\u001a&�6\u0010WԵ\u0007��O�s\u001f�p*�u�Ч��k�;- n�& ܑ(_m�n����~i4�U���������{\u0001L��'�tL�I4⿺�P|�\u0003�\u001e�������i���L�s�锁�iԱ\u001f����L>\u0007�\\�Z�#��&�\u0018\\\u00024�-�ێ3���ةH��\u0006��\u0011��_s���\u0014�L�;d-G��&z\u0018�6��nȒ7_3��A 1B��\u0001F���$�:�΃\u0019-e-\u0013\u001cc-\u001b�ug\u001c\u0006��M\b��%o�f�s\u0003.e��\u001eC�H�5�����s�FV�Bm\\ڑ+C���j\u001f �P\u001b\u000f��%o�f�s:��t=\u001dG���$��1��E��(n�6�2z�Ƴ���?����u�\u0014%o�f�sHs�Q��Fz��$:\u001f�x8�\u000f%P՟Ӕ2�1qg&^\u001a����D,��M�j&�t���]*0�R�'����f�p�{\\Q�\u0015�U\u001b0����K��ƛ\u0015`��ڀU�7�r\b��/���֟\\���j6��ۥ��Ur�\u001b�}Ր��0k\u001b�:�@_5%���0���w���j�z�~���MA�t\u001a6e�e+������\\�'i��{�!�v������\u0003Ru�~:����\u001e �{�w��?���\u0003a�\u0007�M�q�H>|�Q�|q�5x�]�/y�n\u001e& 4^�\u000fk\u0019��v�97��˫���\u0001\bbS��f&V�_��?��e��#�T �7S3���\u0010-6tS�I4:P�Ӟ�-C\u000f��3��V�`��Gs����;\u0017���h�\u001b��|����7��5�I�'�xT��9\u001ez�\u00057�~x~����&e�D�l�[83��p�����yBt�D�\u0002;�g}��d��&��ߧ�bO�\u0010��~��y��ӒJ\u001f��\u001f�wqf��\u0016Q�\u0012� ��s��?�h{��%%O�%���B)-�\u000f-e�W��*`P�]d���ȦP׈�# ���}�B��� 9�(dSP��f��\u0010�m�\u00142G!\u0007�\u001a���K�nX����Ο���γ;�P~�Be1\u0014*��X�B�8�8���2���q.��6\u0018 J\u0017*��P���T���B��K� -�B�X����\u0014�Be1\u0014*:��U\\J�(�U� �\u0006.D\u0015�t�B!�n^ �P\b\u00077�� ���j(��)=��l(=�\u001a !Rp�\u0011!��^ �\u0010���o �?8{1\u0014B�\u0004������������&rRd݅VC!\u0014�\u0002(�̃\u0010�\u0005[\b-�B�G�15�\u0010\u0016B��\u0010��;5�0*S\b-�B\b�¦�!Z(�\u0016C!DkSh �pp�b(��o;�&(��\u001a��M��l\u001b\\���P\b���t6-饳WC!�R�����٫�\u0010��v�5�t�j(�L\u00148\u001b����P\b�i;\u001b��CbB�� a�y���\b#U�Bh1\u0014B\u0011�i y�~��b(��S>��FД ��P\b�I7���_!�\u0018 !��6� \u001d��\u0018 !\u0002�x\u0010zXi�{\u000f�^ �\u0010���6�y,��\u001a��!N::�aD�e*��\u001a !2��\\(��\u001a !�%�\u0014\"\u0016*��\u001a !���� mj g��B�x��l����q5\u0014B�L�7F\u0004�C� �\u0006.�M�7FD;��w��b(�\b�lsD�C�\u0010Z �\u0010�Ql��R�+�\u0016C!D�d�BhJg��B\bA�l�\u0007g/�B�Lmgk88{1\u0014BZ��M4\u0014 �Z \\��(z�\u0018Q��A� Y %g��u�Q�u��?\u0015�\u0002� endstream endobj 22 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 23 0 R/Group >/Tabs/S/StructParents 2>> endobj 23 0 obj > stream x���]�$�\u0011��\u000f��Зk��*U� \u000e ��cbb��B.�\\�`/�x�����ԭ��zf��\u0004gs�d�i��*=R״�x}� �L� eh\"2¨ɂ\u0015v����/�v���2��iz{{���O�I~�0\u001dϧ�������^_`��*R8\u0017T�b\u0015/�hQqj���[\u0016� �u����������§��SA����F���wRH���z'�7�\u000f��\u001fr�VFH�hz�P;2\u0012K�ԑ3�J�M/_�KSx�J]fu�=�@x��BeC���>� �\u0016��OR\u0002}�o���?���[#�/�R�u5\u0003�R�wk\u0006�P{k�ٗ�M�F �� ��\u0006n��A�\u001e�))�\u0001\u0007�\u0001T, 0u�݌ �S���6k�o�T�\u0012��j����o��ax,E�~\b2�]k}���\u0019�\u0012�0W�v�\\��\u0000\b�C�8\u001b(\bx� Ϋ��C�j���Yw���I�ɍ��H�5�E�~P2Nu��j&�D=xL�\b|Qz\u0000��!���Y�\u0007\u001eӶ��\u001f�yL[��\u0019U�\u0001z�nE+c�V��\u000e�&��K\u0001��1�\u001b��\u0019�\u0012�P�y��d�r\u001c��t\b�-W'��F�e�� ��&'Z~�]��\u0010�Z��V�2����Wؑ���\u0016�ً�k7{a3{%��x\u0004�,=�^�\u0010j��dՑ��J\u001dI+��\u001apa+p\u0019� �½\u0017n��r?p\u0019����������\u001a�u���\u0013\u0003��\u000e�k�/�or����m��N�\u0000eQy����+j��M�ӻ� 2�\u0014�F�*\u0019�0]цU\u0011���{�+�ԌURmX��E�챨 ��G\u0000h\u001bB��o> �ᷙ��ne\u001d�V�62\u0017/�;Ձnl�^@����؛�r,�y\u0015/��H7v2�ʩ`�����I~9��\u0003\u000e�7�\u001bO�C�\u0010e�~�\u0001���� ��`o��A\u00129c��3҂� �25�Au \u0011��T\b� �u���q�˄�@&�@����� ��L�ha|mh M>\u0013Z\u0003�\u0010�dU\b��eBk \u0013B\u0012T\u0015\u0002�K�\u001aȄ\u0018��N�n�e��%{ dB���&[��1Kv �B�9i��+�\u001dS��\u0018Ȅ8$�W�m��\u0018Ȅ\u0018��*�,�%;\u00062!��j�\u0015�i�d�@&ļTO6p�K�1\u00062!F&c*W\u0004�C>\u0015��T(���\\\u0011o���7\u0011Z\u0003�\u0010#\u0013U��q�fBk \u0013b>r�+\"�~��\u001aȄ\u0018�TU\bU��\u0018Ȅ\u0010\u001a� f��5� q��l �d��LH�z���l\u0006Z1� 1\u001e9C�+��5�w!k ���_��\u0017�9n��\u000f,�\u001cG endstream endobj 24 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 25 0 R/Group >/Tabs/S",
+          "rawText": "以水耕生菜及芝麻葉等生菜食材，搭配新鮮高價值主食，沙拉醬則是使用義大利PURE純橄欖油，讓您享受生活從莎拉開始~",
           "startsAt": "20230208",
           "endsAt": "20261231",
           "officialOrder": 61
@@ -10673,7 +10723,7 @@
           "rawText": "支付工具：OPEN錢包綁 中信銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋14.1萬點) (12月名額已額滿)；官方活動詳情：【OPEN錢包】綁定中信卡享10%元回饋！",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 42
+          "officialOrder": 43
         },
         {
           "title": "OPEN錢包綁 國泰銀行｜7-ELEVEN 回饋",
@@ -10695,7 +10745,7 @@
           "rawText": "支付工具：OPEN錢包綁 國泰銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋22.2萬點) *2024/10/18起，於7-ELEVEN實體門市，暫停遊戲點數交易 (12月名額已額滿)",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 43
+          "officialOrder": 44
         },
         {
           "title": "OPEN錢包綁 富邦銀行｜7-ELEVEN 回饋",
@@ -10714,10 +10764,10 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 指定通路消費享5%回饋 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
+          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 指定通路消費享5%回饋 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 44
+          "officialOrder": 45
         },
         {
           "title": "OPEN錢包綁 玉山銀行｜7-ELEVEN 回饋",
@@ -10736,10 +10786,10 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopinfo?sno=8019",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢",
+          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢；12月活動點數已兌換完畢",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 45
+          "officialOrder": 46
         },
         {
           "title": "OPEN錢包綁 聯邦銀行｜7-ELEVEN 回饋",
@@ -10761,7 +10811,7 @@
           "rawText": "支付工具：OPEN錢包綁 聯邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$100，享OPENPOINT 10%回饋，每人每月回饋上限100點。(每月總回饋48萬點)；官方活動詳情：提醒您！；官方頁額滿狀態：7月活動已額滿；8月活動已額滿；9月活動已額滿；10月活動已額滿；11月活動已額滿",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 46
+          "officialOrder": 47
         },
         {
           "title": "OPEN錢包綁 兆豐銀行｜7-ELEVEN 回饋",
@@ -10783,7 +10833,7 @@
           "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點)；官方活動詳情：::: 首頁 個人金融 信用卡/支付 刷卡優惠 優惠總覽 OPEN錢包綁定兆豐卡最高10%回饋 展開社群列表 分享至Facebook 分享至Line OPEN錢包綁定兆豐卡最高10%回饋 活動期間：115/7/1~12/31 #行動支付 #全區 更多優惠 優惠內容 兆豐卡綁定OPEN錢包於7-ELEVEN實體門市單筆消費滿200元享 10% OPEN POINT點數回饋。 ※每OPEN POINT會員帳戶每月回饋上限OPEN POINT點數50點。 ※每月總回饋上限33,000點，額滿活動即提前結束，詳OPEN錢包官網公告。 ※11月活動已於115/11/6 PM6:48:23滿額。 注意事項 本活動需使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市消費方符合 OPEN POINT 回饋資格，不適用本行政府網路採購卡。部分門市不適用 OPEN POINT App 綁卡交易，請依各門市現場與統一超商官網說明為準。活動期間每 OPEN POINT 會員帳戶每月回饋上限 OPEN POINT 點數 50 點，活動回饋上限不含原統一超商之基本 0.33% 點數回饋。 活動期間每月總回饋上限為 OPEN POINT 點數 33,000 點，如達當月回饋總上限，即停止優惠，提前結束當月活動。 OPEN POINT 為統一超商發行之紅利點數業務， OPEN POINT 點數之累積與使用說明，請參閱 OPEN POINT 網站。 OPEN POINT 10% 回饋計算方式：四捨五入至小數點後二位；符合活動資格之點數將於消費確認後匯入消費卡片所綁定之 OPEN POINT APP 帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 OPEN POINT 恕無法指定入點時間、轉讓、折現或兌換其他商品。回饋當下符合條件之兆豐信用卡 ( 含 VISA 金融卡 ) 須為有效卡。 本活動回饋消費計算以活動期間內「消費日」為準且限於活動結束後次月 10 日前請款。信用卡一次付清或分期交易皆以交易日為準，採單筆計算回饋，幣別以新臺幣計 ( 以元為單位，元以下尾數採四捨五入 ) ，分期交易以該筆交易總額計算。 本活動每月之定義為當月 1 日起至當月最後一天。 除另行公告之消費活動外，使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市之消費，不享信用卡紅利點數、現金回饋及各產品各項消費回饋。 消費金額排除菸品、濾嘴、代收代付 ( 如雙北垃圾袋、環保兩用袋、郵票、電話卡等 ) 及受託代銷類商品 ( 如 : 遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、 21 世紀複合店等 ) 交易，其餘不適用品項請依各通路現場與統一超商官網公告為準。 參與本活動應使用具備 Android 作業系統 5.0 以上或 iOS 作業系統 12.0 以上的手機，並請將 OPEN POINT APP 應用程式及手機內建瀏覽器更新至最新版本。 本活動以實際成功交易計算，若因付款失敗、交易取消、退貨，該筆交易將不列入計算範圍。 詳細 OPEN POINT 使用方式及注意事項依 OPEN POINT 網站公告為準，本行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商店提供之商品或服務內容有任何爭議，請逕與統一超商尋求協助。 本行並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽特約商店尋求解決，如無法解決，得要求本行就該筆交易以『帳款疑義之處理程序』辦理，不得因此拒付信用卡款項。 本行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 本行及統一超商保留解釋、變更、及終止本活動的權利。 您可能有興趣 活動期間：115/7/1~12/31 icash Pay 最高11%回饋 活動期間：115/1/1~12/31 Trip.com&#183;機票/訂房最高現折7% 活動期間：115/7/1~12/31 每週三 出發期間：115/7/1~116/6/30 易遊網&#183;週三機票狂歡日滿額現折800元 活動期間：115/1/1~12/31 AsiaYo&#183;最高現折NT$800 優惠總覽 謹慎理財 信用至上 循環利率依本行「新臺幣一年期定期儲蓄存款固定利率」加碼年息1%~15%，上限15%，基準日：114/1/1。預借現金手續費：預借金額X3%+NT$150/等值之約定外幣；網路申辦：預借金額X3%，最低NT$100計。其他費用依本行網站公告。；官方頁額滿狀態：11月活動已於115/11/6 PM6:48:23滿額",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 47
+          "officialOrder": 48
         },
         {
           "title": "OPEN錢包綁 LINE Bank｜7-ELEVEN 回饋",
@@ -10805,7 +10855,7 @@
           "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點)；官方活動詳情：LINE Bank",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 48
+          "officialOrder": 49
         },
         {
           "title": "合庫指定 icash 聯名卡｜7-ELEVEN 回饋",
@@ -10826,7 +10876,7 @@
           "rawText": "支付工具：合庫指定 icash 聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：指定icash聯名卡(LOGO版、卡娜赫拉(粉))之icash2.0功能消費享3% OPENPOINT回饋(每卡每月回饋上限100點。當期帳單需符合消費門檻資格)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 49
+          "officialOrder": 50
         },
         {
           "title": "uniopen 聯名卡｜7-ELEVEN 回饋",
@@ -10848,7 +10898,7 @@
           "rawText": "支付工具：uniopen 聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：uniopen聯名卡icash2.0自動加值回饋10%。每戶每月回饋上限50點，每月回饋總上限25萬點 (需當月登錄，限icash Pay會員享有)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 51
+          "officialOrder": 52
         },
         {
           "title": "icash Pay綁 綁國泰icash聯名卡｜7-ELEVEN 回饋",
@@ -10870,7 +10920,7 @@
           "rawText": "支付工具：icash Pay綁 綁國泰icash聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：國泰icash聯名卡，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限20萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 52
+          "officialOrder": 53
         },
         {
           "title": "icash Pay綁 綁元大信用卡｜7-ELEVEN 回饋",
@@ -10892,7 +10942,7 @@
           "rawText": "支付工具：icash Pay綁 綁元大信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：元大信用卡，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限12萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 53
+          "officialOrder": 54
         },
         {
           "title": "icash Pay綁 滙豐信用卡｜7-ELEVEN 回饋",
@@ -10914,7 +10964,7 @@
           "rawText": "支付工具：icash Pay綁 滙豐信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：滙豐信用卡(不含公司卡及商務卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限10萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 54
+          "officialOrder": 55
         },
         {
           "title": "icash Pay綁 兆豐信用卡｜7-ELEVEN 回饋",
@@ -10936,7 +10986,7 @@
           "rawText": "支付工具：icash Pay綁 兆豐信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：兆豐信用卡(不含商務卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限6萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 55
+          "officialOrder": 56
         },
         {
           "title": "icash Pay綁 一銀icash聯名卡｜7-ELEVEN 回饋",
@@ -10958,7 +11008,7 @@
           "rawText": "支付工具：icash Pay綁 一銀icash聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：一銀icash聯名卡(不含宜蘭認同卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限5萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 56
+          "officialOrder": 57
         },
         {
           "title": "icash Pay綁 合庫信用卡｜7-ELEVEN 回饋",
@@ -10980,7 +11030,7 @@
           "rawText": "支付工具：icash Pay綁 合庫信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：合庫信用卡(不含商務卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限2.5萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 57
+          "officialOrder": 58
         },
         {
           "title": "icash Pay綁 陽信信用卡｜7-ELEVEN 回饋",
@@ -11002,7 +11052,7 @@
           "rawText": "支付工具：icash Pay綁 陽信信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：陽信信用卡，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限1萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 58
+          "officialOrder": 59
         },
         {
           "title": "icash Pay連結 台中銀帳戶｜7-ELEVEN 回饋",
@@ -11024,7 +11074,7 @@
           "rawText": "支付工具：icash Pay連結 台中銀帳戶；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：台中銀行帳戶，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限1.5萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 59
+          "officialOrder": 60
         },
         {
           "title": "icash Pay綁 中信uniopen聯名卡｜7-ELEVEN 回饋",
@@ -11046,7 +11096,7 @@
           "rawText": "支付工具：icash Pay綁 中信uniopen聯名卡；活動期間：115/09/01~115/12/31；7-ELEVEN 消費：中信uniopen聯名卡單筆消費199元享加碼4% OPENPOINT回饋 (每戶每月回饋上限150點，每月總上限300萬點)。(疊加集團通路採點任務最高達11%)",
           "startsAt": "20260901",
           "endsAt": "20261231",
-          "officialOrder": 60
+          "officialOrder": 61
         },
         {
           "title": "icash Pay綁 玉山指定信用卡｜7-ELEVEN 回饋",
@@ -11068,7 +11118,7 @@
           "rawText": "支付工具：icash Pay綁 玉山指定信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：玉山Ubear卡、icash聯名卡消費登錄享6% OPENPOINT回饋(限正卡，每戶每月回饋上限200點，每月於玉山官網登錄限6000名)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 61
+          "officialOrder": 62
         },
         {
           "title": "中國信託 uniopen 聯名卡｜7-ELEVEN 回饋",
@@ -11090,7 +11140,7 @@
           "rawText": "支付工具：中國信託 uniopen 聯名卡；活動期間：115/09/01-115/12/31；7-ELEVEN 消費：最高11%回饋(一般消費1%回饋無上限+統一企業集團加碼2%每戶上限500點/月+踩點任務單筆滿199元(含)最高4%每戶上限500點/月+icash Pay單筆滿199元(含)加碼4%每一icash Pay會員上限150點/月、每月總回饋上限300萬點)",
           "startsAt": "20260901",
           "endsAt": "20261231",
-          "officialOrder": 62
+          "officialOrder": 63
         },
         {
           "title": "悠遊卡｜7-ELEVEN 回饋",
@@ -11112,7 +11162,7 @@
           "rawText": "支付工具：悠遊卡；銀行／卡別：JCB悠遊聯名晶緻卡；活動期間：115/01/01-115/12/31；7-ELEVEN 消費：JCB晶緻等級以上（含極緻）悠遊卡自動加值10%現金回饋，上限50元，每月限量37,000卡",
           "startsAt": "20260101",
           "endsAt": "20261231",
-          "officialOrder": 63
+          "officialOrder": 64
         },
         {
           "title": "Pi 拍錢包｜7-ELEVEN 回饋",
@@ -11134,7 +11184,7 @@
           "rawText": "支付工具：Pi 拍錢包；活動期間：115/12/1~12/31；7-ELEVEN 消費：限定支付：使用 Pi 拍錢包綁定指定銀行 (玉山、台新、聯邦、中信) 信用卡付款【回饋計算依照活動官網公告為主】 活動方案： 活動一： 115/12/1~12/6 活動期間內，持 Pi 拍錢包綁定指定信用卡，至7-ELEVEN購買指定商品單筆實付金額滿999元(含)以上，立折100元，單筆限1次，總數1.25萬筆。 活動二： 115/9/1~12/31綁定中信ALL ME卡筆筆再享最高3%中信點 活動期間內，持 Pi 拍錢包綁定中國信託ALL ME卡至7-ELEVEN消費，筆筆享3%回饋 (每戶每月上限300中信點)。 活動詳情請見官網",
           "startsAt": "20261201",
           "endsAt": "20261231",
-          "officialOrder": 64
+          "officialOrder": 65
         },
         {
           "title": "街口支付｜7-ELEVEN 回饋",
@@ -11156,7 +11206,7 @@
           "rawText": "支付工具：街口支付；活動期間：115/7/1~12/31；7-ELEVEN 消費：活動內容：在街口支付APP繳費滿1,000即贈20元 統一超商街口券 (每月總名額55,000名)。 活動領券限制與詳情請見官網 活動詳情請見官網",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 65
+          "officialOrder": 66
         }
       ]
     },
@@ -11165,7 +11215,7 @@
       "logo": "/logos/taiwan-pay.png",
       "color": "#b22637",
       "focus": "台灣 Pay、TWQR 與銀行合作通路回饋。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【台灣行動支付APP】手機門號就是帳號，「號」運連連抽 888！",
@@ -12231,7 +12281,7 @@
       "logo": "/logos/gama-pay.png",
       "color": "#f58220",
       "focus": "橘子支付官方活動、公告與服務異動。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "📢 台中市 | 智慧停車無紙化，綁定橘子支付繳費享6折優惠 🚗",
@@ -12640,7 +12690,7 @@
       "logo": "/logos/opay-icon.png",
       "color": "#1388c9",
       "focus": "歐付寶 O'Pay 官方好康活動與合作通路。",
-      "freshness": "官方來源檢查 2026/12/01；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/02；依官方更新順序排列",
       "campaigns": [
         {
           "title": "活動專區 - 歐付寶O'Pay第三方支付",
