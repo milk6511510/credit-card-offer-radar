@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:22:16.424Z",
+  "updatedAt": "2026-12-08T03:52:43.762Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -3510,7 +3510,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "街口支付",
@@ -3520,7 +3520,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "悠遊付",
@@ -3530,7 +3530,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3540,7 +3540,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "icash Pay",
@@ -3550,7 +3550,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3560,7 +3560,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "全盈+PAY",
@@ -3570,7 +3570,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "OPEN錢包",
@@ -3580,7 +3580,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "7-ELEVEN",
@@ -3590,7 +3590,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "台灣 Pay",
@@ -3600,7 +3600,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "全支付",
@@ -3610,7 +3610,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "橘子支付",
@@ -3620,7 +3620,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -3630,7 +3630,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -3640,7 +3640,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     }
   ],
   "source": {
@@ -3650,7 +3650,7 @@
     "counts": {
       "一般回饋": 24,
       "金融／綁卡回饋": 84,
-      "交通／旅遊回饋": 20,
+      "交通／旅遊回饋": 21,
       "超商回饋": 41,
       "新戶優惠": 35,
       "餐飲回饋": 18,
@@ -3659,13 +3659,13 @@
       "最新資訊": 20,
       "會員回饋": 6,
       "生活服務": 1,
-      "金融回饋": 15,
+      "金融回饋": 16,
       "交通活動": 21,
       "iPASS MONEY 活動": 2,
-      "指定通路": 2,
+      "指定通路": 1,
       "便利生活": 14,
       "OPEN錢包回饋": 14,
-      "主題活動": 17,
+      "主題活動": 16,
       "精選美味": 9,
       "嚴選商品": 1,
       "icash Pay／icash 回饋": 13,
@@ -3680,9 +3680,9 @@
       "url": "https://www.7-11.com.tw/include/SalesPromo.xml?12",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "status": "ok",
-      "detailPagesChecked": 35,
+      "detailPagesChecked": 34,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-07T14:21:21.835Z"
+      "checkedAt": "2026-12-08T03:52:20.770Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -3692,17 +3692,17 @@
       "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 4,
-      "checkedAt": "2026-12-07T14:21:21.835Z"
+      "checkedAt": "2026-12-08T03:52:20.770Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "status": "partial",
-      "note": "7 筆活動明細無法讀取，保留官方列表資料。",
+      "note": "1 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 41,
-      "detailPagesFailed": 7,
-      "checkedAt": "2026-12-07T14:22:16.399Z"
+      "detailPagesFailed": 1,
+      "checkedAt": "2026-12-08T03:52:43.731Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -3711,7 +3711,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-07T14:22:15.654Z"
+      "checkedAt": "2026-12-08T03:52:43.701Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3719,7 +3719,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 87,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3727,7 +3727,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 87,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3735,7 +3735,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 87,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3743,7 +3743,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 87,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3751,7 +3751,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 87,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3772,8 +3772,8 @@
       "url": "https://mkt.jkopay.com/sitemap.xml",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
-      "detailPagesChecked": 90,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 91,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3781,7 +3781,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3795,56 +3795,56 @@
       "url": "https://www.icashpay.com.tw/advertMessage/index?page=1",
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 45,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 46,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "icash Pay 官方活動",
       "url": "https://www.icashpay.com.tw/advertMessage/index?page=2",
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 45,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 46,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "icash Pay 官方活動",
       "url": "https://www.icashpay.com.tw/advertMessage/index?page=3",
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 45,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 46,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "icash Pay 官方活動",
       "url": "https://www.icashpay.com.tw/advertMessage/index?page=4",
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 45,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 46,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "icash Pay 官方活動",
       "url": "https://www.icashpay.com.tw/advertMessage/index?page=5",
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 45,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 46,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "icash Pay 官方活動",
       "url": "https://www.icashpay.com.tw/advertMessage/index?page=6",
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 45,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 46,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "icash Pay 官方活動",
       "url": "https://www.icashpay.com.tw/advertMessage/view/id/2540",
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 45,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "detailPagesChecked": 46,
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -3852,7 +3852,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -3860,7 +3860,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 511,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -3868,7 +3868,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 511,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -3876,7 +3876,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 71,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3885,7 +3885,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "全支付 官方活動",
@@ -3901,7 +3901,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -3916,7 +3916,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 13,
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3924,7 +3924,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -3932,7 +3932,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-07T14:22:16.424Z"
+      "checkedAt": "2026-12-08T03:52:43.762Z"
     }
   ],
   "payments": [
@@ -3941,7 +3941,7 @@
       "logo": "/logos/line-pay.svg",
       "color": "#00c300",
       "focus": "LINE Pay、LINE Pay Money 與官方通路優惠。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【365天優惠不間斷】 天天LINE Pay，好康來配！",
@@ -4428,6 +4428,28 @@
           "officialOrder": 20
         },
         {
+          "title": "【IKEA宜家家居門市】每週六日用LINE Pay，單筆消費滿2,000元享LINE POINTS 4%回饋！",
+          "category": "交通／旅遊回饋",
+          "stores": [
+            "全聯"
+          ],
+          "paymentMethods": [
+            "LINE Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0.04,
+          "cap": 0,
+          "rewardLabel": "最高 4% 回饋",
+          "status": "活動期間 2026/10/03–2026/12/27；官方發布 2026年10月02日16:00 GMT+00",
+          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/34fa3c21-31f5-4966-bbea-a4236d7a0690",
+          "image": "https://linepaytw-cms.line-scdn.net/v0/f248b85abb9a2c4b16be04a642596dbdec6240eca235c2b7aac33831e03721f2.jpg",
+          "rawText": "天天LINE Pay\n 點數回饋\n 任一付款方法\n 【IKEA宜家家居門市】每週六日用LINE Pay，單筆消費滿2,000元享LINE POINTS 4%回饋！\n 發布日期：2026年10月02日16:00 GMT+00\n 活動日期\n 2026/10/2 16:00 -\n 2026/12/27 15:59 (GMT+00)\n ※僅活動期間內的每週六日適用※\n 活動店家\n IKEA宜家家居實體門市\n ※IKEA嘉義城市店僅IKEA結帳機台適用，不適用大全聯及停車場等非開立IKEA發票的結帳處※ \n 搜尋店家位置(請用手機操作)\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內的每週六及週日已註冊LINE Pay的用戶於IKEA宜家家居實體門市現場消費，結帳時透過LINE Pay條碼並選擇使用已綁定的任一發卡銀行信用卡、簽帳金融卡或LINE Pay Money餘額付款，且單筆交易實際支付金額滿新台幣2,000元(LINE POINTS及優惠券折抵金額不計入)，享LINE POINTS 4％回饋！\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
+          "startsAt": "20261003",
+          "endsAt": "20261227",
+          "publishedAt": "20261002",
+          "officialOrder": 21
+        },
+        {
           "title": "【指定計程車】每週六日用LINE Pay，單筆滿200元且單月累計4筆，享幸運轉轉樂機會，抽最高300點！",
           "category": "金融／綁卡回饋",
           "stores": [
@@ -4444,28 +4466,6 @@
           "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/e1545011-f4f3-4a26-ba67-7bb01c447216",
           "image": "https://linepaytw-cms.line-scdn.net/v0/8d2bfbc227356bfb73bdb22d7e15b87f0a9e5f2fbbfe0f565c8413aa5da885ff.png",
           "rawText": "[額滿公告]\n 優惠二：每週六及週日使用台新信用卡或台新簽帳金融卡付款，滿額享LINE POINTS 2%回饋！(十月份活動) 於2026/10/11 11:00額滿。 \n [額滿公告]\n 優惠二：每週六及週日使用台新信用卡或台新簽帳金融卡付款，滿額享LINE POINTS 2%回饋！(十一月份活動) 於2026/11/7 13:00額滿。 \n 任務活動列表\n 天天LINE Pay\n 幸運轉轉樂\n 指定付款方法\n 【指定計程車】每週六日用LINE Pay，單筆滿200元且單月累計4筆，享幸運轉轉樂機會，抽最高300點！\n 發布日期：2026年10月02日16:00 GMT+00\n 活動日期\n 2026/10/2 16:00 -\n 2026/12/27 15:59 (GMT+00)\n ※僅活動期間內的每週六及週日適用※\n 活動店家\n 台灣大車隊、yoxi及Uber\n ※適用台灣大車隊55688 APP綁定付款、「付錢」功能、掃描車內椅背螢幕付款、yoxi App綁定付款、Uber App綁定付款；不適用55899 My Taxi平台等其他付款方式、Uber App網頁版、行程小費及購買Uber One會員※\n 12月任務進度\n 11月任務進度\n 10月任務進度\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 優惠一：活動期間內的每週六及週日，已註冊LINE Pay的用戶搭乘台灣大車隊、yoxi或Uber，透過LINE Pay付款並使用已綁定的任一發卡銀行信用卡或簽帳金融卡支付車資，單月累計4筆且4筆交易實際支付金額滿新台幣200元(LINE POINTS及優惠券折抵金額不計入)，享幸運轉轉樂機會！\n 優惠二：[2026/10/3-11/15]每週六及週日已註冊LINE Pay的用戶搭乘台灣大車隊、yoxi或Uber，透過LINE Pay付款並使用已綁定的台新信用卡或台新簽帳金融卡付款，且單筆交易實際支付滿200元(LINE POINTS及優惠券折抵金額不計入)，享LINE POINTS 2%回饋！\n [台灣大車隊使用LINE Pay付款方式]\n [yoxi使用LINE Pay付款方式]\n [Uber使用LINE Pay付款方式]\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261003",
-          "endsAt": "20261227",
-          "publishedAt": "20261002",
-          "officialOrder": 21
-        },
-        {
-          "title": "【IKEA宜家家居門市】每週六日用LINE Pay，單筆消費滿2,000元享LINE POINTS 4%回饋！",
-          "category": "交通／旅遊回饋",
-          "stores": [
-            "全聯"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.04,
-          "cap": 0,
-          "rewardLabel": "最高 4% 回饋",
-          "status": "活動期間 2026/10/03–2026/12/27；官方發布 2026年10月02日16:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/34fa3c21-31f5-4966-bbea-a4236d7a0690",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/f248b85abb9a2c4b16be04a642596dbdec6240eca235c2b7aac33831e03721f2.jpg",
-          "rawText": "天天LINE Pay\n 點數回饋\n 指定付款方法\n 【IKEA宜家家居門市】每週六日用LINE Pay，單筆消費滿2,000元享LINE POINTS 4%回饋！\n 發布日期：2026年10月02日16:00 GMT+00\n 活動日期\n 2026/10/2 16:00 -\n 2026/12/27 15:59 (GMT+00)\n ※僅活動期間內的每週六日適用※\n 活動店家\n IKEA宜家家居實體門市\n ※IKEA嘉義城市店僅IKEA結帳機台適用，不適用大全聯及停車場等非開立IKEA發票的結帳處※ \n 搜尋店家位置(請用手機操作)\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內的每週六及週日已註冊LINE Pay的用戶於IKEA宜家家居實體門市現場消費，結帳時透過LINE Pay條碼並使用已綁定的任一發卡銀行信用卡或簽帳金融卡付款，且單筆交易實際支付金額滿新台幣2,000元(LINE POINTS及優惠券折抵金額不計入)，享LINE POINTS 4％回饋！\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
           "startsAt": "20261003",
           "endsAt": "20261227",
           "publishedAt": "20261002",
@@ -5717,7 +5717,7 @@
       "logo": "/logos/jkos-pay.png",
       "color": "#eb6a2a",
       "focus": "街口支付官方行銷活動、街口幣與指定通路折扣。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "2026/12/7-12/12 街口支付 x 淘寶雙 12 火熱開跑！",
@@ -6012,7 +6012,7 @@
       "logo": "/logos/easywallet.png",
       "color": "#007c70",
       "focus": "悠遊付官方優惠、交通與日常採買回饋。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "7-ELEVEN 嗶悠遊卡結帳滿$500現折$50",
@@ -7039,6 +7039,28 @@
           "officialOrder": 45
         },
         {
+          "title": "【桃園捷運】悠遊付乘車碼 搭桃捷任一趟送30%",
+          "category": "交通／旅遊回饋",
+          "stores": [
+            "全通路"
+          ],
+          "paymentMethods": [
+            "悠遊付"
+          ],
+          "audience": "not-stated",
+          "rate": 0.3,
+          "cap": 50,
+          "rewardLabel": "最高 30%／上限 50 點／元",
+          "status": "2026/12/08–2027/01/31",
+          "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1795683575",
+          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
+          "rawText": "活動內容\n 活動時間：2026/12/8~2027/1/31\n活動期間：使用悠遊付乘車碼搭乘桃園捷運任一趟，贈悠遊付全通路30%現金回饋券1張，活動期間每會員限回饋1張，總回饋上限1.8萬張。\n※請 下載 最新版本悠遊付APP \n 注意事項\n 1.活動期間使用悠遊付乘車碼搭乘桃園捷運視同參加本活動，為活動參加人。於參加本活動時，即視為同意接受本活動之各項辦法及注意事項，如有違反，悠遊卡股份有限公司(下稱悠遊卡公司)得取消其參加或回饋資格。\n2.本活動回饋券將依活動參加人交易扣款時間排序回饋，發送現金回饋券至悠遊付會員之優惠券票夾，請於悠遊付APP首頁右滑第二頁點選「優惠券」查詢，恕不另行通知。 若交易成功後未收到悠遊付現金回饋券，除有其他本活動辦法及注意事項所指事由，即為本活動已額滿。(公告位置：APP首頁>點擊「悠遊付專屬」按鈕進入活動列表>本活動頁) 。\n3.悠遊付全通路30%現金回饋券使用方式：限於2027/2/15前使用，並以悠遊付單筆支付滿100元(含)以上得使用1張，每券回饋上限50元，詳細使用現金回饋券及回饋方式 請點此 。\n4.若活動參加人因任何理由取消交易，或因帳務爭議、虛偽交易，或其他違反誠信原則之方法取得活動資格者，悠遊卡公司將逕行取消其活動參加資格，且不另行通知。\n5.本活動如有任何因不可歸責於悠遊卡公司之事由，而使活動參加人之資料有遺失、錯誤、未回傳、無法辨識或毀損所導致資料無效之情況，悠遊卡公司不負任何責任與不負通知義務，參與本活動者不得異議。\n6.悠遊卡公司為本活動主辦單位，相關活動辦法及注意事項，如有疑義或爭議，主辦單位有最終解釋權及決定權，並保留對本活動之參加資、回饋資格之最終審核權。活動辦法及注意事項如有未盡事宜，主辦單位得隨時補充、修正或變更，悉以悠遊卡公司官網最新公告為準。\n7.悠活動參加人同意，如因不可抗力或特殊事由致活動辦法或注意事項無法執行，主辦單位有權隨時取消、終止、修改或暫停本活動。\n8.活動參加人如對本活動有任何疑問，歡迎洽 客服小幫手嗶寶 (智能客服提供24小時服務；真人文字客服服務時間為每日09:00~18:00)，我們將竭誠為您服務。",
+          "startsAt": "20261208",
+          "endsAt": "20270131",
+          "publishedAt": "",
+          "officialOrder": 46
+        },
+        {
           "title": "【微風聖誕慶】 悠遊付滿額最高回饋15%",
           "category": "購物回饋",
           "stores": [
@@ -7058,7 +7080,7 @@
           "startsAt": "20261205",
           "endsAt": "20261225",
           "publishedAt": "",
-          "officialOrder": 46
+          "officialOrder": 47
         },
         {
           "title": "高雄捷運掃悠遊付乘車碼 筆筆回饋30%",
@@ -7080,7 +7102,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 47
+          "officialOrder": 48
         },
         {
           "title": "台灣中油悠遊卡/悠遊付加油享回饋",
@@ -7102,7 +7124,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 48
+          "officialOrder": 49
         },
         {
           "title": "台亞加油站人工加油-悠遊付錢包/銀行帳戶最高回饋7%",
@@ -7124,7 +7146,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 49
+          "officialOrder": 50
         },
         {
           "title": "第一銀行悠遊聯名卡 悠遊付享3%刷卡金活動",
@@ -7146,7 +7168,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 50
+          "officialOrder": 51
         },
         {
           "title": "【夢時代週四會員日】 悠遊付滿額回饋30",
@@ -7168,7 +7190,7 @@
           "startsAt": "20260702",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 51
+          "officialOrder": 52
         },
         {
           "title": "【微風週三會員日】悠遊付單筆300送300",
@@ -7190,7 +7212,7 @@
           "startsAt": "20260701",
           "endsAt": "20261230",
           "publishedAt": "",
-          "officialOrder": 52
+          "officialOrder": 53
         },
         {
           "title": "悠遊康是美，週一滿額最高送60元",
@@ -7212,7 +7234,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 53
+          "officialOrder": 54
         },
         {
           "title": "三商鮮五丼-點主餐享蒜味時蔬30元加價購",
@@ -7234,7 +7256,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 54
+          "officialOrder": 55
         },
         {
           "title": "三商炸雞-炸雞獨享餐特價119元",
@@ -7256,7 +7278,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 55
+          "officialOrder": 56
         },
         {
           "title": "福勝亭-卡滋豬排丼定食套餐特價295元",
@@ -7278,7 +7300,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 56
+          "officialOrder": 57
         },
         {
           "title": "三商巧福-點購指定套餐享加價購",
@@ -7300,7 +7322,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 57
+          "officialOrder": 58
         },
         {
           "title": "什麼？手機可以感應悠遊卡，隨時幫卡片加值？",
@@ -7327,7 +7349,7 @@
           "startsAt": "20250217",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 58
+          "officialOrder": 59
         },
         {
           "title": "指定電商｜雙12搶回饋｜$500先用先賺",
@@ -7349,7 +7371,7 @@
           "startsAt": "20261201",
           "endsAt": "20261211",
           "publishedAt": "",
-          "officialOrder": 59
+          "officialOrder": 60
         },
         {
           "title": "momo購物網歡樂年末購｜滿千最高8%｜滿額再加碼$1,500",
@@ -7371,7 +7393,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 60
+          "officialOrder": 61
         },
         {
           "title": "friDay購物｜狂購節來襲最高回饋$2,800",
@@ -7393,7 +7415,7 @@
           "startsAt": "20261016",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 61
+          "officialOrder": 62
         },
         {
           "title": "指定遊戲電商｜滿千最高8%回饋｜最高再加碼拿$200",
@@ -7415,7 +7437,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 62
+          "officialOrder": 63
         },
         {
           "title": "MyCard X 悠遊付 四重好康一次拿",
@@ -7437,7 +7459,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 63
+          "officialOrder": 64
         },
         {
           "title": "91APP合作品牌官網購物｜最高25%接力送！",
@@ -7459,7 +7481,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 64
+          "officialOrder": 65
         },
         {
           "title": "康是美網購eShop｜最高45%回饋 接力再升級！",
@@ -7481,7 +7503,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 65
+          "officialOrder": 66
         },
         {
           "title": "PChome秋冬購物季｜滿千最高8%｜滿額再拿$400",
@@ -7503,7 +7525,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 66
+          "officialOrder": 67
         },
         {
           "title": "限定電商遊戲娛樂｜滿千最高8%回饋",
@@ -7525,7 +7547,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 67
+          "officialOrder": 68
         },
         {
           "title": "博客來｜閱讀豐收季 滿千最高8%現金回饋",
@@ -7547,7 +7569,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 68
+          "officialOrder": 69
         },
         {
           "title": "寶雅線上買｜最高35%回饋 接力再升級！",
@@ -7569,7 +7591,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 69
+          "officialOrder": 70
         },
         {
           "title": "嗶臺北市敬老卡可享扣抵點數泡溫泉!",
@@ -7591,7 +7613,7 @@
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 70
+          "officialOrder": 71
         },
         {
           "title": "嗶桃園市好運卡，享專屬藥妝通路加碼優惠",
@@ -7613,7 +7635,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 71
+          "officialOrder": 72
         },
         {
           "title": "選用悠遊付領臺北市補助款 首筆加發補助金10%！最高回饋300元！",
@@ -7635,7 +7657,7 @@
           "startsAt": "20260401",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 72
+          "officialOrder": 73
         },
         {
           "title": "孕媽咪專屬悠遊付新會員贈$100優惠！",
@@ -7658,7 +7680,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 73
+          "officialOrder": 74
         },
         {
           "title": "拿坡里-Mini雙享餐 特價299元",
@@ -7680,7 +7702,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 74
+          "officialOrder": 75
         },
         {
           "title": "品川蘭-指定套餐特價289元",
@@ -7702,7 +7724,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 75
+          "officialOrder": 76
         }
       ]
     },
@@ -7711,7 +7733,7 @@
       "logo": "/logos/ipass-money.png",
       "color": "#00a6d6",
       "focus": "iPASS MONEY 官方優惠活動與使用條件。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【客家幣再加碼】用 iPASS MONEY APP 領取客家幣，符合條件抽 50 元數位券",
@@ -8396,7 +8418,7 @@
         },
         {
           "title": "微風集團【 TWQR 限定 5% 超回饋】活動辦法",
-          "category": "指定通路",
+          "category": "金融回饋",
           "stores": [
             "微風集團",
             "TWQR"
@@ -8406,12 +8428,12 @@
           ],
           "audience": "not-stated",
           "rate": 0.05,
-          "cap": 0,
+          "cap": 100,
           "status": "2026/6/1 (一) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTINYWBREUA64ayotP",
           "officialId": "GMZTINYWBREUA64ayotP",
           "image": "",
-          "rawText": "活動期間：2026/6/1 (一) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
+          "rawText": "活動期間： 115 年 6 月 1 日 (一) ~ 115 年 12 月 31 日 (四) 活動名稱： 微風集團【 TWQR 限定 5% 超回饋】活動辦法 活動地點： 微風南山、微風信義、微風廣場、微風南京、微風松高、微風臺大醫院、微風中研院受理「iPASS MONEY」及「台灣Pay」交易之櫃位（不適用櫃位詳見附錄，如有異動以微風集團各館公告為準）。 活動對象： 使用「iPASS MONEY」、「台灣Pay」(透過參與金融機構「行動銀行APP」或「台灣行動支付 APP」)至活動地點消費，出示付款條碼(即被掃交易，限金融卡/帳戶)進行支付之用戶(以下簡稱用戶)。 活動內容： 微風會員於活動期間在活動地點消費，出示「iPASS MONEY」或「台灣Pay」付款條碼進行支付，單筆消費滿 2,000 元(含)以上即贈【100 元微風電子酬賓券】乙份(可累贈)，每筆交易回饋上限 5 份，每日每會員限回饋乙次(不可拆付)。 參與金融機構： 「台灣Pay」參與機構(金融卡/帳戶)：透過「行動銀行」APP 或「台灣行動支付」APP 之參與機構如下，如有更新則以「台灣Pay」 官網 為準，不另行通知。 (一)「行動銀行」APP 之參與機構： 臺灣銀行、土地銀行、合作金庫、第一銀行、華南銀行、彰化銀行、上海銀行、台北富邦(Fubon+)、高雄銀行、兆豐銀行、全國農業金庫、臺灣企銀、台中銀行、京城銀行、華泰銀行、陽信銀行、板信銀行、淡水一信、台中二信、三信銀行、農金資訊「農漁行動達人」、中華郵政、元大銀行、永豐銀行(大咖DACARD)、玉山銀行(玉山Wallet)、台新銀行(Richart Life)及將來銀行，計 27 家金融機構。 (二)「台灣行動支付」APP 之參與機構： 臺灣銀行、土地銀行、合作金庫、第一銀行、華南銀行、彰化銀行、上海商銀、兆豐銀行、臺灣企銀、基隆一信、基隆二信、淡水一信、新竹一信、新竹三信、彰化六信、高雄三信、花蓮一信、花蓮二信、農金資訊、中華郵政、南農中心及南資中心，計 22 家金融卡發卡機構。 活動限制及兌領方式： (一)本活動用戶消費金額，以活動指定櫃位計算金額為準，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 (二) 每位微風會員每日限獲得乙份【100 元微風電子酬賓券】，每筆交易回饋上限5份。 (三) 微風電子酬賓券領取方式：需下載「微風積點禮遇會員」，當日單筆消費達 2,000 元(含)以上，符合活動資格之用戶將由系統將自動發送【100 元微風電子酬賓券】至用戶之會員中。 (四) 微風電子酬賓券效期說明：當月份獲得禮券效期至次月月底。 不適用本活動之櫃位 館別 櫃位名稱 微風廣場 卡氏汽車美容、摩斯漢堡(免稅)、SAOBAO自動膜膜機器人 微風台大醫院商場 誠和快照、金石堂、欣豐 微風松高 H&M、卡氏汽車美容、JORDAN限量鞋、lululemon 微風信義 S&WGRILL、SAOBAO 微風南山 i-Ride無飛行事務局、和牛47(訂金)、KXPilates、海底撈、KMONSTAR&middot;7-11、SAMSUNG中島、分分鐘手機包膜、The North Face、圈粉鋪子 *如有異動以微風集團各館公告為準 ⁠注意事項 各參與金融機構與財金資訊股份有限公司並未介入商品、服務之提供或交付、或商品服務買賣等實體法律關係，不負擔任何瑕疵擔保或賠償責任，相關商品退換貨或瑕疵擔保所衍生之爭議事宜，用戶請洽活動櫃位處理。 主辦單位就用戶之資格、交易成功與否等，保有審查之權利，經查核若有不符本活動之規定者，主辦單位得取消其參加資格，追回贈品，若有損失，並得請求損害賠償。 iPASS MONEY 使用注意事項： 限已註冊 iPASS MONEY 帳戶且透過 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 限透過 iPASS MONEY APP 完成付款，如有取消交易或退貨之交易金額將不納入計算。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 ",
           "startsAt": "20260601",
           "endsAt": "20261231",
           "officialOrder": 32
@@ -8490,13 +8512,13 @@
             "iPASS MONEY"
           ],
           "audience": "not-stated",
-          "rate": 0,
-          "cap": 0,
+          "rate": 0.33,
+          "cap": 50,
           "status": "2026/8/6 (四) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSOAMUKTSP64TBhdr",
           "officialId": "GMZTSOAMUKTSP64TBhdr",
           "image": "",
-          "rawText": "活動期間：2026/8/6 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
+          "rawText": "TPASS2.0 綠色運輸平台： 綠色運輸服務平臺 活動日期： 115 年 7 月 1 日起，依照交通部公告為主 活動辦法： 原本 TPASS2.0 常客優惠，現金回饋再加碼！註冊綠色運輸服務平台會員，根據註冊時間可獲得額外加碼回饋： 方案/期程 第 1 波早鳥註冊 115/7/1 - 115/12/31 第 2 波早鳥註冊 116/1/1 - 116/6/30 常態加碼 116/7/1 起 TPASS 2.0 常客方案 加碼回饋率 +3% 加碼至 116/6/30，後續調整為 1% 總回饋 18-33% +2% 加碼至 116/6/30，後續調整為 1% 總回饋 17-32% +1% 總回饋 16-31% TPASS 定期票方案 加碼回饋金 第 1 波早鳥 50 元 首購回饋 第 2 波早鳥 30 元 首購回饋 常態方案 年度獎勵 50 元 每年購買 6 次定期票 如未註冊綠色運輸服務平台會員，則比照原先 TPASS2.0 常客回饋計算回饋金，無加碼，詳情可參考： TPASS 2.0+ 公共運輸常客優惠回饋 常見問題： 如何參加公共運輸常客回饋？ A：電子票證：至一卡通網站公共運輸常客回饋專區完成記名及登錄參與常客優惠，並同意個資使用聲明後，即可符合常客回饋資格。點選下方連結完成記名及登錄申請程序： 一卡通 TPASS2.0+ 公共運輸常客優惠 電子支付：可下載 iPASS MONEY APP 完成註冊會員，並點選加入常客優惠及同意個資使用聲明後，即可符合常客回饋資格。 使用 iPASS MONEY APP： 安卓系統 、 蘋果系統 已有完成記名的電子票證，還要記名登錄才能參與 TPASS 2.0 公共運輸常客回饋嗎？ A：曾記名的電子票證仍需在綠色運輸服務平臺-公共運輸常客回饋專區完成登錄才能參與回饋，但記名過程中如勾選「同意移轉記名資料」選項，系統將自動帶入先前記名資料。 已有完成 TPASS 2.0 記名登錄，這次還要再重新登錄才能參與 TPASS 2.0+ 常客回饋嗎? A：曾於票證公司完成 TPASS 2.0 記名登錄者，不需再登錄即可接續享有 TPASS 2.0+ 常客回饋資格。 可以同時登錄多張電子票證或電子支付參與公共運輸常客優惠嗎？ A：可以，每人於每票證公司最多可同時登錄 5 張電子票證及 1 個電子支付帳戶，但每張電子票證及電子帳戶均個別累計搭乘次數及計算回饋金。 上一則 --> 回到一覽表 下一則 -->",
           "startsAt": "20260806",
           "endsAt": "20261231",
           "officialOrder": 36
@@ -8511,13 +8533,13 @@
             "iPASS MONEY"
           ],
           "audience": "not-stated",
-          "rate": 0,
-          "cap": 0,
+          "rate": 0.3,
+          "cap": 2500,
           "status": "2025/1/14 (二) - 2028/1/1 (六)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMYDOMA4GJKLI64IzNdo",
           "officialId": "GMYDOMA4GJKLI64IzNdo",
           "image": "",
-          "rawText": "活動期間：2025/1/14 (二) - 2028/1/1 (六)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
+          "rawText": "【115 年度 TPASS 2.0 回饋金領取期程說明】 115 年度 TPASS 2.0 常客優惠 (包含年滿 70 歲以上自願繳回駕照 TPASS 乘車回饋)，原定 115 年 2 月 25 日起領取 115 年 1 月回饋金，因年度預算尚在審議程序，交通部公路局將另行公布 115 年回饋金領取時程，民眾每月乘車回饋情形將持續計算，權益不會受到影響。 活動日期 114年2月1日起至交通部公路局官網公告結束日期 活動辦法 電子票證 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 綁定方式及規則 持一卡通電子票證（儲值卡）至一卡通公司網站完成記名， 且至 TPASS 2.0+ 公共運輸常客優惠回饋網頁 登錄卡號， 即可參加 TPASS2.0+ 公運常客優惠活動， 每人最多可同時登錄 5 張電子票證。 二種方法進入綁定頁面 iPASS MONEY APP首頁 -> 錢包帳戶頁面 (交通服務) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 iPASS MONEY APP首頁 -> 乘車碼頁面 (下方按鈕) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 活動辦法 記名完成且登入卡號者，單月持登錄參與回饋之電子票證卡號（儲值卡） 搭乘公共運輸達 11 次以上，即可享有常客優惠回饋！ 手機APP上進行 電支帳號 綁定TPASS 2.0+常客優惠， 綁定成功後，次日生效開始累積。 使用iPASS MONEY乘車碼搭乘公共運輸達11次以上，即可享有常客回饋！ 註1：臺鐵目前無法使用iPASS MONEY乘車碼 註2：電支綁定無早鳥加碼回饋 常客優惠回饋條件及計算方式 每月計算期間：每月 1 日至月底 回饋項目及條件： 回饋項目 電子票證 電子支付帳戶 (使用 iPASS MONEY 乘車碼搭乘) 備註 回饋條件 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 符合早鳥資格 再加碼10% 活動截止日請參考交通部公路局官網 中長途公路運輸 中長途國道客運 2~3 次 15% 中長途國道客運 2~3 次 15% 4次以上 30% 4次以上 30% 短途公路運輸 短途國道客運 一般公路客運 市區公車 11~30次 15% 短途國道客運 一般公路客運 市區公車 11~30次 15% 31次以上 30% 31次以上 30% 軌道 回饋 臺鐵 11 次以上 2% 臺鐵 不適用 各運具 分開計算 臺北捷運 11 次以上 2% 臺北捷運 11 次以上 2% 新北捷運 11 次以上 2% 新北捷運 11 次以上 2% 早鳥專屬 行政院加碼回饋 1.購買 TPASS 2.0 票卡（常客）一卡通 ，並於 114 年 3 月 31 日前完成登錄參與回饋 2.持登錄參與回饋之TPASS 2.0+ 電子票證搭乘公共運輸，並達成基本回饋或軌道加碼回饋條件者 加碼10% 不適用 備註： 搭乘環狀線紀錄（含次數及金額）納入與臺北捷運併同計算。 新北捷運僅計算淡海輕軌及安坑輕軌搭乘次數及金額。 回饋金額計算方式 電子票證綁定 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 回饋金計算方式 1.114 年 2 月 1 日起，搭乘紀錄 自完成登錄次日 起算，並以單張電子票證認定。 2.回饋金額採： 各回饋項目「當月份搭乘總金額&times;回饋比例」方式計算 ；如遇小數位數，採無條件進位至整數方式計算。 3.前揭搭乘金額以電子錢包實際交易扣款金額認定（如遇轉乘或其他優惠，則以優惠後金額納入計算）。 4. 使用 TPASS 月票搭乘紀錄（含次數及金額），皆不會納入常客優惠回饋條件計算。 5.每張卡每個月總回饋金上限：2,500 元 1. iPASS MONEY 電支支付帳戶可於 114年12月1日起 開始綁定TPASS 2.0+常客優惠，綁定成功後，次日生效使用 2.回饋金額採： 各回饋項目「各別運具分別計算&times;回饋比例」 方式計算；如遇小數位數，採無條件進位至整數方式計算。 3. 前揭搭乘金額以iPASS MONEY乘車碼實際交易扣款金額認定。 4. 每電支帳戶每個月總回饋金上限：2,500 元 備註：國道客運購買票時，會先在運具業者官網或APP先訂位，付款的時候跳轉至",
           "startsAt": "20250114",
           "endsAt": "20280101",
           "officialOrder": 37
@@ -8537,7 +8559,7 @@
           "status": "2026/8/1 (六) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSMIHZAX2I64Cw4rE",
           "officialId": "GMZTSMIHZAX2I64Cw4rE",
-          "image": "",
+          "image": "https://static01-ipass.cdn.hinet.net/ep/ipass-money-thumbnail.png?v=1",
           "rawText": "活動期間：2026/8/1 (六) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260801",
           "endsAt": "20261231",
@@ -8558,7 +8580,7 @@
           "status": "2026/7/1 (三) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTONQ2BJSWC64ic2dQ",
           "officialId": "GMZTONQ2BJSWC64ic2dQ",
-          "image": "",
+          "image": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/images/index.jpg",
           "rawText": "活動期間：2026/7/1 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260701",
           "endsAt": "20261231",
@@ -8580,7 +8602,7 @@
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTMNQWERQDL64mh9Ji",
           "officialId": "GMZTMNQWERQDL64mh9Ji",
           "image": "",
-          "rawText": "活動期間：2026/6/25 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
+          "rawText": "注意事項 活動期間：2026.01.01 - 2026.12.31（除業者自行公告，則以業者公告為準；若優惠另行標註優惠期間，則以另行標註之時間為準）。 一卡通聯名卡加碼之「大眾運輸回饋」詳洽各發卡銀行公告，需使用聯名卡之一卡通功能方可享有，惟不適用臺灣高鐵。 若使用信用卡／簽帳卡功能支付車資，與一卡通功能無涉故不回饋。 各優惠若有異動不另行告知，依營運業者或主管單位公告為準。 如因故遭大眾運輸業者鎖卡，解卡時不給予優惠。 以上皆以普通卡計費之折扣，學生卡額外優惠請詳見「學生卡總覽」。 社福卡因已半票計算車資，故優惠依各優惠細則為準，不另行告知。 如不同意一卡通公司之商業行銷，可透過 客服中心 辦理。 各優惠內容、詳細規定依各營運業者或主管單位為準，一卡通公司保有解釋、異動權利。 上一則 --> 回到一覽表 下一則 -->",
           "startsAt": "20260625",
           "endsAt": "20261231",
           "officialOrder": 40
@@ -8592,30 +8614,8 @@
       "logo": "/logos/icash-pay.png",
       "color": "#e95e22",
       "focus": "icash Pay 官方活動卡、合作通路與 OPENPOINT 回饋。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
-        {
-          "title": "icash Pay超強支付 綁uniopen聯名卡滿額最高回饋11%",
-          "category": "超商回饋",
-          "stores": [
-            "全通路"
-          ],
-          "paymentMethods": [
-            "icash Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.11,
-          "cap": 150,
-          "rewardLabel": "最高 11%／上限 150 點／元",
-          "status": "2026/09/01–2026/12/31",
-          "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2461",
-          "image": "https://www.icashpay.com.tw/images/backend/advertMessage/f819a5534741cebabed0ebe22a918f1e.jpg",
-          "rawText": "icash Pay超強支付 綁uniopen聯名卡滿額最高回饋11% \n 活動期間： 自2026/9/1 起至2026/12/31\n 活動方式： \n 活動期間使用icash Pay綁定uniopen聯名卡，全通路單筆消費滿199元，享4% OPENPOINT回饋，每一icash Pay用戶每月回饋上限150點，活動每月回饋上限300萬點。 \n 2026年9月【全通路單筆消費滿199元享4%】活動贈點已於2026/9/6 11:00額滿 \n 2026年10月【全通路單筆消費滿199元享4%】活動贈點已於2026/10/6 15:00額滿\n2026年11月【全通路單筆消費滿199元享4%】活動贈點已於2026/11/6 20:00額滿\n2026年12月【全通路單筆消費滿199元享4%】活動贈點已於2026/12/6 22:30額滿 \n (回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，最晚於2027/2/28前匯入) \n 額滿提醒：此訊息揭露僅為提醒之用，揭露作業時間會晚於活動回饋額滿時間，實際仍依交易之時間順序為準判定符合資格，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點。 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用統一企業品牌商店指定任務滿額最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊【 立即下載icash Pay 】\n流程請參考： https://pse.is/6345vx \n 如活動期間內已達活動總回饋上限，將依icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的 uniopen 會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之 uniopen 會員帳戶，如活動資格檢核作業順利則可能提前匯入點數。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 本活動交易金額僅限一般商品交易，不適用自動加值、現金加值、儲值類交易、自助加油、菸類商品、繳稅/費及代收代售項目、OPENPOINT點數折抵金額。本活動之消費認定將依實際交易金額及發票為主，加碼回饋之OPENPOINT計算至小數點後第二位 (依小數點後第三位四捨五入計算)。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後發生退貨(包含部分退貨)，將會扣回以該筆交易計算之全額活動點數。*例外通路：統一精工自助加油之本活動贈點一律於次次月底前匯入點數(若經核算當月活動贈點已達每戶上限150點則不再入點)。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 本活動適用之店櫃需具接受icash Pay之設備，並依業者現場公告為準。是否符合本活動回饋通路，以icash Pay交易紀錄內顯示之交易對象為主，如該店櫃於百貨內之icash Pay交易資訊無法判斷為該商店類型，則該筆交易不適用本活動。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有 uniopen 會員資格及icash Pay使用者資格，icash Pay與其銀行卡應為「綁定狀態」且使用皆為「正常狀態」，入點時應符合本活動資格等相關規範。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動條款；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。",
-          "startsAt": "20260901",
-          "endsAt": "20261231",
-          "publishedAt": "",
-          "officialOrder": 0
-        },
         {
           "title": "icash Pay博客來購物最好Pay 單筆滿額贈",
           "category": "超商回饋",
@@ -8635,6 +8635,28 @@
           "rawText": "icash Pay博客來購物最好Pay 單筆滿額贈 \n 活動期間： 2026/12/7-12/9\n 活動方式： \n 活動一： 活動期間不限新舊戶，於博客來以icash Pay支付單筆消費滿NT2,500元，即可享100點OPENPOINT點數回饋，單筆可累贈，每戶活動期間回饋上限700點。活動期間總回饋上限20萬點。\n 活動二： 【icash Pay綁定uniopen聯名卡再加碼】 \n 活動期間於博客來以icash Pay綁定uniopen聯名卡支付單筆消費滿NT2,500元，即可享100點OPENPOINT點數回饋，單筆可累贈，每戶活動期間回饋上限300點。活動期間總回饋上限30萬點。\n 【uniopen 聯名卡最高回饋 7% 】 \n 綁定icash Pay適用uniopen聯名卡指定任務最高回饋7%。 活動詳請請見活動網頁 。 \n 注意事項： \n 如活動期間內已達活動總回饋上限，將依 icash Pay 交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n icash Pay註冊流程請參考： https://pse.is/6345vx 【 立即下載 icash Pay 】\n 本活動之消費認定將分別依博客來線上購物支付實際交易金額、發票為主，回饋之加碼OPENPOINT計算至小數點後第二位(依小數點後第三位四捨五入計)。交易金額僅限一般商品交易，不含OPENPOINT點數折抵金額等，且須為單筆全額使用icash Pay 支付。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後退貨(包含部分退貨)，將會回扣以該筆交易計算之全額活動點數。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINTAPP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。其他聯名卡加碼需依各聯名卡活動頁公告為準。\n 活動一單筆消費滿NT2,500元即可享100點，單筆消費滿NT5,000元即可享200點，以此類推，每戶活動期間回饋上限700點。活動二單筆消費滿NT2,500元即可享100點，單筆消費滿NT5,000元即可享200點，以此類推，每戶活動期間回饋上限300點。活動一及活動二點數最晚將於活動結束次次月底前贈送，其餘請參照活動網頁公告準。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數相關規則(例如使用效期/範圍/方式)、累兌紀錄或問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail 至service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay 帳號、問題等以供查詢回覆。\n 本活動如遇不可抗力或不可歸責之事由，博客來、愛金卡公司得保留修改、變更、或終止本活動及對本活動之所有事宜做出最終解釋及決定之權利。",
           "startsAt": "20261207",
           "endsAt": "20261209",
+          "publishedAt": "",
+          "officialOrder": 0
+        },
+        {
+          "title": "歡慶桃園捷運乘車碼上線 icash Pay最高贈60點",
+          "category": "超商回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "icash Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0,
+          "cap": 60,
+          "rewardLabel": "最高 60 點／元",
+          "status": "2026/12/08–2026/12/31",
+          "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2654",
+          "image": "https://www.icashpay.com.tw/images/backend/advertMessage/b77d229d42dd4bded590d82c3ce964c2.jpg",
+          "rawText": "歡慶桃園捷運乘車碼上線 icash Pay最高贈60點 \n 活動期間： 自2026/12/8 起至2026/12/31\n 活動方式： \n 活動期間持icash Pay乘車碼搭乘桃園捷運，搭乘5次贈20點OPENPOINT、搭乘10次贈60點(不累贈)，活動期間每戶回饋上限60點，活動總上限10萬點。 \n*完整進出站紀錄合併計算乙次\n 請先事先註冊icash Pay帳號並完成icash Pay註冊【 立即下載icash Pay 】\n流程請參考： https://pse.is/6345vx \n 注意事項： \n 如活動期間內已達活動總回饋上限，將依icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數最晚將於2027/2/28前匯入icash Pay所綁定的uniopen會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之搭乘優先順序匯入該 icash Pay綁定之uniopen會員帳戶。\n 本活動之消費認定將以icash Pay乘車碼實際交易金額為主，進站及出站合計為乙次搭乘。如交易經取消、退貨及退款，將不予贈點。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有uniopen會員資格及icash Pay使用者資格，入點時應符合本活動資格等相關規範。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動注意事項；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。",
+          "startsAt": "20261208",
+          "endsAt": "20261231",
           "publishedAt": "",
           "officialOrder": 1
         },
@@ -8816,6 +8838,28 @@
           "officialOrder": 9
         },
         {
+          "title": "icash Pay超強支付 綁uniopen聯名卡滿額最高回饋11%",
+          "category": "超商回饋",
+          "stores": [
+            "全通路"
+          ],
+          "paymentMethods": [
+            "icash Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0.11,
+          "cap": 150,
+          "rewardLabel": "最高 11%／上限 150 點／元",
+          "status": "2026/09/01–2026/12/31",
+          "sourceUrl": "https://www.icashpay.com.tw/advertMessage/view/id/2461",
+          "image": "https://www.icashpay.com.tw/images/backend/advertMessage/f819a5534741cebabed0ebe22a918f1e.jpg",
+          "rawText": "icash Pay超強支付 綁uniopen聯名卡滿額最高回饋11% \n 活動期間： 自2026/9/1 起至2026/12/31\n 活動方式： \n 活動期間使用icash Pay綁定uniopen聯名卡，全通路單筆消費滿199元，享4% OPENPOINT回饋，每一icash Pay用戶每月回饋上限150點，活動每月回饋上限300萬點。 \n 2026年9月【全通路單筆消費滿199元享4%】活動贈點已於2026/9/6 11:00額滿 \n 2026年10月【全通路單筆消費滿199元享4%】活動贈點已於2026/10/6 15:00額滿\n2026年11月【全通路單筆消費滿199元享4%】活動贈點已於2026/11/6 20:00額滿\n2026年12月【全通路單筆消費滿199元享4%】活動贈點已於2026/12/6 22:30額滿 \n (回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之uniopen會員帳戶，最晚於2027/2/28前匯入) \n 額滿提醒：此訊息揭露僅為提醒之用，揭露作業時間會晚於活動回饋額滿時間，實際仍依交易之時間順序為準判定符合資格，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點。 \n 【uniopen聯名卡最高7%回饋】 \nicash Pay綁定uniopen聯名卡適用統一企業品牌商店指定任務滿額最高回饋7%。 活動詳情 \n 請先事先註冊icash Pay帳號並完成icash Pay註冊【 立即下載icash Pay 】\n流程請參考： https://pse.is/6345vx \n 如活動期間內已達活動總回饋上限，將依icash Pay交易之時間順序為準判定符合資格，不另行公告或通知，活動參與者不得以未獲知本活動回饋額滿訊息為理由要求補贈點，請視情況評估參與。 \n 本活動回饋點數將於消費成功後最晚於次次月底前匯入icash Pay所綁定的 uniopen 會員帳戶中，回饋資格及入點時間認定依icash Pay資訊系統紀錄認定為準，系統將以符合活動資格者之消費優先順序匯入該icash Pay綁定之 uniopen 會員帳戶，如活動資格檢核作業順利則可能提前匯入點數。\n 信用卡回饋活動、循環信用利率及各項費用詳情請參閱銀行官網。\n 本活動交易金額僅限一般商品交易，不適用自動加值、現金加值、儲值類交易、自助加油、菸類商品、繳稅/費及代收代售項目、OPENPOINT點數折抵金額。本活動之消費認定將依實際交易金額及發票為主，加碼回饋之OPENPOINT計算至小數點後第二位 (依小數點後第三位四捨五入計算)。如交易經取消、退貨及退款，將不予贈點，若於活動贈點發送後發生退貨(包含部分退貨)，將會扣回以該筆交易計算之全額活動點數。*例外通路：統一精工自助加油之本活動贈點一律於次次月底前匯入點數(若經核算當月活動贈點已達每戶上限150點則不再入點)。\n 商店端進行交易退貨之流程(例如進行交易/退貨之順序、作業時間)可能影響本活動點數之計算判斷，如因此而影響所獲得之點數，不另外進行點數回補。\n 本活動適用之店櫃需具接受icash Pay之設備，並依業者現場公告為準。是否符合本活動回饋通路，以icash Pay交易紀錄內顯示之交易對象為主，如該店櫃於百貨內之icash Pay交易資訊無法判斷為該商店類型，則該筆交易不適用本活動。\n 使用icash Pay參與本活動應使用具備Android作業系統6.0以上或iOS作業系統13.0以上的手機，並請將OPENPOINT APP或icash Pay APP之應用程式及手機內建瀏覽器更新至最新版本。icash Pay用戶於獲得本活動回饋前及回饋當下仍應具有 uniopen 會員資格及icash Pay使用者資格，icash Pay與其銀行卡應為「綁定狀態」且使用皆為「正常狀態」，入點時應符合本活動資格等相關規範。\n 詳細活動辦法以主辦單位(愛金卡)網站公告為準。主辦單位保留本活動所有事宜之最終解釋之權利，並可隨時變更、取消、終止或暫停本活動及替換其他獎項；活動如遇有任何因電腦系統、網路、電話等故障或傳輸異常、或有不可抗力事由，主辦單位得暫時停止相關服務，參與者同意取消當次消費支付指示。如因而致參加者之資料有延遲、遺失、錯誤或無法辨識等情況，主辦單位不負任何法律責任，參加者亦不得因此異議。其他未盡事宜，悉依主辦單位相關規定辦理。\n 參加本活動即表示同意接受本活動條款；若有違反者，主辦單位有權取消參加者之參加資格並追回獲得之點數，如對本活動有任何疑義，可撥打愛金卡公司客服專線0800-233-888 (手機請撥02-2657-6388)。\n OPENPOINT由統一超商發行，紅利點數規則(例如使用效期/範圍/方式)、累兌紀錄或相關問題，請至OPENPOINT App查詢或電洽OPENPOINT客服中心0800-711-177(手機請撥02-2627-1650)或請mail至 service@mail.openpoint.com.tw 並留下您的icash Pay用戶手機號碼、icash Pay帳號、問題等以供查詢回覆。",
+          "startsAt": "20260901",
+          "endsAt": "20261231",
+          "publishedAt": "",
+          "officialOrder": 10
+        },
+        {
           "title": "萬家福、樂家康、Mia C‘bon每週五六日最高回饋17%",
           "category": "超商回饋",
           "stores": [
@@ -8835,7 +8879,7 @@
           "startsAt": "20261010",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 10
+          "officialOrder": 11
         },
         {
           "title": "萬家福、樂家康、Mia C‘bon 5%活動",
@@ -8857,7 +8901,7 @@
           "startsAt": "20260910",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 11
+          "officialOrder": 12
         },
         {
           "title": "icash Pay 最新優惠",
@@ -8879,7 +8923,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 12
+          "officialOrder": 13
         },
         {
           "title": "2026下半年uniopen 聯名卡x ICP疊加攻略",
@@ -8903,7 +8947,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 13
+          "officialOrder": 14
         },
         {
           "title": "BEING spa單筆滿額最高回饋10%",
@@ -8925,7 +8969,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 14
+          "officialOrder": 15
         },
         {
           "title": "icash Pay東森購物網ETmall最好Pay最高享回饋500點OPENPOINT",
@@ -8947,7 +8991,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 15
+          "officialOrder": 16
         },
         {
           "title": "ikari怡客x icash Pay單筆滿200元最高回饋17%",
@@ -8969,7 +9013,7 @@
           "startsAt": "20261012",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 16
+          "officialOrder": 17
         },
         {
           "title": "台南年終慶典 滿額回饋OPENPOINT",
@@ -8991,7 +9035,7 @@
           "startsAt": "20261026",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 17
+          "officialOrder": 18
         },
         {
           "title": "2026【500碗】、【500甜】全台週末PAY你吃",
@@ -9013,7 +9057,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 18
+          "officialOrder": 19
         },
         {
           "title": "i預購& i划算支付最好Pay 最高回饋15%",
@@ -9036,7 +9080,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 19
+          "officialOrder": 20
         },
         {
           "title": "uniopen聯名卡icash2.0完成首次自動加值 搭北捷享7%回饋",
@@ -9058,7 +9102,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 20
+          "officialOrder": 21
         },
         {
           "title": "7-ELEVEN實體門市10%活動",
@@ -9081,7 +9125,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 21
+          "officialOrder": 22
         },
         {
           "title": "享鑽生活11%活動",
@@ -9105,7 +9149,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 22
+          "officialOrder": 23
         },
         {
           "title": "icash Pay 康是美門市週一享5%",
@@ -9127,7 +9171,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 23
+          "officialOrder": 24
         },
         {
           "title": "icash Pay 康是美門市雙喜享回饋",
@@ -9149,7 +9193,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 24
+          "officialOrder": 25
         },
         {
           "title": "星巴克指定日最高回饋16%",
@@ -9172,7 +9216,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 25
+          "officialOrder": 26
         },
         {
           "title": "週二獨享日! foodomo滿額最高回饋16%",
@@ -9194,7 +9238,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 26
+          "officialOrder": 27
         },
         {
           "title": "聖德科斯專屬回饋日，週三週六滿500最高回饋16% OPENPOINT",
@@ -9216,7 +9260,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 27
+          "officialOrder": 28
         },
         {
           "title": "21Plus/21風味館每週五六日單筆滿150元回饋5%",
@@ -9238,7 +9282,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 28
+          "officialOrder": 29
         },
         {
           "title": "週日購物日！美廉社x icash Pay滿額最高回饋12%",
@@ -9260,7 +9304,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 29
+          "officialOrder": 30
         },
         {
           "title": "週日購物日！美麗華x icash Pay滿額最高回饋12%",
@@ -9282,7 +9326,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 30
+          "officialOrder": 31
         },
         {
           "title": "週日購物日！環球購物中心x icash Pay滿666元最高回饋12%",
@@ -9304,7 +9348,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 31
+          "officialOrder": 32
         },
         {
           "title": "台塑石油APP-F幣兌換OPENPOINT uniopen會員專屬優惠活動",
@@ -9326,7 +9370,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 32
+          "officialOrder": 33
         },
         {
           "title": "icash Pay網路投保富邦產險指定險種 最高回饋880點",
@@ -9348,7 +9392,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 33
+          "officialOrder": 34
         },
         {
           "title": "\\icash Pay限時回饋大方送/ 網路投保明台產險指定險種，立即享OPENPOINT回饋!",
@@ -9370,7 +9414,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 34
+          "officialOrder": 35
         }
       ]
     },
@@ -9379,30 +9423,8 @@
       "logo": "/logos/pi-wallet.svg",
       "color": "#ed6b31",
       "focus": "Pi 拍錢包 P 幣、電商與指定通路活動。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
-        {
-          "title": "7-ELEVEN | 聖誕購物節🎊 指定商品消費滿$999立折$100",
-          "category": "超商回饋",
-          "stores": [
-            "7-ELEVEN"
-          ],
-          "paymentMethods": [
-            "Pi 拍錢包"
-          ],
-          "audience": "not-stated",
-          "rate": 0.15,
-          "cap": 300,
-          "rewardLabel": "最高 15%／上限 300 點／元",
-          "status": "2026/12/02–2026/12/07",
-          "sourceUrl": "https://web.piapp.com.tw/events-7-eleven-202612/",
-          "image": "https://web.piapp.com.tw/wp-content/uploads/202612_711%E6%B4%BB%E5%8B%95%E9%A0%81%E5%A4%96-400x250.jpg",
-          "rawText": "2026/12/2-12/7，聖誕購物節使用 Pi 拍錢包至7-ELEVEN消費，指定商品單筆實付滿1,111元現折100元，限量額滿為止！ 7-ELEVEN | 聖誕購物節🎊 指定商品消費滿$999立折$100\n 一、活動時間 \n 2026/12/1 (二) 00:00 – 2026/12/6 (日) 23:59\n 二、指定銀行信用卡 \n 玉山銀行、台新銀行、聯邦銀行、中國信託\n 三、活動內容 \n   活動一：指定商品使用 Pi 拍錢包單筆實付滿 999 元現折 100 元 \n 活動期間內，持 Pi 拍錢包至 7-ELEVEN，購買指定商品單筆實付滿 999 元現折 100 元，限量前 1.25 萬筆訂單，單筆不可累折，總預算 125 萬元。本活動之回饋採實際支付金額計算，不含 P幣折抵。可立折商品以 7-ELEVEN 公告為準。\n 📢 本活動排除下列商品或服務：開心卡/隨取卡/菸/i珍食/i預購/i划算/InComm點數卡/虛擬商品/行動隨時取&外送服務&7-ELEVEN 線上購物中心/受託代銷商品/代收售業務/自有通訊產品/顧客服務/ibon 販售遊戲點數、影音串流儲值卡及預付門號儲值卡，若有其他品項均以 7-ELEVEN 官方公告為準。商品數量以各門市實際可販售數量為準。\n 📢本活動指定商品及額滿狀況，均以 7-ELEVEN 系統公告與認定為準。\n   活動 二 ：綁定中信ALL ME卡享最高 3% 回饋 \n 2026/12/31 前，Pi 拍錢包綁定中信ALL ME卡付款享最高 3% 點數回饋。核發點數為ALL ME點，1 ALL ME點 = 新臺幣 1 元 = 1 P幣，每戶每月回饋上限  300  點，更多詳情請見 中國信託  ALL ME  卡官網 。\n 【注意事項】\n 不支援 Pi 拍錢包付款之 7-ELEVEN 實體門市恕不適用此活動。本活動限於 Pi 拍錢包 App 內綁定指定銀行信用卡並消費成功，銀行信用卡包含玉山銀行、台新銀行、聯邦銀行、中國信託等。如非以「開啟」 Pi 拍錢包 App → 付款碼 → 出示付款碼的方式完成付款，則不符合本活動回饋資格。\n 指定活動商品。活動回饋順序與額滿公告請見 7-ELEVEN 系統公告為主。\n Pi 拍錢包不提供代收代售商品付款服務。且購買不可折抵香菸、濾嘴、及超商規範不可折抵之商品無法享回饋資格，實際折抵規範將依據通路公告為主。\n 如有其他配合政府法規或商店優惠回饋辦法不得給予消費回饋點數時，該交易整筆金額均無法使用 P幣折抵消費，整筆交易亦不享回饋資格。\n 參加本活動者若以惡意之電腦程式或其他明顯違反活動公平性之方式，意圖混淆或影響優惠活動者，一經 Pi 拍錢包、政府有關單位及參與活動通路發現或經第三人檢舉，Pi 拍錢包除得立即取消其參加本回饋活動之資格外，參加本活動者對於因違反相關規定所產生之一切法律責任，須自行承擔。任何因電腦、網路、技術或不可歸責於活動單位之事由，使參加者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況， Pi 拍錢包概不負任何法律責任，亦不接受參加者投訴或異議。\n 依個人資料保護法相關規定，本活動參加者同意主辦單位於活動期間，以電子檔或紙本形式於我國境內蒐集、處理、利用其個人資料。未經活動參加者同意前，不得利用其個人資料進行本活動以外之商業行銷行為。本活動參加者可自由選擇是否提供完整個人資料，但若資料不完整，將無法參加本活動。\n 「拍付國際資訊股份有限公司 」、「統一超商股份有限公司」保有取消本活動或更改本活動辦法之權利，修改後之活動內容將於 Pi 拍錢包官網更新及 Pi 拍錢包官方粉絲團貼文公告，恕不另行通知。\n 謹慎理財 信用至上\n信用卡循環年利率：本行ARM指數+加碼利率(5.97%~13.47%)；上限為15%，預借現金手續費為每筆預借金額X3.5%+150元，循環利率基準日為104年9月1日，其他費用請上 官網 查詢",
-          "startsAt": "20261202",
-          "endsAt": "20261207",
-          "publishedAt": "",
-          "officialOrder": 0
-        },
         {
           "title": "PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣",
           "category": "購物回饋",
@@ -9424,7 +9446,7 @@
           "startsAt": "20261201",
           "endsAt": "20261212",
           "publishedAt": "",
-          "officialOrder": 1
+          "officialOrder": 0
         },
         {
           "title": "Pi 拍錢包🎉11-12月指定通路🛒單筆滿額最高贈611 P幣",
@@ -9446,7 +9468,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 2
+          "officialOrder": 1
         },
         {
           "title": "JUJI｜30分鐘資金入袋💰成功撥款贈200Ⓟ",
@@ -9468,7 +9490,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 3
+          "officialOrder": 2
         },
         {
           "title": "Pi 拍錢包綁定中信 ALL ME 卡💰四大超商及指定通路最高享 3% 回饋！",
@@ -9492,7 +9514,7 @@
           "startsAt": "",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 4
+          "officialOrder": 3
         },
         {
           "title": "主婦聯盟生活消費合作社｜ 2027年貨年菜預購滿額最高加碼贈300 P幣",
@@ -9514,7 +9536,7 @@
           "startsAt": "20261116",
           "endsAt": "20261212",
           "publishedAt": "",
-          "officialOrder": 5
+          "officialOrder": 4
         }
       ]
     },
@@ -9523,7 +9545,7 @@
       "logo": "/logos/pluspay.png",
       "color": "#ef7d32",
       "focus": "全盈+PAY 儲值金、Fa 點與全家通路活動。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "通路活動",
@@ -9862,7 +9884,7 @@
       "logo": "/logos/open-wallet.png",
       "color": "#ef5a24",
       "focus": "OPEN錢包於 7-ELEVEN 與合作銀行的 OPENPOINT 活動。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "OPENPOINT點數加贈活動說明",
@@ -9911,7 +9933,7 @@
           "rawText": "支付工具：OPEN錢包綁 中信銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋14.1萬點) (12月名額已額滿)；官方活動詳情：【OPEN錢包】綁定中信卡享10%元回饋！",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 40
+          "officialOrder": 39
         },
         {
           "title": "OPEN錢包綁 國泰銀行｜7-ELEVEN 回饋",
@@ -9933,7 +9955,7 @@
           "rawText": "支付工具：OPEN錢包綁 國泰銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋22.2萬點) *2024/10/18起，於7-ELEVEN實體門市，暫停遊戲點數交易 (12月名額已額滿)",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 41
+          "officialOrder": 40
         },
         {
           "title": "OPEN錢包綁 富邦銀行｜7-ELEVEN 回饋",
@@ -9955,7 +9977,7 @@
           "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 【已額滿】指定通路消費享5%回饋 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 42
+          "officialOrder": 41
         },
         {
           "title": "OPEN錢包綁 玉山銀行｜7-ELEVEN 回饋",
@@ -9977,7 +9999,7 @@
           "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢；12月活動點數已兌換完畢",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 43
+          "officialOrder": 42
         },
         {
           "title": "OPEN錢包綁 聯邦銀行｜7-ELEVEN 回饋",
@@ -9999,7 +10021,7 @@
           "rawText": "支付工具：OPEN錢包綁 聯邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$100，享OPENPOINT 10%回饋，每人每月回饋上限100點。(每月總回饋48萬點)",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 44
+          "officialOrder": 43
         },
         {
           "title": "OPEN錢包綁 兆豐銀行｜7-ELEVEN 回饋",
@@ -10021,7 +10043,7 @@
           "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點) (12月名額已額滿)；官方活動詳情：::: 首頁 個人金融 信用卡/支付 刷卡優惠 優惠總覽 OPEN錢包綁定兆豐卡最高10%回饋 展開社群列表 分享至Facebook 分享至Line OPEN錢包綁定兆豐卡最高10%回饋 活動期間：115/7/1~12/31 #行動支付 #全區 更多優惠 優惠內容 兆豐卡綁定OPEN錢包於7-ELEVEN實體門市單筆消費滿200元享 10% OPEN POINT點數回饋。 ※每OPEN POINT會員帳戶每月回饋上限OPEN POINT點數50點。 ※每月總回饋上限33,000點，額滿活動即提前結束，詳OPEN錢包官網公告。 ※11月活動已於115/11/6 PM6:48:23滿額。 注意事項 本活動需使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市消費方符合 OPEN POINT 回饋資格，不適用本行政府網路採購卡。部分門市不適用 OPEN POINT App 綁卡交易，請依各門市現場與統一超商官網說明為準。活動期間每 OPEN POINT 會員帳戶每月回饋上限 OPEN POINT 點數 50 點，活動回饋上限不含原統一超商之基本 0.33% 點數回饋。 活動期間每月總回饋上限為 OPEN POINT 點數 33,000 點，如達當月回饋總上限，即停止優惠，提前結束當月活動。 OPEN POINT 為統一超商發行之紅利點數業務， OPEN POINT 點數之累積與使用說明，請參閱 OPEN POINT 網站。 OPEN POINT 10% 回饋計算方式：四捨五入至小數點後二位；符合活動資格之點數將於消費確認後匯入消費卡片所綁定之 OPEN POINT APP 帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 OPEN POINT 恕無法指定入點時間、轉讓、折現或兌換其他商品。回饋當下符合條件之兆豐信用卡 ( 含 VISA 金融卡 ) 須為有效卡。 本活動回饋消費計算以活動期間內「消費日」為準且限於活動結束後次月 10 日前請款。信用卡一次付清或分期交易皆以交易日為準，採單筆計算回饋，幣別以新臺幣計 ( 以元為單位，元以下尾數採四捨五入 ) ，分期交易以該筆交易總額計算。 本活動每月之定義為當月 1 日起至當月最後一天。 除另行公告之消費活動外，使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市之消費，不享信用卡紅利點數、現金回饋及各產品各項消費回饋。 消費金額排除菸品、濾嘴、代收代付 ( 如雙北垃圾袋、環保兩用袋、郵票、電話卡等 ) 及受託代銷類商品 ( 如 : 遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、 21 世紀複合店等 ) 交易，其餘不適用品項請依各通路現場與統一超商官網公告為準。 參與本活動應使用具備 Android 作業系統 5.0 以上或 iOS 作業系統 12.0 以上的手機，並請將 OPEN POINT APP 應用程式及手機內建瀏覽器更新至最新版本。 本活動以實際成功交易計算，若因付款失敗、交易取消、退貨，該筆交易將不列入計算範圍。 詳細 OPEN POINT 使用方式及注意事項依 OPEN POINT 網站公告為準，本行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商店提供之商品或服務內容有任何爭議，請逕與統一超商尋求協助。 本行並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽特約商店尋求解決，如無法解決，得要求本行就該筆交易以『帳款疑義之處理程序』辦理，不得因此拒付信用卡款項。 本行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 本行及統一超商保留解釋、變更、及終止本活動的權利。 您可能有興趣 活動期間：115/7/1~12/31 icash Pay 最高11%回饋 活動期間：115/1/1~12/31 Trip.com&#183;機票/訂房最高現折7% 活動期間：115/7/1~12/31 每週三 出發期間：115/7/1~116/6/30 易遊網&#183;週三機票狂歡日滿額現折800元 活動期間：115/1/1~12/31 AsiaYo&#183;最高現折NT$800 優惠總覽 謹慎理財 信用至上 循環利率依本行「新臺幣一年期定期儲蓄存款固定利率」加碼年息1%~15%，上限15%，基準日：114/1/1。預借現金手續費：預借金額X3%+NT$150/等值之約定外幣；網路申辦：預借金額X3%，最低NT$100計。其他費用依本行網站公告。；官方頁額滿狀態：11月活動已於115/11/6 PM6:48:23滿額",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 45
+          "officialOrder": 44
         },
         {
           "title": "OPEN錢包綁 LINE Bank｜7-ELEVEN 回饋",
@@ -10043,7 +10065,7 @@
           "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點)；官方活動詳情：LINE Bank",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 46
+          "officialOrder": 45
         }
       ]
     },
@@ -10052,30 +10074,8 @@
       "logo": "/logos/7-eleven.png",
       "color": "#00a651",
       "focus": "7-ELEVEN 官方活動與支付工具回饋。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
-        {
-          "title": "✨TAEYEON《Unspecial》特別預購✨",
-          "category": "主題活動",
-          "stores": [
-            "7-ELEVEN",
-            "主題活動"
-          ],
-          "paymentMethods": [
-            "7-ELEVEN"
-          ],
-          "audience": "not-stated",
-          "rate": 0,
-          "cap": 0,
-          "status": "115/12/1 14:00－12/7 22:59",
-          "sourceUrl": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E048",
-          "officialId": "Event_E048",
-          "image": "https://www.7-11.com.tw/2week/261209/2026/1201sone.jpg",
-          "rawText": "有些歌聲，聽了很多年，依然能在某個時刻，剛好唱進心裡。 太妍的歌聲陪伴我們走過不同的日子，也讓每一次聽見她的名字，都像再次遇見熟悉而珍貴的感動。 喜歡太妍，不只是喜歡她唱歌的模樣，也喜歡她一路以來認真而閃耀的樣子。 謝謝她用音樂陪伴我們，這次就讓我們一起收藏屬於《Unspecial》的特別回憶吧 💕 ★點我看預購DM★ 📅 預購時間｜2026/12/1（二）14:00－12/7（一）22:59 🏪 預購通路｜ PopLine K-Store: https://kstore.popline.com.tw 7-ELEVEN: https://www.7-11.com.tw SOGOplus Onlne： https://www.sogo.com.tw 把這份喜歡好好收藏，期待和 「S♡NE」 一起迎接太妍的特別時刻。",
-          "startsAt": "20261202",
-          "endsAt": "20261207",
-          "officialOrder": 0
-        },
         {
           "title": "7-ELEVEN meets BEAMS DESIGN",
           "category": "主題活動",
@@ -10902,7 +10902,7 @@
           "sourceUrl": "https://myship.7-11.com.tw/Home",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/240904/2024/0903sell.jpg",
-          "rawText": "全新服務平台，整合個人賣場的上架、發貨、收款。買家可以在超商取貨付款，快速又便利~；官方活動詳情：公告事項 【停航公告】因天候影響，2026/12/2至2026/12/9期間，本島往返澎湖航班正常、本島往返金門航班12/6停航、本島往返馬祖航班12/8停航。停航期間暫停交貨便寄件及取件服務，後續將視天候狀況滾動調整並更新公告，造成不便敬請見諒。其餘離島地區將依實際航班情形彈性調整配送時間。 【重要法規】為防治動物傳染病，境外動物或動物產品等應施檢疫物輸入我國，應符合動物傳染病防治條例等規定，並依規定申請檢疫。擅自輸入應施檢疫物者最高可處7年以下有期徒刑，得併科新臺幣300萬元以下罰金。未依規定申請檢疫者，將課以新臺幣100萬元以下罰鍰，並得按次處罰。 最新消息 幫助中心 功能教學 用戶中心 全方位物流支援 賣貨便提供透明、流暢的物流方案。凡具備賣家資格即可免費申請，從門市交寄到大宗寄倉，所有物流需求「一站搞定」！同時提供買家安心、有保障的退貨管道，讓交易無後顧之憂。 賣家適用 常溫/冷凍 個人門市交寄 大宗寄倉 賣家專區 | 寄件超省力 多元寄件： 支援門市寄件(C2C)與大宗寄倉(B2C) 包裝規範： 完整規範避免包裹受損 逆物流方案： 未取包裹取回作業 了解賣家寄件流程 買家適用 流程全解 進度透明 退貨指南 | 買賣雙方必讀 B2C 退貨申請： 買家線上輕鬆啟動退貨 C2C 協議機制： 雙方合意，退貨更有保障 狀態追蹤： 即時掌握退貨路徑，安心有感 查看完整退貨流程 手機也能輕鬆出貨、看貨態 國民經濟生活圈 常溫食品 居家生活 服飾配件 美妝保健 母嬰優選 萌寵好物 家常料理 麵點滋味 海鮮肉品 甜品烘培 防颱防災 樂齡照護 看更多 賣貨便社群 e 學院 賣家故事 功能教學 想開店接單卻苦無客源? 打了廣告客戶卻不上門? 一人接單耗時費力? 賣貨便透過專訪多位賣家，分享如何經營社群帶入客源， 運用賣貨便各項整單接單工具，讓作業省時省力，幫助每位賣家都能輕鬆踏出成功創業路 祥濱辦桌：傳統辦桌文化擁抱電商，重要的是透過電商讓辦桌味道走得更遠 民國75年在高雄市林園成立祥濱海鮮餐廳，擴大服務至全省各地，至今已有破萬場的外燴服務實戰經驗。為滿足消費者，積極發展真空冷凍食品，食材同辦桌1：1的比例！ 閱讀更多 疫情前創業、解封後重來，「豆林午茶時光」走出屬於自己的品牌路! 相較於一般甜點品牌只強調產品口味，豆林在味覺之外也更重視整體品牌定位在精品甜點，希望讓消費者從走進店裡的那一刻開始，就能感受到豆林所傳遞的溫度質感。 閱讀更多 不只賣魚丸，更想讓人看見花蓮漁港 林家賢接班打造林記魚丸新樣貌 當一個在地產業逐漸被年輕人遺忘，下一代能不能讓更多人認識花蓮漁港？答案，是從實體走向網路，再從「魚丸」走向「文化」。對第三代負責人林家賢而言，這不只是家族生意 閱讀更多 看更多賣家成功案例 賣貨便YT頻道 看更多頻道影片分享 新手教學，開店超級簡單 賣貨便 · 四步驟輕鬆上架 加入會員 選擇賣場 檢視賣場 一鍵分享 Step1 加入會員 成為賣家第一步，馬上行動 註冊 會員 填寫手機、生日、密碼快速註冊 填寫賣貨便會員資料 個人資料管理>填寫姓名、同意條款、mail驗證 綁定銀行帳戶 綁定銀行帳戶>帳戶資料管理>填寫銀行帳戶、電子發票設定 Step2 選擇賣場 設定賣場資料及上架商品 設定賣場 一般賣場 – 詳細的圖文賣場 快速結帳 – 談妥交易快速開立 便利自填單 – 團購首選自行填寫 訂單匯入 – 外部接單代客下單 上架商品 商品、介紹、款式、數量、定價設定運費及付款配送方式 Step3 檢視賣場 確認上架訊息設定 檢視賣場 確認上架訊息設定 Step4 一鍵分享 社團、粉絲團、好友群組 一鍵分享賣場 Facebook社團、粉絲團、直播、LINE群組、Telegram群組快速輕鬆分享 賣貨便・功能特色 四大優勢，社群買賣結帳更安心！ 直覺設計，開立賣場最容易 一目瞭然的商品管理、庫存系統 綁定會員，經認證風險低 開立賣場，無上限 支援桌機及手機使用 企業級標準的 SSL 安全憑證服務 買家下單容易，購物體驗佳 簡易操作，贏得更多訂單機會 系統自動發信通知買賣訊息 提供買家訂單管理查詢 包裹到店2次領取簡訊提醒 出貨串聯App，一鍵列印高效率 整筆列印出貨，省時省力 寄件運費60元(離島費用依官網公告) 賣家寄件不須先代墊運費(訂單58元以上) 串聯OPEN POINT APP，一鍵列印寄件服務單 寄取件貨態清楚追蹤 收款快速，每筆帳務清楚條列 每週2結自動撥款，賣家資金運用有彈性 超商貨款代收最安心 每週兩結，最快3個工作日收款 帳務狀態明細、報表匯出，方便管理 免費開啟你第一個賣場 你賣貨我買單大比拼 了解更多",
+          "rawText": "全新服務平台，整合個人賣場的上架、發貨、收款。買家可以在超商取貨付款，快速又便利~；官方活動詳情：公告事項 【停航公告】因天候影響，2026/12/10至2026/12/16期間，本島往返澎湖航班正常、本島往返金門航班12/13停航、本島往返馬祖航班12/10-12/16停航。停航期間暫停交貨便寄件及取件服務，後續將視天候狀況滾動調整並更新公告，造成不便敬請見諒。其餘離島地區將依實際航班情形彈性調整配送時間。 【重要法規】為防治動物傳染病，境外動物或動物產品等應施檢疫物輸入我國，應符合動物傳染病防治條例等規定，並依規定申請檢疫。擅自輸入應施檢疫物者最高可處7年以下有期徒刑，得併科新臺幣300萬元以下罰金。未依規定申請檢疫者，將課以新臺幣100萬元以下罰鍰，並得按次處罰。 最新消息 幫助中心 功能教學 用戶中心 全方位物流支援 賣貨便提供透明、流暢的物流方案。凡具備賣家資格即可免費申請，從門市交寄到大宗寄倉，所有物流需求「一站搞定」！同時提供買家安心、有保障的退貨管道，讓交易無後顧之憂。 賣家適用 常溫/冷凍 個人門市交寄 大宗寄倉 賣家專區 | 寄件超省力 多元寄件： 支援門市寄件(C2C)與大宗寄倉(B2C) 包裝規範： 完整規範避免包裹受損 逆物流方案： 未取包裹取回作業 了解賣家寄件流程 買家適用 流程全解 進度透明 退貨指南 | 買賣雙方必讀 B2C 退貨申請： 買家線上輕鬆啟動退貨 C2C 協議機制： 雙方合意，退貨更有保障 狀態追蹤： 即時掌握退貨路徑，安心有感 查看完整退貨流程 手機也能輕鬆出貨、看貨態 國民經濟生活圈 常溫食品 居家生活 服飾配件 美妝保健 母嬰優選 萌寵好物 家常料理 麵點滋味 海鮮肉品 甜品烘培 防颱防災 樂齡照護 看更多 賣貨便社群 e 學院 賣家故事 功能教學 想開店接單卻苦無客源? 打了廣告客戶卻不上門? 一人接單耗時費力? 賣貨便透過專訪多位賣家，分享如何經營社群帶入客源， 運用賣貨便各項整單接單工具，讓作業省時省力，幫助每位賣家都能輕鬆踏出成功創業路 祥濱辦桌：傳統辦桌文化擁抱電商，重要的是透過電商讓辦桌味道走得更遠 民國75年在高雄市林園成立祥濱海鮮餐廳，擴大服務至全省各地，至今已有破萬場的外燴服務實戰經驗。為滿足消費者，積極發展真空冷凍食品，食材同辦桌1：1的比例！ 閱讀更多 疫情前創業、解封後重來，「豆林午茶時光」走出屬於自己的品牌路! 相較於一般甜點品牌只強調產品口味，豆林在味覺之外也更重視整體品牌定位在精品甜點，希望讓消費者從走進店裡的那一刻開始，就能感受到豆林所傳遞的溫度質感。 閱讀更多 不只賣魚丸，更想讓人看見花蓮漁港 林家賢接班打造林記魚丸新樣貌 當一個在地產業逐漸被年輕人遺忘，下一代能不能讓更多人認識花蓮漁港？答案，是從實體走向網路，再從「魚丸」走向「文化」。對第三代負責人林家賢而言，這不只是家族生意 閱讀更多 看更多賣家成功案例 賣貨便YT頻道 看更多頻道影片分享 新手教學，開店超級簡單 賣貨便 · 四步驟輕鬆上架 加入會員 選擇賣場 檢視賣場 一鍵分享 Step1 加入會員 成為賣家第一步，馬上行動 註冊 會員 填寫手機、生日、密碼快速註冊 填寫賣貨便會員資料 個人資料管理>填寫姓名、同意條款、mail驗證 綁定銀行帳戶 綁定銀行帳戶>帳戶資料管理>填寫銀行帳戶、電子發票設定 Step2 選擇賣場 設定賣場資料及上架商品 設定賣場 一般賣場 – 詳細的圖文賣場 快速結帳 – 談妥交易快速開立 便利自填單 – 團購首選自行填寫 訂單匯入 – 外部接單代客下單 上架商品 商品、介紹、款式、數量、定價設定運費及付款配送方式 Step3 檢視賣場 確認上架訊息設定 檢視賣場 確認上架訊息設定 Step4 一鍵分享 社團、粉絲團、好友群組 一鍵分享賣場 Facebook社團、粉絲團、直播、LINE群組、Telegram群組快速輕鬆分享 賣貨便・功能特色 四大優勢，社群買賣結帳更安心！ 直覺設計，開立賣場最容易 一目瞭然的商品管理、庫存系統 綁定會員，經認證風險低 開立賣場，無上限 支援桌機及手機使用 企業級標準的 SSL 安全憑證服務 買家下單容易，購物體驗佳 簡易操作，贏得更多訂單機會 系統自動發信通知買賣訊息 提供買家訂單管理查詢 包裹到店2次領取簡訊提醒 出貨串聯App，一鍵列印高效率 整筆列印出貨，省時省力 寄件運費60元(離島費用依官網公告) 賣家寄件不須先代墊運費(訂單58元以上) 串聯OPEN POINT APP，一鍵列印寄件服務單 寄取件貨態清楚追蹤 收款快速，每筆帳務清楚條列 每週2結自動撥款，賣家資金運用有彈性 超商貨款代收最安心 每週兩結，最快3個工作日收款 帳務狀態明細、報表匯出，方便管理 免費開啟你第一個賣場 你賣貨我買單大比拼 了解更多",
           "startsAt": "20170913",
           "endsAt": "20261231",
           "officialOrder": 77
@@ -10975,7 +10975,7 @@
           "rawText": "支付工具：OPEN錢包綁 中信銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋14.1萬點) (12月名額已額滿)；官方活動詳情：【OPEN錢包】綁定中信卡享10%元回饋！",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 40
+          "officialOrder": 39
         },
         {
           "title": "OPEN錢包綁 國泰銀行｜7-ELEVEN 回饋",
@@ -10997,7 +10997,7 @@
           "rawText": "支付工具：OPEN錢包綁 國泰銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限80點。(每月總回饋22.2萬點) *2024/10/18起，於7-ELEVEN實體門市，暫停遊戲點數交易 (12月名額已額滿)",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 41
+          "officialOrder": 40
         },
         {
           "title": "OPEN錢包綁 富邦銀行｜7-ELEVEN 回饋",
@@ -11019,7 +11019,7 @@
           "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 【已額滿】指定通路消費享5%回饋 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 42
+          "officialOrder": 41
         },
         {
           "title": "OPEN錢包綁 玉山銀行｜7-ELEVEN 回饋",
@@ -11041,7 +11041,7 @@
           "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢；12月活動點數已兌換完畢",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 43
+          "officialOrder": 42
         },
         {
           "title": "OPEN錢包綁 聯邦銀行｜7-ELEVEN 回饋",
@@ -11063,7 +11063,7 @@
           "rawText": "支付工具：OPEN錢包綁 聯邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$100，享OPENPOINT 10%回饋，每人每月回饋上限100點。(每月總回饋48萬點)",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 44
+          "officialOrder": 43
         },
         {
           "title": "OPEN錢包綁 兆豐銀行｜7-ELEVEN 回饋",
@@ -11085,7 +11085,7 @@
           "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點) (12月名額已額滿)；官方活動詳情：::: 首頁 個人金融 信用卡/支付 刷卡優惠 優惠總覽 OPEN錢包綁定兆豐卡最高10%回饋 展開社群列表 分享至Facebook 分享至Line OPEN錢包綁定兆豐卡最高10%回饋 活動期間：115/7/1~12/31 #行動支付 #全區 更多優惠 優惠內容 兆豐卡綁定OPEN錢包於7-ELEVEN實體門市單筆消費滿200元享 10% OPEN POINT點數回饋。 ※每OPEN POINT會員帳戶每月回饋上限OPEN POINT點數50點。 ※每月總回饋上限33,000點，額滿活動即提前結束，詳OPEN錢包官網公告。 ※11月活動已於115/11/6 PM6:48:23滿額。 注意事項 本活動需使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市消費方符合 OPEN POINT 回饋資格，不適用本行政府網路採購卡。部分門市不適用 OPEN POINT App 綁卡交易，請依各門市現場與統一超商官網說明為準。活動期間每 OPEN POINT 會員帳戶每月回饋上限 OPEN POINT 點數 50 點，活動回饋上限不含原統一超商之基本 0.33% 點數回饋。 活動期間每月總回饋上限為 OPEN POINT 點數 33,000 點，如達當月回饋總上限，即停止優惠，提前結束當月活動。 OPEN POINT 為統一超商發行之紅利點數業務， OPEN POINT 點數之累積與使用說明，請參閱 OPEN POINT 網站。 OPEN POINT 10% 回饋計算方式：四捨五入至小數點後二位；符合活動資格之點數將於消費確認後匯入消費卡片所綁定之 OPEN POINT APP 帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 OPEN POINT 恕無法指定入點時間、轉讓、折現或兌換其他商品。回饋當下符合條件之兆豐信用卡 ( 含 VISA 金融卡 ) 須為有效卡。 本活動回饋消費計算以活動期間內「消費日」為準且限於活動結束後次月 10 日前請款。信用卡一次付清或分期交易皆以交易日為準，採單筆計算回饋，幣別以新臺幣計 ( 以元為單位，元以下尾數採四捨五入 ) ，分期交易以該筆交易總額計算。 本活動每月之定義為當月 1 日起至當月最後一天。 除另行公告之消費活動外，使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市之消費，不享信用卡紅利點數、現金回饋及各產品各項消費回饋。 消費金額排除菸品、濾嘴、代收代付 ( 如雙北垃圾袋、環保兩用袋、郵票、電話卡等 ) 及受託代銷類商品 ( 如 : 遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、 21 世紀複合店等 ) 交易，其餘不適用品項請依各通路現場與統一超商官網公告為準。 參與本活動應使用具備 Android 作業系統 5.0 以上或 iOS 作業系統 12.0 以上的手機，並請將 OPEN POINT APP 應用程式及手機內建瀏覽器更新至最新版本。 本活動以實際成功交易計算，若因付款失敗、交易取消、退貨，該筆交易將不列入計算範圍。 詳細 OPEN POINT 使用方式及注意事項依 OPEN POINT 網站公告為準，本行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商店提供之商品或服務內容有任何爭議，請逕與統一超商尋求協助。 本行並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽特約商店尋求解決，如無法解決，得要求本行就該筆交易以『帳款疑義之處理程序』辦理，不得因此拒付信用卡款項。 本行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 本行及統一超商保留解釋、變更、及終止本活動的權利。 您可能有興趣 活動期間：115/7/1~12/31 icash Pay 最高11%回饋 活動期間：115/1/1~12/31 Trip.com&#183;機票/訂房最高現折7% 活動期間：115/7/1~12/31 每週三 出發期間：115/7/1~116/6/30 易遊網&#183;週三機票狂歡日滿額現折800元 活動期間：115/1/1~12/31 AsiaYo&#183;最高現折NT$800 優惠總覽 謹慎理財 信用至上 循環利率依本行「新臺幣一年期定期儲蓄存款固定利率」加碼年息1%~15%，上限15%，基準日：114/1/1。預借現金手續費：預借金額X3%+NT$150/等值之約定外幣；網路申辦：預借金額X3%，最低NT$100計。其他費用依本行網站公告。；官方頁額滿狀態：11月活動已於115/11/6 PM6:48:23滿額",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 45
+          "officialOrder": 44
         },
         {
           "title": "OPEN錢包綁 LINE Bank｜7-ELEVEN 回饋",
@@ -11107,7 +11107,7 @@
           "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點)；官方活動詳情：LINE Bank",
           "startsAt": "20261001",
           "endsAt": "20261231",
-          "officialOrder": 46
+          "officialOrder": 45
         },
         {
           "title": "合庫指定 icash 聯名卡｜7-ELEVEN 回饋",
@@ -11128,7 +11128,7 @@
           "rawText": "支付工具：合庫指定 icash 聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：指定icash聯名卡(LOGO版、卡娜赫拉(粉))之icash2.0功能消費享3% OPENPOINT回饋(每卡每月回饋上限100點。當期帳單需符合消費門檻資格)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 47
+          "officialOrder": 46
         },
         {
           "title": "uniopen 聯名卡｜7-ELEVEN 回饋",
@@ -11150,7 +11150,7 @@
           "rawText": "支付工具：uniopen 聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：uniopen聯名卡icash2.0自動加值回饋10%。每戶每月回饋上限50點，每月回饋總上限25萬點 (需當月登錄，限icash Pay會員享有)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 49
+          "officialOrder": 48
         },
         {
           "title": "icash Pay綁 綁國泰icash聯名卡｜7-ELEVEN 回饋",
@@ -11172,7 +11172,7 @@
           "rawText": "支付工具：icash Pay綁 綁國泰icash聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：國泰icash聯名卡，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限20萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 50
+          "officialOrder": 49
         },
         {
           "title": "icash Pay綁 綁元大信用卡｜7-ELEVEN 回饋",
@@ -11194,7 +11194,7 @@
           "rawText": "支付工具：icash Pay綁 綁元大信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：元大信用卡，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限12萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 51
+          "officialOrder": 50
         },
         {
           "title": "icash Pay綁 滙豐信用卡｜7-ELEVEN 回饋",
@@ -11216,7 +11216,7 @@
           "rawText": "支付工具：icash Pay綁 滙豐信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：滙豐信用卡(不含公司卡及商務卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限10萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 52
+          "officialOrder": 51
         },
         {
           "title": "icash Pay綁 兆豐信用卡｜7-ELEVEN 回饋",
@@ -11238,7 +11238,7 @@
           "rawText": "支付工具：icash Pay綁 兆豐信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：兆豐信用卡(不含商務卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限6萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 53
+          "officialOrder": 52
         },
         {
           "title": "icash Pay綁 一銀icash聯名卡｜7-ELEVEN 回饋",
@@ -11260,7 +11260,7 @@
           "rawText": "支付工具：icash Pay綁 一銀icash聯名卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：一銀icash聯名卡(不含宜蘭認同卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限5萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 54
+          "officialOrder": 53
         },
         {
           "title": "icash Pay綁 合庫信用卡｜7-ELEVEN 回饋",
@@ -11282,7 +11282,7 @@
           "rawText": "支付工具：icash Pay綁 合庫信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：合庫信用卡(不含商務卡)，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限2.5萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 55
+          "officialOrder": 54
         },
         {
           "title": "icash Pay綁 陽信信用卡｜7-ELEVEN 回饋",
@@ -11304,7 +11304,7 @@
           "rawText": "支付工具：icash Pay綁 陽信信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：陽信信用卡，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限1萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 56
+          "officialOrder": 55
         },
         {
           "title": "icash Pay連結 台中銀帳戶｜7-ELEVEN 回饋",
@@ -11326,7 +11326,7 @@
           "rawText": "支付工具：icash Pay連結 台中銀帳戶；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：台中銀行帳戶，單筆消費滿150元享10% OPENPOINT回饋(每戶每月回饋上限100點，每月總回饋上限1.5萬點)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 57
+          "officialOrder": 56
         },
         {
           "title": "icash Pay綁 中信uniopen聯名卡｜7-ELEVEN 回饋",
@@ -11348,7 +11348,7 @@
           "rawText": "支付工具：icash Pay綁 中信uniopen聯名卡；活動期間：115/09/01~115/12/31；7-ELEVEN 消費：中信uniopen聯名卡單筆消費199元享加碼4% OPENPOINT回饋 (每戶每月回饋上限150點，每月總上限300萬點)。(疊加集團通路採點任務最高達11%)",
           "startsAt": "20260901",
           "endsAt": "20261231",
-          "officialOrder": 58
+          "officialOrder": 57
         },
         {
           "title": "icash Pay綁 玉山指定信用卡｜7-ELEVEN 回饋",
@@ -11370,7 +11370,7 @@
           "rawText": "支付工具：icash Pay綁 玉山指定信用卡；活動期間：115/07/01~115/12/31；7-ELEVEN 消費：玉山Ubear卡、icash聯名卡消費登錄享6% OPENPOINT回饋(限正卡，每戶每月回饋上限200點，每月於玉山官網登錄限6000名)",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 59
+          "officialOrder": 58
         },
         {
           "title": "中國信託 uniopen 聯名卡｜7-ELEVEN 回饋",
@@ -11392,7 +11392,7 @@
           "rawText": "支付工具：中國信託 uniopen 聯名卡；活動期間：115/09/01-115/12/31；7-ELEVEN 消費：最高11%回饋(一般消費1%回饋無上限+統一企業集團加碼2%每戶上限500點/月+踩點任務單筆滿199元(含)最高4%每戶上限500點/月+icash Pay單筆滿199元(含)加碼4%每一icash Pay會員上限150點/月、每月總回饋上限300萬點)",
           "startsAt": "20260901",
           "endsAt": "20261231",
-          "officialOrder": 60
+          "officialOrder": 59
         },
         {
           "title": "悠遊卡｜7-ELEVEN 回饋",
@@ -11414,7 +11414,7 @@
           "rawText": "支付工具：悠遊卡；銀行／卡別：JCB悠遊聯名晶緻卡；活動期間：115/01/01-115/12/31；7-ELEVEN 消費：JCB晶緻等級以上（含極緻）悠遊卡自動加值10%現金回饋，上限50元，每月限量37,000卡",
           "startsAt": "20260101",
           "endsAt": "20261231",
-          "officialOrder": 61
+          "officialOrder": 60
         },
         {
           "title": "Pi 拍錢包｜7-ELEVEN 回饋",
@@ -11436,7 +11436,7 @@
           "rawText": "支付工具：Pi 拍錢包；活動期間：115/12/1~12/31；7-ELEVEN 消費：限定支付：使用 Pi 拍錢包綁定指定銀行 (玉山、台新、聯邦、中信) 信用卡付款【回饋計算依照活動官網公告為主】 活動方案： 活動一： 115/12/1~12/6 活動期間內，持 Pi 拍錢包綁定指定信用卡，至7-ELEVEN購買指定商品單筆實付金額滿999元(含)以上，立折100元，單筆限1次，總數1.25萬筆。 活動二： 115/9/1~12/31綁定中信ALL ME卡筆筆再享最高3%中信點 活動期間內，持 Pi 拍錢包綁定中國信託ALL ME卡至7-ELEVEN消費，筆筆享3%回饋 (每戶每月上限300中信點)。 活動詳情請見官網",
           "startsAt": "20261201",
           "endsAt": "20261231",
-          "officialOrder": 62
+          "officialOrder": 61
         },
         {
           "title": "街口支付｜7-ELEVEN 回饋",
@@ -11458,7 +11458,7 @@
           "rawText": "支付工具：街口支付；活動期間：115/7/1~12/31；7-ELEVEN 消費：活動內容：在街口支付APP繳費滿1,000即贈20元 統一超商街口券 (每月總名額55,000名)。 活動領券限制與詳情請見官網 活動詳情請見官網",
           "startsAt": "20260701",
           "endsAt": "20261231",
-          "officialOrder": 63
+          "officialOrder": 62
         }
       ]
     },
@@ -11467,7 +11467,7 @@
       "logo": "/logos/taiwan-pay.png",
       "color": "#b22637",
       "focus": "台灣 Pay、TWQR 與銀行合作通路回饋。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【台灣行動支付APP】手機門號就是帳號，「號」運連連抽 888！",
@@ -12555,7 +12555,7 @@
       "logo": "/logos/gama-pay.png",
       "color": "#f58220",
       "focus": "橘子支付官方活動、公告與服務異動。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "📢 台中市 | 智慧停車無紙化，綁定橘子支付繳費享6折優惠 🚗",
@@ -12964,7 +12964,7 @@
       "logo": "/logos/opay-icon.png",
       "color": "#1388c9",
       "focus": "歐付寶 O'Pay 官方好康活動與合作通路。",
-      "freshness": "官方來源檢查 2026/12/07；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/08；依官方更新順序排列",
       "campaigns": [
         {
           "title": "活動專區 - 歐付寶O'Pay第三方支付",
