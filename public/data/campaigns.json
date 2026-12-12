@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:50:05.891Z",
+  "updatedAt": "2026-12-12T19:02:55.846Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -516,6 +516,22 @@
       "sourceUrl": "https://web.piapp.com.tw/2612p24/",
       "source": "official",
       "id": "Pi 拍錢包|https://web.piapp.com.tw/2612p24/|2026-12||2026-12-11|22:19"
+    },
+    {
+      "platform": "LINE Pay",
+      "month": "2026-12",
+      "campaignTitle": "【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！",
+      "rewardLabel": "20% 回饋",
+      "rate": 0.2,
+      "exhaustedAt": "2026-12-12T22:00:00+08:00",
+      "exhaustedDate": "2026-12-12",
+      "exhaustedTime": "22:00",
+      "exhaustionType": "quota-full",
+      "confidence": "exact",
+      "evidence": "【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！ 12/12額滿公告 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/12 22:00 額滿 12/11額滿公告 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/11 19:",
+      "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/c5ac5460-415c-4952-bcc4-c56fb15c065e",
+      "source": "official",
+      "id": "LINE Pay|https://web-tw-pay.line.me/cms/event/template1.3/c5ac5460-415c-4952-bcc4-c56fb15c065e|2026-12||2026-12-12|22:00"
     },
     {
       "platform": "OPEN錢包",
@@ -3718,7 +3734,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "街口支付",
@@ -3728,7 +3744,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "悠遊付",
@@ -3738,7 +3754,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3748,7 +3764,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "icash Pay",
@@ -3758,7 +3774,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3768,7 +3784,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "全盈+PAY",
@@ -3778,7 +3794,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "OPEN錢包",
@@ -3788,7 +3804,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "7-ELEVEN",
@@ -3798,7 +3814,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "台灣 Pay",
@@ -3808,7 +3824,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "全支付",
@@ -3818,7 +3834,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "橘子支付",
@@ -3828,7 +3844,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -3838,7 +3854,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -3848,7 +3864,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     }
   ],
   "source": {
@@ -3856,11 +3872,11 @@
     "url": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
     "officialSite": "https://www.7-11.com.tw/index.aspx",
     "counts": {
-      "一般回饋": 25,
+      "一般回饋": 24,
       "新戶優惠": 36,
-      "金融／綁卡回饋": 89,
+      "金融／綁卡回饋": 88,
       "超商回饋": 41,
-      "購物回饋": 40,
+      "購物回饋": 38,
       "交通／旅遊回饋": 20,
       "餐飲回饋": 18,
       "加油回饋": 7,
@@ -3890,7 +3906,7 @@
       "status": "ok",
       "detailPagesChecked": 34,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-12T03:49:29.603Z"
+      "checkedAt": "2026-12-12T19:02:19.168Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -3900,7 +3916,7 @@
       "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 4,
-      "checkedAt": "2026-12-12T03:49:29.603Z"
+      "checkedAt": "2026-12-12T19:02:19.168Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
@@ -3910,7 +3926,7 @@
       "note": "3 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 40,
       "detailPagesFailed": 3,
-      "checkedAt": "2026-12-12T03:50:05.862Z"
+      "checkedAt": "2026-12-12T19:02:55.829Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -3919,47 +3935,47 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-12T03:50:05.845Z"
+      "checkedAt": "2026-12-12T19:02:55.824Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/svc/event/display2/ce715b92-8150-406b-bf42-c71cb56eb427",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 92,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "detailPagesChecked": 90,
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=0",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 92,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "detailPagesChecked": 90,
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=30",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 92,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "detailPagesChecked": 90,
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=60",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 92,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "detailPagesChecked": 90,
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://pay.line.me/portal/tw/customer/press",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 92,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "detailPagesChecked": 90,
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -3981,7 +3997,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 92,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -3989,7 +4005,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4004,7 +4020,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4012,7 +4028,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4020,7 +4036,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4028,7 +4044,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4036,7 +4052,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4044,7 +4060,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4052,7 +4068,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4060,7 +4076,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4068,7 +4084,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4076,7 +4092,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4084,7 +4100,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4093,7 +4109,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4109,7 +4125,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4124,7 +4140,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 13,
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4132,7 +4148,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4140,7 +4156,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-12T03:50:05.891Z"
+      "checkedAt": "2026-12-12T19:02:55.846Z"
     }
   ],
   "payments": [
@@ -4149,7 +4165,7 @@
       "logo": "/logos/line-pay.svg",
       "color": "#00c300",
       "focus": "LINE Pay、LINE Pay Money 與官方通路優惠。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【365天優惠不間斷】 天天LINE Pay，好康來配！",
@@ -4218,28 +4234,6 @@
           "officialOrder": 1
         },
         {
-          "title": "【MezameLife使之覺醒官網】LINE Pay付款單筆滿額享LINE POINTS 5%回饋！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.05,
-          "cap": 0,
-          "rewardLabel": "最高 5% 回饋",
-          "status": "活動期間 2026/12/09–2026/12/16；官方發布 2026年12月09日04:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/8c706862-5957-45c9-ac6e-1260f0c6bad3",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/f971f66d2713aeec5a85ed3b843968e050f8178eb7a8f10d3f54dc0da291fb02.png",
-          "rawText": "點數回饋\n 任一付款方法\n 【MezameLife使之覺醒官網】LINE Pay付款單筆滿額享LINE POINTS 5%回饋！\n 發布日期：2026年12月09日04:00 GMT+00\n 活動日期\n 2026/12/9 04:00 -\n 2026/12/16 04:00 (GMT+00)\n 活動店家\n MezameLife使之覺醒官網\n 前往MezameLife使之覺醒官網\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於MezameLife使之覺醒官網消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡付款，且單筆交易實際支付金額滿新台幣3,600元(LINE POINTS及優惠券折抵金額不計入)，享LINE POINTS 5%回饋！\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261209",
-          "endsAt": "20261216",
-          "publishedAt": "20261209",
-          "officialOrder": 2
-        },
-        {
           "title": "【Klook】用LINE Pay單筆消費滿2,000元達2次享250點！",
           "category": "一般回饋",
           "stores": [
@@ -4259,7 +4253,7 @@
           "startsAt": "20261201",
           "endsAt": "20261227",
           "publishedAt": "20261130",
-          "officialOrder": 3
+          "officialOrder": 2
         },
         {
           "title": "【KAFEN官網】用LINE Pay享LINE POINTS 7%回饋，綁定中信LINE Pay卡付款再享8%！",
@@ -4281,7 +4275,7 @@
           "startsAt": "20261201",
           "endsAt": "20261215",
           "publishedAt": "20261031",
-          "officialOrder": 4
+          "officialOrder": 3
         },
         {
           "title": "【HOLA和樂家居官網】LINE Pay付款享LINE POINTS 10%回饋！",
@@ -4303,7 +4297,7 @@
           "startsAt": "20261130",
           "endsAt": "20261213",
           "publishedAt": "20261129",
-          "officialOrder": 5
+          "officialOrder": 4
         },
         {
           "title": "【LINE Pay Money】 未成年用戶開通LINE Pay Money帳戶享7-ELEVEN總價值100元優惠券！",
@@ -4325,7 +4319,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 6
+          "officialOrder": 5
         },
         {
           "title": "【週週領】好康地圖領 八大主題優惠券",
@@ -4347,7 +4341,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 7
+          "officialOrder": 6
         },
         {
           "title": "【LINE Pay Money】 透過邀請好友的連結推薦親友成功開通LINE Pay Money享LINE POINTS 50點回饋，親友可得LINE Pay 50元優惠券！",
@@ -4369,6 +4363,28 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
+          "officialOrder": 7
+        },
+        {
+          "title": "【MezameLife使之覺醒官網】LINE Pay付款單筆滿額享LINE POINTS 5%回饋！",
+          "category": "金融／綁卡回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "LINE Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0.05,
+          "cap": 0,
+          "rewardLabel": "最高 5% 回饋",
+          "status": "活動期間 2026/12/09–2026/12/16；官方發布 2026年12月09日04:00 GMT+00",
+          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/8c706862-5957-45c9-ac6e-1260f0c6bad3",
+          "image": "https://linepaytw-cms.line-scdn.net/v0/f971f66d2713aeec5a85ed3b843968e050f8178eb7a8f10d3f54dc0da291fb02.png",
+          "rawText": "點數回饋\n 任一付款方法\n 【MezameLife使之覺醒官網】LINE Pay付款單筆滿額享LINE POINTS 5%回饋！\n 發布日期：2026年12月09日04:00 GMT+00\n 活動日期\n 2026/12/9 04:00 -\n 2026/12/16 04:00 (GMT+00)\n 活動店家\n MezameLife使之覺醒官網\n 前往MezameLife使之覺醒官網\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於MezameLife使之覺醒官網消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡付款，且單筆交易實際支付金額滿新台幣3,600元(LINE POINTS及優惠券折抵金額不計入)，享LINE POINTS 5%回饋！\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
+          "startsAt": "20261209",
+          "endsAt": "20261216",
+          "publishedAt": "20261209",
           "officialOrder": 8
         },
         {
@@ -4387,7 +4403,7 @@
           "status": "活動期間 2026/12/09–2026/12/13；官方發布 2026年12月09日02:00 GMT+00",
           "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/c5ac5460-415c-4952-bcc4-c56fb15c065e",
           "image": "https://linepaytw-cms.line-scdn.net/v0/15f8359ae77e9dd9ca1178a756765c25f3e246740259366207269e08082e8f9b.png",
-          "rawText": "12/9額滿公告\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/9 21:30 額滿 \n 12/11額滿公告\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/11 19:00 額滿 \n 12/10額滿公告\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/10 21:00 額滿 \n 點數回饋\n 指定付款方法\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！\n 發布日期：2026年12月09日02:00 GMT+00\n 活動日期\n 2026/12/9 02:00 -\n 2026/12/13 15:59 (GMT+00)\n ※僅活動期間內(12/9-12/13)每日的10:00至23:59適用※\n 活動店家\n 91APP精選大牌\n ※進入LINE Pay選擇付款方式頁面時，商店名稱必須顯示為「網購－９１ＡＰＰ」，如商店名稱不符，活動適用與否則依選擇付款方式頁面顯示為準※\n 查看91APP精選大牌\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於91APP精選大牌消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡或LINE Pay Money帳戶付款，且單筆交易實際支付金額滿新台幣1,000元(優惠券折抵金額不計入)，享LINE POINTS 5%回饋！\n [適用活動91APP精選大牌]\n [加碼]品牌APP首購滿額登記，最高享15%回饋！\n ※進入LINE Pay選擇付款方式頁面時，商店名稱必須顯示為「網購－９１ＡＰＰ」，如商店名稱不符，活動適用與否則依選擇付款方式頁面顯示為準，未顯示即代表無回饋，參加活動視同同意此機制，不以任何理由要求賠償。\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money帳戶付款同享回饋。※\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
+          "rawText": "12/12額滿公告\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/12 22:00 額滿 \n 12/11額滿公告\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/11 19:00 額滿 \n 12/10額滿公告\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/10 21:00 額滿 \n 12/9額滿公告\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！已於2026/12/9 21:30 額滿 \n 點數回饋\n 指定付款方法\n 【91APP精選大牌】指定品牌用LINE Pay，單筆滿額享最高LINE POINTS 20%回饋！\n 發布日期：2026年12月09日02:00 GMT+00\n 活動日期\n 2026/12/9 02:00 -\n 2026/12/13 15:59 (GMT+00)\n ※僅活動期間內(12/9-12/13)每日的10:00至23:59適用※\n 活動店家\n 91APP精選大牌\n ※進入LINE Pay選擇付款方式頁面時，商店名稱必須顯示為「網購－９１ＡＰＰ」，如商店名稱不符，活動適用與否則依選擇付款方式頁面顯示為準※\n 查看91APP精選大牌\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於91APP精選大牌消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡或LINE Pay Money帳戶付款，且單筆交易實際支付金額滿新台幣1,000元(優惠券折抵金額不計入)，享LINE POINTS 5%回饋！\n [適用活動91APP精選大牌]\n [加碼]品牌APP首購滿額登記，最高享15%回饋！\n ※進入LINE Pay選擇付款方式頁面時，商店名稱必須顯示為「網購－９１ＡＰＰ」，如商店名稱不符，活動適用與否則依選擇付款方式頁面顯示為準，未顯示即代表無回饋，參加活動視同同意此機制，不以任何理由要求賠償。\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money帳戶付款同享回饋。※\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
           "startsAt": "20261209",
           "endsAt": "20261213",
           "publishedAt": "20261209",
@@ -4482,28 +4498,6 @@
           "officialOrder": 13
         },
         {
-          "title": "【The Body Shop官網】指定日期用LINE Pay，享最高LINE POINTS 8%回饋！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.08,
-          "cap": 0,
-          "rewardLabel": "最高 8% 回饋",
-          "status": "活動期間 2026/12/02–2026/12/12；官方發布 2026年12月02日16:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/a64c64bf-d175-4a26-be7e-4ec7bdc0e652",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/bcbd50a5828fbc7bda1c3ac7bcb3e1b9c620416caa3d2b1078affa8b04eda52e.png",
-          "rawText": "點數回饋\n 任一付款方法\n 【The Body Shop官網】指定日期用LINE Pay，享最高LINE POINTS 8%回饋！\n 發布日期：2026年12月02日16:00 GMT+00\n 活動日期\n 2026/12/2 16:00 -\n 2026/12/12 15:59 (GMT+00)\n ※限指定日期(12/3-12/12)付款成功且後續未退款的交易，實際優惠依付款成功日期而定，詳見活動內容說明※\n 活動店家\n The Body Shop官網\n 前往The Body Shop官網\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內的指定日期，已註冊LINE Pay的用戶於The Body Shop官網消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡付款，可享以下優惠：\n 12/3-12/12享LINE POINTS 8%回饋！\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money帳戶付款同享回饋。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261202",
-          "endsAt": "20261212",
-          "publishedAt": "20261202",
-          "officialOrder": 14
-        },
-        {
           "title": "【Erwachen 醒寤官網】 LINE Pay付款單筆滿額享LINE POINTS 3%回饋！",
           "category": "金融／綁卡回饋",
           "stores": [
@@ -4523,7 +4517,7 @@
           "startsAt": "20261202",
           "endsAt": "20261231",
           "publishedAt": "20261202",
-          "officialOrder": 15
+          "officialOrder": 14
         },
         {
           "title": "【朵茉麗蔻官網】 LINE Pay付款單筆滿 $6,000 贈 150點 / 滿 $9,000 再加碼贈 300點！",
@@ -4545,7 +4539,7 @@
           "startsAt": "20261201",
           "endsAt": "20270131",
           "publishedAt": "20261201",
-          "officialOrder": 16
+          "officialOrder": 15
         },
         {
           "title": "【LINE Pay Money】 登錄TPASS 2.0+常客優惠最高享63％回饋，再領好樂投抽獎券抽最高16,888點！",
@@ -4567,7 +4561,7 @@
           "startsAt": "20261130",
           "endsAt": "20261231",
           "publishedAt": "20261130",
-          "officialOrder": 17
+          "officialOrder": 16
         },
         {
           "title": "【LINE Pay App 精選商店】購買指定品牌兌換享30%! 精選商店全站單筆付款滿100元，再贈 50元優惠券一張！",
@@ -4589,7 +4583,7 @@
           "startsAt": "20261130",
           "endsAt": "20261231",
           "publishedAt": "20261130",
-          "officialOrder": 18
+          "officialOrder": 17
         },
         {
           "title": "【富邦J POINTS卡】LINE Pay綁定富邦J POINTS卡付款，單筆滿額享最高LINE POINTS 5%回饋！",
@@ -4611,7 +4605,7 @@
           "startsAt": "20261201",
           "endsAt": "20261215",
           "publishedAt": "20261130",
-          "officialOrder": 19
+          "officialOrder": 18
         },
         {
           "title": "【毛孩時代官網】LINE Pay付款享LINE POINTS 2%回饋，綁定中信LINE Pay卡付款再享8%！",
@@ -4633,7 +4627,7 @@
           "startsAt": "20261120",
           "endsAt": "20261216",
           "publishedAt": "20261119",
-          "officialOrder": 20
+          "officialOrder": 19
         },
         {
           "title": "【 Hahow好學校官網 】 指定日期用LINE Pay，單筆滿額享最高 LINE POINTS 17% 回饋！",
@@ -4655,7 +4649,7 @@
           "startsAt": "20261105",
           "endsAt": "20261224",
           "publishedAt": "20261101",
-          "officialOrder": 21
+          "officialOrder": 20
         },
         {
           "title": "【克蘭詩官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 8%回饋！",
@@ -4677,7 +4671,7 @@
           "startsAt": "20261029",
           "endsAt": "20261215",
           "publishedAt": "20261029",
-          "officialOrder": 22
+          "officialOrder": 21
         },
         {
           "title": "【寶雅門市】每週三用LINE Pay，單筆消費滿650元享LINE POINTS 3%回饋！",
@@ -4699,7 +4693,7 @@
           "startsAt": "20261007",
           "endsAt": "20261230",
           "publishedAt": "20261006",
-          "officialOrder": 23
+          "officialOrder": 22
         },
         {
           "title": "【Agoda x LINE Pay專屬網站】每週一用LINE Pay，單筆不限金額消費享最高LINE POINTS 12%回饋！",
@@ -4721,7 +4715,7 @@
           "startsAt": "20261005",
           "endsAt": "20261228",
           "publishedAt": "20261004",
-          "officialOrder": 24
+          "officialOrder": 23
         },
         {
           "title": "【萬家福/樂家康門市】每週一用LINE Pay，單筆消費滿600元享LINE POINTS 8%回饋！滿650元再贈優惠券！",
@@ -4743,7 +4737,7 @@
           "startsAt": "20261005",
           "endsAt": "20261228",
           "publishedAt": "20261004",
-          "officialOrder": 25
+          "officialOrder": 24
         },
         {
           "title": "【IKEA宜家家居門市】每週六日用LINE Pay，單筆消費滿2,000元享LINE POINTS 4%回饋！",
@@ -4765,7 +4759,7 @@
           "startsAt": "20261003",
           "endsAt": "20261227",
           "publishedAt": "20261002",
-          "officialOrder": 26
+          "officialOrder": 25
         },
         {
           "title": "【指定計程車】每週六日用LINE Pay，單筆滿200元且單月累計4筆，享幸運轉轉樂機會，抽最高300點！",
@@ -4787,7 +4781,7 @@
           "startsAt": "20261003",
           "endsAt": "20261227",
           "publishedAt": "20261002",
-          "officialOrder": 27
+          "officialOrder": 26
         },
         {
           "title": "【LINE Pay星巴克隨行卡】每週五經由LINE Pay 儲值，單筆滿額贈50元線上優惠券！",
@@ -4809,7 +4803,7 @@
           "startsAt": "20261002",
           "endsAt": "20261225",
           "publishedAt": "20261001",
-          "officialOrder": 28
+          "officialOrder": 27
         },
         {
           "title": "【Uber Eats】每週一至週五用LINE Pay，單筆滿199元且單月累計5筆享幸運轉轉樂機會，抽最高300點！",
@@ -4831,7 +4825,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 29
+          "officialOrder": 28
         },
         {
           "title": "【指定停車場】用LINE Pay單筆滿100元且單月累計4筆，享幸運轉轉樂機會，抽最高LINE POINTS 300點！",
@@ -4853,7 +4847,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 30
+          "officialOrder": 29
         },
         {
           "title": "【指定加油站】每週一至週五用LINE Pay，單筆滿500元且單月累計3筆享幸運轉轉樂機會，抽最高500點！",
@@ -4875,7 +4869,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 31
+          "officialOrder": 30
         },
         {
           "title": "【永豐DAWAY卡】領 優惠券，LINE Pay付款單筆滿額現折300元！",
@@ -4897,7 +4891,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20261001",
-          "officialOrder": 32
+          "officialOrder": 31
         },
         {
           "title": "【LINE Pay App 】指定日用LINE Pay，享最高LINE POINTS 18%回饋！綁定永豐DAWAY卡付款再享最高10%回饋！",
@@ -4919,7 +4913,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 33
+          "officialOrder": 32
         },
         {
           "title": "【LOPIA】每週三四用LINE Pay，單筆消費滿700元享LINE POINTS 6%回饋！",
@@ -4941,7 +4935,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 34
+          "officialOrder": 33
         },
         {
           "title": "【迪卡儂門市】每週四五用LINE Pay，單筆消費滿2,000元享LINE POINTS 6%回饋！",
@@ -4963,7 +4957,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 35
+          "officialOrder": 34
         },
         {
           "title": "【山隆加油站】LINE Pay付款單筆滿額享LINE POINTS 1%回饋！",
@@ -4985,7 +4979,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 36
+          "officialOrder": 35
         },
         {
           "title": "【LINE Pay Money 用戶專屬】 66張 「好樂投」 抽獎券霸氣送，抽大獎 16,888 點！",
@@ -5007,7 +5001,7 @@
           "startsAt": "20260922",
           "endsAt": "20261231",
           "publishedAt": "20260922",
-          "officialOrder": 37
+          "officialOrder": 36
         },
         {
           "title": "【allyoung官網】LINE Pay付款享LINE POINTS 15%回饋！",
@@ -5029,7 +5023,7 @@
           "startsAt": "20261130",
           "endsAt": "20261213",
           "publishedAt": "20261130",
-          "officialOrder": 40
+          "officialOrder": 39
         },
         {
           "title": "【Hearth官方網站】LINE Pay付款單筆滿額享LINE POINTS 500點回饋，綁定中信LINE Pay卡付款再享6%！",
@@ -5051,7 +5045,7 @@
           "startsAt": "20261209",
           "endsAt": "20261216",
           "publishedAt": "20261208",
-          "officialOrder": 41
+          "officialOrder": 40
         },
         {
           "title": "【Juvaly官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 500點回饋！",
@@ -5073,7 +5067,7 @@
           "startsAt": "20261101",
           "endsAt": "20270505",
           "publishedAt": "20261031",
-          "officialOrder": 42
+          "officialOrder": 41
         },
         {
           "title": "LINE Pay 專屬 emart24 優惠券限時登場",
@@ -5095,7 +5089,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261031",
-          "officialOrder": 43
+          "officialOrder": 42
         },
         {
           "title": "【捐款支持樂扶基金會】 單筆捐款滿 $300 贈 麥味登 $50 優惠券1張！",
@@ -5117,7 +5111,7 @@
           "startsAt": "20261031",
           "endsAt": "20270131",
           "publishedAt": "20261031",
-          "officialOrder": 44
+          "officialOrder": 43
         },
         {
           "title": "【捐款支持樂作創益協會】 單筆捐款滿 $600 贈 CoCo都可 $35 優惠券1張！",
@@ -5139,7 +5133,7 @@
           "startsAt": "20261031",
           "endsAt": "20261231",
           "publishedAt": "20261031",
-          "officialOrder": 45
+          "officialOrder": 44
         },
         {
           "title": "【三星商城 SAMSUNG】每週四、五用LINE Pay綁定中國信託LINE Pay信用卡或LINE Pay簽帳金融卡付款，單筆滿額享LINE POINTS 1,000點回饋！",
@@ -5161,7 +5155,7 @@
           "startsAt": "20260730",
           "endsAt": "20261231",
           "publishedAt": "20260729",
-          "officialOrder": 46
+          "officialOrder": 45
         },
         {
           "title": "【遊韓用 LINE Pay】 韓國必逛品牌，累計2筆抽最高666點，綁指定卡享最高25%回饋！",
@@ -5183,7 +5177,7 @@
           "startsAt": "20240610",
           "endsAt": "",
           "publishedAt": "20261020",
-          "officialOrder": 48
+          "officialOrder": 47
         },
         {
           "title": "【遊韓用 LINE Pay】 韓國Starfield購物中心 享最高30%回饋！",
@@ -5205,7 +5199,7 @@
           "startsAt": "20240610",
           "endsAt": "20261222",
           "publishedAt": "20261118",
-          "officialOrder": 49
+          "officialOrder": 48
         },
         {
           "title": "[樂天線上免稅店] 歡慶 LINE Pay 上線 滿額優惠券大放送",
@@ -5227,7 +5221,7 @@
           "startsAt": "20261014",
           "endsAt": "20261231",
           "publishedAt": "20261014",
-          "officialOrder": 50
+          "officialOrder": 49
         },
         {
           "title": "【指定夜市】LINE Pay付款送5張5元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！",
@@ -5249,7 +5243,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 51
+          "officialOrder": 50
         },
         {
           "title": "【精選飯店/餐廳】用LINE Pay首筆消費滿額贈優惠券，累計滿額兩筆再贈LINE POINTS 250點！綁定中信LINE Pay卡付款，再享加碼5%點數回饋！",
@@ -5271,29 +5265,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 52
-        },
-        {
-          "title": "【GREENGOLD美妝保健購物商城】指定日期用LINE Pay，享最高LINE POINTS 10%回饋！",
-          "category": "購物回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.1,
-          "cap": 0,
-          "rewardLabel": "最高 10% 回饋",
-          "status": "活動期間 2026/10/09–2026/12/12；官方發布 2026年10月09日16:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/4313567d-e966-4100-b155-4d598fd353a0",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/1dfee2c180d3d87974837ae5faeb5b056d0b83f9d17afdd20924dfca5eb1d814.jpg",
-          "rawText": "點數回饋\n 任一付款方法\n 【GREENGOLD美妝保健購物商城】指定日期用LINE Pay，享最高LINE POINTS 10%回饋！\n 發布日期：2026年10月09日16:00 GMT+00\n 活動日期\n 2026/10/9 16:00 -\n 2026/12/12 15:59 (GMT+00)\n ※優惠依實際付款成功的日期而定，請見活動內容詳細說明※\n 活動店家\n GREENGOLD美妝保健購物商城\n 前往GREENGOLD美妝保健購物商城\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內的指定日期，已註冊LINE Pay的用戶於GREENGOLD美妝保健購物商城消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡付款，可享以下優惠：\n 優惠一：[10/10]享LINE POINTS 10%回饋！\n 優惠二：[12/12]享LINE POINTS 10%回饋！\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money帳戶付款同享回饋。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261009",
-          "endsAt": "20261212",
-          "publishedAt": "20261009",
-          "officialOrder": 53
+          "officialOrder": 51
         },
         {
           "title": "【LINE Pay Money】 完成跨機構轉帳手機門號綁定享LINE Pay 20元優惠券！",
@@ -5315,7 +5287,7 @@
           "startsAt": "20260731",
           "endsAt": "20261231",
           "publishedAt": "20260731",
-          "officialOrder": 54
+          "officialOrder": 52
         },
         {
           "title": "【遊韓用 LINE Pay】 OLIVE YOUNG 抽最高888點！",
@@ -5337,7 +5309,7 @@
           "startsAt": "20240610",
           "endsAt": "20270531",
           "publishedAt": "20261124",
-          "officialOrder": 55
+          "officialOrder": 53
         },
         {
           "title": "【Coupang酷澎】每週三用LINE Pay綁定永豐DAWAY卡付款，享最高LINE POINTS 7%回饋！新戶再享6%回饋！",
@@ -5359,7 +5331,7 @@
           "startsAt": "20261007",
           "endsAt": "20261230",
           "publishedAt": "20261006",
-          "officialOrder": 56
+          "officialOrder": 54
         },
         {
           "title": "【星展銀行】每週三金豬食堂用LINE Pay綁定星展銀行信用卡付款，筆筆享最高LINE POINTS 5%回饋！",
@@ -5381,7 +5353,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 57
+          "officialOrder": 55
         },
         {
           "title": "【永豐DAWAY卡】LOUISA 路易莎咖啡用​LINE Pay，享最高LINE POINTS 7%回饋！新戶再享6%回饋！",
@@ -5403,7 +5375,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20250630",
-          "officialOrder": 58
+          "officialOrder": 56
         },
         {
           "title": "【LINE Pay 信用卡平台】",
@@ -5425,7 +5397,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261007",
-          "officialOrder": 59
+          "officialOrder": 57
         },
         {
           "title": "【長髮公主的秘密官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 15%回饋！",
@@ -5447,7 +5419,7 @@
           "startsAt": "20260430",
           "endsAt": "20261231",
           "publishedAt": "20260430",
-          "officialOrder": 60
+          "officialOrder": 58
         },
         {
           "title": "【PapaOligo糖老爹官網】指定日期用LINE Pay付款享LINE POINTS 5%回饋！",
@@ -5469,7 +5441,7 @@
           "startsAt": "20260331",
           "endsAt": "20270110",
           "publishedAt": "20260331",
-          "officialOrder": 61
+          "officialOrder": 59
         },
         {
           "title": "樂天 Outlet 三星物產特別優惠",
@@ -5491,7 +5463,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "20260531",
-          "officialOrder": 62
+          "officialOrder": 60
         },
         {
           "title": "樂天 Outlet 東釜山店三星物產特別優惠",
@@ -5513,7 +5485,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "20260531",
-          "officialOrder": 63
+          "officialOrder": 61
         },
         {
           "title": "【LINE Pay 貸款平台】 年末成功撥貸最高回饋1,999點！",
@@ -5535,7 +5507,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261102",
-          "officialOrder": 64
+          "officialOrder": 62
         },
         {
           "title": "三星物產時尚品牌 10% 特別優惠",
@@ -5557,7 +5529,7 @@
           "startsAt": "20260825",
           "endsAt": "20261231",
           "publishedAt": "20260824",
-          "officialOrder": 65
+          "officialOrder": 63
         },
         {
           "title": "三星物產時尚品牌 10% 特別優惠",
@@ -5579,7 +5551,7 @@
           "startsAt": "20260518",
           "endsAt": "20261231",
           "publishedAt": "20260517",
-          "officialOrder": 66
+          "officialOrder": 64
         },
         {
           "title": "樂天世界專屬優惠 現場購票享八折！",
@@ -5601,7 +5573,7 @@
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "20260131",
-          "officialOrder": 67
+          "officialOrder": 65
         },
         {
           "title": "活動額滿公告方式調整",
@@ -5623,7 +5595,7 @@
           "startsAt": "20220101",
           "endsAt": "20291231",
           "publishedAt": "20260914",
-          "officialOrder": 68
+          "officialOrder": 66
         },
         {
           "title": "LINE Pay合作通路「不適用櫃位/門市」及「回饋/折抵例外項目」",
@@ -5652,7 +5624,7 @@
           "startsAt": "20211005",
           "endsAt": "20301231",
           "publishedAt": "20260907",
-          "officialOrder": 69
+          "officialOrder": 67
         },
         {
           "title": "完成指定任務抽回饋",
@@ -5674,7 +5646,7 @@
           "startsAt": "20261201",
           "endsAt": "20261225",
           "publishedAt": "20261126",
-          "officialOrder": 70
+          "officialOrder": 68
         },
         {
           "title": "完成指定任務抽回饋",
@@ -5696,7 +5668,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "20261123",
-          "officialOrder": 71
+          "officialOrder": 69
         },
         {
           "title": "【永豐DAWAY卡】指定夜市及商圈用LINE Pay綁定永豐DAWAY卡付款，單筆滿100元且單月累計5筆享幸運轉轉樂機會，抽最高555點！",
@@ -5718,7 +5690,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 72
+          "officialOrder": 70
         },
         {
           "title": "【指定商圈】用LINE Pay付款就送總價值50元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！",
@@ -5740,7 +5712,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 73
+          "officialOrder": 71
         },
         {
           "title": "【週週領】好康地圖 早餐咖啡10元優惠券",
@@ -5762,7 +5734,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 74
+          "officialOrder": 72
         },
         {
           "title": "【週週領】好康地圖 品牌餐廳20元優惠券",
@@ -5784,7 +5756,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 75
+          "officialOrder": 73
         },
         {
           "title": "【週週領】好康地圖 生活日用40元優惠券",
@@ -5806,7 +5778,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 76
+          "officialOrder": 74
         },
         {
           "title": "【週週領】好康地圖 寵物生活80元優惠券",
@@ -5828,7 +5800,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 77
+          "officialOrder": 75
         },
         {
           "title": "【週週領】好康地圖 休閒娛樂50元優惠券",
@@ -5850,7 +5822,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 78
+          "officialOrder": 76
         },
         {
           "title": "【週週領】每週六日到好康地圖領 百貨購物優惠券，當週六日消費滿額折100元！",
@@ -5872,7 +5844,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 79
+          "officialOrder": 77
         },
         {
           "title": "【週週領】每週六日到好康地圖領 人氣OUTLET優惠券，當週六日消費滿額折120元！",
@@ -5894,7 +5866,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 80
+          "officialOrder": 78
         },
         {
           "title": "【週週領】 風格選品80元優惠券",
@@ -5916,7 +5888,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 81
+          "officialOrder": 79
         },
         {
           "title": "LINE Pay Money生活繳費新增中華電信繳費服務 邀用戶歲末送暖！LINE Pay愛心捐款滿額抽最高100點",
@@ -6013,11 +5985,11 @@
       "logo": "/logos/jkos-pay.png",
       "color": "#eb6a2a",
       "focus": "街口支付官方行銷活動、街口幣與指定通路折扣。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
-          "title": "2026/12/7-12/12 街口支付 x 淘寶雙 12 火熱開跑！",
-          "category": "一般回饋",
+          "title": "2026/7/1-12/31 街口支付 x 淘寶 週四電商日",
+          "category": "購物回饋",
           "stores": [
             "官方支付服務"
           ],
@@ -6025,15 +5997,15 @@
             "街口支付"
           ],
           "audience": "not-stated",
-          "rate": 0.015,
+          "rate": 0.025,
           "cap": 0,
-          "rewardLabel": "最高 2% 回饋",
-          "status": "2026/12/07–2026/12/12",
-          "sourceUrl": "https://mkt.jkopay.com/zh-TW/event/taobao20261212",
-          "image": "https://img.jkos.com.tw/mofang/m-6608bceb-a0194.png",
-          "rawText": "雙 12 用街口買淘寶最划算！天天免手續費、搶券滿千折百，週四～六還有登記後 1.5% 回饋加碼！",
-          "startsAt": "20261207",
-          "endsAt": "20261212",
+          "rewardLabel": "最高 3% 回饋",
+          "status": "2026/07/01–2026/12/31",
+          "sourceUrl": "https://mkt.jkopay.com/zh-TW/event/taobao202612",
+          "image": "https://img.jkos.com.tw/mofang/m-a58c1742-a8e12.png",
+          "rawText": "用街口買淘寶最划算！無腦結帳最高 2.5% ，週四結帳滿額再搶免手續費，隨時隨地想淘就淘！",
+          "startsAt": "20260701",
+          "endsAt": "20261231",
           "publishedAt": "",
           "officialOrder": 0
         },
@@ -6330,7 +6302,7 @@
       "logo": "/logos/easywallet.png",
       "color": "#007c70",
       "focus": "悠遊付官方優惠、交通與日常採買回饋。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "7-ELEVEN 嗶悠遊卡結帳滿$500現折$50",
@@ -8051,7 +8023,7 @@
       "logo": "/logos/ipass-money.png",
       "color": "#00a6d6",
       "focus": "iPASS MONEY 官方優惠活動與使用條件。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【客家幣再加碼】用 iPASS MONEY APP 領取客家幣，符合條件抽 50 元數位券",
@@ -8911,7 +8883,7 @@
       "logo": "/logos/icash-pay.png",
       "color": "#e95e22",
       "focus": "icash Pay 官方活動卡、合作通路與 OPENPOINT 回饋。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "icash Pay博客來購物最好Pay 單筆滿額贈",
@@ -9720,31 +9692,8 @@
       "logo": "/logos/pi-wallet.svg",
       "color": "#ed6b31",
       "focus": "Pi 拍錢包 P 幣、電商與指定通路活動。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
-        {
-          "title": "PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣",
-          "category": "購物回饋",
-          "stores": [
-            "PChome24h購物",
-            "PChome"
-          ],
-          "paymentMethods": [
-            "Pi 拍錢包"
-          ],
-          "audience": "existing-user",
-          "rate": 0.05,
-          "cap": 3000,
-          "rewardLabel": "最高 5%／上限 3,000 點／元",
-          "status": "2026/12/01–2026/12/12",
-          "sourceUrl": "https://web.piapp.com.tw/2612p24/",
-          "image": "https://web.piapp.com.tw/wp-content/uploads/P24%E9%9B%9912%E6%B4%BB%E5%8B%95%E9%A0%81%E5%A4%96-400x250.jpg",
-          "rawText": "2026/12/1-12/12 Pi 拍錢包1212回饋盛典🎁PChome24h購物用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，滿額最高贈1500 P幣，活動詳情點我看👉 PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣\n 一、活動時間 \n 2026/12/1 (二) – 2026/12/12 (六) \n 活動一、單筆滿 $15,000 贈 500 P \n 活動二、單筆滿 $30,000 贈 1,500 P \n 活動期間內，使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，於 PChome 24h 購物單筆消費滿 NT$15,000  (含) 以上贈 500 P幣。\n活動一回饋總預算 9 萬元，分兩波段開放預算，各波段額滿為止。\n ⏰ 第一波 (12/1~12/9) ：預算 4 萬元  (12/1-12/9活動一預算已於12/3 下午17:59額滿) \n⏰ 第二波 (12/10~12/12) ：預算 5 萬元  (12/10-12/12活動一預算已於12/11 晚上22:19額滿) \n 【注意事項】 \n1. 活動一、活動二擇優回饋。\n2. 全活動期間 (12/1~12/12) 每人限回饋一次。若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。\n3. 各波段預算獨立且額滿為止，第一波若提早額滿將於 Pi 拍錢包官網活動頁標示公告；12/10 起第二波將重新開放全新預算額度。\n4. PChome 儲值與電子/紙本票券不適用本活動。 \n 活動期間內，使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，於 PChome 24h 購物單筆消費滿 NT$30,000 (含) 以上贈 1,500 P幣。\n活動二回饋總預算 21 萬元，分兩波段開放預算，各波段額滿為止。\n ⏰ 第一波 (12/1~12/9) ：預算 9 萬元  (12/1-12/9活動二預算已於12/2 下午13:57額滿) \n⏰ 第二波 (12/10~12/12) ：預算 12 萬元  (12/10-12/12活動二預算已於12/10 下午13:14額滿) \n 【注意事項】 \n1. 活動一、活動二擇優回饋。\n2. 全活動期間 (12/1~12/12) 每人限回饋一次。若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。\n3. 各波段預算獨立且額滿為止，第一波若提早額滿將於 Pi 拍錢包官網活動頁標示公告；12/10 起第二波將重新開放全新預算額度。\n4. PChome 儲值與電子/紙本票券不適用本活動。 \n 📌活動一與活動二將擇優回饋。全活動期間 (12/1~12/12) 每人僅限獲得一次回饋，若於第一波 (12/1~12/9) 已取得回饋資格，第二波 (12/10~12/12) 恕不重複發放。 \n 📌 活動一總預算 9 萬元 (第一波 4 萬元、第二波 5 萬元)；活動二總預算 21 萬元 (第一波 9 萬元、第二波 12 萬元)。限活動期間內符合資格獲得回饋，各波段預算額滿為止，提早額滿將於 Pi 拍錢包官網活動頁公告。 \n 📌玉山 Pi 拍錢包信用卡權益請見 玉山 Pi 拍錢包信用卡回饋詳情 。 \n 📌PChome 儲值與電子/紙本票券不適用於活動一、活動二。 \n 🌟綁定玉山 Pi 拍錢包信用卡支付，單筆滿 499 元登錄享最高 5% P幣回饋 (需登錄) \n 活動期間持玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包 APP，於 Pi 拍錢包通路一般消費單筆滿 499 元，登錄享最高 5% P幣回饋 (每月每歸戶上限 300 P幣) \n 登錄辦法： \n ＊最高 5% P幣 = 基本權益 1% 無上限 + 單筆滿 499 元加碼 4% (每月每歸戶加碼 4% 回饋上限 300 P幣)。\n ＊本活動需登錄，活動期間僅需登錄 1 次即可參加每月加碼活動，自登錄當月始計算每月消費金額，不溯及既往 ( 活動登錄網址 )。\n ＊一般消費不包含項目詳見 玉山銀行官網公告 。\n ＊本活動門檻限使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，不含綁定玉山 Pi 拍兔簽帳金融卡及慢點付。\n ＊本活動需申辦玉山銀行台幣帳戶自動扣款，方符合活動資格。\n 立即申辦玉山 Pi 拍錢包信用卡 \n 前往登錄【單筆滿499享最高5%】 \n 申辦玉山銀行台幣帳戶自動扣款 \n ☝️持玉山 Pi 拍錢包信用卡消費累積滿額享加碼回饋，最高回饋 3,000 P幣 (需登錄) \n 2026/9/1~2027/2/28 使用玉山 Pi 拍錢包信用卡消費 (含綁定 Pi 拍錢包支付)，正卡人完成 活動登錄 \n 每 月國內外一般消費累積滿額加碼，最高贈 3,000 P幣 (需登錄) \n門檻 1：累積滿 10,000 元，享加碼 0.8% P幣回饋\n門檻 2：累積滿 30,000 元，享加碼 2％ P幣回饋\n ＊門檻 1、2 擇優回饋，每月每歸戶最高回饋 3,000 P幣。\n ＊2026/2/28~2026/8/31 已登錄者，無須再次登錄。\n 前往登錄【滿額加碼活動】 \n 「PChome 24h購物🎊1212回饋盛典🎁滿額最高贈1500 P幣」注意事項： \n 活動一、活動二擇優回饋，全活動期間 (12/1~12/12) 每人僅限贈點一次。活動一回饋總預算 9 萬元 (第一波 4 萬元、第二波 5 萬元)，各波段額滿為止，並公告於 Pi 拍錢包官網之活動網頁；活動二回饋總預算 21 萬元 (第一波 9 萬元、第二波 12 萬元)，各波段額滿為止，並公告於 Pi 拍錢包官網之活動網頁。\n 本活動一、活動二皆不適用 PChome 儲值與電子/紙本票券。\n 活動剩餘名額與額滿公告， 悉以官網活動頁揭露之日期或資料為準；額滿公告發佈之時間不等同於活動實際額滿時間，官網公告可能因公告作業而與實際額滿時間略有差異 ，各通路或社群網站之訊息僅供參考。\n 本活動採限量回饋機制，依拍付國際資訊股份有限公司 (下稱「主辦單位」) 系統紀錄完成交易之時序核算回饋資格，回饋額滿即止，不另行補發。\n 活動剩餘名額與額滿公告等悉以主辦單位官方網站活動頁 (下稱「官網」) 刊載之內容為準，其他通路或社群網站之訊息僅供參考。\n 額滿公告發佈之時間不等同於活動實際額滿之時間，參加者同意回饋資格及認定均以主辦單位系統紀錄為準。\n 如因系統維護、網路異常、法令變更或其他因素影響本活動之進行，主辦單位 (含合作通路及合作銀行) 得視實際情況調整活動內容、回饋名額、活動期間等，亦得暫停或終止本活動；本活動之任何調整或異動將於官網公告，不另行通知參加者。\n 參加者須符合活動資格與各項限制條件；若參加者經查證不符資格、提供不實資料或以其他不正當方式意圖受領回饋，主辦單位得取消其參加資格，並保留法律追訴權。\n 參加者已充分知悉且同意就本活動提供之個人資料，主辦單位得於此次活動範圍進行蒐集、處理及利用或國際傳輸，並遵守【個人資料保護法】相關規定辦理。\n 凡參與本活動，即視同參加者接受本活動條款及其他相關規定，如本條款與其他宣傳文案 (如其他通路或社群網站之訊息) 不一致，以官網刊載之內容為準；主辦單位 (含合作通路及合作銀行) 保留對本條款及本活動其他相關事項之最終解釋權。\n 活動一、活動二回饋採實際支付 (實付) 金額計算，不含 P幣折抵及不可折抵商品之消費金額。\n 活動回饋之 P幣將於次月底前回饋至 Pi 拍錢包 App 之 P幣帳戶，例如 12 月活動回饋將於明年 1/31 日前歸戶。P幣有效期限為自 Pi 拍錢包 App 匯入 P幣之日起計 180 天 (非自申請 Pi 拍錢包 APP 帳戶日期起)。\n 本活動須使用玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包並使用 Pi 拍錢包於指定通路消費。\n 玉山 Pi 拍錢包信用卡持卡人須註冊 Pi 拍錢包 App，並綁定於 Pi 拍錢包 App，身分驗證資料須與玉山銀行留存之資料相符，綁卡成功並申請玉山信用卡帳單e化始享 P幣回饋，正附卡人均可參加 P幣回饋計劃。\n 回饋時須持有效之玉山 Pi 拍錢包信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消或保留追回回饋之權利。\n 超過使用期限之 P幣將自動歸零失效，並依相關收回辦法於 Pi 拍錢包 P幣帳戶中顯示逾期收回，持卡人不得要求延展效期、兌換成現金、紅利點數等其他權益。\n P幣回饋採無條件捨去法計算，使用方式悉依「 什麼是 P幣？ 」說明為準。\n 一般消費回饋 Pi 拍錢包 App 的 P幣 (1 P幣 = 1 元)，恕無法享有玉山銀行紅利點數、現金回饋等活動。\n 一般消費不包含之項目請見 官網公告 。\n 若無註明則均以新臺幣計算。\n 其他注意事項請以玉山 Pi 拍錢包信用卡頁面顯示為準。\n 參加本活動者若以惡意之電腦程式或其他明顯違反活動公平性之方式，意圖混淆或影響優惠活動者，一經 Pi 拍錢包、政府有關單位及參與活動通路發現或經第三人檢舉，Pi 拍錢包除得立即取消其參加本回饋活動之資格外，參加本活動者對於因違反相關規定所產生之一切法律責任，須自行承擔。任何因電腦、網路、技術或不可歸責於活動單位之事由，使參加者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，Pi 拍錢包概不負任何法律責任，亦不接受參加者投訴或異議。\n 「拍付國際資訊股份有限公司」、「玉山商業銀行」保留活動修改、變更及終止之權利。\n 「Pi 拍錢包綁定玉山 Pi 拍錢包信用卡單筆滿 499 登錄享最高 5% 回饋」注意事項： \n 正附卡合併計算，每月一般消費累積以日曆月為準 (例如：12/1~12/31)，且消費請款後始計算每月累積金額，以授權時間為準，並將於次月 10 號起回饋至正卡人 Pi 拍錢包會員 P幣帳戶中 (2027/1 因適逢春節期間，將於 2027/2/17 起回饋)。\n 一般消費不包含項目詳見 官網公告 。\n 限使用玉山 Pi 拍錢包信用卡並登錄活動，方符合回饋資格，Pi 拍兔簽帳金融卡恕不適用。\n 滿額回饋採無條件捨去，計算至整數為止。\n 玉山 Pi 拍錢包信用卡持卡人須註冊 Pi 拍錢包 App，並綁定於 Pi 拍錢包 App，身分驗證資料須與本行留存之資料相符，綁卡成功始享 P幣回饋，正附卡人均可參加 P幣回饋計劃。\n 活動期間僅需登錄 1 次即可參加每月加碼活動，自登錄當月始計算每月消費金額，不溯及既往，例如 2026/12/15 登錄，則可參加 2026/12/1~2027/2/28 之每月加碼活動。\n P幣有效期限為自 Pi 拍錢包 App 匯入 P幣之日起計 180 天 (非自申請 Pi 拍錢包 App 帳戶日期起)。超過使用期限之 P幣將自動歸零失效，並依相關收回辦法於 Pi 拍錢包 P幣帳戶中顯示逾期收回，持卡人不得要求延展效期、兌換成現金、紅利點數等其他權益。\n 回饋時須持有效之玉山 Pi 拍錢包信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消或保留追回回饋之權利。\n 持卡人若因任何原因取消交易/退貨、刷卡爭議退還款項或帳務調整等之情事，將依其退還款項金額計算應扣回之 P幣，並於持卡人 Pi 拍錢包 App 的 P幣帳戶扣除；如 P幣不足或折抵完畢，本行得以 1 P幣換算為新臺幣 1 元後，列示為信用卡帳單之應繳金額向持卡人收取。\n 若無註明則均以新臺幣計算。\n 玉山銀行保留活動修改、變更及終止之權利。\n 「玉山 Pi 拍錢包信用卡累積滿額享加碼回饋，最高 3,000 P幣」注意事項： \n 【加碼回饋】正附卡合併計算，每月一般消費累積 (不含保險消費) 以日曆月為準 (例如：12/1~12/31)，且消費請款後始計算每月累積金額，以授權時間為準，並將於",
-          "startsAt": "20261201",
-          "endsAt": "20261212",
-          "publishedAt": "",
-          "officialOrder": 0
-        },
         {
           "title": "Pi 拍錢包🎉11-12月指定通路🛒單筆滿額最高贈611 P幣",
           "category": "超商回饋",
@@ -9765,7 +9714,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 1
+          "officialOrder": 0
         },
         {
           "title": "JUJI｜30分鐘資金入袋💰成功撥款贈200Ⓟ",
@@ -9787,7 +9736,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 2
+          "officialOrder": 1
         },
         {
           "title": "Pi 拍錢包綁定中信 ALL ME 卡💰四大超商及指定通路最高享 3% 回饋！",
@@ -9811,29 +9760,7 @@
           "startsAt": "",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 3
-        },
-        {
-          "title": "主婦聯盟生活消費合作社｜ 2027年貨年菜預購滿額最高加碼贈300 P幣",
-          "category": "購物回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "Pi 拍錢包"
-          ],
-          "audience": "existing-user",
-          "rate": 0,
-          "cap": 300,
-          "rewardLabel": "最高 300 點／元",
-          "status": "2026/11/16–2026/12/12",
-          "sourceUrl": "https://web.piapp.com.tw/hucc-coop_202611/",
-          "image": "https://web.piapp.com.tw/wp-content/uploads/261116%E4%B8%BB%E5%A9%A6%E8%81%AF%E7%9B%9F%E6%B4%BB%E5%8B%95%E9%A0%81%E5%A4%96-400x250.jpg",
-          "rawText": "2026/11/16-12/12 主婦聯盟生活消費合作社 2027年貨年菜預購：單筆實付滿額最高加碼贈300 P幣。每 Pi 拍錢包會員限領1次，數量有限，贈完為止✨ 主婦聯盟生活消費合作社｜ 2027年貨年菜預購滿額最高加碼贈300 P幣\n 一、活動時間 \n 2026/11/16 (一) － 2026/12/12 (六)\n 二、指定銀行卡： \n 玉山 Pi 拍錢包信用卡\n 三、活動內容： \n 🔥 活動一：持玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包於主婦聯盟合作社 預購指定年菜年貨， 單筆 滿 5,000 元贈 100 P幣 (活動一預算已於11/17 下午13:41額滿) \n 活動期間內，持 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡於 主婦聯盟生活消費合作社門市或線上商城 ， 預購指定年菜年貨， 單筆實付滿 5,000 元 (含) 以上贈 100 P幣回饋 。 \n 🔥 活動二： 持玉山 Pi 拍錢包信用卡綁定 Pi 拍錢包於主婦聯盟合作社 預購指定年菜年貨， 單筆滿 10,000 元贈 300 P幣  (活動二預算已於11/21 凌晨00:07額滿) \n 活動期間內，持 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡於 主婦聯盟生活消費合作社 門市或線上商城 ，預購指定年菜年貨，單筆實付滿 10,000 元 (含) 以上贈 300 P幣回饋。\n ＊活動一、二擇優發放，每人僅贈點一次，不重複回饋。\n ＊活動回饋總預算 8.5 萬元。\n ＊本活動門檻限使用 Pi 拍錢包綁定玉山 Pi 拍錢包信用卡，不含綁定玉山 Pi 拍兔簽帳金融卡及慢點付。\n ＊ 年貨預購商品 以主婦聯盟合作社之公告為準。\n 【注意事項】 \n 活動回饋總預算 8.5 萬元，贈完為止， 本活動限購買主婦聯盟公告之指定年菜年貨。 \n 活動剩餘名額與額滿公告， 悉以官網活動頁揭露之日期或資料為準；額滿公告發佈之時間不等同於活動實際額滿時間，官網公告可能因公告作業而與實際額滿時間略有差異 ，主婦聯盟合作社或社群網站之訊息僅供參考。 \n 活動一、二回饋採實際支付 (實付) 金額計算，不含 P幣折抵及不可折抵商品之消費金額。 \n 活動一、二回饋之 P幣將於活動結束後，回饋至 Pi 拍錢包 App 之 P幣帳戶。符合資格之會員將於 2027/1/31 前回饋，有效期限為自 Pi 拍錢包 App 匯入 P幣之日起計 180 天 (非自申請 Pi 拍錢包 App 帳戶日期起)。 \n 玉山 Pi 拍錢包信用卡持卡人須註冊 Pi 拍錢包 App，並綁定於 Pi 拍錢包 App，身分驗證資料須與本行留存之資料相符，綁卡成功並申請玉山信用卡帳單e化始享 P幣回饋，正附卡人均可參加 P幣回饋計劃。 \n 回饋時須持有效之玉山 Pi 拍錢包信用卡，如持卡人信用卡 (不分正附卡) 遭強制停用、非流通卡、退貨致刷卡消費不符活動門檻、延滯各項帳款 (消費款、年費及各類利息費用等) 或違反信用卡相關條約者，玉山銀行得取消或保留追回回饋之權利。 \n 超過使用期限之 P幣將自動歸零失效，並依相關收回辦法於 Pi 拍錢包 P幣帳戶中顯示逾期收回，持卡人不得要求延展效期、兌換成現金、紅利點數等其他權益。 \n  P幣回饋採無條件捨去法計算，使用方式悉依 「 什麼是 P幣？ 」 說明為準。 \n 一般消費回饋 Pi 拍錢包 App 的 P幣 (1 P幣 = 1 元)，恕無法享有玉山銀行紅利點數、現金回饋等活動。 \n 一般消費不包含之項目請見 官網公告 。 \n 若無註明則均以新臺幣計算。 \n 其他注意事項請以玉山 Pi 拍錢包信用卡頁面顯示為準。 \n 依個人資料保護法相關規定，本活動參加者同意主辦單位於活動期間，以電子檔或紙本形式於我國境內蒐集、處理、利用其個人資料。未經活動參加者同意前，不得利用其個人資料進行本活動以外之商業行銷行為。本活動參加者可自由選擇是否提供完整個人資料，但若資料不完整，將無法參加本活動。 \n 參加本活動者若以惡意之電腦程式或其他明顯違反活動公平性之方式，意圖混淆或影響優惠活動者，一經 Pi 拍錢包、政府有關單位及參與活動通路發現或經第三人檢舉，Pi 拍錢包除得立即取消其參加本回饋活動之資格外，參加本活動者對於因違反相關規定所產生之一切法律責任，須自行承擔。任何因電腦、網路、技術或不可歸責於活動單位之事由，使參加者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況， Pi 拍錢包概不負任何法律責任，亦不接受參加者投訴或異議。 \n 「拍付國際資訊股份有限公司」、「玉山商業銀行」、「主婦聯盟合作社」保留活動修改、變更及終止之權利。 \n 謹慎理財 信用無價\n ◎分期零利率產品：零手續費、零總費用年百分率◎循環利率：5.88%~15%(依本行電腦評等而訂，基準日：2015/9/1)◎預借現金手續費(依預借現金約定結付幣別區分)：預借現金金額x3.5%+(新臺幣150元/5美元/550日圓/4歐元)◎其他相關費率依本行網站及申請書公告",
-          "startsAt": "20261116",
-          "endsAt": "20261212",
-          "publishedAt": "",
-          "officialOrder": 4
+          "officialOrder": 2
         }
       ]
     },
@@ -9842,7 +9769,7 @@
       "logo": "/logos/pluspay.png",
       "color": "#ef7d32",
       "focus": "全盈+PAY 儲值金、Fa 點與全家通路活動。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "通路活動",
@@ -10203,7 +10130,7 @@
       "logo": "/logos/open-wallet.png",
       "color": "#ef5a24",
       "focus": "OPEN錢包於 7-ELEVEN 與合作銀行的 OPENPOINT 活動。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "OPENPOINT點數加贈活動說明",
@@ -10393,7 +10320,7 @@
       "logo": "/logos/7-eleven.png",
       "color": "#00a651",
       "focus": "7-ELEVEN 官方活動與支付工具回饋。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "7-ELEVEN meets BEAMS DESIGN",
@@ -11786,7 +11713,7 @@
       "logo": "/logos/taiwan-pay.png",
       "color": "#b22637",
       "focus": "台灣 Pay、TWQR 與銀行合作通路回饋。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【台灣行動支付APP】手機門號就是帳號，「號」運連連抽 888！",
@@ -12918,7 +12845,7 @@
       "logo": "/logos/gama-pay.png",
       "color": "#f58220",
       "focus": "橘子支付官方活動、公告與服務異動。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "📢 台中市 | 智慧停車無紙化，綁定橘子支付繳費享6折優惠 🚗",
@@ -13327,7 +13254,7 @@
       "logo": "/logos/opay-icon.png",
       "color": "#1388c9",
       "focus": "歐付寶 O'Pay 官方好康活動與合作通路。",
-      "freshness": "官方來源檢查 2026/12/12；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/13；依官方更新順序排列",
       "campaigns": [
         {
           "title": "活動專區 - 歐付寶O'Pay第三方支付",
