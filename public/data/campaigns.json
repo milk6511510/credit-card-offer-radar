@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:51:40.667Z",
+  "updatedAt": "2026-12-16T05:19:15.929Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -3867,7 +3867,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "街口支付",
@@ -3877,7 +3877,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "悠遊付",
@@ -3887,7 +3887,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3897,7 +3897,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "icash Pay",
@@ -3907,7 +3907,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3917,7 +3917,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "全盈+PAY",
@@ -3927,7 +3927,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "OPEN錢包",
@@ -3937,7 +3937,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "7-ELEVEN",
@@ -3947,7 +3947,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "台灣 Pay",
@@ -3957,7 +3957,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "全支付",
@@ -3967,7 +3967,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "橘子支付",
@@ -3977,7 +3977,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -3987,7 +3987,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -3997,7 +3997,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     }
   ],
   "source": {
@@ -4006,7 +4006,7 @@
     "officialSite": "https://www.7-11.com.tw/index.aspx",
     "counts": {
       "一般回饋": 24,
-      "金融／綁卡回饋": 87,
+      "金融／綁卡回饋": 82,
       "交通／旅遊回饋": 21,
       "超商回饋": 39,
       "新戶優惠": 34,
@@ -4014,7 +4014,7 @@
       "餐飲回饋": 18,
       "加油回饋": 6,
       "最新資訊": 21,
-      "會員回饋": 6,
+      "會員回饋": 8,
       "生活服務": 1,
       "金融回饋": 16,
       "交通活動": 21,
@@ -4039,7 +4039,7 @@
       "status": "ok",
       "detailPagesChecked": 34,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-15T11:51:19.091Z"
+      "checkedAt": "2026-12-16T05:18:39.414Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -4049,17 +4049,17 @@
       "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 4,
-      "checkedAt": "2026-12-15T11:51:19.091Z"
+      "checkedAt": "2026-12-16T05:18:39.414Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "status": "partial",
-      "note": "1 筆活動明細無法讀取，保留官方列表資料。",
+      "note": "2 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 41,
-      "detailPagesFailed": 1,
-      "checkedAt": "2026-12-15T11:51:40.646Z"
+      "detailPagesFailed": 2,
+      "checkedAt": "2026-12-16T05:19:15.906Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -4068,47 +4068,47 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-15T11:51:40.636Z"
+      "checkedAt": "2026-12-16T05:19:15.883Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/svc/event/display2/ce715b92-8150-406b-bf42-c71cb56eb427",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 87,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "detailPagesChecked": 83,
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=0",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 87,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "detailPagesChecked": 83,
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=30",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 87,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "detailPagesChecked": 83,
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://web-tw-pay.line.me/cms-api/v1/events?runningStatusList=PROGRESSING&projectCode=CMS&limit=30&offset=60",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 87,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "detailPagesChecked": 83,
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "LINE Pay 官方活動",
       "url": "https://pay.line.me/portal/tw/customer/press",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
-      "detailPagesChecked": 87,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "detailPagesChecked": 83,
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4130,15 +4130,15 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 92,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "悠遊付 官方活動",
       "url": "https://easywallet.easycard.com.tw/benefit/",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
-      "detailPagesChecked": 72,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "detailPagesChecked": 73,
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4153,7 +4153,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4161,7 +4161,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4169,7 +4169,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4177,7 +4177,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4185,7 +4185,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4193,7 +4193,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4201,7 +4201,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 45,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4209,7 +4209,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4217,7 +4217,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4225,7 +4225,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4233,7 +4233,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 72,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4242,7 +4242,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4258,7 +4258,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4273,7 +4273,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 14,
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4281,7 +4281,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4289,7 +4289,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-15T11:51:40.667Z"
+      "checkedAt": "2026-12-16T05:19:15.929Z"
     }
   ],
   "payments": [
@@ -4298,7 +4298,7 @@
       "logo": "/logos/line-pay.svg",
       "color": "#00c300",
       "focus": "LINE Pay、LINE Pay Money 與官方通路優惠。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【365天優惠不間斷】 天天LINE Pay，好康來配！",
@@ -4389,28 +4389,6 @@
           "officialOrder": 2
         },
         {
-          "title": "【KAFEN官網】用LINE Pay享LINE POINTS 7%回饋，綁定中信LINE Pay卡付款再享8%！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.08,
-          "cap": 0,
-          "rewardLabel": "最高 8% 回饋",
-          "status": "活動期間 2026/12/01–2026/12/15；官方發布 2026年10月31日16:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/17c60b69-e0a1-48f9-ad9e-b2eb203e7727",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/5515cfa1197763cac5c6e4b3ba2faa030f1ed09ba314e2de38eecb82035046ed.jpeg",
-          "rawText": "點數回饋\n 任一付款方法\n 指定付款方法\n 【KAFEN官網】用LINE Pay享LINE POINTS 7%回饋，綁定中信LINE Pay卡付款再享8%！\n 發布日期：2026年10月31日16:00 GMT+00\n 活動日期\n 2026/11/30 16:00 -\n 2026/12/15 15:59 (GMT+00)\n 活動店家\n KAFEN官網\n ※不接受取消部份訂單商品，如欲取消請「全品項退款」※\n 前往KAFEN官網\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於KAFEN官網，結帳時透過LINE Pay付款，可享以下優惠：\n 優惠一：選擇使用已綁定的任一發卡銀行信用卡/簽帳金融卡或LINE Pay Money帳戶付款，享LINE POINTS 7%回饋！\n 優惠二：選擇使用已綁定的中國信託LINE Pay信用卡或LINE Pay簽帳金融卡付款，再享LINE POINTS 8%回饋！\n ※不接受取消部份訂單商品，如欲取消請「全品項退款」。\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money帳戶付款同享回饋。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261201",
-          "endsAt": "20261215",
-          "publishedAt": "20261031",
-          "officialOrder": 3
-        },
-        {
           "title": "【LINE Pay Money】 使用乘車碼搭乘，月月最高享LINE POINTS 30%回饋！",
           "category": "交通／旅遊回饋",
           "stores": [
@@ -4430,7 +4408,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 4
+          "officialOrder": 3
         },
         {
           "title": "【LINE Pay Money】 未成年用戶開通LINE Pay Money帳戶享7-ELEVEN總價值100元優惠券！",
@@ -4452,7 +4430,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 5
+          "officialOrder": 4
         },
         {
           "title": "【週週領】好康地圖領 八大主題優惠券",
@@ -4474,7 +4452,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 6
+          "officialOrder": 5
         },
         {
           "title": "【LINE Pay Money】 透過邀請好友的連結推薦親友成功開通LINE Pay Money享LINE POINTS 50點回饋，親友可得LINE Pay 50元優惠券！",
@@ -4496,29 +4474,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 7
-        },
-        {
-          "title": "【MezameLife使之覺醒官網】LINE Pay付款單筆滿額享LINE POINTS 5%回饋！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.05,
-          "cap": 0,
-          "rewardLabel": "最高 5% 回饋",
-          "status": "活動期間 2026/12/09–2026/12/16；官方發布 2026年12月09日04:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/8c706862-5957-45c9-ac6e-1260f0c6bad3",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/f971f66d2713aeec5a85ed3b843968e050f8178eb7a8f10d3f54dc0da291fb02.png",
-          "rawText": "點數回饋\n 任一付款方法\n 【MezameLife使之覺醒官網】LINE Pay付款單筆滿額享LINE POINTS 5%回饋！\n 發布日期：2026年12月09日04:00 GMT+00\n 活動日期\n 2026/12/9 04:00 -\n 2026/12/16 04:00 (GMT+00)\n 活動店家\n MezameLife使之覺醒官網\n 前往MezameLife使之覺醒官網\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於MezameLife使之覺醒官網消費，結帳時透過LINE Pay使用已綁定的任一發卡銀行信用卡/簽帳金融卡付款，且單筆交易實際支付金額滿新台幣3,600元(LINE POINTS及優惠券折抵金額不計入)，享LINE POINTS 5%回饋！\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261209",
-          "endsAt": "20261216",
-          "publishedAt": "20261209",
-          "officialOrder": 8
+          "officialOrder": 6
         },
         {
           "title": "【iQueen愛女人購物網】用LINE Pay付款享LINE POINTS 8%回饋！",
@@ -4540,7 +4496,7 @@
           "startsAt": "20261209",
           "endsAt": "20261222",
           "publishedAt": "20261208",
-          "officialOrder": 9
+          "officialOrder": 7
         },
         {
           "title": "【達摩本草官網】指定日期用LINE Pay享LINE POINTS 10%回饋，綁定中信LINE Pay卡付款再享10%！",
@@ -4562,7 +4518,7 @@
           "startsAt": "20261207",
           "endsAt": "20261228",
           "publishedAt": "20261206",
-          "officialOrder": 10
+          "officialOrder": 8
         },
         {
           "title": "【正官庄官網】 LINE Pay 付款單筆滿額享 LINE POINTS 6%回饋！",
@@ -4584,7 +4540,7 @@
           "startsAt": "20261204",
           "endsAt": "20261231",
           "publishedAt": "20261203",
-          "officialOrder": 11
+          "officialOrder": 9
         },
         {
           "title": "【Erwachen 醒寤官網】 LINE Pay付款單筆滿額享LINE POINTS 3%回饋！",
@@ -4606,7 +4562,7 @@
           "startsAt": "20261202",
           "endsAt": "20261231",
           "publishedAt": "20261202",
-          "officialOrder": 12
+          "officialOrder": 10
         },
         {
           "title": "【朵茉麗蔻官網】 LINE Pay付款單筆滿 $6,000 贈 150點 / 滿 $9,000 再加碼贈 300點！",
@@ -4628,7 +4584,7 @@
           "startsAt": "20261201",
           "endsAt": "20270131",
           "publishedAt": "20261201",
-          "officialOrder": 13
+          "officialOrder": 11
         },
         {
           "title": "【LINE Pay Money】 登錄TPASS 2.0+常客優惠最高享63％回饋，再領好樂投抽獎券抽最高16,888點！",
@@ -4650,7 +4606,7 @@
           "startsAt": "20261130",
           "endsAt": "20261231",
           "publishedAt": "20261130",
-          "officialOrder": 14
+          "officialOrder": 12
         },
         {
           "title": "【LINE Pay App 精選商店】購買指定品牌兌換享30%! 精選商店全站單筆付款滿100元，再贈 50元優惠券一張！",
@@ -4672,29 +4628,7 @@
           "startsAt": "20261130",
           "endsAt": "20261231",
           "publishedAt": "20261130",
-          "officialOrder": 15
-        },
-        {
-          "title": "【富邦J POINTS卡】LINE Pay綁定富邦J POINTS卡付款，單筆滿額享最高LINE POINTS 5%回饋！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.05,
-          "cap": 0,
-          "rewardLabel": "最高 5% 回饋",
-          "status": "活動期間 2026/12/01–2026/12/15；官方發布 2026年11月30日16:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/144c3232-7203-47ea-9ff8-4263935e18f2",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/6209b40bd4bea571dc6843d859da9b0754068a6536f62b9f9518b0d14639f496.png",
-          "rawText": "[額滿公告]\n 本活動已於 2026/12/4 15:45 額滿。 \n 點數回饋\n 指定付款方法\n 【富邦J POINTS卡】LINE Pay綁定富邦J POINTS卡付款，單筆滿額享最高LINE POINTS 5%回饋！\n 發布日期：2026年11月30日16:00 GMT+00\n 活動日期\n 2026/11/30 16:00 -\n 2026/12/15 15:59 (GMT+00)\n 活動店家\n LINE Pay合作店家\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於LINE Pay合作店家消費，結帳時透過LINE Pay並使用已綁定的富邦J POINTS卡付款，單筆交易實際付款金額滿新台幣8,000元(LINE POINTS及優惠折抵金額不計入)，享最高LINE POINTS 5%回饋！\n [不適用本活動卡別、店家、消費類型、消費項目說明]\n ※本活動相關問題請洽台北富邦銀行客服中心詢問：客服專線(02)8751-1313。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261201",
-          "endsAt": "20261215",
-          "publishedAt": "20261130",
-          "officialOrder": 16
+          "officialOrder": 13
         },
         {
           "title": "【毛孩時代官網】LINE Pay付款享LINE POINTS 2%回饋，綁定中信LINE Pay卡付款再享8%！",
@@ -4716,7 +4650,7 @@
           "startsAt": "20261120",
           "endsAt": "20261216",
           "publishedAt": "20261119",
-          "officialOrder": 17
+          "officialOrder": 14
         },
         {
           "title": "【 Hahow好學校官網 】 指定日期用LINE Pay，單筆滿額享最高 LINE POINTS 17% 回饋！",
@@ -4738,29 +4672,7 @@
           "startsAt": "20261105",
           "endsAt": "20261224",
           "publishedAt": "20261101",
-          "officialOrder": 18
-        },
-        {
-          "title": "【克蘭詩官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 8%回饋！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.08,
-          "cap": 0,
-          "rewardLabel": "最高 8% 回饋",
-          "status": "活動期間 2026/10/29–2026/12/15；官方發布 2026年10月29日12:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/07194bd8-7417-4673-b7a4-a664ca03fd74",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/c1c3e999908583d56faa205bad21e3ddda91943a940e580f2093f0d36090e8ee.jpg",
-          "rawText": "點數回饋\n 任一付款方法\n 【克蘭詩官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 8%回饋！\n 發布日期：2026年10月29日12:00 GMT+00\n 活動日期\n 2026/10/29 12:00 -\n 2026/12/15 15:59 (GMT+00)\n ※限活動期間內的指定日期付款成功且後續未取消的交易，實際優惠依付款成功日期而定，請見活動內容說明※\n 活動店家\n 克蘭詩官網\n 前往克蘭詩官網\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶於克蘭詩官網消費，結帳時透過LINE Pay付款使用已綁定的任一發卡銀行信用卡/簽帳金融卡付款，可享以下優惠：\n 優惠一：[10/29 20:00-10/31]單筆交易實際支付金額滿新台幣5,000元(LINE POINTS及優惠折抵金額不計入)，享LINE POINTS 8%回饋！\n 優惠二：[11/10-11/12]單筆交易實際支付金額滿新台幣5,000元(LINE POINTS及優惠折抵金額不計入)，享LINE POINTS 5%回饋！\n 優惠三：[12/1-12/2]單筆交易實際支付金額滿新台幣5,000元(LINE POINTS及優惠折抵金額不計入)，享LINE POINTS 200點！\n 優惠四：[12/3-12/15]單筆交易實際支付金額滿新台幣3,500元(LINE POINTS及優惠折抵金額不計入)，享LINE POINTS 150點！\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money帳戶付款同享回饋。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20261029",
-          "endsAt": "20261215",
-          "publishedAt": "20261029",
-          "officialOrder": 19
+          "officialOrder": 15
         },
         {
           "title": "【寶雅門市】每週三用LINE Pay，單筆消費滿650元享LINE POINTS 3%回饋！",
@@ -4782,7 +4694,7 @@
           "startsAt": "20261007",
           "endsAt": "20261230",
           "publishedAt": "20261006",
-          "officialOrder": 20
+          "officialOrder": 16
         },
         {
           "title": "【Agoda x LINE Pay專屬網站】每週一用LINE Pay，單筆不限金額消費享最高LINE POINTS 12%回饋！",
@@ -4804,7 +4716,7 @@
           "startsAt": "20261005",
           "endsAt": "20261228",
           "publishedAt": "20261004",
-          "officialOrder": 21
+          "officialOrder": 17
         },
         {
           "title": "【萬家福/樂家康門市】每週一用LINE Pay，單筆消費滿600元享LINE POINTS 8%回饋！滿650元再贈優惠券！",
@@ -4826,7 +4738,7 @@
           "startsAt": "20261005",
           "endsAt": "20261228",
           "publishedAt": "20261004",
-          "officialOrder": 22
+          "officialOrder": 18
         },
         {
           "title": "【IKEA宜家家居門市】每週六日用LINE Pay，單筆消費滿2,000元享LINE POINTS 4%回饋！",
@@ -4848,7 +4760,7 @@
           "startsAt": "20261003",
           "endsAt": "20261227",
           "publishedAt": "20261002",
-          "officialOrder": 23
+          "officialOrder": 19
         },
         {
           "title": "【指定計程車】每週六日用LINE Pay，單筆滿200元且單月累計4筆，享幸運轉轉樂機會，抽最高300點！",
@@ -4870,7 +4782,7 @@
           "startsAt": "20261003",
           "endsAt": "20261227",
           "publishedAt": "20261002",
-          "officialOrder": 24
+          "officialOrder": 20
         },
         {
           "title": "【LINE Pay星巴克隨行卡】每週五經由LINE Pay 儲值，單筆滿額贈50元線上優惠券！",
@@ -4892,29 +4804,7 @@
           "startsAt": "20261002",
           "endsAt": "20261225",
           "publishedAt": "20261001",
-          "officialOrder": 25
-        },
-        {
-          "title": "【永豐DAWAY卡】領 優惠券，LINE Pay付款單筆滿額現折300元！",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "LINE Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0,
-          "cap": 300,
-          "rewardLabel": "最高 300 點／元",
-          "status": "活動期間 2026/09/30–2026/12/31；官方發布 2026年10月01日02:00 GMT+00",
-          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/578d8ac6-b78b-473b-b92c-ccff7770e182",
-          "image": "https://linepaytw-cms.line-scdn.net/v0/265518c169d17828aa6983e46d4f663955f3ea18c6fb178862446bbd2050426b.png",
-          "rawText": "[額滿公告]永豐DAWAY卡12月份優惠券已全數使用完畢\n 優惠券\n 指定付款方法\n 【永豐DAWAY卡】領 優惠券，LINE Pay付款單筆滿額現折300元！\n 發布日期：2026年10月01日02:00 GMT+00\n 活動日期\n 2026/9/30 16:00 -\n 2026/12/31 15:59 (GMT+00)\n ※活動適用店家可能因內部、法規規定或商店代號生效時間而無法使用此優惠券，請以消費當下店家系統判斷為主 ; 每月可使用的優惠券限量750張，用完為止，不另行通知。\n 活動店家\n LINE Pay一般合作店家\n 12月份優惠券活動已額滿\n 前往申辦永豐DAWAY卡\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶領 300元優惠券，於LINE Pay一般合作店家消費結帳時透過LINE Pay並使用已綁定的永豐DAWAY卡付款，且單筆交易實際支付金額滿新台幣10,000元(LINE POINTS及優惠券折抵金額不計入)即可使用！\n [教學]如何領取LINE Pay優惠券？\n [教學]如何使用LINE Pay優惠券？\n [不適用本活動的店家、服務及商品]\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
-          "startsAt": "20260930",
-          "endsAt": "20261231",
-          "publishedAt": "20261001",
-          "officialOrder": 26
+          "officialOrder": 21
         },
         {
           "title": "【Uber Eats】每週一至週五用LINE Pay，單筆滿199元且單月累計5筆享幸運轉轉樂機會，抽最高300點！",
@@ -4936,7 +4826,29 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 27
+          "officialOrder": 22
+        },
+        {
+          "title": "【永豐DAWAY卡】領 優惠券，LINE Pay付款單筆滿額現折300元！",
+          "category": "金融／綁卡回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "LINE Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0,
+          "cap": 300,
+          "rewardLabel": "最高 300 點／元",
+          "status": "活動期間 2026/09/30–2026/12/31；官方發布 2026年10月01日02:00 GMT+00",
+          "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/578d8ac6-b78b-473b-b92c-ccff7770e182",
+          "image": "https://linepaytw-cms.line-scdn.net/v0/265518c169d17828aa6983e46d4f663955f3ea18c6fb178862446bbd2050426b.png",
+          "rawText": "[額滿公告]永豐DAWAY卡12月份優惠券已全數使用完畢\n 優惠券\n 指定付款方法\n 【永豐DAWAY卡】領 優惠券，LINE Pay付款單筆滿額現折300元！\n 發布日期：2026年10月01日02:00 GMT+00\n 活動日期\n 2026/9/30 16:00 -\n 2026/12/31 15:59 (GMT+00)\n ※活動適用店家可能因內部、法規規定或商店代號生效時間而無法使用此優惠券，請以消費當下店家系統判斷為主 ; 每月可使用的優惠券限量750張，用完為止，不另行通知。\n 活動店家\n LINE Pay一般合作店家\n 12月份優惠券活動已額滿\n 前往申辦永豐DAWAY卡\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間內已註冊LINE Pay的用戶領 300元優惠券，於LINE Pay一般合作店家消費結帳時透過LINE Pay並使用已綁定的永豐DAWAY卡付款，且單筆交易實際支付金額滿新台幣10,000元(LINE POINTS及優惠券折抵金額不計入)即可使用！\n [教學]如何領取LINE Pay優惠券？\n [教學]如何使用LINE Pay優惠券？\n [不適用本活動的店家、服務及商品]\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
+          "startsAt": "20260930",
+          "endsAt": "20261231",
+          "publishedAt": "20261001",
+          "officialOrder": 23
         },
         {
           "title": "【指定停車場】用LINE Pay單筆滿100元且單月累計4筆，享幸運轉轉樂機會，抽最高LINE POINTS 300點！",
@@ -4958,7 +4870,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 28
+          "officialOrder": 24
         },
         {
           "title": "【指定加油站】每週一至週五用LINE Pay，單筆滿500元且單月累計3筆享幸運轉轉樂機會，抽最高500點！",
@@ -4980,7 +4892,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 29
+          "officialOrder": 25
         },
         {
           "title": "【LINE Pay App 】指定日用LINE Pay，享最高LINE POINTS 18%回饋！綁定永豐DAWAY卡付款再享最高10%回饋！",
@@ -5002,7 +4914,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 30
+          "officialOrder": 26
         },
         {
           "title": "【LOPIA】每週三四用LINE Pay，單筆消費滿700元享LINE POINTS 6%回饋！",
@@ -5024,7 +4936,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 31
+          "officialOrder": 27
         },
         {
           "title": "【迪卡儂門市】每週四五用LINE Pay，單筆消費滿2,000元享LINE POINTS 6%回饋！",
@@ -5046,7 +4958,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 32
+          "officialOrder": 28
         },
         {
           "title": "【山隆加油站】LINE Pay付款單筆滿額享LINE POINTS 1%回饋！",
@@ -5068,7 +4980,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 33
+          "officialOrder": 29
         },
         {
           "title": "【LINE Pay Money 用戶專屬】 66張 「好樂投」 抽獎券霸氣送，抽大獎 16,888 點！",
@@ -5090,7 +5002,7 @@
           "startsAt": "20260922",
           "endsAt": "20261231",
           "publishedAt": "20260922",
-          "officialOrder": 34
+          "officialOrder": 30
         },
         {
           "title": "【Hearth官方網站】LINE Pay付款單筆滿額享LINE POINTS 500點回饋，綁定中信LINE Pay卡付款再享6%！",
@@ -5112,7 +5024,7 @@
           "startsAt": "20261209",
           "endsAt": "20261216",
           "publishedAt": "20261208",
-          "officialOrder": 37
+          "officialOrder": 33
         },
         {
           "title": "【Juvaly官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 500點回饋！",
@@ -5134,7 +5046,7 @@
           "startsAt": "20261101",
           "endsAt": "20270505",
           "publishedAt": "20261031",
-          "officialOrder": 38
+          "officialOrder": 34
         },
         {
           "title": "LINE Pay 專屬 emart24 優惠券限時登場",
@@ -5156,7 +5068,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261031",
-          "officialOrder": 39
+          "officialOrder": 35
         },
         {
           "title": "【捐款支持樂扶基金會】 單筆捐款滿 $300 贈 麥味登 $50 優惠券1張！",
@@ -5178,7 +5090,7 @@
           "startsAt": "20261031",
           "endsAt": "20270131",
           "publishedAt": "20261031",
-          "officialOrder": 40
+          "officialOrder": 36
         },
         {
           "title": "【捐款支持樂作創益協會】 單筆捐款滿 $600 贈 CoCo都可 $35 優惠券1張！",
@@ -5200,7 +5112,7 @@
           "startsAt": "20261031",
           "endsAt": "20261231",
           "publishedAt": "20261031",
-          "officialOrder": 41
+          "officialOrder": 37
         },
         {
           "title": "【三星商城 SAMSUNG】每週四、五用LINE Pay綁定中國信託LINE Pay信用卡或LINE Pay簽帳金融卡付款，單筆滿額享LINE POINTS 1,000點回饋！",
@@ -5222,7 +5134,7 @@
           "startsAt": "20260730",
           "endsAt": "20261231",
           "publishedAt": "20260729",
-          "officialOrder": 42
+          "officialOrder": 38
         },
         {
           "title": "【遊韓用 LINE Pay】 韓國必逛品牌，累計2筆抽最高666點，綁指定卡享最高25%回饋！",
@@ -5244,7 +5156,7 @@
           "startsAt": "20240610",
           "endsAt": "",
           "publishedAt": "20261020",
-          "officialOrder": 44
+          "officialOrder": 40
         },
         {
           "title": "【遊韓用 LINE Pay】 韓國Starfield購物中心 享最高30%回饋！",
@@ -5266,7 +5178,7 @@
           "startsAt": "20240610",
           "endsAt": "20261222",
           "publishedAt": "20261118",
-          "officialOrder": 45
+          "officialOrder": 41
         },
         {
           "title": "[樂天線上免稅店] 歡慶 LINE Pay 上線 滿額優惠券大放送",
@@ -5288,7 +5200,7 @@
           "startsAt": "20261014",
           "endsAt": "20261231",
           "publishedAt": "20261014",
-          "officialOrder": 46
+          "officialOrder": 42
         },
         {
           "title": "【指定夜市】LINE Pay付款送5張5元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！",
@@ -5310,7 +5222,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 47
+          "officialOrder": 43
         },
         {
           "title": "【精選飯店/餐廳】用LINE Pay首筆消費滿額贈優惠券，累計滿額兩筆再贈LINE POINTS 250點！綁定中信LINE Pay卡付款，再享加碼5%點數回饋！",
@@ -5332,7 +5244,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 48
+          "officialOrder": 44
         },
         {
           "title": "【LINE Pay Money】 完成跨機構轉帳手機門號綁定享LINE Pay 20元優惠券！",
@@ -5354,7 +5266,7 @@
           "startsAt": "20260731",
           "endsAt": "20261231",
           "publishedAt": "20260731",
-          "officialOrder": 49
+          "officialOrder": 45
         },
         {
           "title": "【遊韓用 LINE Pay】 OLIVE YOUNG 抽最高888點！",
@@ -5376,7 +5288,7 @@
           "startsAt": "20240610",
           "endsAt": "20270531",
           "publishedAt": "20261124",
-          "officialOrder": 50
+          "officialOrder": 46
         },
         {
           "title": "【Coupang酷澎】每週三用LINE Pay綁定永豐DAWAY卡付款，享最高LINE POINTS 7%回饋！新戶再享6%回饋！",
@@ -5398,7 +5310,7 @@
           "startsAt": "20261007",
           "endsAt": "20261230",
           "publishedAt": "20261006",
-          "officialOrder": 51
+          "officialOrder": 47
         },
         {
           "title": "【星展銀行】每週三金豬食堂用LINE Pay綁定星展銀行信用卡付款，筆筆享最高LINE POINTS 5%回饋！",
@@ -5420,7 +5332,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 52
+          "officialOrder": 48
         },
         {
           "title": "【永豐DAWAY卡】LOUISA 路易莎咖啡用​LINE Pay，享最高LINE POINTS 7%回饋！新戶再享6%回饋！",
@@ -5442,7 +5354,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20250630",
-          "officialOrder": 53
+          "officialOrder": 49
         },
         {
           "title": "【LINE Pay 信用卡平台】",
@@ -5464,7 +5376,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261007",
-          "officialOrder": 54
+          "officialOrder": 50
         },
         {
           "title": "【長髮公主的秘密官網】指定日期用LINE Pay，單筆滿額享最高LINE POINTS 15%回饋！",
@@ -5486,7 +5398,7 @@
           "startsAt": "20260430",
           "endsAt": "20261231",
           "publishedAt": "20260430",
-          "officialOrder": 55
+          "officialOrder": 51
         },
         {
           "title": "【PapaOligo糖老爹官網】指定日期用LINE Pay付款享LINE POINTS 5%回饋！",
@@ -5508,7 +5420,7 @@
           "startsAt": "20260331",
           "endsAt": "20270110",
           "publishedAt": "20260331",
-          "officialOrder": 56
+          "officialOrder": 52
         },
         {
           "title": "樂天 Outlet 三星物產特別優惠",
@@ -5530,7 +5442,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "20260531",
-          "officialOrder": 57
+          "officialOrder": 53
         },
         {
           "title": "樂天 Outlet 東釜山店三星物產特別優惠",
@@ -5552,7 +5464,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "20260531",
-          "officialOrder": 58
+          "officialOrder": 54
         },
         {
           "title": "【LINE Pay 貸款平台】 年末成功撥貸最高回饋1,999點！",
@@ -5574,7 +5486,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "20261102",
-          "officialOrder": 59
+          "officialOrder": 55
         },
         {
           "title": "三星物產時尚品牌 10% 特別優惠",
@@ -5596,7 +5508,7 @@
           "startsAt": "20260825",
           "endsAt": "20261231",
           "publishedAt": "20260824",
-          "officialOrder": 60
+          "officialOrder": 56
         },
         {
           "title": "三星物產時尚品牌 10% 特別優惠",
@@ -5618,7 +5530,7 @@
           "startsAt": "20260518",
           "endsAt": "20261231",
           "publishedAt": "20260517",
-          "officialOrder": 61
+          "officialOrder": 57
         },
         {
           "title": "樂天世界專屬優惠 現場購票享八折！",
@@ -5640,7 +5552,7 @@
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "20260131",
-          "officialOrder": 62
+          "officialOrder": 58
         },
         {
           "title": "活動額滿公告方式調整",
@@ -5662,7 +5574,7 @@
           "startsAt": "20220101",
           "endsAt": "20291231",
           "publishedAt": "20260914",
-          "officialOrder": 63
+          "officialOrder": 59
         },
         {
           "title": "LINE Pay合作通路「不適用櫃位/門市」及「回饋/折抵例外項目」",
@@ -5691,7 +5603,7 @@
           "startsAt": "20211005",
           "endsAt": "20301231",
           "publishedAt": "20260907",
-          "officialOrder": 64
+          "officialOrder": 60
         },
         {
           "title": "完成指定任務抽回饋",
@@ -5713,7 +5625,7 @@
           "startsAt": "20261201",
           "endsAt": "20261225",
           "publishedAt": "20261126",
-          "officialOrder": 65
+          "officialOrder": 61
         },
         {
           "title": "完成指定任務抽回饋",
@@ -5735,7 +5647,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "20261123",
-          "officialOrder": 66
+          "officialOrder": 62
         },
         {
           "title": "【永豐DAWAY卡】指定夜市及商圈用LINE Pay綁定永豐DAWAY卡付款，單筆滿100元且單月累計5筆享幸運轉轉樂機會，抽最高555點！",
@@ -5757,7 +5669,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "20260630",
-          "officialOrder": 67
+          "officialOrder": 63
         },
         {
           "title": "【指定商圈】用LINE Pay付款就送總價值50元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！",
@@ -5779,7 +5691,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 68
+          "officialOrder": 64
         },
         {
           "title": "【週週領】好康地圖 早餐咖啡10元優惠券",
@@ -5801,7 +5713,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 69
+          "officialOrder": 65
         },
         {
           "title": "【週週領】好康地圖 品牌餐廳20元優惠券",
@@ -5823,7 +5735,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 70
+          "officialOrder": 66
         },
         {
           "title": "【週週領】好康地圖 生活日用40元優惠券",
@@ -5845,7 +5757,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 71
+          "officialOrder": 67
         },
         {
           "title": "【週週領】好康地圖 寵物生活80元優惠券",
@@ -5867,7 +5779,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 72
+          "officialOrder": 68
         },
         {
           "title": "【週週領】好康地圖 休閒娛樂50元優惠券",
@@ -5889,7 +5801,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 73
+          "officialOrder": 69
         },
         {
           "title": "【週週領】每週六日到好康地圖領 百貨購物優惠券，當週六日消費滿額折100元！",
@@ -5911,7 +5823,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 74
+          "officialOrder": 70
         },
         {
           "title": "【週週領】每週六日到好康地圖領 人氣OUTLET優惠券，當週六日消費滿額折120元！",
@@ -5933,7 +5845,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 75
+          "officialOrder": 71
         },
         {
           "title": "【週週領】 風格選品80元優惠券",
@@ -5955,7 +5867,7 @@
           "startsAt": "20260930",
           "endsAt": "20261231",
           "publishedAt": "20260930",
-          "officialOrder": 76
+          "officialOrder": 72
         },
         {
           "title": "LINE Pay Money生活繳費新增中華電信繳費服務 邀用戶歲末送暖！LINE Pay愛心捐款滿額抽最高100點",
@@ -6052,7 +5964,7 @@
       "logo": "/logos/jkos-pay.png",
       "color": "#eb6a2a",
       "focus": "街口支付官方行銷活動、街口幣與指定通路折扣。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "2026/12/14 - 2027/1/3 街口年末狂歡祭，嗨翻全宇宙",
@@ -6391,7 +6303,7 @@
       "logo": "/logos/easywallet.png",
       "color": "#007c70",
       "focus": "悠遊付官方優惠、交通與日常採買回饋。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "7-ELEVEN 嗶悠遊卡結帳滿$500現折$50",
@@ -6548,6 +6460,50 @@
           "officialOrder": 6
         },
         {
+          "title": "會員任務｜首次自動儲值送$50回饋券",
+          "category": "會員回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "悠遊付"
+          ],
+          "audience": "new-user",
+          "rate": 0,
+          "cap": 50,
+          "rewardLabel": "50元現金回饋券／每月限量2,000名",
+          "status": "2026/10/01–2026/12/31",
+          "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1797210853",
+          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
+          "rawText": "當月符合銀級、金級或白金級會員資格，並於當月開啟自動儲值且完成首次自動儲值交易，即可獲得50元現金回饋券；每月限量2,000名，依首次自動儲值成功時間排序，額滿為止。回饋資格與發券時間以悠遊付官方規則及 APP 顯示為準。",
+          "startsAt": "20261001",
+          "endsAt": "20261231",
+          "publishedAt": "",
+          "officialOrder": 7
+        },
+        {
+          "title": "金級會員專屬｜首次生活繳費送$50回饋券",
+          "category": "會員回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "悠遊付"
+          ],
+          "audience": "new-user",
+          "rate": 0,
+          "cap": 50,
+          "rewardLabel": "50元現金回饋券／每月限量2,000名",
+          "status": "2026/10/01–2026/12/31",
+          "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1797210853",
+          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
+          "rawText": "當月符合金級會員資格，並完成首次生活繳費，即可獲得50元現金回饋券；每月限量2,000名，依符合資格的生活繳費交易成功時間排序，額滿為止。詳細資格、回饋進度與額滿狀態請以悠遊付 APP「筆筆享回饋 > 金級回饋」為準。",
+          "startsAt": "20261001",
+          "endsAt": "20261231",
+          "publishedAt": "",
+          "officialOrder": 8
+        },
+        {
           "title": "月級挑戰｜銀級會員筆筆回饋2%",
           "category": "會員回饋",
           "stores": [
@@ -6567,7 +6523,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 7
+          "officialOrder": 9
         },
         {
           "title": "月級挑戰｜金級會員筆筆回饋2.5%",
@@ -6589,7 +6545,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 8
+          "officialOrder": 10
         },
         {
           "title": "月級挑戰｜白金級會員筆筆回饋3%",
@@ -6611,7 +6567,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 9
+          "officialOrder": 11
         },
         {
           "title": "會員任務｜首次自動儲值送$50回饋券",
@@ -6633,7 +6589,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 10
+          "officialOrder": 12
         },
         {
           "title": "金級會員專屬｜首次生活繳費送$50回饋券",
@@ -6655,7 +6611,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 11
+          "officialOrder": 13
         },
         {
           "title": "白金級會員專屬｜停車／加油筆筆加碼3%",
@@ -6677,7 +6633,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 12
+          "officialOrder": 14
         },
         {
           "title": "臺灣警專加碼活動-滿百送美食券 新會員再領$50",
@@ -6699,7 +6655,7 @@
           "startsAt": "20261118",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 13
+          "officialOrder": 15
         },
         {
           "title": "2026悠遊捷客年末感謝祭 筆筆最高享15%回饋!!",
@@ -6721,7 +6677,7 @@
           "startsAt": "20261019",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 14
+          "officialOrder": 16
         },
         {
           "title": "7-ELEVEN悠遊付錢包/帳戶筆筆4% 滿額加贈券最高回饋12%",
@@ -6743,7 +6699,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 15
+          "officialOrder": 17
         },
         {
           "title": "元大銀行悠遊聯名卡暨悠遊付活動專區",
@@ -6765,7 +6721,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 16
+          "officialOrder": 18
         },
         {
           "title": "台湾でTWQR対応のお店でPayPayが使えます！ 「PayPay」でお支払い、または、「指定の悠遊カード」のご提示で、 対象店舗で特典GET！",
@@ -6787,7 +6743,7 @@
           "startsAt": "20260427",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 17
+          "officialOrder": 19
         },
         {
           "title": "悠遊聯名卡自動加值活動大禮包",
@@ -6813,7 +6769,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 18
+          "officialOrder": 20
         },
         {
           "title": "銀行帳戶連結悠遊付 享最高$2120元回饋",
@@ -6835,7 +6791,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 19
+          "officialOrder": 21
         },
         {
           "title": "玉山碳員專屬任務 抽悠遊付回饋金活動",
@@ -6857,7 +6813,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 20
+          "officialOrder": 22
         },
         {
           "title": "韓國旅遊｜悠遊付現金回饋最高12%",
@@ -6879,7 +6835,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 21
+          "officialOrder": 23
         },
         {
           "title": "悠遊付綁定永豐現金回饋Green卡最高享5%現金回饋",
@@ -6901,7 +6857,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 22
+          "officialOrder": 24
         },
         {
           "title": "悠遊付四大便利服務與新會員優惠",
@@ -6923,7 +6879,7 @@
           "startsAt": "20261101",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 23
+          "officialOrder": 25
         },
         {
           "title": "悠遊付新會員註冊立即領$50禮包",
@@ -6945,7 +6901,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 24
+          "officialOrder": 26
         },
         {
           "title": "跟Richart一起快樂悠遊付 完成指定任務享用戶禮回饋",
@@ -6967,7 +6923,7 @@
           "startsAt": "20260112",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 25
+          "officialOrder": 27
         },
         {
           "title": "悠遊卡生活購物嗶計畫 消費滿額享最高回饋8%",
@@ -6990,7 +6946,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 26
+          "officialOrder": 28
         },
         {
           "title": "悠遊卡生活購物嗶計畫 美廉社天天消費滿額享最高回饋10%",
@@ -7012,7 +6968,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 27
+          "officialOrder": 29
         },
         {
           "title": "嗶Xiaomi Watch S5 41mm完成任務送500元加值金",
@@ -7034,7 +6990,7 @@
           "startsAt": "20261125",
           "endsAt": "20261224",
           "publishedAt": "",
-          "officialOrder": 28
+          "officialOrder": 30
         },
         {
           "title": "悠遊卡生活購物嗶計畫 週五六日萬家福/樂家康/Mia Cbon消費滿額享最高回饋8%",
@@ -7056,7 +7012,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 29
+          "officialOrder": 31
         },
         {
           "title": "悠遊付逢1生活繳費享筆筆加碼2%回饋",
@@ -7078,7 +7034,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 30
+          "officialOrder": 32
         },
         {
           "title": "全家便利商店 悠遊付錢包帳戶滿額最高回饋16% 首次消費加贈20%回饋券",
@@ -7101,7 +7057,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 31
+          "officialOrder": 33
         },
         {
           "title": "悠遊付綁定元大信用卡消費單筆滿168元享5%刷卡金",
@@ -7123,7 +7079,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 32
+          "officialOrder": 34
         },
         {
           "title": "喜美超市悠遊付 消費滿額享最高回饋8%，新會員輸入專屬推薦碼註冊悠遊付 最高領100元",
@@ -7145,7 +7101,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 33
+          "officialOrder": 35
         },
         {
           "title": "王道新戶綁悠遊付消費扣款3筆送500元 指定行動支付最高12.8%現金回饋",
@@ -7167,7 +7123,7 @@
           "startsAt": "20261101",
           "endsAt": "20261230",
           "publishedAt": "",
-          "officialOrder": 34
+          "officialOrder": 36
         },
         {
           "title": "【指定餐廳】 悠遊付週週領券最高回饋13%",
@@ -7189,7 +7145,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 35
+          "officialOrder": 37
         },
         {
           "title": "【第一銀行 X 悠遊付】跟著小粉獅「悠遊」享回饋",
@@ -7211,7 +7167,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 36
+          "officialOrder": 38
         },
         {
           "title": "歡慶上線！台中銀行 x 悠遊付 首綁消費扣款享回饋",
@@ -7233,7 +7189,7 @@
           "startsAt": "20260803",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 37
+          "officialOrder": 39
         },
         {
           "title": "週五會員日 最高回饋5%",
@@ -7261,7 +7217,7 @@
           "startsAt": "20261002",
           "endsAt": "20261225",
           "publishedAt": "",
-          "officialOrder": 38
+          "officialOrder": 40
         },
         {
           "title": "燦坤1212一起幸福感謝祭，悠遊付滿額最高回饋900元",
@@ -7283,7 +7239,7 @@
           "startsAt": "20261212",
           "endsAt": "20261220",
           "publishedAt": "",
-          "officialOrder": 39
+          "officialOrder": 41
         },
         {
           "title": "杏一36週年慶 悠遊付錢包/帳戶滿額享5%回饋",
@@ -7305,7 +7261,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 40
+          "officialOrder": 42
         },
         {
           "title": "用悠遊付搭乘雙北捷運公車 滿30趟最高送$100",
@@ -7327,7 +7283,7 @@
           "startsAt": "20261201",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 41
+          "officialOrder": 43
         },
         {
           "title": "兆豐信用卡綁定悠遊付 滿額最高10%回饋！",
@@ -7349,7 +7305,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 42
+          "officialOrder": 44
         },
         {
           "title": "【環球Online】雙12購物節 悠遊付滿額最高回饋17%",
@@ -7371,7 +7327,7 @@
           "startsAt": "20261203",
           "endsAt": "20261216",
           "publishedAt": "",
-          "officialOrder": 43
+          "officialOrder": 45
         },
         {
           "title": "【摩斯漢堡】悠遊卡/悠遊付 累滿$500送$100現金券",
@@ -7393,7 +7349,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 44
+          "officialOrder": 46
         },
         {
           "title": "頂呱呱_悠遊美味餐180元",
@@ -7415,7 +7371,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 45
+          "officialOrder": 47
         },
         {
           "title": "【桃園捷運】悠遊付乘車碼 搭桃捷任一趟送30%",
@@ -7437,7 +7393,7 @@
           "startsAt": "20261208",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 46
+          "officialOrder": 48
         },
         {
           "title": "【微風聖誕慶】 悠遊付滿額最高回饋15%",
@@ -7459,7 +7415,7 @@
           "startsAt": "20261205",
           "endsAt": "20261225",
           "publishedAt": "",
-          "officialOrder": 47
+          "officialOrder": 49
         },
         {
           "title": "台灣中油悠遊卡/悠遊付加油享回饋",
@@ -7481,7 +7437,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 48
+          "officialOrder": 50
         },
         {
           "title": "高雄捷運掃悠遊付乘車碼 筆筆回饋30%",
@@ -7503,7 +7459,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 49
+          "officialOrder": 51
         },
         {
           "title": "台亞加油站人工加油-悠遊付錢包/銀行帳戶最高回饋7%",
@@ -7525,7 +7481,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 50
+          "officialOrder": 52
         },
         {
           "title": "第一銀行悠遊聯名卡 悠遊付享3%刷卡金活動",
@@ -7547,7 +7503,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 51
+          "officialOrder": 53
         },
         {
           "title": "【夢時代週四會員日】 悠遊付滿額回饋30",
@@ -7569,7 +7525,7 @@
           "startsAt": "20260702",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 52
+          "officialOrder": 54
         },
         {
           "title": "【微風週三會員日】悠遊付單筆300送300",
@@ -7591,7 +7547,7 @@
           "startsAt": "20260701",
           "endsAt": "20261230",
           "publishedAt": "",
-          "officialOrder": 53
+          "officialOrder": 55
         },
         {
           "title": "悠遊康是美，週一滿額最高送60元",
@@ -7613,7 +7569,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 54
+          "officialOrder": 56
         },
         {
           "title": "三商鮮五丼-點主餐享蒜味時蔬30元加價購",
@@ -7635,7 +7591,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 55
+          "officialOrder": 57
         },
         {
           "title": "三商炸雞-炸雞獨享餐特價119元",
@@ -7657,7 +7613,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 56
+          "officialOrder": 58
         },
         {
           "title": "福勝亭-卡滋豬排丼定食套餐特價295元",
@@ -7679,7 +7635,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 57
+          "officialOrder": 59
         },
         {
           "title": "三商巧福-點購指定套餐享加價購",
@@ -7701,7 +7657,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 58
+          "officialOrder": 60
         },
         {
           "title": "什麼？手機可以感應悠遊卡，隨時幫卡片加值？",
@@ -7728,7 +7684,7 @@
           "startsAt": "20250217",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 59
+          "officialOrder": 61
         },
         {
           "title": "momo購物網歡樂年末購｜滿千最高8%｜滿額再加碼$1,500",
@@ -7750,7 +7706,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 60
+          "officialOrder": 62
         },
         {
           "title": "friDay購物｜狂購節來襲最高回饋$2,800",
@@ -7772,7 +7728,7 @@
           "startsAt": "20261016",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 61
+          "officialOrder": 63
         },
         {
           "title": "寶雅線上買｜最高35%回饋 接力再升級！",
@@ -7794,7 +7750,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 62
+          "officialOrder": 64
         },
         {
           "title": "指定遊戲電商｜滿千最高8%回饋｜最高再加碼拿$200",
@@ -7816,7 +7772,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 63
+          "officialOrder": 65
         },
         {
           "title": "MyCard X 悠遊付 四重好康一次拿",
@@ -7838,7 +7794,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 64
+          "officialOrder": 66
         },
         {
           "title": "91APP合作品牌官網購物｜最高25%接力送！",
@@ -7860,7 +7816,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 65
+          "officialOrder": 67
         },
         {
           "title": "康是美網購eShop｜最高45%回饋 接力再升級！",
@@ -7882,7 +7838,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 66
+          "officialOrder": 68
         },
         {
           "title": "PChome秋冬購物季｜滿千最高8%｜滿額再拿$400",
@@ -7904,7 +7860,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 67
+          "officialOrder": 69
         },
         {
           "title": "限定電商遊戲娛樂｜滿千最高8%回饋",
@@ -7926,7 +7882,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 68
+          "officialOrder": 70
         },
         {
           "title": "博客來｜閱讀豐收季 滿千最高8%現金回饋",
@@ -7948,7 +7904,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 69
+          "officialOrder": 71
         },
         {
           "title": "嗶臺北市敬老卡可享扣抵點數泡溫泉!",
@@ -7970,7 +7926,7 @@
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 70
+          "officialOrder": 72
         },
         {
           "title": "嗶桃園市好運卡，享專屬藥妝通路加碼優惠",
@@ -7992,7 +7948,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 71
+          "officialOrder": 73
         },
         {
           "title": "選用悠遊付領臺北市補助款 首筆加發補助金10%！最高回饋300元！",
@@ -8014,7 +7970,7 @@
           "startsAt": "20260401",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 72
+          "officialOrder": 74
         },
         {
           "title": "孕媽咪專屬悠遊付新會員贈$100優惠！",
@@ -8037,7 +7993,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 73
+          "officialOrder": 75
         },
         {
           "title": "拿坡里-Mini雙享餐 特價299元",
@@ -8059,7 +8015,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 74
+          "officialOrder": 76
         },
         {
           "title": "品川蘭-指定套餐特價289元",
@@ -8081,7 +8037,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 75
+          "officialOrder": 77
         }
       ]
     },
@@ -8090,7 +8046,7 @@
       "logo": "/logos/ipass-money.png",
       "color": "#00a6d6",
       "focus": "iPASS MONEY 官方優惠活動與使用條件。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【客家幣再加碼】用 iPASS MONEY APP 領取客家幣，符合條件抽 50 元數位券",
@@ -8959,7 +8915,7 @@
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTMNQWERQDL64mh9Ji",
           "officialId": "GMZTMNQWERQDL64mh9Ji",
           "image": "",
-          "rawText": "注意事項 活動期間：2026.01.01 - 2026.12.31（除業者自行公告，則以業者公告為準；若優惠另行標註優惠期間，則以另行標註之時間為準）。 一卡通聯名卡加碼之「大眾運輸回饋」詳洽各發卡銀行公告，需使用聯名卡之一卡通功能方可享有，惟不適用臺灣高鐵。 若使用信用卡／簽帳卡功能支付車資，與一卡通功能無涉故不回饋。 各優惠若有異動不另行告知，依營運業者或主管單位公告為準。 如因故遭大眾運輸業者鎖卡，解卡時不給予優惠。 以上皆以普通卡計費之折扣，學生卡額外優惠請詳見「學生卡總覽」。 社福卡因已半票計算車資，故優惠依各優惠細則為準，不另行告知。 如不同意一卡通公司之商業行銷，可透過 客服中心 辦理。 各優惠內容、詳細規定依各營運業者或主管單位為準，一卡通公司保有解釋、異動權利。 上一則 --> 回到一覽表 下一則 -->",
+          "rawText": "活動期間：2026/6/25 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260625",
           "endsAt": "20261231",
           "officialOrder": 40
@@ -8971,7 +8927,7 @@
       "logo": "/logos/icash-pay.png",
       "color": "#e95e22",
       "focus": "icash Pay 官方活動卡、合作通路與 OPENPOINT 回饋。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "歡慶桃園捷運乘車碼上線 icash Pay最高贈60點",
@@ -9758,7 +9714,7 @@
       "logo": "/logos/pi-wallet.svg",
       "color": "#ed6b31",
       "focus": "Pi 拍錢包 P 幣、電商與指定通路活動。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "Pi 拍錢包🎉11-12月指定通路🛒單筆滿額最高贈611 P幣",
@@ -9835,7 +9791,7 @@
       "logo": "/logos/pluspay.png",
       "color": "#ef7d32",
       "focus": "全盈+PAY 儲值金、Fa 點與全家通路活動。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "通路活動",
@@ -10196,7 +10152,7 @@
       "logo": "/logos/open-wallet.png",
       "color": "#ef5a24",
       "focus": "OPEN錢包於 7-ELEVEN 與合作銀行的 OPENPOINT 活動。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "OPENPOINT點數加贈活動說明",
@@ -10223,7 +10179,7 @@
           "rawText": "【注意事項】 1.活動期間會員只需報手機號碼、結帳時出示會員條碼，或以已綁定會員之icash2.0二代卡(含聯名卡)或OPEN錢包(含icash Pay)單筆全額支付活動指定品項，即可享OPENPOINT點數加贈，加贈點數計算方式與入點時間，依活動辦法公告說明為準(注意：插卡式icash(一代卡)恕不享上述活動優惠)。 2.交易後如消費者執行退貨，贈點機會一經使用無法恢復，且系統即自動將該筆交易贈送之點數回收(含消費基本點及活動加贈點)，若點數不足者將扣除相對應金額。 3.點數加贈活動不適用隨取卡、咖啡卡、商品卡、提貨卡、雲端開心卡、零錢包、點數折抵、商品兌換券、折價券、行動隨時取兌杯、i禮贈、退空瓶、自帶杯折扣及其他支付PAY(工具)的折抵金。 4.各檔期活動贈送的OPENPOINT點數皆有使用之期限，當期限屆滿時，未使用的點數將於到期當日23:59自動失效，失效的點數恕不提供展延服務。合作特約機構門市之累積與兌換點數活動方式以現場公告為準，不另行通知。另OPENPOINT 1點折抵1元，折抵時將從即將到期之OPENPOINT優先進行折抵。 5.各檔期點數加贈活動僅限統一超商門市交易(不含X-STORE及特殊店)，i預購/i划算/外送服務/行動隨時取/7-ELEVEN線上購物中心/智FUN機均不列入活動範圍。 6.會員贈點及消費記錄由統一超商系統紀錄為主；詳細活動辦法依本公司公告為主。您參與各檔期點數加贈活動，即已知悉並接受該活動注意事項及相關規定，您亦明白防疫優先，若因活動造成人潮聚集、或有其他不符合防疫原則的情形發生，本公司有可隨時修正、暫停或終止活動之權利，若有未盡事宜，將依本公司之相關公告辦理；本公司保留最終解釋及決定權利。",
           "startsAt": "20230202",
           "endsAt": "20261231",
-          "officialOrder": 74
+          "officialOrder": 75
         },
         {
           "title": "OPEN錢包綁 中信銀行｜7-ELEVEN 回饋",
@@ -10286,7 +10242,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 momo卡12月店內活動 2026.12.10~2026.12.31 分期最高回饋1,800 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 【已額滿】指定通路消費享5%回饋",
+          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 momo卡12月店內活動 2026.12.10~2026.12.31 分期最高回饋1,800 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 41
@@ -10386,8 +10342,30 @@
       "logo": "/logos/7-eleven.png",
       "color": "#00a651",
       "focus": "7-ELEVEN 官方活動與支付工具回饋。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
+        {
+          "title": "2026 愛．Sharing 平安夜點燈❄️",
+          "category": "主題活動",
+          "stores": [
+            "7-ELEVEN",
+            "主題活動"
+          ],
+          "paymentMethods": [
+            "7-ELEVEN"
+          ],
+          "audience": "not-stated",
+          "rate": 0,
+          "cap": 0,
+          "status": "2026/12/16-2026/12/24",
+          "sourceUrl": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E050",
+          "officialId": "Event_E050",
+          "image": "https://www.7-11.com.tw/2week/261223/2026/1215sharing.jpg",
+          "rawText": "加入 愛．Sharing LINE官方帳號接收最新消息 ★ 點我加入 ★",
+          "startsAt": "20261216",
+          "endsAt": "20261224",
+          "officialOrder": 0
+        },
         {
           "title": "7-ELEVEN meets BEAMS DESIGN",
           "category": "主題活動",
@@ -10408,7 +10386,7 @@
           "rawText": "★點我查詢販售門市★ 注意事項：商品數量以該門市實際販售數量為準 COMBINI GOODS 日本設計×台灣限定×質感生活",
           "startsAt": "20261201",
           "endsAt": "20261231",
-          "officialOrder": 1
+          "officialOrder": 2
         },
         {
           "title": "心璉心",
@@ -10430,7 +10408,7 @@
           "rawText": "心璉心-心熱園活動辦法 活動時間：2026 年 10 月 28 日~2027 年 2 月 28 日買指定心熱園品項４件送現貨小卡一張(隨機)，數量有限送完為止。 指定活動品下如下 (熱)玉米濃湯 CAN240-娜璉款(原價 39元/件) (熱)香草拿鐵 CAN240-娜璉款(原價 39元/件) (熱)蜂蜜蘋果飲 CAN240-娜璉款(原價 35元/件) (熱)國農重黑巧克力拿鐵玻璃 300(原價 39元/件) (熱)KIRIN 午後紅茶-熱奶茶 PET400(原價 49元/件) (熱)KIRIN 午後紅茶-熱紅茶 PET400(原價 45元/件) (熱)KIRIN 午後紅茶-熱檸檬紅茶(原價 45元/件) (熱)可爾必思熱檸檬飲料 PET300(原價 30元/件) (熱)FIN 運動補給飲 CAN320(原價 25元/件) (熱)博仁堂雞湯 CAN240(原價 39元/件) (熱)博仁堂桂圓紅棗 CAN240(原價 35元/件) (熱)博仁堂黑糖薑茶 CAN240(原價 35元/件) 阿華田營養麥芽牛奶飲 CAN340(原價 30元/件) 麥香奶茶 CAN340(原價 25元/件) 原味本舖養身杏仁茶 CAN240(原價 30元/件) 心璉心小七集點 GO 1.活動辦法：限 OP 會員，結帳需報會員手機號碼，點數請上 OP APP【小 7 集點卡】活動頁面查詢。 2.活動時間：2026 年 10 月 28 日~2027 年 2 月 28 日(兌換期間 2026/10/28 15:00-2027/3/2 23:59 止) 3.指定活動品項如下： (熱)玉米濃湯 CAN240-娜璉款(原價 39元/件) 送 2 點 (熱)香草拿鐵 CAN240-娜璉款(原價 39元/件) 送 2 點 (熱)蜂蜜蘋果飲 CAN240-娜璉款(原價 35元/件) 送 2 點 (熱)國農重黑巧克力拿鐵玻璃 300(原價 39元/件) 送 1 點 (熱)KIRIN 午後紅茶-熱奶茶 PET400(原價 49元/件) 送 1 點 (熱)KIRIN 午後紅茶-熱紅茶 PET400(原價 45元/件) 送 1 點 (熱)KIRIN 午後紅茶-熱檸檬紅茶(原價 45元/件) 送 1 點 (熱)可爾必思熱檸檬飲料 PET300(原價 30元/件) 送 1 點 (熱)FIN 運動補給飲 CAN320(原價 25元/件) 送 1 點 (熱)博仁堂雞湯 CAN240(原價 39元/件) 送 1 點 (熱)博仁堂桂圓紅棗 CAN240(原價 35元/件) 送 1 點 (熱)博仁堂黑糖薑茶 CAN240(原價 35元/件) 送 1 點 阿華田營養麥芽牛奶飲 CAN340(原價 30元/件) 送 1 點 麥香奶茶 CAN340(原價 25元/件) 送 1 點 原味本舖養身杏仁茶 CAN240(原價 30元/件) 送 1 點 喬亞滴濾無糖黑咖啡PET350(原價 39元/件) 送 1 點 喬亞滴濾拿鐵咖啡PET350(原價 39元/件) 送 1 點 曼仕德濃醇拿鐵咖啡CAN235(原價 25元/件) 送 1 點 曼仕德重烘焙咖啡CAN235(原價 25元/件) 送 1 點 伯朗咖啡CAN240(原價 30元/件) 送 1 點 PowerMate可可麥芽牛奶can250(原價 35元/件) 送 1 點 2026年聖誕福袋499元指定品項 送 24 點 2026年聖誕福袋799元指定品項 送 40 點 2026年聖誕福袋999元(含)以上指定品項 送 48 點 4.集點可兌換： 48 點可兌換：娜璉 A3海報(款式隨機) 48 點可兌換：娜璉小卡全套(2+2款隱藏版) 96 點可兌換：壓克力立牌(3款可選) 12 點可抽：娜璉周邊大全套組 *商品圖片僅供參考，以門市實際販售商品為準。商品數量以各門市實際可販售數量為準。本活動不得與 i 珍食及其他優惠併用。詳細活動辦法依本公司公告為準。凡參與本活動，即視同接受本活動注意事項及相關規定，本公司保有隨時修正、暫停或終止本活動之權利，若有未盡事宜，悉依本公司之相關公告辦理；本公司保留最終解釋及決定權利。 *贈品數量有限，送完為止。 *禁止酒駕，未滿18歲不得飲酒",
           "startsAt": "20261130",
           "endsAt": "20270228",
-          "officialOrder": 2
+          "officialOrder": 3
         },
         {
           "title": "愛．Sharing聖誕節",
@@ -10452,29 +10430,7 @@
           "rawText": "★愛．Sharing聖誕節★點我看優惠詳情 🏰 2026 愛．Sharing 漫遊布拉格 浪漫登場✨ 加入 愛．Sharing LINE官方帳號 前往 台北時代百貨、高雄夢時代 掃描裝置物旁QR Code 完成任務即可抽布拉格來回機票！ ★ 點我參加 ★",
           "startsAt": "20261123",
           "endsAt": "20261229",
-          "officialOrder": 5
-        },
-        {
-          "title": "🏰 2026 愛．Sharing 漫遊布拉格 浪漫登場",
-          "category": "主題活動",
-          "stores": [
-            "7-ELEVEN",
-            "主題活動"
-          ],
-          "paymentMethods": [
-            "7-ELEVEN"
-          ],
-          "audience": "not-stated",
-          "rate": 0,
-          "cap": 0,
-          "status": "2026/11/21-2026/12/15",
-          "sourceUrl": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E043",
-          "officialId": "Event_E043",
-          "image": "https://www.7-11.com.tw/2week/261111/2026/1117sharing.jpg",
-          "rawText": "手心傳來煙囪卷的溫暖 眼中映照著紫金色的燈光 今年愛・Sharing 給你最純粹的冬日幸福✨ 🏰 2026 愛．Sharing 漫遊布拉格 浪漫登場✨ 加入 愛．Sharing LINE官方帳號 前往 台北時代百貨、高雄夢時代 掃描裝置物旁QR Code 完成任務即可抽布拉格來回機票！ ★ 點我參加 ★",
-          "startsAt": "20261121",
-          "endsAt": "20261215",
-          "officialOrder": 7
+          "officialOrder": 6
         },
         {
           "title": "7-ELEVEN_原鄉好鄰居",
@@ -10496,7 +10452,7 @@
           "rawText": "歡迎使用7-ELEVEN APP進行「那魯系列門市環島打卡」 ★點我看那魯灣系列門市★",
           "startsAt": "20260901",
           "endsAt": "20261231",
-          "officialOrder": 8
+          "officialOrder": 9
         },
         {
           "title": "你運動7-ELEVEN加碼10%購物金",
@@ -10518,7 +10474,7 @@
           "rawText": "★點我看指定商品★",
           "startsAt": "20260819",
           "endsAt": "20261231",
-          "officialOrder": 18
+          "officialOrder": 19
         },
         {
           "title": "The Taste of Home Always with You",
@@ -10540,7 +10496,7 @@
           "rawText": "常見問題FAQ 東南亞食飲貨架門市查詢Store list；官方活動詳情：7-ELEVEN｜友善溝通 Question Help BUY Question 請問有7-ELEVEN會員嗎? Mayroon bang 7-ELEVEN na miyembro? Apakah ada anggota 7-ELEVEN? Có thành viên nào của 7-ELEVEN không? มีสมาชิก 7-ELEVEN บ้างไหม? 歡迎加入7-ELEVEN會員 累積點數 折抵消費 Maligayang pagdating sa pagsali sa 7-ELEVEN bilang miyembro, makaipon ng mga puntos at makakuha ng mga diskwento sa mga gastos Selamat bergabung 7-ELEVEN sebagai anggota, kumpulkan poin dan dapatkan diskon pengeluaran Chào mừng bạn tham gia 7-ELEVEN với tư cách thành viên, tích lũy điểm và được giảm giá chi phí ยินดีต้อนรับสู่ 7-ELEVEN เป็นสมาชิก สะสมคะแนนและรับส่วนลดค่าใช้จ่าย 1.下載OPENPOINT APP I-DOWNLOAD ANG OPENPOINT APP UNDUH APLIKASI OPENPOINT TẢI XUỐNG ỨNG DỤNG OPENPOINT TẢI XUỐNG ỨNG DỤNG OPENPOINT 2.點選「帳號申請」 I-click ang “Account Application” Klik “Aplikasi Akun” Nhấp vào “Ứng dụng tài khoản” คลิก “การสมัครบัญชี” 3.輸入手機號碼、設定密碼、完成簡訊驗證 Ipasok ang numero ng mobile phone, itakda ang password, at kumpletuhin ang pag-verify ng SMS Masukkan nomor ponsel, atur kata sandi, dan selesaikan verifikasi SMS Nhập số điện thoại di động, đặt mật khẩu và hoàn tất xác minh SMS .กรอกหมายเลขโทรศัพท์มือถือ ตั้งรหัสผ่าน และยืนยันความถูก ต้องทาง SMS 發票要印嗎? Kailangan ko bang i-print ang invoice? Apakah saya perlu mencetak faktur? Tôi có cần in hóa đơn không? ฉันจำเป็นต้องพิมพ์ใบแจ้งหนี้หรือไม่? 請問需要列印收據，或是存載具? Kailangan mo bang mag-print ng resibo o mag-imbak ng sasakyan? Apakah Anda perlu mencetak kwitansi a tau menyimpan kendaraan? Bạn có cần in biên lai hoặc cất giữ xe không? คุณจำเป็นต้องพิมพ์ใบเสร็จหรือจัดเก็บยานพาหนะหรือไม่? 發票直接印出來 Direktang naka-print ang invoice Faktur dicetak langsung Hóa đơn được in trực tiếp ใบแจ้งหนี้จะถูกพิมพ์โดยตรง 發票儲存雲端 Cloud ng imbakan ng invoice Cloud penyimpanan faktur Đám mây lưu trữ hóa đơn ระบบคลาวด์การจัดเก็บใบแจ้งหนี้ 請問需取包裹嗎? Kailangan mo bang kunin ang isang pakete? Apakah Anda perlu mengambil paket? Bạn có cần lấy một gói hàng không? คุณจำเป็นต้องรับพัสดุหรือไม่? 寄包裹 nagpapadala ng parsela mengirim paket gửi bưu kiện กำลังส่งพัสดุ 請協助我寫中文地址 Mangyaring tulungan akong isulat ang Chinese address Tolong bantu saya menulis alamat Cina Xin hãy giúp tôi viết địa chỉ tiếng Trung โปรดช่วยฉันเขียนที่อยู่ภาษาจีน 取包裹 Kunin ang parsela Ambil parsel Nhận bưu kiện รับพัสดุ 手機末三碼 Huling tatlong digit ng mobile phone Tiga digit terakhir ponsel Ba chữ số cuối của điện thoại di động โทรศัพท์มือถือสามหลักสุดท้าย 需要付錢 Kailangang magbayad Perlu membayar Cần phải trả จำเป็นต้องจ่ายเงิน 需要看證件 Kailangang makita ang mga dokumento Perlu melihat dokumen Cần xem tài liệu จำเป็นต้องดูเอกสาร 使用ibon機台 Gumamit ng ibon machine Gunakan mesin ibon Sử dụng máy ibon ใช้เครื่องไอบอน 請協助我操作ibon機台 Mangyaring tulungan akong patakbuhin ang makina ng ibon Tolong bantu saya mengoperasikan mesin ibon Xin hãy giúp tôi vận hành máy ibon โปรดช่วยฉันใช้งานเครื่อง ibon 繳費 Bayaran ang mga bayarin Bayar biayanya Trả phí ชำระค่าธรรมเนียม 買電話卡或網路卡 Bumili ng telepono o internet card Beli telepon atau kartu internet Mua thẻ điện thoại hoặc thẻ internet ซื้อโทรศัพท์หรือการ์ดอินเทอร์เน็ต 請問需要加熱嗎? Kailangan ba itong painitin? Apakah perlu dipanaskan? Có cần phải đun nóng không? จำเป็นต้องอุ่นมั้ย? 請問需要加熱嗎? Do you need microwave heating? 전자레인지로 데워야 하나요? これをチンしますか。 請問可以買悠遊卡? Can I buy an EasyCard? 여기서 교통카드를 살 수 있나요? ここで,ヨーヨーカードが買えますか？ 我想儲值悠遊卡? I want to top up my EasyCard. 교통카드 충전해 주세요. ヨーヨーカードをチャージしたいですが。 請問可以寄包裹嗎? Can I send a parcel? 소포를 보낼 수 있나요? 荷物を送りたいですが、ここでできますか？ 請問多少錢? How much is it? 얼마인가요?/얼마예요？ これはいくらですか。 可以協助我操作ibon嗎? Can you help me operate ibon? 아이본(ibon) 기계를 사용하는것을 도와줄 수 있나요? Ibonを使いたいですが、手伝ってもらえませんか？ 可以協助我影印嗎? Can you help me make photocopies? 복사하는 것을 도와줄 수 있나요? コピーしたいですが、手伝ってもらえませんか？ 請問廁所在哪裡? Where is the toilet? 화장실은 어디에 있나요? すみません、トイレはどこですか。 請問有這個商品嗎? Is this product available? Do you have this (product) ? 이 상품이 있나요? この商品を売っていますか。 請問這商品有幾個? How many of this product are there? 이 상품은 몇 개 있나요? この商品は幾つありますか。 Help 我想用書面方式溝通 Gusto kong makipag-usap sa pamamagitan ng pagsulat Saya ingin berkomunikasi secara tertulis Tôi muốn giao tiếp bằng văn bản ฉันต้องการสื่อสารด้วยการเขียน 我想儲值悠遊卡 Gusto kong i-recharge ang aking EasyCard Saya ingin mengisi ulang EasyCard saya Tôi muốn nạp tiền EasyCard của mình ฉันต้องการเติมเงิน EasyCard ของฉัน 我想購買垃圾袋 Gusto kong bumili ng mga bag ng basura Saya ingin membeli kantong sampah Tôi muốn mua túi đựng rác ต้องการซื้อถุงขยะ 請協助我操作影印機 Mangyaring tulungan akong patakbuhin ang photocopier Tolong bantu saya mengoperasikan mesin fotokopi Xin hãy giúp tôi vận hành máy photocopy โปรดช่วยฉันใช้งานเครื่องถ่ายเอกสาร 這個食品含有豬油、豬肉 Ang pagkain na ito ay naglalaman ng mantika at baboy Makanan ini mengandung lemak babi dan daging babi Món ăn này có chứa mỡ lợn và thịt lợn อาหารนี้มีน้ำมันหมูและเนื้อหมู 寄錢回家鄉 Magpadala ng pera pauwi Kirim uang kembali ke rumah Gửi tiền về nhà ส่งเงินกลับบ้าน 我要購買購物袋 Gusto kong bumili ng mga shopping bag Saya ingin membeli tas belanja Tôi muốn mua túi mua sắm ฉันต้องการซื้อถุงช้อปปิ้ง 我想要購買郵票 Gusto kong bumili ng mga selyo Saya ingin membeli perangko Tôi muốn mua tem ฉันต้องการซื้อแสตมป์ 我想要購買菸品 Gusto kong bumili ng sigarilyo Saya ingin membeli rokok Tôi muốn mua thuốc lá ฉันต้องการซื้อบุหรี่ 20歲以下不可購買菸品 Wala pang 20 taong gulang ay hindi pinapayagang bumili ng mga produktong tabako Di bawah 20 tahun tidak diperbolehkan membeli produk tembakau Dưới 20 tuổi không được phép mua sản phẩm thuốc lá ผู้ที่มีอายุต่ำกว่า 20 ปีไม่ได้รับอนุญาตให้ซื้อผลิตภัณฑ์ยาสูบ Buy 咖啡 kape kopi cà phê กาแฟ 現萃茶 Bagong timplang tsaa Teh yang baru diseduh Trà mới pha ชาที่ชงสดใหม่ 熱 mainit panas nóng ร้อน 冷 malamig dingin lạnh lẽo เย็น 請問須借用循環杯嗎? Kailangan ko bang humiram ng recycling cup? Apakah saya perlu meminjam cangkir daur ulang? Tôi có cần mượn cốc tái chế không? ฉันจำเป็นต้องยืมแก้วรีไซเคิลหรือไม่ 雪淋霜 sorbetes es krim kem ไอศครีม 杯子 tasa cangkir tách ถ้วย 餅杯 tasa ng cake cangkir kue cốc đựng bánh ถ้วยเค้ก 請問需要幾份? Ilang kopya ang kailangan? Berapa banyak salinan yang dibutuhkan? Cần bao nhiêu bản sao? จำเป็นต้องมีสำเนากี่ชุด? 請問需要加熱嗎? Kailangan ba itong painitin? Apakah perl",
           "startsAt": "20240704",
           "endsAt": "20261231",
-          "officialOrder": 39
+          "officialOrder": 40
         },
         {
           "title": "OPEN!卡通專區",
@@ -10559,10 +10515,10 @@
           "sourceUrl": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E034",
           "officialId": "Event_E034",
           "image": "https://www.7-11.com.tw/2week/260722/2026/260720open.jpg",
-          "rawText": "最新、最熱門的卡通週邊商品都在OPEN!卡通專區 肖像用品新品 20261209 花小兔 零錢包/束口袋/短夾 點我看商品DM 點我看販售門市清單 20261209 史努比帆布提袋 點我看商品DM 點我看販售門市清單 20261202 波波冰狗室可愛小物 點我看商品DM 點我看販售門市清單 20261202 特：史努比校車收納盒/雪人/束口袋 點我看商品DM 點我看販售門市清單 20261202 特：Care Bears搖擺花 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌抱掛飾包(盲袋) 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌趣手錶系列-星願童話 點我看商品DM 點我看販售門市清單 20261125 自由輕彩兩用彎月包吉伊卡哇 點我看商品DM 點我看販售門市清單 20261125 三麗鷗雙飲隨行杯 點我看商品DM 點我看販售門市清單 20261121 卡通聯盟桌曆、文具包 點我看商品DM 點我看販售門市清單 20261118 葬送的芙莉蓮轉印水晶貼紙 點我看商品DM 點我看販售門市清單 20261118 心悅啟程絨布手機斜背包_吉伊卡哇 點我看商品DM 點我看販售門市清單 20261118 三麗鷗 帆布手提袋(盲袋) 點我看商品DM 點我看販售門市清單 20261111 DINOTAENG方塊印章盲盒 點我看商品DM 點我看販售門市清單 20261111 Hello Kitty彩虹夢遊記戒指手錶 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-童趣時光 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-春野來信 點我看商品DM 點我看販售門市清單 20261111 歡聚時刻 絨布斜背化妝包 點我看商品DM 點我看販售門市清單 20261111 高光時刻絨布雙面零錢包 點我看商品DM 點我看販售門市清單 20261104 史努比好心情迷你托特包 點我看商品DM 點我看販售門市清單 20261021 元氣應援-貼心收納包 點我看商品DM 點我看販售門市清單 20261014【MIFFY】雨衣款鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 【MIFFY】米飛萬聖節鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 懶洋洋 粉萌豹紋長夾 吉伊卡哇 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮彩窗徽章 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮白瓷徽章 點我看商品DM 點我看販售門市清單 20261007 三麗鷗夏日度假帆布袋 點我看商品DM 點我看販售門市清單 20261001 吉伊卡哇 幸福食光 保冷手提袋 點我看商品DM 點我看販售門市清單 20261001 咖波台灣百味系列 點我看商品DM 點我看販售門市清單 20261001 三麗鷗隨行保溫保冷袋 點我看商品DM 點我看販售門市清單 20261001 盲抽變色杯-膽大黨(盲抽) 點我看商品DM 點我看販售門市清單 20261001 盲抽立體磁鐵-膽大黨(盲抽) 點我看商品DM 點我看販售門市清單 20261001 吸鑰匙圈-膽大黨款(盲抽) 點我看商品DM 點我看販售門市清單 肖像卡牌 20261204 超級進化擴充包「波導探求者」 點我看商品DM 點我看商品DM 點我看販售門市清單 20261128 ONE PIECE 神的支配 點我看商品DM 點我看販售門市清單 20261024 超人力霸王卡牌-BP09 強化包 點我看商品DM 點我看販售門市清單 20261013 火影忍者 傳承典藏卡 地球之卷1 點我看商品DM 點我看販售門市清單 20261013 KPOP獵魔女團收藏卡經典版1 點我看商品DM 點我看販售門市清單 20260922 WS NIKKE Vol.2_擴充包 點我看商品DM 點我看販售門市清單 20260916 寶可夢30th卡牌 點我看商品DM 卡框鑰匙圈組合｜255元 /組(內含特典卡、擴充包及卡框鑰匙圈) 點我看販售門市清單 特別卡組｜540元 /組(內含「最初的夥伴」特典卡牌及4包擴充包) 點我看販售門市清單 擴充包「30th CELEBRATION」｜99元／包(限定門市實體販售) 點我看販售門市清單 20260906 布丁狗30th珍藏卡 點我看商品DM 點我看販售門市清單 20260906 酷洛米第二彈珍藏卡 點我看商品DM 點我看販售門市清單 肖像抽抽樂 20261209 JINART賞 《哥布林也想談戀愛》 點我看商品DM 點我看販售門市清單 20261203 一番賞 進擊的巨人 獻出心臟吧 點我看商品DM 點我看販售門市清單 20261202 一番賞史迪奇Every Day With You 點我看商品DM 點我看販售門市清單 20261125 聖鬥士星矢－在娑羅雙樹下之卷 點我看商品DM 點我看販售門市清單 20261119 一番賞七龍珠賽亞人之魂 點我看商品DM 點我看販售門市清單 20261118 PARADE吉伊卡哇抽賞 點我看商品DM 點我看販售門市清單 20261029 另物賞-咒術迴戰 夜遊系列 點我看商品DM 點我看販售門市清單 20261015 一番賞 我的英雄學院 成為最棒的英雄前的故事 點我看商品DM 點我看販售門市清單 20261014 JINART賞 Ver.16 海綿寶寶 點我看商品DM 點我看販售門市清單 20261008 一番賞 HOLOLIVE RPG Style 點我看商品DM 點我看販售門市清單 20261007 物賞_史迪奇-大家一起來露營 點我看商品DM 點我看販售門市清單 20261001 心願賞 魔道祖師 重逢禮 上卷 點我看商品DM 點我看販售門市清單 肖像玩具新品 20261209 MMEA-009 鋼鐵人裝甲盲袋 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 炸蝦絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 飯捲造型絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗男團 布丁狗造型絨毛 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇放鬆時刻系列 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇販賣機遊戲組 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇滑道遊戲組 點我看商品DM 點我看販售門市清單 20261209 風火輪小汽車-5入組(F1) 點我看商品DM 點我看販售門市清單 20261209 蠟筆小新轉印水晶貼 點我看商品DM 點我看販售門市清單 20261209 Sticker Therapy彩虹熊場景貼紙 點我看商品DM 點我看販售門市清單 20261209 小鳥芋圓先有鳥還是先有蛋 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶魚樂無窮毛絨盲袋掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶無情比耶鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶腦袋空空鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶精緻粉紅人鮮釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版三角飯糰 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版肉包 點我看商品DM 點我看販售門市清單 20261202 三麗鷗迷你串串玩偶-3吋 點我看商品DM 點我看販售門市清單 20261202 牙齒怪醜萌迷你背包 點我看商品DM 點我看販售門市清單 20261202 狼人殺-復仇狼王版 點我看商品DM 點我看販售門市清單 20261202 迷你撲克牌-黃金版 點我看商品DM 點我看販售門市清單 20261202 森林家族嬰兒魔法變裝抽抽包 點我看商品DM 點我看販售門市清單 20261202 TOMICA TUNES-布丁狗小車 點我看商品DM 點我看販售門市清單 20261125 貓的抱抱_娃娃版2 點我看商品DM 點我看販售門市清單 20261125 1 1鋼彈模型君DX套組 點我看商品DM 點我看販售門市清單 20261125 FUGGLER牙齒怪-3.5吋尖叫怪寶寶 點我看商品DM 點我看販售門市清單 20261125 三麗鷗躲貓貓公仔 點我看商品DM 點我看販售門市清單 20261125 日系捏捏樂軟萌麵包熊熊_磁吸絨毛鑰匙圈_Yell 圓眼站姿娃娃 點我看商品DM 點我看商品DM 點我看販售門市清單 2026112 5布丁狗烘焙屋系列-絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261125 吉伊卡哇寶石公仔吊飾 點我看商品DM 點我看販售門市清單 20261125 盲盒怪獸電力公司倚肩公仔 點我看商品DM 點我看販售門市清單 20261125 海綿寶寶魚生如戲合金公仔第二彈 點我看商品DM 點我看販售門市清單 20261125 富酷貓-萌寵時光掛件 點我看商品DM 點我看販售門市清單 20261125 寶可夢系列多玩法小擺件 點我看商品DM 點我看販售門市清單 20261125 紅包袋系列 點我看商品DM 點我看販售門市清單 20261125 馴龍高手紅包袋 點我看商品DM 點我看販售門市清單 2026118 No.67造型法棍掛件 點我看商品DM 點我看販售門市清單 20261118 小萌貓絨毛驚喜盲球 點我看商品DM 點我看販售門市清單 20261118 SDEX 001 RX-78-2 鋼彈 點我看商品DM 點我看販售門市清單 20261118 Huggy Cat 點我看商品DM 點我看販售門市清單 20261118 三麗鷗好朋友一起慶祝聖誕節盲包 點我看商品DM 點我看販售門市清單 20261117 美樂蒂與酷洛米倚肩公仔 點我看商品DM 點我看販售門市清單 20261117 盲盒動物方程式倚肩公仔 點我看商品DM 點我看販售門市清單 20261117三麗鷗曬黑泳裝絨毛-男孩/女孩 點我看商品DM 點我看販售門市清單 點我看販售門市清單 20261117 瑪利歐公仔吊飾2 點我看商品DM 點我看販售門市清單 20261111 海綿寶寶卡通比奇堡胖胖魚系列 點我看商品DM 點我看販售門市清單 20261111 三麗鷗轉印水晶貼 點我看商品DM 點我看販售門市清單 20261111 WUONG-可愛貓貓絨毛 點我看商品DM 點我看販售門市清單 20261110 玩偶附沐浴鹽-三麗鷗家族夥伴 點我看商品DM 點我看販售門市清單 20261110 侏儸紀世界驚奇版第四彈 點我看商品DM 點我看販售門市清單 20261110 三麗鷗積木直排輪系列 點我看商品DM 點我看販售門市清單 20261110 三麗鷗Cube元氣購物小車盲盒 點我看商品DM 點我看販售門市清單 20261104 吊飾公仔slime-萌萌動物(混款)美人魚(混款) 點我看商品DM 點我看販售門市清單 20261104 DINOTAENG 旅遊系列絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261104 聖誕夜驚魂1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261104 TOMICA TUNES-史迪奇小車盲盒 點我看商品DM 點我看販售門市清單 20261104 DT164-瑪利歐.耀西小車 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-實車系列 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-道路系列 點我看商品DM 點我看販售門市清單 20261104 美捷輪小汽車-新特別車款 點我看商品DM 點我看販售門市清單 20261104 正版授權合金名車-Lamborghini 點我看商品DM 點我看販售門市清單 20261104 盲盒造型吊鍊-三麗鷗家族-網球 點我看商品DM 點我看販售門市清單 20261104 三麗鷗包裝盒型吊鍊系列 點我看商品DM 點我看販售門市清單 20261030 進擊的巨人迷你娃娃 點我看商品DM 點我看販售門市清單 20261030 Ultraman-曙光英雄 點我看商品DM 點我看販售門市清單 2026102 9楓之谷玩具城vol.1盲盒 點我看商品DM 點我看販售門市清單 20261029 海綿寶寶比奇堡美食派對鑰匙圈 點我看商品DM 點我看販售門市清單 20261029 Domo君- 3吋植絨掛飾驚喜盒 點我看商品DM 點我看販售門市清單 20261028 盲盒手機吊飾-三麗鷗家族-古銅色 點我看商品DM 點我看販售門市清單 20261028 寶可夢小小奇遇-最初的夥伴盲盒 點我看商品DM 點我看販售門市清單 20261028 線條小狗盲袋-萌力全開小劇場 點我看商品DM 點我看販售門市清單 20261021 海綿寶寶卡通迷你時裝秀系列掛飾 點我看商品DM 點我看販售門市清單 20261021 星際大戰 1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 放克牙寶鑰匙圈-聖誕系列 點我看商品DM 點我看販售門市清單 20261021 可愛鬼怪聯萌-恐怖公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 WUONG-方塊貓貓吊飾 點我看商品DM 點我看販售門市清單 20261021 MMEA-010 聖誕夜驚魂盲袋 點我看商品DM 點我看販售門市清單 20261020 蠟筆小新懶洋洋公仔2 點我看商品DM 點我看販售門市清單 20261020 寶可夢30週年公仔3 點我看商品DM 點我看販售門市清單 20261020 立方小伴Mini-食物系列 點我看商品DM 點我看販售門市清單 20261020 三麗鷗水果造型植絨公仔 點我看商品DM 點我看販售門市清單 20261014 (特)變種吉娃娃盲盒 點我看商品DM 點我看販售門市清單 20261014_67 幸運毛絨掛件 點我看商品DM 點我看販售門市清單 20261014 Yell圓眼動物系列吊飾 點我看商品DM 點我看販售門市清單 20261014 QMSV 迷你異端鋼彈盲盒 點我看商品DM 點我看販售門市清單 20261014 葬送的芙利蓮花語系列盲盒 點我看商品DM 點我看販售門市清單 20261014 驚喜拚拚公仔玩具總動員 點我看商品DM 點我看販售門市清單 20261014 寶可夢快組版29小火焰猴 點我看商品DM 點我看販售門市清單 20261014 療癒捏捏樂-萌萌水豚 點我看商品DM 點我看販售門市清單 20261014 仿真飲水機-柴犬 點我看商品DM 點我看販售門市清單 20261014 天線寶寶-台灣日常絨毛盒玩(盲抽) 點我看商品DM 點我看販售門市清單 20261013 盲盒造型擺飾-花小兔-緞帶 點我看商品DM 點我看販售門市清單 20261013 盲盒造型吊鍊-三麗鷗家族-禮物 點我看商品DM 點我看販售門市清單 20261008 迪士尼萬聖搗蛋派對絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261007 滾軸減壓玩具 點我看商品DM 點我看販售門市清單 20261007 六邊形減壓玩具 點我看商品DM 點我看販售門市清單 20261007 港式格仔餅 點我看商品DM 點我看販售門市清單 20261007 放克牙寶3D鑰匙圈 點我看商品DM 點我看販售門市清單 20261007 盲抽吊飾-夢奇奇五顏六色 點我看商品DM 點我看販售門市清單 20261007 Ultraman迷你英雄吊飾 點我看商品DM 點我看販售門市清單 20261007 SDEX 006 攻擊自由鋼彈 點我看商品DM 點我看販售門市清單 20261007 Sanrio-Kuromi的情緒小劇場 點我看商品DM 點我看販售門市清單 20261007 人魚漢頓怪怪帽 點我看商品DM 點我看販售門市清單 20261006 線條小狗盲盒-下雨天了怎麼辦 點我看商品DM 點我看販售門市清單 20261006 玩總探險小分隊趴趴萌趣豆 點我看商品DM 點我看販售門市清單 20261006 三麗鷗冰淇淋造型吊飾 點我看商品DM 點我看販售門市清單 20261001 美捷輪小汽車保時捷車款 點我看販售門市清單 20261001 美捷輪小汽車VOLVO工作車 點我看販售門市清單 20261001 美捷輪小汽車賓士AMG特別車款 點我看販售門市清單 20261001 美捷輪小汽車變色小汽車 點我看販售門市清單 20261001 海綿寶寶比奇堡居民鑰匙圈 點我看商品DM 點我看販售門市清單 20261001 Sanrio-心之所趨系列掛飾 點我看商品DM 點我看販售門市清單 20261001 維尼好朋友系列搪膠絨毛盲盒 點我看商品DM 點我看販售門市清單 20261001 變形金剛1.65吋合金公仔驚喜包W4 點我看商品DM 點我看販售門市清單 注意事項: 圖片僅供示意參考。本活動不得與其他優惠併用，商品數量以各門市實際可預購數量為準。詳細活動辦法依本公司公告為主。凡參與本活動，即視同承認及接受本活動注意事項及相關規定，本公司保有隨時修正、暫停或終止本活動之權利，若有未盡事宜，悉依本公司之相關公告辦理；本公司保留最終解釋及決定權利",
+          "rawText": "最新、最熱門的卡通週邊商品都在OPEN!卡通專區 肖像用品新品 20261216 【Miffy】隨行手機掛繩盲盒 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 活力滿格 三折化妝包 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 歡樂隨行 抽拉式票卡夾 點我看商品DM 點我看販售門市清單 20261209 花小兔 零錢包/束口袋/短夾 點我看商品DM 點我看販售門市清單 20261209 史努比帆布提袋 點我看商品DM 點我看販售門市清單 20261202 波波冰狗室可愛小物 點我看商品DM 點我看販售門市清單 20261202 特：史努比校車收納盒/雪人/束口袋 點我看商品DM 點我看販售門市清單 20261202 特：Care Bears搖擺花 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌抱掛飾包(盲袋) 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌趣手錶系列-星願童話 點我看商品DM 點我看販售門市清單 20261125 自由輕彩兩用彎月包吉伊卡哇 點我看商品DM 點我看販售門市清單 20261125 三麗鷗雙飲隨行杯 點我看商品DM 點我看販售門市清單 20261121 卡通聯盟桌曆、文具包 點我看商品DM 點我看販售門市清單 20261118 葬送的芙莉蓮轉印水晶貼紙 點我看商品DM 點我看販售門市清單 20261118 心悅啟程絨布手機斜背包_吉伊卡哇 點我看商品DM 點我看販售門市清單 20261118 三麗鷗 帆布手提袋(盲袋) 點我看商品DM 點我看販售門市清單 20261111 DINOTAENG方塊印章盲盒 點我看商品DM 點我看販售門市清單 20261111 Hello Kitty彩虹夢遊記戒指手錶 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-童趣時光 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-春野來信 點我看商品DM 點我看販售門市清單 20261111 歡聚時刻 絨布斜背化妝包 點我看商品DM 點我看販售門市清單 20261111 高光時刻絨布雙面零錢包 點我看商品DM 點我看販售門市清單 20261104 史努比好心情迷你托特包 點我看商品DM 點我看販售門市清單 20261021 元氣應援-貼心收納包 點我看商品DM 點我看販售門市清單 20261014【MIFFY】雨衣款鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 【MIFFY】米飛萬聖節鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 懶洋洋 粉萌豹紋長夾 吉伊卡哇 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮彩窗徽章 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮白瓷徽章 點我看商品DM 點我看販售門市清單 20261007 三麗鷗夏日度假帆布袋 點我看商品DM 點我看販售門市清單 20261001 吉伊卡哇 幸福食光 保冷手提袋 點我看商品DM 點我看販售門市清單 20261001 咖波台灣百味系列 點我看商品DM 點我看販售門市清單 20261001 三麗鷗隨行保溫保冷袋 點我看商品DM 點我看販售門市清單 20261001 盲抽變色杯-膽大黨(盲抽) 點我看商品DM 點我看販售門市清單 20261001 盲抽立體磁鐵-膽大黨(盲抽) 點我看商品DM 點我看販售門市清單 20261001 吸鑰匙圈-膽大黨款(盲抽) 點我看商品DM 點我看販售門市清單 肖像卡牌 20261204 超級進化擴充包「波導探求者」 點我看商品DM 點我看商品DM 點我看販售門市清單 20261128 ONE PIECE 神的支配 點我看商品DM 點我看販售門市清單 20261024 超人力霸王卡牌-BP09 強化包 點我看商品DM 點我看販售門市清單 20261013 火影忍者 傳承典藏卡 地球之卷1 點我看商品DM 點我看販售門市清單 20261013 KPOP獵魔女團收藏卡經典版1 點我看商品DM 點我看販售門市清單 20260922 WS NIKKE Vol.2_擴充包 點我看商品DM 點我看販售門市清單 20260916 寶可夢30th卡牌 點我看商品DM 卡框鑰匙圈組合｜255元 /組(內含特典卡、擴充包及卡框鑰匙圈) 點我看販售門市清單 特別卡組｜540元 /組(內含「最初的夥伴」特典卡牌及4包擴充包) 點我看販售門市清單 擴充包「30th CELEBRATION」｜99元／包(限定門市實體販售) 點我看販售門市清單 20260906 布丁狗30th珍藏卡 點我看商品DM 點我看販售門市清單 20260906 酷洛米第二彈珍藏卡 點我看商品DM 點我看販售門市清單 肖像抽抽樂 20261209 JINART賞 《哥布林也想談戀愛》 點我看商品DM 點我看販售門市清單 20261203 一番賞 進擊的巨人 獻出心臟吧 點我看商品DM 點我看販售門市清單 20261202 一番賞史迪奇Every Day With You 點我看商品DM 點我看販售門市清單 20261125 聖鬥士星矢－在娑羅雙樹下之卷 點我看商品DM 點我看販售門市清單 20261119 一番賞七龍珠賽亞人之魂 點我看商品DM 點我看販售門市清單 20261118 PARADE吉伊卡哇抽賞 點我看商品DM 點我看販售門市清單 20261029 另物賞-咒術迴戰 夜遊系列 點我看商品DM 點我看販售門市清單 20261015 一番賞 我的英雄學院 成為最棒的英雄前的故事 點我看商品DM 點我看販售門市清單 20261014 JINART賞 Ver.16 海綿寶寶 點我看商品DM 點我看販售門市清單 20261008 一番賞 HOLOLIVE RPG Style 點我看商品DM 點我看販售門市清單 20261007 物賞_史迪奇-大家一起來露營 點我看商品DM 點我看販售門市清單 20261001 心願賞 魔道祖師 重逢禮 上卷 點我看商品DM 點我看販售門市清單 肖像玩具新品 20261216 KT街頭潮變系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT小熊圖冊系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT色彩玩家系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT款蘋安星願系列絨毛吊飾 點我看商品DM 點我看販售門市清單 20261216 盲盒造型吊飾三麗鷗家族XMAS26 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇相框磁鐵 點我看商品DM 點我看販售門市清單 20261216 線條小狗-閃閃小狗盲盒 點我看商品DM 點我看販售門市清單 20261216 三麗鷗與好朋友公仔5 點我看商品DM 點我看販售門市清單 20261216 ORB復古娛樂機小吊飾驚喜盒 點我看商品DM 點我看販售門市清單 20261216 Miffy晶透鑰匙圈系列 點我看商品DM 點我看販售門市清單 20261216 寶可夢快樂瞬間磁吸絨毛 點我看商品DM 點我看販售門市清單 20261216 復古口袋經典遊戲機 點我看商品DM 點我看販售門市清單 20261216 DINOTAENG冬季可可系列吊飾盲盒 點我看商品DM 點我看販售門市清單 20261216 OPEN_LOVEEZ金箔紅包袋 點我看商品DM 點我看販售門市清單 20261217 QMSV迷你神燃燒宗師鋼彈系列盲盒 點我看商品DM 點我看販售門市清單 20261217 哥吉拉宇宙 哥吉拉(2026) 點我看商品DM 點我看販售門市清單 20261217 無限拔拔皮克敏LITE版透明款盲盒 點我看商品DM 點我看販售門市清單 20261218 Slimy-閃耀亮片收藏瓶 點我看商品DM 點我看販售門市清單 20261209 MMEA-009 鋼鐵人裝甲盲袋 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 炸蝦絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 飯捲造型絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗男團 布丁狗造型絨毛 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇放鬆時刻系列 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇販賣機遊戲組 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇滑道遊戲組 點我看商品DM 點我看販售門市清單 20261209 風火輪小汽車-5入組(F1) 點我看商品DM 點我看販售門市清單 20261209 蠟筆小新轉印水晶貼 點我看商品DM 點我看販售門市清單 20261209 Sticker Therapy彩虹熊場景貼紙 點我看商品DM 點我看販售門市清單 20261209 小鳥芋圓先有鳥還是先有蛋 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶魚樂無窮毛絨盲袋掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶無情比耶鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶腦袋空空鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶精緻粉紅人鮮釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版三角飯糰 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版肉包 點我看商品DM 點我看販售門市清單 20261202 三麗鷗迷你串串玩偶-3吋 點我看商品DM 點我看販售門市清單 20261202 牙齒怪醜萌迷你背包 點我看商品DM 點我看販售門市清單 20261202 狼人殺-復仇狼王版 點我看商品DM 點我看販售門市清單 20261202 迷你撲克牌-黃金版 點我看商品DM 點我看販售門市清單 20261202 森林家族嬰兒魔法變裝抽抽包 點我看商品DM 點我看販售門市清單 20261202 TOMICA TUNES-布丁狗小車 點我看商品DM 點我看販售門市清單 20261125 貓的抱抱_娃娃版2 點我看商品DM 點我看販售門市清單 20261125 1 1鋼彈模型君DX套組 點我看商品DM 點我看販售門市清單 20261125 FUGGLER牙齒怪-3.5吋尖叫怪寶寶 點我看商品DM 點我看販售門市清單 20261125 三麗鷗躲貓貓公仔 點我看商品DM 點我看販售門市清單 20261125 日系捏捏樂軟萌麵包熊熊_磁吸絨毛鑰匙圈_Yell 圓眼站姿娃娃 點我看商品DM 點我看商品DM 點我看販售門市清單 2026112 5布丁狗烘焙屋系列-絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261125 吉伊卡哇寶石公仔吊飾 點我看商品DM 點我看販售門市清單 20261125 盲盒怪獸電力公司倚肩公仔 點我看商品DM 點我看販售門市清單 20261125 海綿寶寶魚生如戲合金公仔第二彈 點我看商品DM 點我看販售門市清單 20261125 富酷貓-萌寵時光掛件 點我看商品DM 點我看販售門市清單 20261125 寶可夢系列多玩法小擺件 點我看商品DM 點我看販售門市清單 20261125 紅包袋系列 點我看商品DM 點我看販售門市清單 20261125 馴龍高手紅包袋 點我看商品DM 點我看販售門市清單 2026118 No.67造型法棍掛件 點我看商品DM 點我看販售門市清單 20261118 小萌貓絨毛驚喜盲球 點我看商品DM 點我看販售門市清單 20261118 SDEX 001 RX-78-2 鋼彈 點我看商品DM 點我看販售門市清單 20261118 Huggy Cat 點我看商品DM 點我看販售門市清單 20261118 三麗鷗好朋友一起慶祝聖誕節盲包 點我看商品DM 點我看販售門市清單 20261117 美樂蒂與酷洛米倚肩公仔 點我看商品DM 點我看販售門市清單 20261117 盲盒動物方程式倚肩公仔 點我看商品DM 點我看販售門市清單 20261117三麗鷗曬黑泳裝絨毛-男孩/女孩 點我看商品DM 點我看販售門市清單 點我看販售門市清單 20261117 瑪利歐公仔吊飾2 點我看商品DM 點我看販售門市清單 20261111 海綿寶寶卡通比奇堡胖胖魚系列 點我看商品DM 點我看販售門市清單 20261111 三麗鷗轉印水晶貼 點我看商品DM 點我看販售門市清單 20261111 WUONG-可愛貓貓絨毛 點我看商品DM 點我看販售門市清單 20261110 玩偶附沐浴鹽-三麗鷗家族夥伴 點我看商品DM 點我看販售門市清單 20261110 侏儸紀世界驚奇版第四彈 點我看商品DM 點我看販售門市清單 20261110 三麗鷗積木直排輪系列 點我看商品DM 點我看販售門市清單 20261110 三麗鷗Cube元氣購物小車盲盒 點我看商品DM 點我看販售門市清單 20261104 吊飾公仔slime-萌萌動物(混款)美人魚(混款) 點我看商品DM 點我看販售門市清單 20261104 DINOTAENG 旅遊系列絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261104 聖誕夜驚魂1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261104 TOMICA TUNES-史迪奇小車盲盒 點我看商品DM 點我看販售門市清單 20261104 DT164-瑪利歐.耀西小車 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-實車系列 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-道路系列 點我看商品DM 點我看販售門市清單 20261104 美捷輪小汽車-新特別車款 點我看商品DM 點我看販售門市清單 20261104 正版授權合金名車-Lamborghini 點我看商品DM 點我看販售門市清單 20261104 盲盒造型吊鍊-三麗鷗家族-網球 點我看商品DM 點我看販售門市清單 20261104 三麗鷗包裝盒型吊鍊系列 點我看商品DM 點我看販售門市清單 20261030 進擊的巨人迷你娃娃 點我看商品DM 點我看販售門市清單 20261030 Ultraman-曙光英雄 點我看商品DM 點我看販售門市清單 2026102 9楓之谷玩具城vol.1盲盒 點我看商品DM 點我看販售門市清單 20261029 海綿寶寶比奇堡美食派對鑰匙圈 點我看商品DM 點我看販售門市清單 20261029 Domo君- 3吋植絨掛飾驚喜盒 點我看商品DM 點我看販售門市清單 20261028 盲盒手機吊飾-三麗鷗家族-古銅色 點我看商品DM 點我看販售門市清單 20261028 寶可夢小小奇遇-最初的夥伴盲盒 點我看商品DM 點我看販售門市清單 20261028 線條小狗盲袋-萌力全開小劇場 點我看商品DM 點我看販售門市清單 20261021 海綿寶寶卡通迷你時裝秀系列掛飾 點我看商品DM 點我看販售門市清單 20261021 星際大戰 1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 放克牙寶鑰匙圈-聖誕系列 點我看商品DM 點我看販售門市清單 20261021 可愛鬼怪聯萌-恐怖公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 WUONG-方塊貓貓吊飾 點我看商品DM 點我看販售門市清單 20261021 MMEA-010 聖誕夜驚魂盲袋 點我看商品DM 點我看販售門市清單 20261020 蠟筆小新懶洋洋公仔2 點我看商品DM 點我看販售門市清單 20261020 寶可夢30週年公仔3 點我看商品DM 點我看販售門市清單 20261020 立方小伴Mini-食物系列 點我看商品DM 點我看販售門市清單 20261020 三麗鷗水果造型植絨公仔 點我看商品DM 點我看販售門市清單 20261014 (特)變種吉娃娃盲盒 點我看商品DM 點我看販售門市清單 20261014_67 幸運毛絨掛件 點我看商品DM 點我看販售門市清單 20261014 Yell圓眼動物系列吊飾 點我看商品DM 點我看販售門市清單 20261014 QMSV 迷你異端鋼彈盲盒 點我看商品DM 點我看販售門市清單 20261014 葬送的芙利蓮花語系列盲盒 點我看商品DM 點我看販售門市清單 20261014 驚喜拚拚公仔玩具總動員 點我看商品DM 點我看販售門市清單 20261014 寶可夢快組版29小火焰猴 點我看商品DM 點我看販售門市清單 20261014 療癒捏捏樂-萌萌水豚 點我看商品DM 點我看販售門市清單 20261014 仿真飲水機-柴犬 點我看商品DM 點我看販售門市清單 20261014 天線寶寶-台灣日常絨毛盒玩(盲抽) 點我看商品DM 點我看販售門市清單 20261013 盲盒造型擺飾-花小兔-緞帶 點我看商品DM 點我看販售門市清單 20261013 盲盒造型吊鍊-三麗鷗家族-禮物 點我看商品DM 點我看販售門市清單 20261008 迪士尼萬聖搗蛋派對絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261007 滾軸減壓玩具 點我看商品DM 點我看販售門市清單 20261007 六邊形減壓玩具 點我看商品DM 點我看販售門市清單 20261007 港式格仔餅 點我看商品DM 點我看販售門市清單 20261007 放克牙寶3D鑰匙圈 點我看商品DM 點我看販售門市清單 20261007 盲抽吊飾-夢奇奇五顏六色 點我看商品DM 點我看販售門市清單 20261007 Ultraman迷你英雄吊飾 點我看商品DM 點我看販售門市清單 20261007 SDEX 006 攻擊自由鋼彈 點我看商品DM 點我看販售門市清單 20261007 Sanrio-Kuromi的情緒小劇場 點我看商品DM 點我看販售門市清單 20261007 人魚漢頓怪怪帽 點我看商品DM 點我看販售門市清單 20261006 線條小狗盲盒-下雨天了怎麼辦 點我看商品DM 點我看販售門市清單 20261006 玩總探險小分隊趴趴萌趣豆 點我看商品DM 點我看販售門市清單 20261006 三麗鷗冰淇淋造型吊飾 點我看商品DM 點我看販售門市清單 20261001 美捷輪小汽車保時捷車款 點我看販售門市清單 20261001 美捷輪小汽車VOLVO工作車 點我看販售門市清單 20261001 美捷輪小汽車賓士AMG特別車款 點我看販售門市清單 20261001 美捷輪小汽車變色小汽車 點我看販售門市清單 20261001 海綿寶寶比奇堡居民鑰匙圈 點我看商品DM 點我看販售門市清單 20261001 Sanrio-心之所趨系列掛飾 點我看商品DM 點我看販售門市清單 20261001 維尼好朋友系列搪膠絨毛盲盒 點我看商品DM 點我看販售門市清單 20261001 變形金剛1.65吋合金公仔驚喜包W4 點我看商品DM 點我看販售門市清單 注意事項: 圖片僅供示意參考。本活動不得與其他優惠併用，商品數量以各門市實際可預購數量為準。詳細活動辦法依本公司公告為主。凡參與本活動，即視同承認及接受本活動注意事項及相關規定，本公司保有隨時修正、暫停或終止本活動之權利，若有未盡事宜，悉依本公司之相關公告辦理；本公司保留最終解釋及決定權利",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 40
+          "officialOrder": 41
         },
         {
           "title": "湖美門市開幕",
@@ -10584,7 +10540,7 @@
           "rawText": "7-ELEVEN Fresh湖美門市沿承古典外觀，內部以優雅歐風設計、多元商品結構，豐富遊逛體驗。 點我看商品DM；官方活動詳情：7-ELEVEN｜湖美門市 統一企業集團積極整合並創新生活服務產業，秉持創辦人 高清愿先生「開創求新」精神，欣逢台南建城400年，嶄新「ZEELAND-MARK」新世代複合商場10月9日因應登場；選名自安平古名「Zeelandia」，象徵海陸交會，相遇美好。7-ELEVEN、康是美、BEING spa、星巴克、21世紀、精品巧克力店「CupiCho」攜手相伴，一體建物架構千逾坪新世代複合商場，外觀設計融合古典與現代，建築以21種繽紛色彩呈現，增添童趣，期能豐潤在地生活體驗，憑添台南古都一頁風華。 7-ELEVEN Fresh湖美門市 7-ELEVEN Fresh湖美門市沿承古典外觀，內部以優雅歐風設計，引進Fresh生鮮蔬果、肉品海鮮與各類進口食材、不可思議茶BAR、思樂冰、酷聖石霜淇淋與在地限定商品等多元結構，豐富遊逛體驗。 康是美延續店外風格，以優雅淡紫的古典窗花弧線，融入天空穹幕與環店裝飾，呼應玻璃櫃台雕飾流線，營造柔和高雅體驗。超過40個國際專櫃及醫美保養品牌，精選全球30大彩妝、香水品牌，結合彩妝師的免費試妝服務，優選知名生活品牌CANDO、日韓高端髮品與生活用品，並規劃保健專區與藥師駐店，加上聖德科斯生機飲食，同享生活中的健康與美麗。 BEING spa旗艦館提供「最放鬆的歸屬空間」，櫃檯區以優雅花辦燈飾迎賓，映襯著品牌體驗區的樺樹綠景，營造猶如普羅旺斯鄉間的怡人氣息；田園風格的芳療房，使人彷若身處南法莊園的悠閒。館內共設置8間芳療房，1間雙人房及6間單人房提供獨立的蒸氣淋浴與盥洗空間；另設置一間VVIP雙人房，設有雙人按摩浴缸及桑拿烤箱，讓人解放五感、尋回六覺。 星巴克湖美門市整體用奢華大氣的美拉德色系，搭配線條簡約俐落的家具和豐富的大理石紋理，打造出古典與現代的華麗邂逅，邀請每位顧客在此享受獨特的咖啡體驗。 21Plus 湖美門市以「活力、繽紛、美味」為訴求，將經典香草烤雞使用的21種香料元素融入門市設計，以清新明亮的色調打造舒適愉悅的用餐空間，營造「分享美味的幸福」消費體驗。 全台第二家的精品巧克力店「CupiCho」，以曜石黑、璀璨金為主色調，點綴華麗紫展現經典風雅，精選義大利、西班牙、丹麥、法國及日本等地精品巧克力，傳達「繽紛時尚、寵愛分享」的愛戀氛圍。 湖美門市地理資訊 康是美：台南市中西區西湖里和緯路五段51號 21Plus：台南市中西區西湖里和緯路五段53號 統一超商：台南市中西區西湖里和緯路五段55號 CupiCho：台南市中西區西湖里和緯路五段57號 BEING spa：台南市中西區西湖里中華西路二段851巷22號 星巴克：台南市中西區西湖里中華西路二段851巷28號 ©2024 UNI-President Chain Store Corporation. All rights reserved. TOP",
           "startsAt": "20240704",
           "endsAt": "20261231",
-          "officialOrder": 41
+          "officialOrder": 42
         },
         {
           "title": "首府門市開幕",
@@ -10606,7 +10562,7 @@
           "rawText": "7-ELEVEN首府門市融合台南古都風姿雍雅、持續創新整合7-ELEVEN、康是美、星巴克，創造更形豐富且美好的消費體驗；官方活動詳情：7-ELEVEN｜首府門市 首府門市記事牌 統一企業集團奠基於台南將近一甲子，秉持創辦人高清愿先生「積極開創」精神，持續創新整合7-ELEVEN、康是美、星巴克，創造更形豐富且美好的消費體驗，為生活產業再立新維風貌。 7-ELEVEN首府門市外觀以橘色漸層鏤空窗花和金色弧形線條為設計特色，閃耀著不朽光輝，致敬台南古都歷史風華之餘，更期勉統一企業集團永續發展與生生不息的企業精神。 融合台南古都風姿雍雅，門市內部除展演OPEN! 家族全新肖像，亦引入超級市場等多元複合業態，並獨家嚴選並展售台南文創專區及在地特色品牌生活選物 ， 期為城市豐裕底蘊再添活力心情，美好生活由您 OPEN! 7-ELEVEN Fresh首府門市 7-ELEVEN「首府門市」外觀以橘色漸層鏤空窗花和金色弧形線條為設計特色，閃耀著不朽光輝，致敬台南古都歷史風華之餘，更期勉統一企業集團永續發展與生生不息的企業精神。門市內融合台南古都風姿雍雅，展演OPEN! 家族全新肖像，亦引入超級市場等多元複合業態，並獨家嚴選展售台南文創專區及在地特色品牌生活選物，更領先業界導入電動車使用的「E-HERO 3移動式充電機器人」，期為城市豐裕底蘊再添活力心情，美好生活由您 OPEN！ 康是美 康是美「首府門市」以橘色玻璃帷幕精心打造外觀，融合鹽埕在地和洋混合風格的建築特色，透過玻璃及多層次金屬網的線條組合，引入自然光線，彰顯出蓬勃的生命力。店內櫃台設計以玻璃磚為基調，引進國際專櫃級保養品及專業醫美商品，精選國際彩妝與香水等超過50個美妝品牌，結合彩妝師免費試妝諮詢服務。同時配置專業藥師，悉心滿足保健品與藥品需求，並與CANDO合作，進口超過4,000項日本雜貨，結合高端髮品及生活用品，全面滿足在地消費者對健康與美麗的追求。 星巴克 星巴克「首府門市」為首家結合鹽山白雪美景概念設計，因臨近鹽埕出張所為早期鹽場所在，將曬鹽意象襯托出潔白如雪般的場景，外觀以玻璃穿透帷幕為主體，如鹽山般的雪白色線條點綴，打造夢幻如雪般的門市。 首府門市地理資訊 康是美：台南市南區新和東路132號 星巴克：台南市南區新和東路136號 7-ELEVEN：台南市南區新和東路138號 ©2024 UNI-President Chain Store Corporation. All rights reserved. TOP",
           "startsAt": "20240704",
           "endsAt": "20261231",
-          "officialOrder": 42
+          "officialOrder": 43
         },
         {
           "title": "Par K Avenue開幕",
@@ -10628,7 +10584,7 @@
           "rawText": "結合統一超商、星巴克、康是美、統一精工等集團主要民生服務，期使民眾時時愜意漫步於康橋之際，更能享受全新生活體驗。；官方活動詳情：7-ELEVEN｜Par K* Avenue 記事牌 永康古稱埔羌頭，歷史文化悠久，小吃美食聞名，工商活動鼎盛，繁榮發展至今已是台南市人口最多的行政地區，享其地處交通往來便利，更益工商產業快速發展，可謂地靈人傑，蓄勢已成。 統一集團起始永康，繁盛亞洲，飲水思源，念茲初衷，時時不忘實踐創辦人 高清愿先生創新求進之精神理念，今特奠基永康區打造新世代複合商場，結合集團主要民生服務，選名「Par K* Avenue」輔以高聳流線浪形外觀，融合層層波浪綿延交錯的設計，表徵統一集團歷時半個多世紀以來的乘風破浪，仍將持續前進千帆，為地區繁榮再盡心力，期使民眾時時愜意漫步於康橋之際，更能享受全新生活體驗，正是美好生活由您OPEN!! 統一企業集團 西元2024年4月20日於永康 7-ELEVEN Fresh康橋門市 外觀設計 7-ELEVEN Fresh康橋門市外觀採用擴張網與玻璃材料構成整體建築造型，跳脫傳統的制式垂直與水平框架，以有機的自由形體的弧形線條，突破了傳統的直線結構，塑造出一種充滿動感的氛圍。層層堆疊的弧形波浪，猶如旗幟在風中搖曳的景象，散發著勃勃生機；並運用超商企業的主題色彩，溫暖地迎接熙來攘往的顧客。 內裝設計 7-ELEVEN Fresh康橋門市融合販售店(Grocery)、生鮮商品及餐廳(Restaurant)等元素，複合多種營業品項。 以「站站精彩」為概念打造室內空間體驗，各個區塊均有特別設計之處。 酒Bar區結合專屬客席，塑造小酒館氛圍; 調理區及複合區以豐富的商品陳列強調餐點現點現做的新鮮意象; 素食區域以天素地蔬複合元素導入，強調蔬食、綠色的形象輸出; 蔬果區運用棚子推車營造市集感，擺上新鮮蔬果輔以籐籃、藤桶陳列，為顧客創造驚奇感; 貨架區的天花板則以 葉子為概念設計發想，帶來新鮮、原始的感受，每個區域敘述不同的故事。 7-ELEVEN Fresh康橋門市以多元特色複合型態的商品及服務，滿足顧客的多樣化需求。 康是美 深耕社區，關懷全民的健康與美麗，以「精緻美學生活館」為理念，規劃美妝保養、生活提案以及健康管理服務與調劑藥局，並設置統一企業食品與聖德科斯專區，擴大導入生活主題與商品。 星巴克 以優雅浪漫的星巴克女神意象迎接晨曦，猶如綠洲海灣般的流動線條，由戶外蜿蜒入內，並推出多款門市限定商品，竭誠歡迎顧客悠遊於咖啡香氣瀰漫中。 統一精工 Smile汽車美容門市以明亮具科技感的設計打造專業洗車空間，秉持「快速」、「亮潔」、「專業」的服務精神，用心呵護每位顧客的愛車。 地理資訊 統一超商：台南市永康區東橋八街96號 康是美：台南市永康區東橋八街92號 星巴克：台南市永康區東橋八街90號 統一精工：台南市永康區東橋三路136號 ©2024 UNI-President Chain Store Corporation. All rights reserved. TOP",
           "startsAt": "20240401",
           "endsAt": "20261231",
-          "officialOrder": 43
+          "officialOrder": 44
         },
         {
           "title": "特色小7門市主題店查詢",
@@ -10650,7 +10606,7 @@
           "rawText": "眾多角色明星 Sanrio、Disney、Snoopy、Pokémon、Kanahei、航海王、七龍珠、角落小夥伴…etc. 趕緊來7-ELEVEN尋找特色門市拍照吧!；官方活動詳情：點擊查詢 點擊查詢 點擊查詢 點擊查詢",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 44
+          "officialOrder": 45
         },
         {
           "title": "未來超商X門市",
@@ -10672,7 +10628,7 @@
           "rawText": "未來超商X門市用科技釋放人力，讓店員有更多時間服務顧客；並運用科技加深與顧客的互動：eXplore(探索), eXperience(體驗), eXcellent(超越)。；官方活動詳情：7-ELEVEN 特色門市 TOP 360 度互動體驗 門市特色簡介 門市歷程影片 門市地理資訊 7-ELEVEN未來超商X門市 eXplore(探索) | eXperience(體驗) | eXcellent(超越) X-STORE一店：週一~週五 AM7:00~PM7:00 | X-STORE二店：週一~週日 24小時營業 | X-STORE四店：週一~週日 24小時營業 | X-STORE五店：週一~週日 24小時營業 | X-STORE六店：週一~週日 24小時營業 | X-STORE七店：週一~週日 24小時營業 門市特色簡介 7-ELEVEN未來超商X門市 在地面臨人口老化及少子兩大問題，未來沒有節省人力的空間，而是要用科技幫人力節省時間。「7-ELEVEN未來超商X門市」用科技釋放人力，讓店員有更多時間服務顧客；並運用科技加深與顧客的互動：eXplore(探索), eXperience(體驗), eXcellent(超越)。 360環景立即體驗 門市特色簡介 Digital Signage數位電子看板 電子標籤訊息即時 CITY CAFE 耶加雪夫精品咖啡、氮氣咖啡 冷藏門自動感應開啟 無人店面特色商品 門市歷程影片 門市地理資訊 X-STORE 第一店 台北市信義區東興路67號1樓 (02)8787-4502 週一~週五AM7:00~PM7:00 X-STORE 第二店 台北市信義區基隆路一段178號1樓 (02)2764-0912 週一~週日24小時營業 X-STORE 第三店 高雄市楠梓區海專路142號 (07)3646562 週一~週日24小時營業 X-STORE 第四店 臺中市霧峰區吉峰東路168號 (朝陽科技大學第三學生餐廳) (04)23394573 周一～週五 07點~21點 X-STORE 第五店 桃園市大園區大成路一段2號1樓 (03)2876742 週一~週日24小時營業 X-STORE 第六店 台北市文山區木柵路一段111號1樓 (世新大管院) (02)22363271 週一~週日24小時營業 X-STORE 第七店 新竹縣竹東鎮中興路四段195號89館 (位於工研院園區內) 週一~週日24小時營業 X-STORE 第八店 基隆市中正區北寧路2號 (海洋大學圖書館) (02)24635949 週一~週日24小時營業 UNI-President Chain Store Corporation. All rights reserved. CLOSE",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 45
+          "officialOrder": 46
         },
         {
           "title": "好鄰居同樂會收費場說明",
@@ -10694,7 +10650,7 @@
           "rawText": "部分場次將提供餐盒或商品卡，餐點可於活動中享用，商品卡可使用於體驗結帳樂趣，使活動更有趣。 【活動收費說明】依門市活動規劃提供，非顧客自行選擇 1.餐盒-活動後提供餐盒讓小朋友補充能量，活力滿百營養滿分。 2.商品卡-可購買門市內等額商品，免除攜帶零錢並迅速完成交易。 3.禮券- 眾多關係企業均適用，運用更加靈活。 4.精美禮物-提供專屬同樂會商品(非賣品)，不定期更新提升驚喜感。",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 47
+          "officialOrder": 48
         },
         {
           "title": "Pokémon MEZASTAR (寶可夢明耀之星)",
@@ -10716,7 +10672,7 @@
           "rawText": "充滿新體驗的遊戲機台!!去捕獲傳說的寶可夢吧! 最強次世代超人氣遊戲機 「Pokémon MEZASTAR (寶可夢明耀之星)」 7-ELEVEN就可以玩得到囉~",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 48
+          "officialOrder": 49
         },
         {
           "title": "SUPER DRAGONBALL HEROES七龍珠英雄",
@@ -10738,7 +10694,7 @@
           "rawText": "「七龍珠英雄卡片販賣機」7-ELEVEN也可以玩得到囉~快到指定門市一起玩吧~",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 49
+          "officialOrder": 50
         },
         {
           "title": "7-ELEVEN頂級好米的專家",
@@ -10760,7 +10716,7 @@
           "rawText": "用心為全品項米食嚴選最適合的在地美味米種；官方活動詳情：7-ELEVEN｜頂級好米的專家 嚴控流程 好米條件 精選米種 龍之瞳生產履歷 低溫碾製 影片導覽 © UNI-President Chain Store Corporation. All rights reserved.",
           "startsAt": "20230208",
           "endsAt": "20261231",
-          "officialOrder": 50
+          "officialOrder": 51
         },
         {
           "title": "NO PORK AND ALCOHOL",
@@ -10782,7 +10738,7 @@
           "rawText": "Friendly Choice: Over 50 products are free from pork-based ingredients and alcohol.；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x��[�n��\u0011� �?�h/0��|�\u0003\u0018\b�sa� ��\u0000>,���� }������ OO�8O�\u001e\u001f4���D}.��R{�]&�c�~����\u001f?t_\u001f\u001f>����}���C�B/\u001a�t���C_J���i��r\u0017�Ǳ�ӿ����Ǉn�i꺫�Ǐ���/�\u001f���뿿���[49kO;�\u0018�������g����}���\u0001p��WX{ŇsO�}����e�\u001ei\u0003\u001f�\u001f\u001f\u001f~�D�W�i|�����Ǉ��}��`��]aT�\u0003H�\u0003R���O#^�� \u00062\\��N�� '���\u001d��@ĵ��8*�\u0007\"��\u001c �Z k 4�)հʊ���^��eHi�8/Ł.\u000et�}�f�\\��\u000eЅ+�hNK\u0012��(QU�H\u000eTu�\u0012�55C�lT���\u0012 ꪜ�D5\u0006.kM�@)Vf\u001a9-ur`'\u0007v4�7Î��?��c�\u0004 Ө\u0013���,k T�B\u0014� ��A\u001d� 9�\u0018�\u0019A�K3o�O��팠|�u��\u0004E�1+pw&|\u0015�U� Q��9&�:7\u00137቏��c\u0016��¬a\u0006�\u001cΆ���\u0004%��h!��\u000ec+�qԴ�S� 5�N�w ss1&\u0010�t$�s#�hD � ���1\u0004��\u0005�!���\"\u0012\u0002��eޅv/�N6\u001f�\u001bCls�\b0�6�\u0011�4m�= ܘF�g�:��\u0010Xj\u0016\u0003���Q 6��u/�tօx^�Q0�chl7\u0005�E��\"�ǖ��P��u��\u001e쎩1\u0004��\u0005\u0004��1�`jffk\u0016�2��*���\u001bC�K;\u0017!���f\\�X�5S\u0015�1��o�ܛ����1@��s;?!�t�'��(�lA�%.3�d�3��\u0010�\u0019%Z&�)����A�s�K;g���N�|�_��֜~��;�c�\u0004M�f�\u00124���E��r�,��7�$�u_��0;�I����Y��\u0017��&.��N�\u001c��������'Aߥ��\u0004}�\u0013\u0005�v�\b\u0005�=�\u001f����x(��6s\u0014�m 9�~!�\u0003��\u0007��� �\u0016��\u001a�K-�6-�x*.c/��$����~S�-͔up���,Q�C;W���oxo�*�xM�8\u001e�>�������r��k]h�t�;�K/\u000f�)�d����\u0019�q��B�C�\u0003 �R����\u001alu������[ ��,�\u000f9�\u0005���9\u0017��\u000efA|�\u0013gA|X�s!>�Ì��\u0013gF|�7\u0006��6\u001eF|�3/F|Ĺ\u0016��Tg^�������-\u00053�7��vL�����\u0010��\u0019����}.B|Rt��@����$u�����A|Rr΅����q�-�Nx���\u00019cl��8����\u000e�h�ڋ3\u0006�q2#ڿXx�m���=�� 'gZ��8��V2�2f�`�\u000f�I� endstream endobj 6 0 obj > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 26 0 obj > stream x���ۊ\u001cG\u0012�� ~�|���\u0001�aY��\",�f`/�^��Zi�hZ�[`���ѓ13ލ��\u0002i��3��Ȉ��\"+f�]\u001c�\u0004\u0017� >��\\(�%\u001c��\u0012~��%�\u001f�Kť\u001e\\�.�=%�;zvW2z6W\u0006zVW ڃk!��]��9\\\u000f���z��u\u0003���FGO���\u001d�\b~D�� !C�w!z�\u001e�,�\u000ey)dW\u0012>[p%��c$�!7�}��\u0005���&\u0017*N�k �U`��#N\u0015:�AV赻 �\u0011��\u0018o�\u0006�.z\\a��츚\u0004G@2���ѯ�\u0013���b�\u0003��O|i�c\u000e8��g+����K �\u0005����Jn�}\u001d\u001d~��q��\u001a�o�þcP\\J\u001c�|�x\u0003�=����\u001b=���\u00039�&gT� MMw\u0018\"%_\u001c�H���\u0005)\u0007�8>!\u0012�M\u0005s J\u0011E&Kd\u0015M�-R���Ȥ����&�\u0014[�:k+�U\u00159,�]4�Ȣ��J��v�h�\u001c�I�E���\u0010YԵ�\u0014Kd�M�U�ӶR�.^�F�Ȝb3��eNQW�j2'�Щ6t�^�Tu��&t�H�jS��NUׯjR'�ة6v�^�Tu\u0001k&v�ȝjs���NSW�fr'��i6x�^�4u k&x�H�f���%OS��f�'��i6z�^�4u �&z�Ȟn���eOW��n�'���6{�^�tu �&{�Ȟn���eOW��a?��\u00196{�^� u \u001b&{�Ȟa�g�e�P��a�'��\u00196{�^� u ���%S�ϰ�C�}:�\u001aY�ɟ(򇊉�ҽ\u0004�r�AM\u0006E�AT����Д#\u000fjr(�\u001c�R��4�%є#\u000e\u001aL\u0016E�ET����є#\u000fj�(� �&��t/��\u001cq�d\"*�� q�(���R�tF%�QIfTZ0J/�.��J&��̨�`�^Y]*�\u0019�LF%�Qi�(���T�3*��J2��Qz�u�4��&��̨�`�^h]*�\u0019�MFe�Qy�(�ںT�3����2�ʂQz�u���z���JeF�\u0005����R�Ψb�\u001aɌ* F�ץR�Q�dT�\u0019U\u0016��˯+�UgT5\u0019�eF�\u0005��\u0012�R�Ψj2*ˌ� F�eإR�Q�dT�\u0019U\u0017��K�K�:��ɨ,3�-\u0018��cWJ�Ψf2�Ȍj F�%٥R�Q�dT�\u0019�\u0016��˲K�:��ɨ\"3�/\u0018��fWJ�Ψ� ��TfT_0J/�.���&��̨�`�^�]*�\u00195��\u001bdF�\u0005��2�J��\u00195LF\u0015�Qc�(�T�T�3j��*2�ƂQz�v�Tg�0\u0019UdF �Q�z�^���m�2Y\u0019�6Os|��\u0005w�1�!�oi����F�]����|\u001fe��1ߩ�/-̷\u0002���מ\u001b�sgvn}νŹy7w�����ߙ\u001b(s�bn\u0001�\u0012;\u0017�� \\\u000e�؎\u001f���1���?\u001f��\u001e���GRH?��\u0001g8^�N\u000f���r��#\u000e�ߞ.���÷/���{\u0010y9�r�p>��������������Ӌ\u001fn��>n/�>��n���/���>};o�Z�|�����\bW3���|��\u0019�3:gp�؜�9#s\u0006��\u0019�3*gPΘ�!9#r\u0006��\u0019�3\u001ag0�X��8#q\u0006����#ޗ�]\u000f�S��=�ù�̵\\��r\u001d��|\\C� \u0015���µ � �s7?��3#?���\u000e?M�:� �}&���=\u0012߁0ߙ��&^��\u0013���� /un, endstream endobj 202 0 obj > stream x�]�Mj�0\u0010��:�,�E���t#\u0004�C���P�\u0007���+�%!� ߾#%��\u0001 \u001e����;u�&�\u001f��\u001e\u0013�֙��_�F\u0018p���\u0015\u0018��M�_�*0Np�- �΍� \u0001���K�\u001b��\u000f�g�=\u001a��M��n{��\u001a�\u0005gt *&%\u0018\u001ciЫ ojF�\u0005;t��6m\u0007b�\u001c_[@h���a�7�\u0004�1*7!\u0013\u0015�\u0004q�� ���o��0�\u001f\u0015�h����O��I�zx>\u0017�օ����=�^c�t�\"%V\u000ed\u001dޏ\u0016|�T~���r6 endstream endobj 203 0 obj > stream x��� |\u0014����gv7��d�l.\u001b�,�]�\u0000�@ \u0001\u0004\u001a!\u0012�-�\u0001�M��$�H@.1�b��U^0⭭ֻ��ZmuA�ЋRk����K[k�׊W,m�Z����� $\u001a�'�m����}�̙sfΜ��\u0004?�q�\u0010�BM\u001e�l���i���h�� \u0001�\u001d6���yO?���%�˻ER��>o�� ~W\u0012���\u001e��玮�7����O�Q�_�����s�K�\u0018�_�K��y�e�������@�\u001b��:���5������\u0017\u0016.kj;��5#$u�[��ą����^3k���\u001f�}n9�mѲ+��\u0015I�1CS����mR 1I;��_p��3O)�k\u001d-�_|ZO૭��� M?�P���z,\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0005����z ��\u0015���Y�\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000>_�w 1 џ\u0003���=����!\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��\u000f�b9h\u001c�c\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��?�Y_h�$ ��M���TI3?�4I7�H��\u0003\u0012М!\u0019�3%Ss�di\u000eJ��P�%[s��hΕ\\�y��9$!���o~ ����\u0002)0�)�R��H�4�%l�/����\u00012@�@\u0019��X�5G$�9*Q�=9L\u000e�\u001c���� �A�K�D�`\u0019�y� � \\\u000e7�!�d����wd� � ���r���n�$�d��ղZ��v>CN7_�5r��3�L�_���|Y�d>/gɗ5�-gi>G�ѼV�sr���|����+�\u0015��k��\\ �k^'\u0017h�_Y�y��7�� v�P6h� 5_$\u001d�\u001fe�l�|��/���g�R�D�er�����U�\\����\u001f���5�W�\u0015����7�J�i�J���j�J�5r��k�\u001a��r�\\��z�N� r��\u001b�\u0006�wr�ܨ��r��o�7�����-ͷ�͚o�[4�&�j�]n3��o�횿#��|�|G�r���|W���=����{��'$!wk�$ ͛e��{d��{�\u001e�q��ܫ�>���C��4o��5o�-� [5�P~��G�C�7�c���\u0007�ǚ\u001f�\u0007�_�6yP�Od���'�*\u000f���a����Ú.?����\\���+yL\u001e5)���4�R�䗚�˯�_ȯe���ȯ5�ߘ���C�\u0013��'� �Oɓ��[yJ��䷚/������|D� Ok~F������g����O����O����4� ϛ?�\u0017�\u0005�/ɋ�_��4�Y^6\u001f�W�Ϛw�+�_���_�W͟����7�u�o�\u001b�ߒ7͇d����m٥�/����\u0017�'�W٭�o�W���i~G�nn��;�ߕh~O�����g>(���5 ����|�y�|h> \u001f�\u001e͝�fS:5�>�����t�\u0016SR\u000e�\u0017Cz�վ\u001ek�O�{\u0007\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�_��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*\u0010������C�ޫ�=���\u001d�\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�c?\u001fM9�\u001d�c\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000@ed�J߾�2��j��\u0012\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���|4�v(�\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�������C�ޫ�z���;2\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�~>�rP;\u0014� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000� \u0006�5����ޫ�NK\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�����\u0000>��g=\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000>���f��\u000f=z�N�և��\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001c��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*77Csjj\u001fz�^\u001d�և��\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u001c��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*\u0014�Ҝ�և\u001e�Wg�X�;-\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�w��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�� [s �\u000f=z�\u000e�XK��\u0003\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���~>�rP;\u0014� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000� �s5g\u0004�У���\u001ek}��L\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�����\u001c�\u000e�1\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0006 �Ӝ�ч\u001e�W��X�;-\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�w��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000*\u0012�ל�Շ\u001e�W�z���;2\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000G�\u001e��\u0010��\u0007\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��\u0013���\u001c��wZF{��;-\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000����GS\u000ej��\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000P%%E�s��У��\u001ek}��L\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�����\u001c�\u000e�1\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�� \u001b�9/�\u000f=z�\u000e�X��wd\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��|4�v(�\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00005rdDs~�\u000f=z�\u001e�c-�S\u000f\b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�_��h�A�P\u001c3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��,���_\u001fz�^\u001d鱖��\u0007\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�ϯ�|4�v(�\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�$���b}\u000f�[ {�\u0019��\u0014�n��a2[���.��'�����������\u0003�~���M�1usg\u001f]3k��Ӫ�\u001cU9yґ\u0015_�8a�\u0011�Ǝ)/\u001b=�t���a�\u000f\u001d2�dP�h�x����~���ܜ�`VfF =-���x�.C�\u001b\u0005�����%�ª�D 65\u0016�$\u0002��]���p4�\u001d)/m\u0018�J��\u0013�[�ȫ��$��\u001b\u0012��Ǜ\u001c�p�\u0004�\u0016�γÑꄧDb���\u0013C��Gc�߅�no�>����h4�p���Lݤ?��\"͉`��G�ɚ� ���^[̗�k���6h�[�\u0018ص���� ����>6�c���@a�Ԅ�m��K Y�v���T$��u A-�{�҄������0B�u�=\u000fau{a|/sPݼ$VݼXg��qߜ�N�h4�\u0011�[�]�E{�5�G��oJO��U��i��\u0015�)-]kҭ �E�&#0",
           "startsAt": "20230208",
           "endsAt": "20261231",
-          "officialOrder": 51
+          "officialOrder": 52
         },
         {
           "title": "超值組合",
@@ -10805,7 +10761,7 @@
           "rawText": "用餐新選擇！超值組合45元起，讓你自由搭配~ 【45元餐食品項】 【麵包】 蛋黃奶香麵包 草莓果泥麵包 【飯糰】 炭火燒肉飯糰 【55元餐鮮食品項】 【麵包】 愛餡大亨-煉乳牛奶 重量級-奶油手撕餐包 法式香頌 蜂蜜奶霜Q鬆餅 生白巧草莓Q鬆餅 重量級-雞蛋牛奶棒 限聖娜麵包門市販售: 極選厚菠蘿 【飯糰】 石安牧場溏心蛋飯糰(圓) 宗家府泡菜燒肉飯糰 嫩雞毛豆炊飯飯糰(圓) 炙烤鹽蔥燒肉飯糰 【多拿滋】 蜜糖波堤 雙層巧克力波堤 草莓波堤 【65元餐鮮食品項】 【麵包】 虎皮蛋糕 高纖地瓜雜糧麵包 豐實果乾切片麵包 蛋白力量-濃醇可可 Loveez-爆漿卡士達脆糖菠蘿 乳酪核桃軟歐 區域限定: 蜂蜜奶油風味富士山麵包 香蒜奶油風味富士山麵包 裸麥蔓越莓乳酪 德國鹼水乳酪麵包 限聖娜麵包門市販售: 經典可可大理石 海苔肉鬆麵包 裸麥乾酪-2入 鮮奶卡士達 巧克力QQ球-3入 聖娜鹽之花捲 熱狗小餐包 聖娜蔥蔥蔥麵包 千層布蕾塔 32層菠蘿可頌 炸彈葡萄奶酥 大理石麵包-4入 金黃玉米麵包 聖-明太子鹽之花捲 【三明治】 小龍蝦沙拉三明治 起司四重奏三明治 日式雞蛋沙拉三明治 焗烤雙起司鮪魚三明治 鮪魚洋芋溏心蛋三明治 (蔬)黃金紫玉地瓜三明治 【飯糰】 阜杭豆漿-經典飯糰 新極大飯糰-炙烤蔥鹽牛 肉鬆玉子新極大飯糰 壹番屋咖哩雞排起司飯糰 【堡類】 維力炸醬拌麵麵包 【小吃】 (袋)獨饗三起司蔥抓餅 【手工甜點】 LOVEEZ日式麻糬泡芙 【75元餐鮮食品項】 【麵包】 限聖娜麵包門市販售: 大熱狗丹麥捲 艾曼塔味起司火腿可頌 酸種雙重起司 酸種巧克力乳酪 明太子法國 【三明治】 溏心蛋紐奧良風味烤雞三明治 醬燒烤雞溏心蛋三明治 燻雞菇菇彩蔬三明治 【熱壓土司】 紐奧良風味烤雞 厚起司蛋 里肌肉蛋 八棟花生麻糬 頌丹樂-香辣打拋豬 瑪格麗特 葡萄奶酥 【堡類】 牛肉起司堡 雙層吉士豬肉堡加蛋 【飯糰】 晶華壽喜燒牛肉新極大飯糰 台北鳥喜醬燒烤雞烤飯糰 阜杭豆漿-里肌肉蛋紫米飯糰 新極上飯糰-鮭魚鮭魚卵 新極上飯糰-炙燒明太子鮭魚 【85元餐鮮食品項】 【三明治】 醬燒里肌鮮蔬三明治 【熱壓土司】 青醬雞絲 丹麥鮪魚嫩蛋 【堡類】 晶華嫩雞鮮蔬貝果堡 火腿起司蛋凱薩堡 (區域限定) 【飯糰】 握便當-增雞蛋白餐 鮭魚玉子兩入飯糰 握便當-乾杯炭火燒肉 【捲餅】 鮪魚雞蛋鮮蔬捲餅 【手工甜點】 LOVEEZ舒芙蕾布丁 LOVEEZ草莓蛋糕蒙布朗 【95元餐鮮食品項】 【三明治】 藍莓三明治 【熱壓土司】 雷神巧克力花生 【堡類】 晶華-紐澳良風味鮮蔬堡 重量級-勁辣雞腿堡 【飯糰】 味鼎爆漿起司大飯糰 加賀屋-海鮮天丼握便當 【捲餅】 潮粵坊-鴨肉捲餅 起司爆漿燻腸黑捲餅 【45/55/65/75/85/95元餐飲料/甜品品項】 阿華田營養麥芽牛奶飲340ml 統一營養強化亮妍莓果牛乳400ml 福樂超能蛋白營養牛乳咖啡口味 光泉優植蛋白奶-堅果杏仁 杏仁果效果杏仁果飲200ml(原味/無糖) 質立蛋白PLUS優格(0脂肪無加糖) 波蜜果菜汁400ml(盒) 喬亞滴濾無糖黑咖啡350ml 貝納頌經典拿鐵咖啡290ml 德記洋行烏龍茶/烏龍鮮綠茶 320ml 日東紅茶皇家奶茶-原味 小饞大果肉草莓煉奶優格飲240ml 【CITY CAFE】 美式冰咖啡(中) 美式熱咖啡(中) 【加10元升級】 【CITY CAFE】 拿鐵冰咖啡(中) 拿鐵熱咖啡(中) 【CITY PRIMA】 衣索比亞-精品小熱美 衣索比亞-精品小冰美 衣索比亞-精品小熱拿 衣索比亞-精品小冰拿 第二風味-精品小熱美 第二風味-精品小冰美 第二風味-精品小熱拿 第二風味-精品小冰拿 【不可思議茶BAR】 冰蜜露紅茶拿鐵 熱蜜露紅茶拿鐵 冰四季青萱茶拿鐵 熱四季青萱茶拿鐵 冰輕焙烏龍茶拿鐵 熱輕焙烏龍茶拿鐵 冰茶王烏龍茶拿鐵 茶王烏龍茶拿鐵 【手工甜點】 LaDears焦糖德式布丁 LaDears經典檸檬塔 1.貼標鮮食以「超值組合」貼標品項為準。 2.本活動不得與「i珍食」及其他優惠併用，商品口味與數量以各門市實際可販售數量為準。 3.詳細活動辦法依本公司公告為準。凡參與本活動，即視同接受本活動注意事項及相關規定，本公司保有隨時修正、暫停或終止本活動之權利，若有未盡事宜，悉依本公司之相關公告辦理；本公司保留最終解釋及決定權利。",
           "startsAt": "20260707",
           "endsAt": "20261222",
-          "officialOrder": 53
+          "officialOrder": 54
         },
         {
           "title": "週一蔬食日",
@@ -10827,7 +10783,7 @@
           "rawText": "天素地蔬指定商品單件95折優惠 活動品項 麻辣豆乳湯麵 雙色地瓜沙拉三明治 陽明春天古早味竹筍粥 祥和茄燒蔬食湯麵 雲川水月彩蔬參巴拌飯 陽明春天香辣豆腐拌麵 小小樹食松露蕈菇燉飯 烘蛋植肉堡​ 高鐵-植感風蛋白餐​ 酸辣湯 小小樹食彩蔬青醬義大利麵​ 輕滷時蔬 金沙烤豆腐義大利麵 香鬆紫米風味飯糰 陽明春天野菇炊飯飯糰 塔香杏鮑菇飯糰 金黃起司香鬆蛋三明治 麻油菇菇油飯 松露風味蔬菜烘蛋捲餅 陽明春天菇菇毛豆飯糰 陽明春天南洋咖哩燴飯 注意事項： 本優惠不得與i珍食及其他優惠併用。商品數量以各門市實際可販售數量為準。詳細活動辦法依本公司公告為準。凡參與本活動，即視同接受本活動注意事項及相關規定，本公司保有隨時修正、暫停或終止本活動之權利，若有未盡事宜，悉依本公司之相關公告辦理；本公司保留最終解釋及決定權利。",
           "startsAt": "20250928",
           "endsAt": "20261228",
-          "officialOrder": 57
+          "officialOrder": 58
         },
         {
           "title": "天素地蔬複合店 限定門市販售中",
@@ -10849,7 +10805,7 @@
           "rawText": "擴大引進冷凍、冷藏、常溫逾200種素、蔬食商品；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x��]M��8r�7��!��\u0003�� ~\u0003�\u00062%�\u0017��\u0001|X�`\u0018;s�\u0018\u001e_��M�ĮT*ȧ�Bi\u0017�Uө�|��\u0005_�\"C�������?�u��颾}�ܦ��?_�8=$qa��^lR��K0jP���߿~��\u001f.����_��_~�߯_��&]��C�R��ߖ���\u0012B\u001cT\\���K\u001a����\u001f�~���_.�_���\u0001�������.��\u001f������g@��|�����\u0001�� �/a0t��ׯ_�E���3���\u001034{��� �-�5-���/_���go�L㨈ƛ���ۿ_~�ǯ_�_x��\u0019PS\u0018��c�\b�-�D\b�� d���Z���3�� ���@fU�~M �����=\u0001d\u000e �iЏ�rZ �`��s\u001fh�\u0014 ��\u001a\u001c�)�Y[��DI���D�\u0002i���;7M^)m�����\u001eP\u001d?%���F\u0004I+;�@A\u0007�q1g���4�٫�Nz�h�w�\u0003$G\u0013�k��\u0004�E�Ƥ�i\u0007�J ,���M����\u001e��br4'g&D�V\u001f\u0005�\u00116��\u0011�r� +�qM�\u0006�� &\u0015�g\u001a˲���F��r����S��B��=�\u0002��o��F�����r2���\u00027�y�^ 4��\u0018ZG�\u001c6F��X �s�~O2\u0012��\u001b,\u0002�?� ߤ7�P�'YpU�-���|��n�\"��]\u0018\"3\u0013Rv,�\u000f�!���:���ϣ\u001b\u001fb�S\u0006�\u0001JFbU~�Ŧ�sAe���/�)��k�e��I\u0016_\u0015#�\u0013ďZ?�A�8�L�6\u000e��\u0018ݦɸ\u0019�Z��O\u0007�u��a�\u000f�&�z\u0004�\u001d��IFb\u0015�Ŗ��߷+���r�3�\u001aA�b��o�v��U�Őd�7qH�.路�lk0&µQ�\u0012�\u0000�N\u0002p\u0018��?im�8�zB�Ȭ �`��\u0000~���>q3ENGU��W\u0014PU}#�3T�l�\u0016'����`���)�:��@�PϨ\u0003�:j�1�NR��\u0007� �\u0014�X�γ�T� � �\u0007�ܶ _�\u0001`�� k\u00124� &��2a�;��\"�\u0006\\�\u0000�v �ؘU\u001f����~��JF�\u0001-\u0016���7vi��w�\u001f����V�HV��\"9C���3c�\u0015��H��&�j6!�\u0003�\u001au�:\u0000�#s\u000e\u001b[�G��\u001e�za�H�2o�ؒ��ErOY(\u0014\u001f\u001ab�v�]�nX����[��\u0017��ϕ �H��69�\u0006ǜ]wv:pn]�FW\u0007�ud�a�nPi�oP�NW2\u0012��y\u0016���7v�����SW���,�*�Fl\u001f\u00114rN�X�L�>��O��l�#OEF��\u000e@�\b����q5\u0016n�Gͭd$VA�,6\u0005�ݤ��Н\u0017�\u0010ԃJ\u0016PUq#�\u0013�\u0010ԅʸ�1dj�?\u001cs�|t�3x\u0015\u0012��:\u0000��v\u000e۾�V>W�P��\u0007��Īv�ŝڟ�#?�yXg�\u001d)Aͦd�U�7�;C��v��.2�[;��̢|E^'�\u001f\u001fu�:\u0000�#~\u000e\u001b#���\u0006��۔��*~�EN��C)����_U;rYQ@U퍀�P;�d���L��\u000e��X(;\u001e99�ZL\u001d��Q;��YW�F\u0005�8D�\u001eS2\u0012��\u001b,2j_���J��;i�\u00145���,���F0\u001f(�Q�(C���\u0014Ln�ܩ�.�߅АEbh\u001d\u0005s�\u0018\u0005��\u0013pq\u001c����X\u0015̳x@�\u000fg�^\u001c�Q�'Y@Uō�N\u0018�Q�'�\u0017+��]��33����Fx/\b5z:\u0000��v\u000e\u001bS�Dr ���NO2\u0012��\u001b,b�_7%��M\u0001�:8ɂ�Jo\u0004s���Q\u0007'�\u0016+�)]�A3��i�f�H�:8\u001d��Q:������2��E����Īt�EN�٥���\u001e����UJ��%\u0012��$��&@#Fy�B�3\u0013��]D¦�\u0007�\u001f���\u0015��$ԙ�\u0000���YlL�\u0012�\u0017�v�\u0010��$#q\u0015v�EN�>+7������$��.�\u0017_��\u0012j�$ zUz+�3�z��\u0014\u0017\u0017�eD \u0003�g\u001c���r� OE\u0011 \u000e�����x+\u0013.\b \u0019-���?��ѿvQ�M\u0002�z B͝\u000e@�ș���Lr����-�H�r�Ydg�~Te���\u0016���0@��ױmZ���\u0002B��d,T�7X8c�G~m\u00163���ICd�2�>Q����\u0011j�t\u0000Z'E8l�\u0014��$ wF\u0012j�$#��H���\u0014Y\u0019}~��{a���^B-�d\u0001U�7\u0002:A��ESN��AB���p��S�a��\u0018�r'j�t\u0000^O� ��cA\u0003�q\u0011�r%ԦIF�wųL>*�2�\u001eiu�=5�u�&ԚI\u0016�w��\u0001��x��z�\u001e��I ��( +'���\u00175E}#m�V�˷\u001fjD_!��$#�fN��\u00132\u0007�u\"��\u0010��\\I��X� _��y����;\u001d���\u001d\u000e �;e�=�\u001d��IHeM�\u0016�|�� \u001e��Y��C���c���`m_�\u0015�\u0000f\u001bly\u0006q����\u0004x�y�\bsV|B�M� �>?�� aֹ@C�U\u001cT��I��on_\u0013S�|��,\u0013Rm\u000eڹFն����6�k�O���wa����ڟe��}i�\u000fQ���\u001a�|�6��@����\u0007�3eW���,��4!�Op��v�\u001a��\u0001��g9?\u0018���!\u0002�Ʉ����ge�'�Y��t��5Y���?K��w�������\b�'�\u0001PX6|+\u0002\u001f��Ɣ�k�C` > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 18 0 obj > endobj 19 0 obj > endobj 20 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 21 0 R/Group >/Tabs/S/StructParents 1>> endobj 21 0 obj > stream x���O��8r�� �w���\u0002�!����\u0000�J�\u0017��\u0001|X�`\u0018;s�\u0018^_��M���T)�ǌB�.��SRgF ]����szJ�\u0014B�\u0002�lR��S�l �8�����p.��n�\u0014&C�_~��M�T��>93){ 1�fO��W9�[�^S _�����_��,4ϊh�ظ�~���/����� \u001f*}E�)L��cm\u0011�Kr�Pd�+\"�.__�EFnY��\u0016\u0010���Ȭ����\"�7\u0017\\�%&�򽪢\u0011�����ē6��\u000f_���[C�Zx�����?� �x���D[N9iU�o��ñ\\ۚAIR�zև�o��9�)ꁢ>�O�+���MR궘���*��7EM֓�F�:|>2�o \\h�\u001f��t�����\u000f��@ƥ���ǁ�/���\u0017^C2נ\u0017m��\u0016�=�Γ���/�=SR�W�L~&sI�R����?�o?�����\u001e\\��%)���I1ie�*P��9m\\�]�Yn����|#�\\i�7�$\"GW��\u001bU�K�nN�\\N�8-�@^.M�;��s[�{��7mo\u0001\u0006�| \u0006v�>\u0017�\u001e�@�\u0007\u0002�kdb\u0012\u0001\u001b���;�3�EQ\u0013Lt׫��%�į���\u001fi u��O�R#���\u0001�(Z�YK\"!��#�Pl��|Q�\u0018\u0014��td\u0007 s��\u0019VY��\u0011��\u0002E\u00126�y 9����\u0002��f�w�~�O���I�3�\u001f��(�\u0006r'�\u0017t��mm5\u0013\u0019�&�t�*����\u0002C\u001e�\u0003;�������`E\u0003� y�H��;� G{Su�}� ���\u001a6�`-�.�����\u000e��B۳�)Y�f��LR$ac�װ�>� Z2�\u0001\u0018�\u0012\u0001\u001b���]��-��M�s���j�\u0000�\u0006٭$��w'�\u0017���YU�\u0001��\"쮋?ϳ׉Pd�Sqd\u0007�s�q]|\u001e�8D8rI�� q^���F�\u0002Q�eaw\u001dϏ�\u001cU�E㻓� �\u0006��Su\u0016\u0011�>�)1I��x�P`�/\u0007\u0002���E� �mp �m�\u0001�\u0004\\��(؃;C]�ݎ����\u0000�\u0016ئ,�\u0015�\u001e\u0010_N�\u0005&�c�\u0017\u0019�ѕ�\u001f�\u0007o� ��-ṕ�\u000e0�Bc�)Ƣ^�\u0002#�I�8�5�^�u�z^A_�� ��7e�4�;��\u0000q�>T��!\u001eܔ���S�š�] �s �\u0003Ĺ�v�� ��#\u0003��`d���ɱ�=]�W\u0014\u0018�M\u001c�A;`\"c�{GٜA3��/E\u0002�f�*ȵ\u0002��~���6���z䰢T\u001a�|*_��{�Ǧ\u001a��p\u0013'��{x�G�\u0001�=��\u0015Gv�8\u0017�~W@�YJh\u0013�G�)��1�k�\u0019���w�m\u000fc]��ð���� �\u001ey�(�\u0006z'\u001fy\u001f��Ru\u0005\u0019�T6d2��\"��h�����\u000e\b�B�\u0011l����R�G6'��\u0011�ӰO0Ťڍ�͎��}�2\u000222IQZ �NZ_�e\u0007䩺x��w�&��v�{p&��9\u0013Z%\u000f�%ap\u0007�s�1�+�V�\u0003�=���x^�\u001e��w6\u0018�/�/\u0017g��}؍�6����� T�b���� �Gn�����Wir̮�[��\u0002�\u0001�&��}.���%j�?\u001f��\u001cS$a��װ\u000f����eoc�>3�B\u001f�1��.��x\u0003�_Q��\u0001t�|A\u0003\u0000f�R5&a\u0003P��'u=�r�P`�n\u0007\u0002;�\u001f\u0019�����g���\u0004|ǟU�C��3 ����&��X\u001f\u001f���ryg����\u0011���]��#Bܥz�v}��s�\u001e��\u0011x�@d}��И�I:�]\\\u0011ؤL�\u0015��!����Q�0���>:�o\u001f ��G๲4W�{i��\u00118� �U\u001e�d� v�\u001e� �kT�6�����m ��� \u001a\u0002�~W�K�\u0010\u001cM>�M��f\u0013Pdȗqd\u0007 � ���&�7&��+4l-�\u0017��\u0012�զLh>� >`\u000f+Q '\u0017e�`�d� \u001b��m5$\u0019��L�� oϗ�� ���Bf��;@���\u001b@�\b\u0007P�J}�� ���\u001d��|v6]�~O��Ç�\u001a\u0005 Y�(�F}\u000f�\u0017P���T��Qo�\u0014�)��z6n�\u0005C\u0014rU\u001c�\u0001�\\l�\u0012g\"� \u0015h��R$b#�W�G��� �dwx��-\u001b��@�-�ם�o}�e��9:�AE�d �\u0016�I�\u0015-\u0000����$k\u0001�N��l��b�C�-5��4\u0010�\u0001�\\l�Y�w�F�L2\u0011\u001b���;��>��l����1���V�\u0003��=q�) ?\u0016eۚB'�W4\u0005�ު���)(7\u00113�-O\u0007:���\u001a�j\u001a\b��)p�1MAg��\u0011�bM2\u0011[S�U�B�d�f��{���n�� �z�\u001d�O/�hT�I�tk\u0011��_�\"PQ�R>��Sa��\u0014�s\u001d���:�04��\u0003��[\u0004\u001b\u001b�\"�U\u001a\u0017�\u0004\u000e+\u0013qm\u0011\u001d\u0015�\u0016є�N�����FŜdy����z\u0005���m�\u000e%�>���:���@-\u001b��9 �v\u0000=\u0017\u001b\u0003�\"��#�\u001a�s��ؠ�UdGD���\u0006�\u000f������eI5�;I��xT�Ɇ�@2⃟\"7w�)�\u0004\\�\u00168�@h\u0007�s��g�&�\u0014Q�>� 8�Dl��T�\u0013o��\u001b7�o�;�-\u000f^�\u0019�l�ϣ��/����v9kT�I�nk �t?Qu\u0018\u0015p��\u001a��q�\u000f0s\u0016K��A�?4��4\u0010�\u0001�\\l �A9 {uT�I&bc��b��R !��{��f����&��$K���I�34#{u�Ld4�0Ef��.�X�ud���6 �w@4\u0017\u001f�k\u001b��'hT�I&d#��d��ο�]�k} �b\u000f��mc]H��� Gu�d 5�; ��v䮪������������\u0002\"*�4\u0010�\u0011�Ll �.\u0004 %�\u001e ���O>\u0011�*?�\u0012Z��%�\u0002�Q�'\u0013sB�\u0015\u0018\u0013iR��[���\u0017��D�\u0003�\u001d���Ʈ7ZX�L��O2\u0011\u001b�\u001d\u0015{+0\u0017w+��\u000fO�B鑽�\u0012j�w\u0012z\u0005�ȋC�\u001e�M�dr܌\\-檹7�oCC��C;���m_B�R�\u0001n�DŞd\"6�;*>Ҟ��9��]�Y�m����hT�I�[\u0003�G� �G~�\u0003����\u0007�fs��QM�7TQ����\u000e��bۿ\u001e�y�=\u0018��� �v@=\u0017\u001bG}�Dp(��>�Dl��*����K��Ƙ�Y�L?o^\u0019��mVT�I�jk\u0007�T?q\u001b \u00152�\u001a��ok'�LW3�#\u001b�P��\u000e��bc{��oA��O2\u0011\u001b߼�=���c�fؗ��n_D\u0005�d 5�; ��7G����F#����ss\u0012��t��0��O\u0003�\u001d��Ŷ��b����xT�I&b����#��e6��l*�nh��F\u0005�d 5�{X��vd�T�DF;�I�'\">�do\u0017��m�J4 �v@;\u0017\u001bC��=\u0011\\{G5�d\"6�y\u0015{��%H\u001b�����v9r�zd���\u001a���^A=2c]�GF�v��&\"j�t� 4�\u001e�@h\u0007�s��\u0017h�M\u0011.�\u0010��$\u0013�Q�Q����t�\u0017~����\u0005�\u0012�fI�o��\u001bk\bUg�����Q���\u0013��dTu#\u0019��O����KE�%ҨB\u0013� M\u0003!\u001e4\u0002.F�\u0011�B\u0018�\u0011 �\u0014��\u001a\u0001�f�\u0011��n�\u0000x&\u001bJ�\\W�P����+�\u0007\u001eM����zJ~��$6_\u001bs����e\u0007B�����О,\u0005��Pu&��+�\u001d\u0015{���y.��\u001d� �[���n\u001f\u0018�,ǵ\u0001�r���\u0010*�D�:� �\u0018&�ޫ0�Jq,\u0018\u001apЁ�\u000e��bc^ɝ\u0002.�G���L�\u0006vG�\u0007���y�:�V\u001f�o\u0015q�R��4��.�\u0012k4w\u0012� ��O)T\u0007��\u001c�\u0014� ���ʃ�04��\u0003�\u001d����Ь�աW(\u0010*�$\u0013���Q�Cs��U�\\�?ʜ�j�};\u0018]�\u000fe��6\u0019Z� [��u�eD��\u0005�>�VE*4�;*�`$��,��\u001e#k\">N���� :Pd�P����\u000e�\b\u0017\u001b�DT�\u0011v��ȒL��Dx\u0015{M�([~_j 8=��͏Vmo�uxt �**�2l�w2|\u0001���\u0012�jJ2�]��~~�.V-:y��\u0011VB��\u0006B \u0006\\ �",
           "startsAt": "20170926",
           "endsAt": "20261231",
-          "officialOrder": 58
+          "officialOrder": 59
         },
         {
           "title": "現打果昔 限定門市販售中",
@@ -10871,7 +10827,7 @@
           "rawText": "杯杯現打 現場製作! 限定門市販售中；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj /ExtGState >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 4 0 R/Group >/Tabs/S/StructParents 0>> endobj 4 0 obj > stream x���I�츕�� ����V##�I\u0003\u00100\u0010c�\u001ae� �F-�Z4\u001a�{�\u0006���@I\"\u000fE��D�f.2��8\"_\u001d |��:���}]�����/ϯ�w���?\u001f_�����-���`���0���_�7��~���?��\u001f���������~}�/3~��/?���v_�k����k��V_��s�?�����_s�_�5����O�v�����p�\u0018ׇ��O;����=\u001e�����e\u001f��=\u001e�������������������������b?̯����ׯo��/��߿����)���.\u0014;��J܁o_�yE�7Qd¥\u001b\bE�&Hr��$k.ޡ��~�[�s�������� ��o�o�\u00173��L'� ����]\u0002u�I�� E�3���kN��h�M\u0014\u0019{��9\u001f\u0004E�\u000f��y;\\��E\\]�[���p��~����\u0019�;�w!=��m4M\u0017�\u0014�n��$\u0011sS\u0017?���8��1�0�\u0017�ͻj���_������w�qU��J��]���w����h.��\u001b�;0�X\u0017�mݖ5M��\u0004��\u0001t�K�󦶻�q͚Y�f�\u0019f�a�� w2�$\u0002[�ú��!\u001c�L�z&�� ӥ��1\u0004����H\u001c� eǃ8:Z�� NI�5�e\u0018@���e���(�\u001e\u000f��r'���a\u001e�\u0006� Z��J�3q\u0010���\u0001��\u0010��e�[��[��*�\u001d\u000e� �V�9�\u0016nU~p\u0017�o\u0007�Mo��1�#�C�s\u0017�%\u001f�aFD���-K�^��\u0017:{�z�\u001a �)L�-\u001d> ���\u000eG/؞\u0016�:zC\u001e\u0019��0�\u0017��Ĺ�>� �c�\u0017�W�=�\b��8\"�\u0002�ۍ\u001b�\u0006�v\u0014O��]�r�۩l���1d�\u001cbH�\u001cv\u0011~���g\u001b��\u0012C�A�\u0005�� ��O�4��!��x�ן��4d� ��l\u0001˾�c`�\u0018\u0010�cV� ��\u001f�����8�i��~\u001c��� !4�\u001b!T\u0004�ԥ�d��\u0000H�� \u0006{��b���6��;(�-PO�z�$�a� r �e�w?$���w\"B���zjx?����'E)�d�Rv�zi�g���\u0004\u0017���X��\u0014����$�2�բ\u001d�%U��i�{.���\b�*��i.!\u001bȏ�Np��\u0016(.I! �p�d\u000et����As�z�hW��\u001d�5�N�J\\\b\b�\u0010��4?�\\�^\u001a빆\u0004(�US�����Y�\u0005���zH?!\u0014�\u0004\u0017*SI�R�*���G��\u0002�����f���\u0018��@X}�QF�Im*�J�}*\\�\u001ey�g7\u0016ЄHe\u001f����� X� ��0R��za$���\u0011.��K��6\u001e�j�� ������k�� ���}Y�@�_�_N\u0001����K!�d\\Lt9s*\u0011�x\\�ՒC@\\ � �s�5�BV���M� *�`\u0015+\u0015\u00034���� %� �\u0019D#U\bkў��.�{U�\u0007��g\u0018k���\u0019�\u001a(��\u0005{nk���\u0018�a/�H���s� \u0012{�A��9: �m\u0011@�slL\u0012����\\�G�='���\u001a\u0012�w�3ʞ�כ�WgD�{5\b\u0005�Ņ�������^��\u0002��z�������\u0007���B\u0019I����!i�Rc�!��؍\u0005��3���^�ۿ�aaޥRD�\u001e�b��� {)T�ȋ�.P�\u0017\u0007*��WK\u0016�x�,jHN��Ք�\u0004���G�t4��r�OK� \"7\u001a��j{5�f\\��W_�\u00000k� �R*��5�C\u001c�|��\u0011�|�m�'͸v�9V��W�t`����Kx,\u0004 �/�Ǖ\u0007>0.�d���dt���&��{���L8�Á \u0015~(Y�J�\u0012�{��=�\u0005�al\u001er �M��az��H�v�����U�\u001f�\u0017�u\u0013yRz�Oڋ!��v\u0019�A�n&{'kH1�]\u0006e������g����F\u0015��eP�\"�� �k�6�]�dr���l�.M)��x2�(\u0019\u0000;�\u0005Ц(\u0017\u0003zs��\u00165�� d> )M$s- �g-�d]�^�V�5dA�\u0013J\u0001�p�2��.5�=ˊa��\u0005�C\u0015_��\u001fz�>�`Ȳa\u0015�HЫM&\\��O�bO��\u0018��\u0000zD2 �[��L|/�i@O�>��N�\u001e&�pD�\u001f�� 1�[����C�D25�'�\"kK� \u0006�:�2� Ⱥ��ď\u0011\u0010��0\u001fY0�Lv�on-&q�5 �l�S��q�&���x�õ\u0013�PRm���F5 N\u0016�:�\u001d��*�{U\u001f/\u001a/|�&��b\b�|L3� �&���v8�Q\u0002��M\u0015��&��rK,����,r$\u0003`�\u0000z�#\u0017\u0003zs�b�cg���(M/s- ��\u0005�\u0019f[?�_����p�\u0006� ��|�R��b�\u001aso o1M��s���c�3\u0010U�L\u0012\u0004�>e��v¢4�%\u0016H �{ ͕QM��W�\\���oɂY'�' �K�^U�\u0001�3�Hn[ ၔi�x.�ݶ�\u001d\u000eHc�\u0000�|S�c���8 MǓv�耴�E\u0000鶱1I�\u0016#�m��tn�%K�iZ\u0012�t��\u0003��!`�]���m'��ܢ\u0014�\u0014W*\u0003i�R��n:\u0012\u001f�5�ኯ�y\u001f�c��+�d�� i��V�L\u0018�b� ��\u001a�\u0012ح\u0005\u0018%��YNg��\u0005F�a �.��\u0014N�5\u0012M(�S%�Q�;(\u0015G5s��nJ�\u001b�%�TB\u001fw���%�f�J��-��R�����8\u001bݔ'� �\u0019B�I��dA�3y�fZ^:����}b��%i��N�m�'@\\��\u0000�g�C~�\";��1b� Y'�\u0003\u0001V%~����X~ �%�BX\u0002���E�-ɢ\u001d�\u0000S\u0014O�BS�ÃhIn-�\u0004\u0018�'mI�\u0001��[\u0000iI�1�7�(,��t��%+�iZ\u0012\b0��%���~+^*\\yVxG�E)\u0010 �T&�إ����,~k�\u0000Q��Ŏ\\�\\��� ���H# �6�p��>\u0015v�������\u0002\u0001\u0012�$\bpI�}:�\u0016�Y�[\u001f��\u0002ɂi\u0015�@ͷ��P|y\u001d簛r��[��j�� ��my�\u0002-K6~�q6�);����gG��Βյ�dǛaE��K\u0017��ا��s�l4�\u0012�~�v\u0004�\u001c�?�`C���N� 5V{�\u0004~k�\u0012�d�O\u0013�\u0013�s��#��| �l���ܔ�RNGfX�A\u0016�:�9o���էj\u001a^R� �t\u0010p�m�E\u001dB;�:\u0003�N\u00077�A�J\u0011Y����:u�߫�(��;�\u001d= ub\b�:L3�bq��#�:[;\u001c��(\u0001u��2p��¦P'�ġN:��yJ\u0007��/\u0002H�Iz�\u0018� H�\\1��s\u0007Y)MՔ\u0000;��xbIi�) \u0003�#>f ��OMR�vp�2��> (`R}��-l.�\u000e���G����T�ǒu�j���S�O\u0018�b���E�s \u0006jǣ%ݖ��r\u0011�R �\u0005�Υ*�]D����?\u001e���, �ӧ�#�p����^y0��/�O�t�\u001f��\u0015����x ���kw�[�`���~��,�uF �w/���I�\u0014�r �L�p�I��\u001d�\u0003S\u0014ρBS\u0005�{a\u0012}k���x@a�(�\u0016&\u0002v�HkG�O��A�9\u0007)>��m4߬�d�4MK\u0002 ���\u00113�a��eҼ]D�I;�\u0014H\u0010W*�`�R�{M� ���\u0002\u0007����m^�� �v\u0012*xk��\u0018X�L�\u0007�>5��t\\��o-@ ��\u0012\u0002]\u001f��7��~���\"�uU�'\u0019\u0010�_0`0b����tSB\u0001\u0001��S��d\u0019�S�J\u0004����ȏ��j�\u000e\u0000 q�)\u0000P��Ք\u001d���\u0016\u0006�ا�\u0004��*�lK g�5n\\K\u0002��@Ey}\u0003��\u0013��Ҳ\u001bGVO;�\u0014�\u000fW*3_�R�|\u0006Y��n-0\u001f�����\u0019�~��C\u001caɚh\u0015�H�M(�\u0002b�\u001a�3�:7vk�����o��3���[ޠ\u0019^\u000f �ź*d�̇�.�z�H5\u0016Y�֒H`> \u001f 2�W7u�R�R\u001a� \u0015PC\u0016�Ҵ�C �\u001d�s�\u0000j�K&Ne����Nh\u0007��J�^�ǜ�2\u0000 �Z a��k�x�\u0015͵�\u001d\u0006jR\u0014\u000f5BS\u0005ZJ���\u0012 5�x��\u001a\u001d\u0000;�\u0005��\u001a\u001b\u0003zs��\\ Ai����4- P3�����_�R-8�9�\u0016�\u00005�R\u0019jb�\u001a�\u0019�s���\u0002Ԡ��~�\u000f6 5X ;��V�Wʼ� t�v@����U}�\u0002� Ӓ#\u0019Cx�b�)� ّ����+F ��7U\u0000��H�X�Ǔq$�\u0000��-�v$�\u0018Лc\u0014���JGr\u0012^�f[\u0012����\u0013. 5�5!��n-�\u0017�L\u001c�� ���A�Hz�JZ�lґ�d\u0017����w�tuK\u001e����� ��Af�[�4��V�\"N;y��\u001biV�%Mޚ��u�� �n�S��d�-MK ~���+\u001d�� \u0010� � \u0018Cx\u0004d��fAP؀[;\u001c\u0002�(\u0001\u0001��2�\u0007�\u0006�-q\b�\u000ehv��C�����E\u0004�|�a����y �V`\u0011�Ɂs.TV�\u0013\u0016�q 8��-��n,���u��,��.\u0014\b\u0010\u0017*\u0013�ڣ�\u0007t�j7�%�� !��܋w��i� �� .��������\u0011N��nIU*�R}�aP]��ؓ\u000e!\u0005nc�H�L���O�g\u0017����\u000e��k,K�����,��WM�(���QgD��ǩ�4�We�4jp� 3�Mi�o�\u0010'c��(����tS��2g�$LK�$)\u0015宾b���.\u0015�$Y�K�\u0010O���.z��{ �V�,�o�� �� �� f�\u0017\\qc�G�\u0018w a�qs�\u0014V�\u001c�\u0017�.�a�q�(�\u0018��T�40G�Ÿ���b��p�F$�;�z���!�\u0010� ! \u0013r>�;;�����h�%\u0001?��Y(��\u000e\u0016�\u00143��5'LD�(\u0005�ĕ��\u0019��\u0000h\u0010J��M \u0004�˯!�p�\u001e�F\u0011������38)\u00104\b߃nJ\u00160h���\u001bS�S\u0003�\u0001\u0001\u0003vk�B�d�\u0014\u001a�a�ϻ� $�輽i(�,�V!��PLv�����\u0004�anI$p(�H b\u0005�@nJT\u0002Q��t�\u0004�$\u000e���ҔH�D�$��%M���\u0017.`@�S��A�`f[�a\u0014׾��\u0007\u0006uے�47'\u000e�dծ\u0013��F�r�W��-h3,T��h �i�i&\u001b\u0014k�@�[;\u001c��(�F���#�\u001a��hn���x 5|7 3���\u0002����\u0001\u001e�yY��\u001aB�������V!�4�0��[��hS�ȜrK\"���\u0013��Q�TnJT\u001f!����\u0001$���\u0018�\\��%\u001ecp�\u001b�8xs�CŖ O�퓌v�\u0015*��\u001c��f'�&�%�����T�o�/-�[���+����V��\u0006��Y�4 ������ԧ��Cw\\K�o�#0��\u0012��ә����;*����[� �$�\u000f�����*��\u0004��YŮ T�r1�+\u0005\u0017� �m�;�@kJ�7��G$WAƁ,�u&Qޮ�^�Y�\u0006�ԧL6�,��i�E\u001bB�~�2����hc\u0014�^0� �\u0016ىm�r�W��\u0002��Eo/��l�4���^��m�pl\u0013�\u0004��ʀ���^n�c�t > endobj 6 0 obj [ 7 0 R] endobj 7 0 obj endobj 8 0 obj > endobj 9 0 obj > endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj > endobj 15 0 obj > endobj 16 0 obj /ExtGState >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 17 0 R/Group >/Tabs/S/StructParents 1>> endobj 17 0 obj > stream x��]]��r}\u001f���\u001fg\u0002����\u00074\u0017���\u001d\u0012\u0012HȄ \u001e�}:���a��� \u0001=\u0001��� ��XnN;�\u0019��\u001cC��7���w\u0017�\u0007�\u000e:B\u0012�&1$^�]@\b��:�4L��\u001cB��K���]��16�\b�\u0002�s����J1\u00046Ǭ`�1�\u001dT��n~\u001e�p??�G��\u001a$\u001c�D@����k\u000f����ɬk|���q���?\u001e()�:P,q�&I �,���\u0010\u000f\u0006\u0012� �\u001e���'7���x r\u0014�X��J%=\u0011�6i@\u0013� ��P âWz�Bߛn�$�6q��[ ؖ��\u0002 �b�t�4��/��\u0007�R&$\u000e΀�\u001fe�\u0001��� ,�:�h� �C\u00049r?�[�,L\u001c�Uȅ�G7\u0013�jy�\u001do�qqj�4��Mb�i�\u0018E\u001eY�Ձ�\\~'��쌊\u001d�\u0013�\u0004n\u0007MB���\u001d��M�\u0005'�N�wA�q �K�C�Ӗ�\u0015r1D\u0012rB�,�\u001d�r\u000e^ȭ�L���\\���$�\u0010P Q�N��|��\u001b�5�������\u0002�Y�ԫ`�\u00164�{\u0002(ɸ:P,�b� ��t�Q/�G�J. �*�U��Y�اG���Q�\u0001^E�M���J(��ئ�u2]e-�x4�tuB����a�tDl�~ at�Y2����Т/\u0005|V�� G �~�cXts��`��Ath��)v�g\u0003�\u000e�?2�q/�9v�~����\u000eؠ{�\u001d�\u0019\u001e\u0016T���\u0018�g�Y�d`�Q̫�\u000e9��رk)��G\u0019���&v+�\u0001\u001bs�L�ȭc�D�@k��A�º�l\u0001� �I�6q�G��5w�L�a\u0019\u0017t.��p=�a�e`un �t���x�� ˜�׹� �%\u001b@g�\u0005���\u0014C`s�°�ʰ4\u0006�͕\u0012\u0001�ۍ��ܑ\u001c˼�\u0003��l���@I�ցb�����,�9��\u0015\u000f\u0006�e\u0015�=��c?M��0l1.=2ִle�:�ڤ´4�Z]��@�2L\u0016\u0012we5 :�]n\u0019XM\u0017C$M'$�\"�\u0003�e��k��� �%�;�k���.�\u0010\u0002J!ػ ��.�\u00053�b&YЅɰ�w{�fF;\u0005m� [\u0017�&E� ��.5�q/�q��|�������-s�pX\u0000\u001bx5�8Q�Lf���M�s鎋��eYǐYʺ�\u0016фE�-$�/� ì�\u0001�l�\u0006؜���.u\u001d|GrG\u0007�\u0014�ί6\u0018�cg� ɖ|���R�[�\u0013t1���=��0\u001f���s\u000ex��x�\u001f�=� ��Km*|:�ғ&�(�\u0018�{I\u0017hV�潽�s\u0007�t��� ���8ߣz�ݻ�\u0003ѧ�� ��KP��\u0003�n��j�",
           "startsAt": "20230116",
           "endsAt": "20261231",
-          "officialOrder": 59
+          "officialOrder": 60
         },
         {
           "title": "OPEN!果汁BAR開賣囉",
@@ -10893,7 +10849,7 @@
           "rawText": "新鮮現打果汁，營養活力滿滿果汁在7-ELEVEN限定門市販售中~；官方活動詳情：%PDF-1.7 %���� 19 0 obj > stream ����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0001�ICC_PROFILE\u0000\u0001\u0001\u0000\u0000\u0001�\u0000\u0000\u0000\u0000\u00040\u0000\u0000mntrRGB XYZ \u0007�\u0000\u0001\u0000\u0001\u0000\u0000\u0000\u0000\u0000\u0000acsp\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0000��\u0000\u0001\u0000\u0000\u0000\u0000�-\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 desc\u0000\u0000\u0000�\u0000\u0000\u0000$rXYZ\u0000\u0000\u0001\u0014\u0000\u0000\u0000\u0014gXYZ\u0000\u0000\u0001(\u0000\u0000\u0000\u0014bXYZ\u0000\u0000\u0001 �,\u0017`�n���}�>@rc�!���R���#` ���S���\u0006/\u0011:N�\\?�~�lv}Om����)��ɔ�\u001b\u0014T�\u0011�q�s�����5����Ѵ\"C>`��)攄�\u0004�g$\u0000��°}U@��\u001eb\u001d��\\��\u0001��)~^ͪQuk=�iQێRG\u0000m�85\u0007en+mܞcz\u0016�r\u001cwb�/y��%\u0007*h�-KYNRS��1���������R�k{�f����\u0016h�\b�)\u000f��\u0014��7��+\u001d D9����22cNqq_Tw\u0014�#\u001b��\u0019P㚩h\u0000��P�� �� t�c,+��q%�H�'n{�H�U���\"\\�\u001ci�8��ᨸ�BՅ����A�\u0019�\u0001뢤�4L�T�-���{��i��MA\u001eS���\u0004g�w\u0012�@!`\u0002q�xK�}�}��t��6�W� \u001b-�N�!*+;S�Q�]:�.\u00179,��ݤ�[�N9�\u001b\u0000\u000e�\u0016q��Yʟ�c��!�jO}|�H��޽>��Li�Dq� N}⦭\u0017vn��;\u0013\u001bFа��-��z`� � �'��t�|v\"�f8�&ky �R����c�:�9\u0003\u001c��n�4ݮV��n/͂\u001e�+��\u001de}\u0012H�zH)> \u0003�V�ME;\u0018�qS�җ%Î���c��+\u0003� (��(��\\�\u0000�l�$+�K�9ç��?���!�+�ѵ}�mHvR�T\"Z�5��S�(�r\u0012�����\u000e9)5�`ֶ��x�\u000e\u0016\u001f�\u001d[l-**RPNH8�8\u0019��f�� ��2W�O�K.�)O?p@r � \u0013�q�k�҂M�L1��8���>{�ֵ���y�\u0012�\u00008��Z�R_\u0005�,\u0014�q�\"F\u000f$ӝ9���]\\u3\",�:�Kn �����@`�x���\u0012��2'\"\"_C_ �n,�� ��)8\u0005Y\u0005\u0007\u001bV=$�\u000e�*���]\u001e֯�\u001c�\b\b�(�B��\u0016J[��v�*=}.qޥw%F)2�q�g8��٠��� }�M��%�\":\u0010� iN�\u0016 \u001c�\u000f\u0003N4���|�.$V���d!ŇR\u0000��\u0010O��u����_��Μ�\u001a\u001d���q�%X�\u0000�n#�jw��µ\\���b[�� [\u0005���E! ړӓ�Z���nm \\�l�k��\u001a�W��Ι��8��܈�� w%\u0001$���\u0007���L �~lϸ�ooz=��ˌ���R�zu>I&Z�:�o�h���P)QJ�J�\u0005$`���Yl�G�ju\u001e�q)\u0019$ {\u001a�>J\u0002؆�A�6���z��\b1\u0018�!�?q���V\u001d8C-�K�\u001e�\u0007?F9�ۭ��\u001cO�M��\u0018\u000f\u0007 -$�\u0000q��\u001e�k��\u000e����Z�zw���biB�g�m����\u001cʋ\"\"�e0�D��8>�^T�G\\�Ϛm7\u0007W&,�+\u001d�ܤ( �\u001e���pH'$\u001cf�:7�)�\u001e�����h�%Nn��:���qԶ�Tq�� ��V�P2�\u0005;E��\u0014K�If�\b��\u001f>���5\u0015/VZ-��� S����g \u0007�)��)�4�:�ԣǎĬ;t٨�\u001bh3\u001c ��;\u0010\u0007�=k�\u0002�\u0012n)�3r\\���V�[\u0018h( �=�\u0000]gW�����ܥ��3���[\u001eĎ)t���6{.�#8��8���0��sʏ\u0002�)��\u0000\u0016�MʵK>͗{{�\u0017��!jB�դ��x\u0011EIj4�.�H)\u000e8���$�!}�5\u001bU c�a\u0001[x-\u0002s� �OU\u001e�5�+J ���\u001a�N�\u0011$D���� S�TN\u0014�H�m\u000f� 9\u0005G�ᓜ9wUZ\u001a���!ͭ�ظ�ae�9�mS�l\u0007 \u0004U��m��~k!�T�P\u001cZ\u0018an��\u0019{\u0001�8 \u0014ݽB�ˍ�6�\u001a�\u0006���� �\u0000������)Mj��:\u000fᖿ~l�\u001ab�ݾ�\u0015��1-��%�IFxܒ�U��{��­\u0011�\u001d���R� i8�\u0000 {���w����4H�r�\u0006\u001b*J\b\u000e-���\u0005D'�m m����\u0004:��$��gj�� �����n�\u0015\u001a v���*�� 2�\u0016[\u0013/ ?,��x�\u001e\u0012^)��T��N\\m�C��\u001bY )ض� ���\u001d��o��k:\u0012]�� �ny��\u0014�ͭ�[qAg��\u001e\u0001�C�kw��\b��m|!i����\u001f�� f0p��\u000e���\u0000x\u0007$�\u0000j�M�\u00189a�,�w��m�s�Z�k�÷�A��A[�\u001f�9��^ $����g~����O���}\u001fGc�G����Z1���_�r�����\bH�\u0000\u001c��4��g�u^!0V�p�\u0015�\u0013�5*ݭ7MSuT��pc��\u001c鄅\u001e=�\u001fƛ��R�\u0007��C���\u0019�Gr|U�����k�} .��S\u0011]� Ͻ��>�X���h�Z�w-?$�5@ӝ��%\u0013� Io{|��=y�?��4la\"�D��\u0012\u0002@\u0014뺾� �����QVH���ܦ��(�f�Y������ \u0016�N�`�)H��@W��ml�U7�\u000e��z���H�����x�\u0003鮃:�k,wzx��Ssr��-�\u0014�v�K �\u0012�p\u0000��qdҷ[�a�\u0018 C�L�\u0007cx�\u001d��PM���4���B\u0012 ����dO�v�w]K�7��ۜю��\b\u0007\u0001�\u001c\u0004�cp����:\u0015����f�d�q����M�\u001alq�\u0014��1�v�+7��n�PP�G%\u0016���Tm��m+Z BT�2�\u0000q��P�TSV�ޅ�2r�������wߚ��G�˦��ȹ\\��q�\u0002ղ\u0007�0��s\u0007\u001b�\u0010\u0000\u0018\u001e�O��O,\u000f�V�N\\o*�g�˰�7\u0011\u001dM\u001f����\u0005�;�(��Zm��]i\u000fM\\�[P۰�% ��� I�\u0013�=UO���kݮ\u0013+Ra[䰉\u000e �A�Մ�'򒄕z�\u000f\u001a�/�/�J��W\u0014�w��߈��m�\"ܛ��� \u0012m˕ HSљ��D�m�z*��\u000eO ���v�\u0011��j;\u001bR��=Ǵ�\u001f\u0004\u0003�^����2\u001f�ub�1�#�+?\u0007-����JOk�jIq}?\u0015)\u001c�w�(��șΤ�4���\u001d�=���d�fi�\u0012ol7\u001e��Ao4� �@��\u001cc#�5+T�%7 ����ۼ��FS���,\u0006��\u0014R��\u0007nr;����,դ��Оzq�g\u0010��*��E\u0014P\u0005x\\\u001b[�$���mIO8䃊���5ub��,�\u001d8ݺ+ K��\u0018H�\u001c�����Jl��Q�S�NG\u0004�Y���m��ٵ3%,+�ni��4��gr����y\u0000\u0010O4��il[�E���N�E+\\\b�y��ݼ �� ��ޏ��\u000f��V�\u001b�\u001ck���e��y Y�Z/WG�[�p�pZ\u001e K�mm,!(ڽ�Q��\b�\u0019 \\Ж;L�\u001aQ�Iq�S�\\�*\u0003�o�?#��(ڌ�c5\\^�i�\u000f)�-%7�ӱ�@\u001e�[��R\u0012:\u0002S�z��VO����P��U\u0007X��\\��\u0006�:�ۖ@\u001e ei��AJ��\u0016�\u0003\u0011 \u0007�RR\u0012�O�y8�ǅ#�n$+�����\u0011]~C�\u000e7$�i@\u0005g�y�\u001d\u0007@+��z>b�?��G��|Ũw��gJşP����\u0004\u0018�@��H��㲀�h�;R8\u0003�kޫ\u001f\u001c\u001b�j ?�\u001e���_�������'\u000e��Kn���\u0000��\u0015�����Zo�%(����QE\u0014\u0006EKH)kC�B�(� ZJ�n�>�\u000f\u001a\u0003Ќ�U}I\u0014��'!C�Gq���M\\�$-Ħ#g�ߕ�����,�.���^�)Z�T\u0007B��*�Jq��v9+b��|R*\u001a��1f�jF�*y�\u0016^?\u0015���y���Zz��\u001e �U�\u001ciNB�r�d�\u0011�\u0006���#\u0000��T�ޞ�nhK��>��-Lde8�X\u001f$�k����*��'u��\u000f��B\u0012��Qw_��L^�������6=\u0017�\u001f����ox���F��G��Q!�*\u0004����t( -8�zB� A\u0019\u00075o�y-r5}���b��iW�6�@{�?Mg����\u001e�o����2�Tjq�j��\u0005��-�/E�\u001do\u0019��\"B��\u0013��'>��Cv �\u0000\b+�$��Jn��rԛә�� \u0003�\u0015�#kW�vߏ����&�*]!\u001aqP�M�\u001e�zr| �s�\u0006����4��\u001b\u001d�u��r�Ω�ӭ����9��A\u001f�*�[��G)\u0017�}R �\u0000�V��R�\u0000�2�\u0000��O̟��n��m��Q��w𨻳oZ|��\u001eKKbU�j�Z\u0016��\u0004#� �\u0012}��\u001a�(*H��\u001d�o��\u0000#G�i�^�l�5����_$\u0001�U�\u0007N���������s=��� �����\u001b_n�� g�⭲���u\u000e8�\u000ffx��Pz\u0006d{\u001c[��ceƘKq�����\\��:\u0001Vh��E\\@J��Y���\u000f�e5�LE(O$��:�_�h��:sz���\u0019RՉ:v,ƻ[M�\u000f7��X�SQ��w\u0018�*c�@�f�﫭h�z�\u0018b)OfG Z�8%'!C� \u0015 ؽ:nnȞ\u0014�W�^���{Soa����Z�� ���+W^E�I����_C�~Vz���tM\u0017G�z]{�\u001aM\u0015�J*i�\u001e�H'��0����Im���F���\u0000�}ks�E�d;��ax�>;M d4�}�\u0010w�jP1Ԛ7d#\u001c�ȑ\u0014�RF��\u0006��+�\u0016Y\u000f�c�/ d�\u001fX�Ijk�,����dL|ᦳ�VO��]W:��^\u001a�e\u0014�}��B|j�\u000fPLf�ݲ�\u0011�ϼ\u0001iƗ��z\u0003�=���2�箳j�0�\u001a \u0007�s\u001d��x\u0019\u001eʜ���杝���N\u000e��=j���\u0001��&,�� ����O�L�+��R�� 1#q�\u0019^����ǭws}��]v$c)�A��N:�u7��y^l��A�}�Q_,���k\\Q\u0015�m�.�᜞qV�\u001dD�� �2�\u0012{>� �)�2 =��-\\��1�gĽ1n�Ae�>@C�� d�\u001e���ꩫ��5�\u0018z^�)Gkm#�-^���M5r%��d�k�kq$��z6�j\u001e�*�1���mf\u001c%#(\u001d�]�\u0018��U��� � �k՗�\u000e#ʎ��\u0000��\u000f�5\u0017D9����\u001b�J~�(#�Z���n�WP3���R\u0015H�'�\u0014RP����g���(4Q@%\u0014Q@\u0014���\u0000J(4��\bk�]f�в84\u000e\u000f4\u0013\\' ㍸�B�4��\u001c�@�}\b��\u0004� Z\u0015\u0001^�\u0007�K~��\u0006���7��YlɊ(��y�J�b�N�B��!(��\u0019��9R �X.-@r0\u0012��^MBj-\u001b{��LeG�1\by\u000f\u0017XaaD�Y���\"��Tkc�xXN��T`�/�%!�aiv9\u0001ke�\u0012���\u0003��i���\u0000(\u0010.�fy�f`.:�@J��W�mRHǮ��Tu��,��k+o{�5�A�^�j���eȹ̎�\u000e�������@\u0000\u0012x�*v�//��5qv쫄k{����\u001bmH F\u0006Є��>\u0015|����߁��S\\�q�����\u0001Sj\u0003�\u0004V}�t���阰]��KmK%�c��S�\u00132z�:*�m+#iь��W�m�˸���\u0017���ü͞��\u001a����!--**�\u0001)\u0018#��z�N?v��f�� u7Ff��\u0011�$�J'�X��V�*z�t��\u0000\u001a\u0019\\9�HVI��D�^T���L\u0016�h��zI'#@�� ~P\"^�,ۣǇ ��\u0011�S�ң��b�TS�a����\u001b�� (��n\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000QE\u0014\u0001E\u0014P\u0005\u0014Q@\u0014QE\u0000T.���Qi���>#�R\u0002;R��p�zdg�MQR���Y�N.2ٕ \u001aE���,�����E�1\u0016+\u0001\u0001[zv�VT� �F\u0007��\"�7mz���;��\u0005ũR����*\u0007'�j�H�\u001cg\u001e\u0000U���Y#%�����>%QX\\������Ci�H[�ANK�H)�=��\u0006��\u0016�z�����J��T�\u0002}\u00109ޕd�݁�}\u0015 m+\u0012�A��}��@hk\u0003�kN�lvH��8�ˡ;s�e]=�?E\u0015 ���!\u0005\b��d\u0014QEA`��(\u0002���+�\\�:x-h�;�zaA�S ���\u0001JZ\u0001���ƭUU�*]��i�! \\X=�3B\u0006JXp'.`rBT�\u0013���U��\u0018�>G�K�__\"CQ�E�KK\\\u0015G�Y`�0�R��\u0018B@��\u001cU\u000eF���H\u0011�[�l+i!� ��\u0004\u0004�����SGv��\u001f�hr3�b\u0002P��6\u001ew\u0002\u0002��3�2�&�Ed����HT�%Ɣ� � \u0003\u000e�����9�洧��\u0011Ɋ�s.���\u0002�/3 B�:��G\" �;R��g��4��d��Eq\u0011#8 �s�|���m� 4��r;B\u0014��0T���Ǹ�G�.�=o\\�{]�\u001f�֩��-�\u000e��\u0003K\\���\u0012�\u0012�N(!*P�R\u0014��z�#�[���d&�w��a\u0010���S. O!�[PZR�ܥ�)\u0000u�OAV��[+�4��Yv���\u0000_p��*��E\u0014P\u0005\u0014Q@WuĹ,�\"·��%ܥ7 \u000f��4\u0015���XBU�^*F ;v�����j$\b��=\u0000\u001d�Q�'�'�Q��$�m���eO˶Jnj\u0018O�t'!h\u001e��+\u001e�S�.-^�&e��e%��dT���aG\u0004��񌎕�G>�%}��w���g��U���\u000e�\u0007h�ҧ ; '#�\u0006��s�U�W���Q��;\u0019�-0��\u0005��儍�HJ����UFtU�0K)b#泌�+�\b-� K�\u0001*P!C\u0003\u001e\u0007 RN\b=H��Hk�=�\u0005j\b \b�ZP_C��դ��*�J�\u000f\u001d�\u0004T}��w��a�~\u0013�2Yu���[�w\u0014\u0010@+V~F8�Q֤5���ޭ?\u0001Awk� �9-4�\u001cy^ JI�� ��\u0017���)��9�y�h�\"Dv�h�\u0012\u0016��#\"�+�3(�\u001d�Z\u0018m��$z���J�����(��\u0012db�(�\u000f� (�����&��2�u���R\u0014�o �r�\u0012\u000f�]/䚄���+;��\u0012В}J;O�1��\u001a4�Uej�p�py�ʅ%@��h�\u001fvj�懴JR�����\u0007� ��P>\u0007���e�����tN'Em�t �\u0014=��X\u0019Ty�g���_�g���Z���ך���1����6�\u0015���\\${�W\u001d3���^���'�g�xKk�� \u001a���%v\u001b���Y\u0003�\u001feG=t�֏���ͧ��Ai�S�u���;���[������z= �n�&���e�~��OY\\�\\b��H\u001b �\u001cW\u0016�\u001fd�OL�\u0011 r\u0010\bJ��V\u0001\u0018 ����\u0000V?���W������\u0005|����#��2��\\}[O�G\u0003�\u0002��z�Φ\u001cm\u000fHʒR\u0014��FGQ��E�J��6�d�~R",
           "startsAt": "20230116",
           "endsAt": "20261231",
-          "officialOrder": 60
+          "officialOrder": 61
         },
         {
           "title": "莎拉沐",
@@ -10915,7 +10871,7 @@
           "rawText": "以水耕生菜及芝麻葉等生菜食材，搭配新鮮高價值主食，沙拉醬則是使用義大利PURE純橄欖油，讓您享受生活從莎拉開始~；官方活動詳情：%PDF-1.5 %���� 1 0 obj >>> endobj 2 0 obj > endobj 3 0 obj endobj 4 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 5 0 R/Group >/Tabs/S/StructParents 0>> endobj 5 0 obj > stream x���M��\u0011��\u0003��qm ZV\u0015?��\u0002��0b�@ /��\"� � \u0004�\u0003;���(�[��\u001e~岳[3�W$\u001fR���^_ �d'\u001bf�z���\u0016'\u0007nv��?�������ח�㟧���w�?�&��Ӵ����o~����~}Q���\u0001��@O��̒j�~r\u000eX$*:=��?�*��ׯ/0�~��l��\u001cf�\u001fp g\b�����\u001d'yu�����������_���Uj������\u0005�0}�)�s�&� α\u0015v���_�\u0007��\u0001pm1L߼�|9XMg �$���n�\u0003�.�¹l���ͻ�a�M�u��>����ɺ�P�.�3�Y'�P���*]�N�%��\"�Kq���$��\u0003�ݷ\u0007D�\u0015\u000e�7Fi�z�>���n_}�ڷ����\u000f�J�X�;޳Ot�b��Q̡�tN\u0013&Y�N���T��F��6��\u001d}���n9\u0016�K��sSm��)��Tlc\u00186U���ƠB�ҥY�\u001dSe\u0017���N�\u0017ZM�9 ߻ĵ���]�τ�5�Z�˒���\u0018{�\u0017g����ey�� ^� ^B��\u0007ox�F\b%i=\u0000^� �\u001b��! F�=H���dg݌Y�w�� \u0013]��� �\u001eO��.�B��n�$tg�c(*�~H2>tC�i�$�~\u001d�T � �z��z?��\u001f�0u�f�1G�'�\u001c��\u00070Gv�~8\u001f���R� ��V�сvб�.�����AG\u0007� :�\u0019t��6��+K\u000f���Bٺ\u001b� �q�0�]�\u0019� 3B}�y\u0000�Gq��\u0007`Fv�q�\u001f߼=,|oC�I�J;ڢ�� �������\\7��f�\u0011��v�9[$T?@:� ]���M�׭�\u0013�[���V��\u0005e7�A�\u0016��\u0015 �\u001fp��݀�\u0001G��G=�9*\u0002�\u001f\u0000\u001cمʓ���ȱ��C �\u0005������@�4\u0019s��;���qH�G?�7M\u0019�`�|Zv��gJ���|yl R�-;�=��씂vcu>�?9Z�\u0012���N��Y\u0005>��!�>���\u0016>�k\u0011��/�= �麹z�G�\u000e��\u0014�\u001c�\u000f�`�|\u001c٦n\u0000l�\u001f\u0017��,c�����\u0014��NT> �)D��a��ZD:>?\u0007�����N�����KyR\u001a�\u0017G��)��`\\�GS�G]����qى��Q\u0018��\u001d圷\u0012!\u0003�N�\u0011]�\u0012�ct�n\u001c-�\u0013a{Ḑ߈�wi\u0015�\u0001\"��(�QBkc\u001a�hPL��IX�S&h.�F�\u0005���[\u0015�\u0007j�Q�~�k/�\u0016��iS>9\u0019��������kJ''�53f���bpD��[��PA�|\u0013\u0006���T?���� ��X�\u0019��Uu�\u001e\\vbh�&+]\u000ek\u000f�����q\u0004d/�ӧ�t6t)\u0016��@�8��]����tS_��ި,=BO{\u0017��IgO��\u0003:W���|\u001c���CV_��**\u000fف�q\ba�N#���w�u�B����H����00�}h\u000en��K�����>\u0010�T| ]V�G'�4w>h��R�]}; 5�r�=RJ.�0쪨*O�.���B\u0013X{��\u000f����;P=\u000e֥����fd�շ��[_~n #�� �I�����\u00120��\"ch.$�{x�U=j�\u0018\u0000�|y\"\u001f($� n�\u0005��B�]}�0�\u0002R,���Brхʺ�r���G\u001ez\u0004!1 W��� r�{� �Lh dB�\u0014�*D~�Lh dB�f� !\u0003L&�\u00052!^+]UH��do�LH�z�u� ��\u0016i��2�-� 12aU�0Ov dB\u0004 �\u0006{��-� q��l\u0005w��\u0002��R�d3 � �R@ 1\u001ey�+-r�5�w![ �l���� }�6��\u0003@&]� endstream endobj 6 0 obj > endobj 7 0 obj > endobj 8 0 obj [ 9 0 R] endobj 9 0 obj endobj 10 0 obj > endobj 11 0 obj > endobj 12 0 obj > endobj 13 0 obj > endobj 14 0 obj [ 15 0 R] endobj 15 0 obj endobj 16 0 obj > endobj 17 0 obj > endobj 18 0 obj > endobj 19 0 obj > endobj 20 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 21 0 R/Group >/Tabs/S/StructParents 1>> endobj 21 0 obj > stream x���[�%�\u0011��\u0007�;���`�J�+ sn&&�\u0018/�a�C\b�!�\u000eN\u001e���R_N���H%\u0005c�N���HU]�����ߟ�\u001c(��O�x;Y�7S�����������������O�������L�ӧ�t9O\u001f���O���� �_HE�\u0018��7��\u0014Z;�D3���5�\\�?O\\ >���2}��7��󷟾ZuO���>�̔��?gqM����q �*?}���I�\u000f�!��Ǡ�o�����5�9���/������TS�T �+;��V�\u0006�/\u001f����!��ܥ�W�0�/\u001f��\u0010\"�����\u0019$� ��� �0D�!4���^\b�\u0014�!���~�d�M�Ew�����_����vyZ�铿_�/��m\u001eMU���|�[ \u0017Gӈ����h:�0���\u0000\u0013�) �z\u001ag\u001f�=�=�{*�\"��\b�$�Rf�hwf��\u0019�`UWY�g&����P�LL=\u0007Յd��\u001e ��*�� MHag���g��\u001c���TK�\u001f�\u0019>�V\u001a�F\u0004ʴr;�'��Rn0���ҍ3�~e��\u001b9��PU�\u001bGA\b��\u0015� S��@��\bP�@�\u0001��S�`Շ[��U��re�¢�ż����_6!�k�a�y\u0000��.��)g�]='.� ���a�y�\u0014��'���\u0000b�֘/�u�I#�A�D6!c\"K\u0017��RM���D6�n& b&b�9� \\���2 0\u0011�B�|�|h�����ض8�9 �n�2� �1\u0011Ռ�&T���Ȇ��DA�DL�ˇ\u0018�蒥ڋ0�D| ����ԇ3\u0002�;Y��I\u0010�(%$��NH[a�\u0017TU�����ݔ\u0014Ŕ��� �!\u001a�\u001e��\u0001J�S��\u001e�����Qly��s5�RLʝkwL��\u0014�� U�~L�6vcR\u0014c\u0012S���\u0000Uު�\u0000&�)4�.�o�ѿ{${z�`�����,��G��;Osh�l��#���GI�GL}IY$�U�\u0007��O��|�/#�����\u001cd/f�GWU\u001e� \b�\u001c��\u001c��/�#�tU�\u0011\u000ebS��n���X�������'�b\u0006�Z\u0001������X�AH\u0003 ���\u001bB9\u0003�깛\u0004B2�#Y�#\u0010�����\"'��n�$e_��܀�& \u001eF��\u0016��\u0018\u0012h��j�\u00011Zw\u00141z��������s\u0018-@�U�\u0005=@>|\u0012�V�Ս���z�\u0007�p�\\ �D�R�A\u001fUڂꝻ����9\u0018� ��\u0014�\u000e���������\u0003��'Q\u000ffvc�������\u0010�R�A����\u0006e^\u0011n�\u0003\u0002\u0018h�F����\u0004-�\u001a&��\u000f\u0004\u001b�1\u001ci��h\u001d��� �\\\u0013�Ý+�y���NJ5��~�\u0012��\u0015�]C�\u001fk\u0010�V�;�'�\u001a&�6\u0010WԵ\u0007��O�s\u001f�p*�u�Ч��k�;- n�& ܑ(_m�n����~i4�U���������{\u0001L��'�tL�I4⿺�P|�\u0003�\u001e�������i���L�s�锁�iԱ\u001f����L>\u0007�\\�Z�#��&�\u0018\\\u00024�-�ێ3���ةH��\u0006��\u0011��_s���\u0014�L�;d-G��&z\u0018�6��nȒ7_3��A 1B��\u0001F���$�:�΃\u0019-e-\u0013\u001cc-\u001b�ug\u001c\u0006��M\b��%o�f�s\u0003.e��\u001eC�H�5�����s�FV�Bm\\ڑ+C���j\u001f �P\u001b\u000f��%o�f�s:��t=\u001dG���$��1��E��(n�6�2z�Ƴ���?����u�\u0014%o�f�sHs�Q��Fz��$:\u001f�x8�\u000f%P՟Ӕ2�1qg&^\u001a����D,��M�j&�t���]*0�R�'����f�p�{\\Q�\u0015�U\u001b0����K��ƛ\u0015`��ڀU�7�r\b��/���֟\\���j6��ۥ��Ur�\u001b�}Ր��0k\u001b�:�@_5%���0���w���j�z�~���MA�t\u001a6e�e+������\\�'i��{�!�v������\u0003Ru�~:����\u001e �{�w��?���\u0003a�\u0007�M�q�H>|�Q�|q�5x�]�/y�n\u001e& 4^�\u000fk\u0019��v�97��˫���\u0001\bbS��f&V�_��?��e��#�T �7S3���\u0010-6tS�I4:P�Ӟ�-C\u000f��3��V�`��Gs����;\u0017���h�\u001b��|����7��5�I�'�xT��9\u001ez�\u00057�~x~����&e�D�l�[83��p�����yBt�D�\u0002;�g}��d��&��ߧ�bO�\u0010��~��y��ӒJ\u001f��\u001f�wqf��\u0016Q�\u0012� ��s��?�h{��%%O�%���B)-�\u000f-e�W��*`P�]d���ȦP׈�# ���}�B��� 9�(dSP��f��\u0010�m�\u00142G!\u0007�\u001a���K�nX����Ο���γ;�P~�Be1\u0014*��X�B�8�8���2���q.��6\u0018 J\u0017*��P���T���B��K� -�B�X����\u0014�Be1\u0014*:��U\\J�(�U� �\u0006.D\u0015�t�B!�n^ �P\b\u00077�� ���j(��)=��l(=�\u001a !Rp�\u0011!��^ �\u0010���o �?8{1\u0014B�\u0004������������&rRd݅VC!\u0014�\u0002(�̃\u0010�\u0005[\b-�B�G�15�\u0010\u0016B��\u0010��;5�0*S\b-�B\b�¦�!Z(�\u0016C!DkSh �pp�b(��o;�&(��\u001a��M��l\u001b\\���P\b���t6-饳WC!�R�����٫�\u0010��v�5�t�j(�L\u00148\u001b����P\b�i;\u001b��CbB�� a�y���\b#U�Bh1\u0014B\u0011�i y�~��b(��S>��FД ��P\b�I7���_!�\u0018 !��6� \u001d��\u0018 !\u0002�x\u0010zXi�{\u000f�^ �\u0010���6�y,��\u001a��!N::�aD�e*��\u001a !2��\\(��\u001a !�%�\u0014\"\u0016*��\u001a !���� mj g��B�x��l����q5\u0014B�L�7F\u0004�C� �\u0006.�M�7FD;��w��b(�\b�lsD�C�\u0010Z �\u0010�Ql��R�+�\u0016C!D�d�BhJg��B\bA�l�\u0007g/�B�Lmgk88{1\u0014BZ��M4\u0014 �Z \\��(z�\u0018Q��A� Y %g��u�Q�u��?\u0015�\u0002� endstream endobj 22 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 23 0 R/Group >/Tabs/S/StructParents 2>> endobj 23 0 obj > stream x���]�$�\u0011��\u000f��Зk��*U� \u000e ��cbb��B.�\\�`/�x�����ԭ��zf��\u0004gs�d�i��*=R״�x}� �L� eh\"2¨ɂ\u0015v����/�v���2��iz{{���O�I~�0\u001dϧ�������^_`��*R8\u0017T�b\u0015/�hQqj���[\u0016� �u����������§��SA����F���wRH���z'�7�\u000f��\u001fr�VFH�hz�P;2\u0012K�ԑ3�J�M/_�KSx�J]fu�=�@x��BeC���>� �\u0016��OR\u0002}�o���?���[#�/�R�u5\u0003�R�wk\u0006�P{k�ٗ�M�F �� ��\u0006n��A�\u001e�))�\u0001\u0007�\u0001T, 0u�݌ �S���6k�o�T�\u0012��j����o��ax,E�~\b2�]k}���\u0019�\u0012�0W�v�\\��\u0000\b�C�8\u001b(\bx� Ϋ��C�j���Yw���I�ɍ��H�5�E�~P2Nu��j&�D=xL�\b|Qz\u0000��!���Y�\u0007\u001eӶ��\u001f�yL[��\u0019U�\u0001z�nE+c�V��\u000e�&��K\u0001��1�\u001b��\u0019�\u0012�P�y��d�r\u001c��t\b�-W'��F�e�� ��&'Z~�]��\u0010�Z��V�2����Wؑ���\u0016�ً�k7{a3{%��x\u0004�,=�^�\u0010j��dՑ��J\u001dI+��\u001apa+p\u0019� �½\u0017n��r?p\u0019����������\u001a�u���\u0013\u0003��\u000e�k�/�or����m��N�\u0000eQy����+j��M�ӻ� 2�\u0014�F�*\u0019�0]цU\u0011���{�+�ԌURmX��E�챨 ��G\u0000h\u001bB��o> �ᷙ��ne\u001d�V�62\u0017/�;Ձnl�^@����؛�r,�y\u0015/��H7v2�ʩ`�����I~9��\u0003\u000e�7�\u001bO�C�\u0010e�~�\u0001���� ��`o��A\u00129c��3҂� �25�Au \u0011��T\b� �u���q�˄�@&�@����� ��L�ha|mh M>\u0013Z\u0003�\u0010�dU\b��eBk \u0013B\u0012T\u0015\u0002�K�\u001aȄ\u0018��N�n�e��%{ dB���&[��1Kv �B�9i��+�\u001dS��\u0018Ȅ8$�W�m��\u0018Ȅ\u0018��*�,�%;\u00062!��j�\u0015�i�d�@&ļTO6p�K�1\u00062!F&c*W\u0004�C>\u0015��T(���\\\u0011o���7\u0011Z\u0003�\u0010#\u0013U��q�fBk \u0013b>r�+\"�~��\u001aȄ\u0018�TU\bU��\u0018Ȅ\u0010\u001a� f��5� q��l �d��LH�z���l\u0006Z1� 1\u001e9C�+��5�w!k ���_��\u0017�9n��\u000f,�\u001cG endstream endobj 24 0 obj >/Font >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 595.32 841.92] /Contents 25 0 R/Group >/Tabs/S",
           "startsAt": "20230208",
           "endsAt": "20261231",
-          "officialOrder": 61
+          "officialOrder": 62
         },
         {
           "title": "開心食堂，每日現做直送",
@@ -10937,7 +10893,7 @@
           "rawText": "開心食堂｜每日現做直送熱便當/必勝客等眾多美食！新鮮販售！ 【開心食堂X必勝客】點我看販售商品 【開心食堂 X 現炸炸物/熱便當/必勝客】點我看販售門市地址",
           "startsAt": "20230208",
           "endsAt": "20261231",
-          "officialOrder": 62
+          "officialOrder": 63
         },
         {
           "title": "寵愛毛孩專區",
@@ -10959,7 +10915,7 @@
           "rawText": "40種貓咪與狗狗熱銷食品用品等你來採購~ 查詢販售門市 【販售品項】 統一寶多福犬餐乾糧2kg-牛肉 售價169元/件 寶多福LOVECAT成貓配方1.5Kg 售價229元/件 汪喵-點心罐80g-鮪魚+綠貽貝 售價32元/件 汪喵-點心罐80g-鮭魚+嫩雞 售價32元/件 汪喵-點心罐80g-雞絲 售價32元/件 汪喵-幼母貓主食罐80g-鮮嫩雞 售價59元/件 汪喵-幼母貓主食罐80g-鱸魚雞 售價59元/件 汪喵-原味嫩雞丁22g 售價88元/件 汪喵-頂級骰子牛17g 售價88元/件 汪喵-爆蛋柳葉魚20g 售價88元/件 汪喵-大尾丁香魚15g 售價88元/件 汪喵-美膚爆毛肉餅 20g 售價88元/件 汪喵-紓壓胺基酸 2g/20包 售價480元/件 汪喵-濕式衛生紙46抽 售價79元/件 汪喵-益生菌礦型豆腐砂6L 售價300元/件 西莎精緻乾糧澳洲牛與香嫩鮭 售價299元/件 寶路成犬牛肉及蔬菜口味400g 售價69元/件 偉嘉乾糧化毛專用配方 售價99元/件 寶路雞肉罐頭400G 售價56元/件 寶路牛肉罐頭400G 售價56元/件 西莎雞肉狗食 售價40元/件 西莎牛肉及肝狗食 售價40元/件 西莎蒔蘿焗烤菲力牛肉 售價40元/件 西莎鄉村嫩燒小羊肉狗食100g 售價40元/件 西莎蒸鮮包成犬牛肉與蔬菜口味 售價30元/件 西莎蒸鮮包-成犬低脂雞肉與蔬菜 售價30元/件 SHEBA金罐鮮湯鮪魚片(湯汁) 售價45元/件 SHEBA鮮饌包鮪魚(魚凍) 70g 售價39元/件 偉嘉妙鮮包-鯖魚及鮭魚 售價25元/件 特級金貓罐(鮪魚+蝦肉+蟹肉) 售價25元/件 銀貓餐罐(鮪魚+吻仔魚) 售價25元/件 犬用Hello起司條 6入 72g 售價130元/件 犬用Hello角切起司塊 110g 售價129元/件 Dr.odin雞腿(寵食) 售價39元/件 和風寵物圓型棒棒糖(煙燻雞肉) 售價39元/件 和風寵物心型棒棒糖(原味雞肉) 售價39元/件 TEMPTATIONS貓餡餅火烤嫩雞口味 售價119元/件 西莎點心低脂雞胸培根切片口味 售價119元/件 貓倍麗小鮮肉泥鮮魚雙拼口味 售價95元/件 巨美瞬吸寵物尿墊-M號 售價149元/件 動物園逗貓棒 售價125元/件 FOFOS網球2粒裝 售價99元/件 注意事項： 商品數量以該門市實際販售數量為準。",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 63
+          "officialOrder": 64
         },
         {
           "title": "安心取件/帳單繳費集點GO",
@@ -10983,7 +10939,7 @@
           "rawText": "●活動期間：2026/11/11-12/22，兌換至2026/12/25 23:59止，點數於2026/11/11上午11點起開始兌換。 ●此活動為uniopen會員限定，結帳需報會員手機號碼或刷讀會員條碼；點數請上OPENPOINT APP【小7集點卡】活動頁面查詢，除外：X-STORE、央大智能、智FUN機、行動隨時取、Fresh線上點餐APP等不列入贈點活動範圍，如有異動依照官網公告為準。 ●活動機制：活動類別不含票務、儲值、國稅(地價稅有納入活動)、ibon自助結帳之繳費、買家未取退回，賣家取回的包裹，當次交易報uniopen會員電話，每筆贈1點活動點數(信用卡每筆繳費須達100元(含))，凡當次繳費含地價稅每筆再加贈4點活動點數。 ●集滿5點「安心取件帳單繳費集點GO」電子點數，可於OPENPOINT APP 小7集點卡【安心取件帳單繳費集點GO】兌換【(聯肖)盲盒玩偶吊飾(隨機款項)】抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽1,000名。 ●集滿10點「安心取件帳單繳費集點GO」電子點數，可於OPENPOINT APP 小7集點卡【安心取件帳單繳費集點GO】兌換【iphone 18 pro 256G (不限色)】抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽30名。 ●集滿10點「安心取件帳單繳費集點GO」電子點數，可於OPENPOINT APP 小7集點卡【安心取件帳單繳費集點GO】兌換【小金豆1公克】抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽30名。 ●集滿5點「安心取件帳單繳費集點GO」電子點數，可於OPENPOINT APP 小7集點卡【安心取件帳單繳費集點GO】免費換【(1串)UD新柔感抽衛(8包)】乙串(限量20,000組，每會員限兌換2組)。 ●集滿30點「安心取件帳單繳費集點GO」電子點數，可於OPENPOINT APP 小7集點卡【安心取件帳單繳費集點GO】免費換【 (兌換至11/28止)ibon票券-2026夢想音樂節_12/5搖滾區門票】乙張(限量500組，每會員限兌換2組) ●數量有限，兌完為止，品項兌換完畢自動下架，不另公告。兌換券僅限於7-ELEVEN門市使用(不含X-STORE、央大智能、智FUN機、行動隨時取、Fresh線上點餐APP等特殊門市)。 ●7-ELEVEN商品兌換券，兌換期限至2026/12/25 23:59止，本券逾期未使用視為自動放棄兌換，恕不接受退還、返點、折抵現金或兌換商品。 ●(兌換至11/28止)ibon票券- 2026夢想音樂節_12/5搖滾區門票，兌換期限至2026/11/28 23:59止，本券逾期未使用視為自動放棄兌換，恕不接受退還、返點、折抵現金或兌換商品。 ●會員好禮抽於2027/1/18抽出中獎者，中獎名單預計於2027/1/22公告於7-ELEVEN官網。請中獎者於官網中獎公告處下載兌獎文件，並於2027/2/18前寄回兌獎相關證明文件；活動獎項預計於2027/3/8前依中獎者回函資料寄出中獎獎項。中獎者如因兌獎相關證明文件文件(包含但不限於email、地址、電話等)填寫不完整或錯誤或逾期寄回，視為放棄中獎資格，該獎項缺額不遞補。 ●兌換券限兌換指定商品共乙個，不得折抵現金，逾期自動作廢。 ●「安心取件帳單繳費集點GO」電子點數為無償贈與之點數，一經使用即不得要求退還。 ●本券產出後，恕不接受取消、退換，兌換前請審慎確認。優惠兌換一經交易完成，恕無法提供退貨及換貨。 ●本券產出後，請儘速於兌換期間內兌換完畢，遺失或逾期恕不補發。 ●本券兌換條碼一經刷讀完成兌換後，即自動失效無法再次兌換(刷讀後取消交易或退貨，此優惠條碼亦會失效)。 ●如將本券條碼截圖或Line傳送多人使用，而造成台端本人無法兌換，本公司概不負責，亦不補發兌換券。 ●使用ibon兌點列印之紙本兌換券，需為正本方可使用進行兌換，翻拍截圖、影印、無效作廢票券(蓋上作廢章或以任何形式顯示作廢)皆無法兌換使用。 兌換完畢兌換券將由門市回收。 ●客服專線：0800-711-177。 ●統一超商保有隨時終止、取消、變更、暫停本活動與更換商品品項之權利，若有未盡事宜，悉依本公司官網公告相關解釋，並得隨時補充公告之。\" ●「安心取件&帳單繳費集點GO」電子點數可兌換之優惠商品與數量，依OPENPOINT APP 小7集點卡【安心取件帳單繳費集點GO】上架品項為準，數量有限，兌完為止，兌換完畢自動下架，不另公告。 ●電子點數兌換：限使用OPENPOINT APP 「小7集點卡」 及 ibon「小7集點卡」兌換，活動贈品/商品數量依各門市庫存數及可預購數量為準。 ●「安心取件&帳單繳費集點GO」電子點數為無償贈與之點數，一經使用即不得要求退還。 ●購買指定商品取得該集點活動的電子點數後，若原商品要退貨時，電子點數需同時扣回，當原持有的電子點數已兌換為贈品或商品優惠時，應將所兌換之贈品同時交還給門市，再一併進行商品退貨作業。 ●本活動採電子點數集點/兌點，活動結束點數自動失效，不可轉換為其他活動點數或跨活動累計使用，亦不可要求折抵現金或商品。 ●兌換券產出後，恕不接受取消、退換，兌換前請審慎確認。優惠兌換一經交易完成，恕無法提供退貨及換貨。 ●兌換券僅限於7-ELEVEN門市使用(不含X-STORE、智FUN機等特殊門市)。兌換券產出後，請儘速於兌換期間內兌換完畢，遺失或逾期恕不補發。 ●兌換券限兌換指定商品共乙個，不得折抵現金，逾期自動作廢。兌換條碼一經刷讀完成兌換後，即自動失效無法再次兌換(刷讀後取消交易或退貨，此優惠條碼亦會失效)。 ●兌換券逾期未使用視為自動放棄兌換，恕不接受退還、返點、折抵現金或兌換商品。 ●電子點數兌換券使用時須符合該券載明之品牌/商品/口味/規格，並以門市實際商品庫存為準，兌換前請先確認門市是否有足夠商品庫存數量可供兌換。 ●電子點數兌換券不得與其他促銷活動合併使用。 ●統一超商保有隨時終止、取消、變更、暫停本活動與更換商品品項之權利，若有未盡事宜，悉依本公司官網公告相關解釋，並得隨時補充公告之。 ●獎品注意事項： ①(聯肖)盲盒玩偶吊飾(隨機款項) (限量1000名) 參考市價：550元(本活動之獎品悉以實物為準，恕無法挑選顏色) ②iphone 18 pro 256G (限量30名) 參考市價：44,900元(本活動之獎品悉以實物為準，恕無法挑選顏色) ③小金豆1公克(限量30名) 參考市價：5,300元 ④(1串)UD新柔感抽衛(8包) (市價200元) (限量20,000名，每會員限兌換2組) ⑤ibon票券- 2026夢想音樂節_12/5搖滾區門票(限量500名，每會員限兌換2組) 參考市價：2,999元 ●兌換券手順如下: 【ibon機首頁】→【代碼輸入】→【輸入優惠代碼】→【列印繳款單】→【持繳費單至櫃台印出票券領取】→【活動現場憑票至現場票售票處進行劃位(恕不選位)】。 ●2026高雄啤酒音樂節 7/4 搖滾AB區門票(現場憑票至現場票售票處進行劃位(恕不選位)。 ●其他詳細注意事項請見小7集點卡頁面： https://openpointapp.page.link/Tzu4",
           "startsAt": "20261113",
           "endsAt": "20261222",
-          "officialOrder": 64
+          "officialOrder": 65
         },
         {
           "title": "遊戲/電信預付卡儲值 集點GO",
@@ -11007,7 +10963,7 @@
           "rawText": "⚠️活動辦法暨注意事項 ●集點活動期間：2026/10/28-12/28，點數於2026/10/28上午11點起開始兌換，兌換至2026/12/30 23:59止。 ●此活動為uniopen會員限定，結帳需報會員手機號碼或刷讀會員條碼；點數請上OPENPOINT APP【小7集點卡】活動頁面查詢，除外：X-STORE、智FUN機、行動隨時取、Fresh線上點餐APP等不列入贈點活動範圍，如有異動依照官網公告為準。 ●活動機制：購買遊戲點數儲值/電信預付儲值卡，當次交易報uniopen會員電話，結帳金額（不包含i禮讚等所有負項折抵工具之折抵金額，並以發票所載金額為準）滿300元贈1點，每多滿300元再加贈1點（例如：遊戲點數儲值/電信預付儲值卡消費單筆滿888元即贈2點）；如未滿300元，則無贈點。 加碼1：購買中華電信、台灣大哥大、遠傳電信 預付儲值卡5G上網商品，加贈3點(商品零售價格需滿300元以上) 加碼2：購買myCard 5000元，共贈送50點 ●集滿4點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【ibon行動電源租借1小時】兌換碼1組，一次最多可以換5組，不限兌換次數，數量有限，兌完為止。 ●集滿4點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【CHARGESPOT $10 借電券兌換碼】兌換碼1組，一次最多可以換5組，不限兌換次數，數量有限，兌完為止。 ●集滿4點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【實體SIM/eSIM酷遊卡5折折扣碼】兌換碼1組，一次最多可以換5組，不限兌換次數，數量有限，兌完為止(限量1000組)。 ●集滿8點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【遠傳預付卡 上網流量1GB】兌換碼1組，一次最多可以換5組，一個會員活動期間最多兌換5張！！數量有限，兌完為止(限量500組)，於11/11開放兌換。 ●集滿8點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【台灣大哥大5G 1日上網吃到飽】兌換碼1組，一次最多可以換5組，一個會員活動期間最多兌換5張！！數量有限，兌完為止(限量500組)，於11/11開放兌換。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【iPhone 18 Pro Max(256G)】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽6名，備取6名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【iPhone 17 Pro Max (256G)】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽3名，備取3名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【iPhone 17 (256GB)】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽4名，備取4名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【MyCard 10,000元/點卡】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽15名，備取15名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【iPhone17 Pro Max (512G)】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽1名，備取1名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【iPhone Air (512GB)】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽1名，備取1名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【iPad pro 11吋 Wl-Fi版(512GB)】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽4名，備取4名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【小金豆1公克】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽2名，備取2名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【Apple watch series 11鋁金屬46公釐】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽2名，備取2名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【philips星樂視透視海星氣炸鍋】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽10名，備取10名。 ●集滿6點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【中華電信5G上網 35日(840小時)】會員好禮抽 抽獎券1張，一次最多可以換5張，不限兌換次數，換越多中獎機會多更多！共抽10名，備取10名。 ●集滿200點「遊戲/電信預付卡儲值集點GO」電子點數，可於OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】兌換【MOZA R5賽車模擬器】兌換碼1組，一次最多可以換1組，1個會員最多換1張！！數量有限，兌完為止(限量5組)。 ●數量有限，兌完為止，品項兌換完畢自動下架，不另公告。兌換券依照各兌換商品說明為主。 ●7-ELEVEN ibon行動電源兌換券，兌換期限至2026/12/30 23:59止，本券逾期未使用視為自動放棄兌換，恕不接受退還、返點、折抵現金或兌換商品，使用此服務需預先支付預授權金499元。 ●會員好禮抽於2027/1/20抽出中獎者，中獎名單預計於2027/2/3公告於7-ELEVEN官網。請中獎者於官網中獎公告處下載兌獎文件，並於2027/2/19前寄回兌獎相關證明文件；活動獎項預計於2027/3/2前依中獎者回函資料寄出中獎獎項。中獎者如因兌獎相關證明文件(包含但不限於email、地址、電話等)填寫不完整或錯誤或逾期寄回，視為放棄中獎資格，由候補得獎者依序遞補，如仍有缺額則不另遞補。候補得獎者遞補取得中獎資格後，請於2/26前寄回兌獎相關證明文件(如未於期限前寄回完整資料，視同放棄中獎資格)，以利後續獎項配送。 MOZA藍寶堅尼聯名方向盤賽車模擬器，活動獎項預計於2027/1/31前按兌獎文件上之聯繫方式，由廠商聯繫到府進行安裝，圖片為示意圖，依實際裝機為準。 ●兌換券限兌換指定商品，不得折抵現金，逾期自動作廢。 ●「遊戲/電信預付卡儲值集點GO」電子點數為無償贈與之點數，一經使用即不得要求退還。 ●兌換券產出後，恕不接受取消、退換，兌換前請審慎確認。優惠兌換一經交易完成，恕無法提供退貨及換貨。 ●兌換券產出後，請儘速於兌換期間內兌換完畢，遺失或逾期恕不補發。 ●兌換券兌換條碼完成兌換後，即自動失效無法再次兌換(刷讀後取消交易或退貨，此優惠條碼亦會失效)。 ●如將兌換券條碼截圖或Line傳送多人使用，而造成台端本人無法兌換，本公司概不負責，亦不補發兌換券。 ●參加活動者必須遵守活動規範及其他有關規定，如未遵循者，本公司得拒絕其參與或取消其得獎資格，並對於任何破壞本活動行為保留相關權利。 ●本活動如遇其他不可抗力之事由或經本公司業務考量需要者，得順延之；本公司保有取消、終止、修改或暫停、審核參加者參加本活動資格及解釋本活動及獎品等細節之權利。 ●所有參加之uniopen會員視同同意上述公告之內容，包含所有活動內容及贈品內容以及贈點發送方式；如遇贈品缺貨或不可抗力之事由，以致贈品內容變更，統一超商有權變更贈品，改由等值贈品取代之，中獎者不得要求折現、轉讓、轉換、退換、退還。統一超商保留以上活動及獎項內容修改之權利，並有權決定修改、取消、暫停或終止活動及贈送內容。 ●客服專線：0800-711-177。 ●統一超商保有隨時終止、取消、變更、暫停本活動與更換商品品項之權利，若有未盡事宜，悉依本公司官網公告相關解釋，並得隨時補充公告之。 ●「遊戲/電信預付卡儲值集點GO」電子點數可兌換之優惠商品與數量，依OPENPOINT APP 小7集點卡【遊戲/電信預付卡儲值集點GO】上架品項為準，數量有限，兌完為止，兌換完畢自動下架，不另公告。 ●電子點數兌換：限使用OPENPOINT APP 「小7集點卡」 及 ibon「小7集點卡」兌換，活動贈品/商品數量依各門市庫存數及可預購數量為準。 ●購買指定商品取得該集點活動的電子點數後，若原商品要退貨時，電子點數需同時扣回，當原持有的電子點數已兌換為贈品或商品優惠時，應將所兌換之贈品同時交還給門市，再一併進行商品退貨作業。 ●本活動採電子點數集點/兌點，活動結束點數自動失效，不可轉換為其他活動點數或跨活動累計使用，亦不可要求折抵現金或商品。 ●兌換券產出後，恕不接受取消、退換，兌換前請審慎確認。優惠兌換一經交易完成，恕無法提供退貨及換貨。 ●兌換券產出後，請儘速於兌換期間內兌換完畢，遺失或逾期恕不補發。 ●兌換券限兌換指定商品共乙個，不得折抵現金，逾期自動作廢。兌換條碼一經刷讀完成兌換後，即自動失效無法再次兌換(刷讀後取消交易或退貨，此優惠條碼亦會失效)。 ●兌換券逾期未使用視為自動放棄兌換，恕不接受退還、返點、折抵現金或兌換商品。 ●電子點數兌換券使用時須符合該券載明之品牌/商品/口味/規格，並以門市實際商品庫存為準，兌換前請先確認門市是否有足夠商品庫存數量可供兌換。 ●電子點數兌換券不得與其他促銷活動合併使用。 ●統一超商保有隨時終止、取消、變更、暫停本活動與更換商品品項之權利，若有未盡事宜，悉依本公司官網公告相關解釋，並得隨時補充公告之。 ●獎品注意事項： 商品名稱｜說明 1.iPhone 18 Pro Max(256G) (限量6名) 參考市價：49,900元 ｜本活動之獎品悉以實物為準，恕無法挑選顏色 2.iPhone 17 Pro Max (256G) (限量3名) 參考市價：44,900元 ｜本活動之獎品悉以實物為準，恕無法挑選顏色 3.iPhone 17 (256GB) (限量4名) 參考市價：29,900元 ｜本活動之獎品悉以實物為準，恕無法挑選顏色。 4.iPhone17 Pro Max (512G) (限量1名) 參考市價：51,900元 ｜本活動之獎品悉以實物為準，恕無法挑選顏色 5.iPhone Air (512GB) (限量1名) 參考市價：43,900元 ｜本活動之獎品悉以實物為準，恕無法挑選顏色 6.iPad pro 11吋 Wl-Fi版(512GB) (限量4名) 參考市價：39,900元 ｜本活動之獎品悉以實物為準，恕無法挑選顏色 7.小金豆1公克(限量2名) 參考市價：5,499元｜本活動之獎品悉以實物為準，恕無法挑選顏色 8.Apple watch series 11鋁金屬46公釐(限量2名) 參考市價：13,900元 ｜本活動之獎品悉以實物為準，恕無法挑選顏色 9.philips星樂視透視海星氣炸鍋(限量10名) 參考市價：4,990元｜本活動之獎品悉以實物為準，恕無法挑選顏色 10.中華電信5G上網 35日(840小時) (限量10名) 參考市價：3,500元 11.MyCard 10,000元/點卡(限量15名) 參考市價：10,000元 12.ibon 行動電源租借1小時兌換券(數量有限，兌完為止) ibon機台點選【生活服務】→【行動電源租賃】→選擇【付款方式】 (1)手機租借與現金租借：請於租借流程中輸入優惠代碼 (2)icash租借：請於歸還電池後，操作ibon進行餘額歸還時，輸入優惠代碼 ※顧客需預先支付預授權金499元 13.CHARGESPOT $10 借電券兌換碼(數量有限，兌完為止) 兌換碼使用手順：序號兌換借電券手順：【開啟 CHARGESPOT App】→【主畫面右下角頭像】→【優惠券】→【兌換優惠券】→ 欄位輸入序號即可領取 10 元借電券。 或可參考 CHARGESPOT 借電券兌換說明( https://www.charge-spot.tw/post/redeemcoupons )，並依照 CHARGESPOT App 內說明為準。 14.台灣大哥大5G 1日上網吃到飽兌換券(限量500名) (一個會員活動期間最多兌換5張) ※11/11開放兌換，兌換碼使用手順：至台灣大哥大APP兌換，輸入預付卡門號及14位儲值密碼，即完成儲值 15.遠傳預付卡 上網流量1GB (限量500名) (一個會員活動期間最多兌換5張) ※11/11開放兌換，兌換碼使用手順：①手機需為遠傳預付卡用戶→②手機直撥777，聽完歡迎詞後，選擇儲值功能，輸入啟用密碼，再按#鍵→③語音系統將確認新餘額，即完成儲值。 16.MOZA R5賽車模擬器 兌換碼(限量5名) (一個會員最多兌換1次) 兌換碼使用手順： ①至 https://reurl.cc/6X3YOd 填寫兌換券序號&相關兌獎配送資料 ②請兌獎者於兌換連結或官網活動公告處下載兌獎文件，並於2026/12/11前寄回兌獎相關證明文件；活動獎項預計於2027/1/31前按兌獎資料上之聯繫方式，由廠商聯繫到府進行安裝。中獎者如因兌獎相關證明文件文件(包含但不限於email、地址、電話等)填寫不完整或錯誤或逾期寄回，視為放棄中獎資格，恕不接受退還、返點、折抵現金或兌換商品。 ③中獎者如因兌獎相關證明文件文件(包含但不限於email、地址、電話、配送門市名稱等)填寫不完整或錯誤或未於規定時間內完成取貨，視為放棄中獎資格，如仍有缺額，將於12/16前進行第二波登記，10/28-11/30取得序號，不具兌獎資格，詳細兌換辦法將依公告內容為主。 17.實體SIM/eSIM酷遊卡5折折扣碼兌換券(限量1,000名) 兌換碼使用手順： ①eSIM：【ibon機台點選儲值/繳費】→【電信服務】→【eSIM酷遊卡】→【購買eSIM卡】→【確認服務條款】→【選擇國家、方案、數量】→【選擇發票開立方式】→【輸入折扣碼】→【確認購買明細】→【列印繳費單】→【持繳費單至櫃台印出票券領取】 ②實體SIM 酷遊卡：【ibon機台點選儲值/繳費】→【電信服務】→【酷遊出國上網卡】→【確認服務條款】→【掃描卡片卡號】→【選擇國家、方案、數量】→【選擇發票開立方式】→【輸入折扣碼】→【確認購買明細】→【列印繳費單】→【持繳費單至櫃台繳費】 +",
           "startsAt": "20260803",
           "endsAt": "20261228",
-          "officialOrder": 67
+          "officialOrder": 68
         },
         {
           "title": "酷遊卡｜出國旅遊上網卡就近7-ELEVEN安心買，【買一送一】好評再延長！",
@@ -11029,7 +10985,7 @@
           "rawText": "活動期間到7-ELEVEN買出國上網卡 方便、快速、享買一送一優惠！ 出國網卡【買一送一】活動好評再延長！ 👉 現在【實體SIM卡、eSIM 都有買一送一】， 7-ELEVEN限定～ibon輸入折扣碼 HAPPY 再享【95折】！ 👉 現在到 7-ELEVEN ibon 機台就能輕鬆買【酷遊卡 出國網卡】。 💡 實體卡優勢： ①免設定最無腦： 換卡就上網，不用跟複雜的設定介面奮戰。 ②長輩出國神隊友： 直接幫爸媽換好卡，不怕他們在國外斷訊失聯。 ③隨買隨拿超踏實： 全台7-ELEVEN 隨時買，馬上把網卡拿在手上，出發前最安心！ 🛒 優惠怎麼拿？ 💡實體SIM卡買一送一，操作方法超簡單： ①ibon 機台拿卡：在 ibon 機台下方拿取「2 張」酷遊卡實體卡。 ②ibon 機台掃卡：機台掃描卡號「2 張」 > 選擇國家、方案。 ③櫃檯結帳：拿著2張卡＋「2張」繳費單去櫃檯結帳開通。 ⚠️重點提醒⚠️ 必須刷讀「2張」繳費單才能成功開通兩張卡片喔！ ※完成2張繳費單結帳後，才會開通網卡喔！※ 💡 eSIM也享有買一送一優惠！ （限送同規格商品） 熱門國家上網應有盡有～ 📱 全球上網首選，速度穩定，落地秒連上網 🌏 日本、韓國、港澳、泰國、越南、新加坡、馬來西亞、印尼、菲律賓、美國、加拿大、墨西哥、紐澳、法國、德國、義大利、西班牙、英國、捷克、荷蘭、葡萄牙等熱門地區通通有 📲 實體SIM卡立即取卡免等郵寄 🌏 eSIM 無需換卡超便利 ✈️ 180天彈性開通不怕過期 📣 再也不怕忘記買上網卡啦～臨時決定快閃出國，免等郵寄，就近7-ELEVEN ibon馬上買馬上用！省錢又方便💰💰💰一次搞定跟旅伴的出國網路！ ⚠️eSIM適用機型：⚠️ ※注意：裝置支援型號可能因各區域販售而有差異，請自行確認裝置是否可使用eSIM ●用撥號按鍵撥打「*#06#」，如出現 EID 的條碼或文字，表示您的手機支援 eSIM 功能。 ●不支援鎖卡機、平板、電信業者客製機、網路分享器。 【Apple】 iphone 11 或後續更新出產機型（執行 iOS 12.1 或以上版本） ※注意事項：中國大陸銷售的 iPhone 不提供 eSIM。香港和澳門僅部分 iPhone 機型具備 eSIM 功能。 【Google】Pixel 6系列 或後續更新出產之支援eSIM機型 【Samsung】Galaxy Z Flip (SM-F700F) 限台灣販售 【Xiaomi】12T Pro 和 13系列 限全球版/國際版 ※實際販售品項與金額依ibon機台公告為主。 ※詳細活動辦法依富爾特公告為準。 凡參與本活動即視同接受本活動注意事項及相關規定，富爾特保有隨時增刪、調整、暫停或取消活動內容及細節之權利，無須另行通知；富爾特對商品暨活動擁有最終解釋權。 官方帳號LINE ID：@aircoolsim；服務時間：週一～週日 09:00-次日06:00",
           "startsAt": "20260803",
           "endsAt": "20261231",
-          "officialOrder": 69
+          "officialOrder": 70
         },
         {
           "title": "7-ELEVEN 「取後付」服務正式開跑",
@@ -11051,7 +11007,7 @@
           "rawText": "現在取件 👉 免先付款、免準備現金，輕鬆帶走包裹 💨",
           "startsAt": "20250908",
           "endsAt": "20261231",
-          "officialOrder": 70
+          "officialOrder": 71
         },
         {
           "title": "統一發票中獎獎金加碼",
@@ -11077,7 +11033,7 @@
           "rawText": "以中獎統一發票，兌換7-ELEVEN商品加贈中獎金額10%購物金，儲值至零錢包加贈10%購物金，儲值餘額卡/icash2.0/icash Pay電子支付帳戶加贈中獎金額5%！ 兌換商品有菸品、受託代銷商品、行動隨時取商品、開心卡、隨取卡、零錢包則無加贈10%購物金，單筆消費需購足下列金額始享加碼回饋儲值零錢包加贈金，屬活動活動加碼金，不可結清退費。 【中獎發票六獎200元】 兌換商品加贈中獎金額10%：兌換7-ELEVEN商品，可買220元商品 儲值零錢包加贈中獎金額10%：送10%儲值金(=200元獎金，20元活動加碼金) 儲值餘額卡加贈中獎金額5%：送10元儲值金(=210元) 儲值icash2.0/icash Pay電子支付帳戶加贈中獎金額5%：加贈OPEN POINT 10點(價值相當於10元) 【雲端發票專屬獎500元】(需代扣2元印花稅) 兌換商品加贈中獎金額10%：兌換7-ELEVEN商品，可買548元商品 儲值零錢包加贈中獎金額10%：送10%儲值金(=498元獎金，50元活動加碼金) 儲值餘額卡加贈中獎金額5%：送25元儲值金(=523元) 儲值icash2.0/icash Pay電子支付帳戶加贈中獎金額5%：加贈OPEN POINT 25點(價值相當於25元) 【雲端發票專屬獎800元】(需代扣3元印花稅) 兌換商品加贈中獎金額10%：兌換7-ELEVEN商品，可買877元商品 儲值零錢包加贈中獎金額10%：送10%儲值金(=797元獎金，80元活動加碼金) 儲值餘額卡加贈中獎金額5%：送40元儲值金(=837元) 儲值icash2.0/icash Pay電子支付帳戶加贈中獎金額5%：加贈OPEN POINT 40點(價值相當於40元) 【中獎發票五獎1000元】(需代扣4元印花稅) 兌換商品加贈中獎金額10%：兌換7-ELEVEN商品，可買1,096元商品 儲值零錢包加贈中獎金額10%：送10%儲值金(=996元獎金，100元活動加碼金) 儲值餘額卡加贈中獎金額5%：送50元儲值金(=1,046元) 儲值icash2.0/icash Pay電子支付帳戶加贈中獎金額5%：加贈OPEN POINT 50點(價值相當於50元) 【專屬賣場】中獎發票六獎、雲端發票專屬獎500元、800元 ． >>專屬賣場兌換流程 ． >>點選查看影片教學 【中獎發票列印方式查詢】 ． >>uniopen會員載具 ． >>手機條碼 ． >>icash、悠遊卡、一卡通、自然人憑證 ． >>公共事業篇 ． >>跨境電商 注意事項 1.持統一發票第五、六獎，及500元、800元雲端發票專屬獎之中獎發票(需尚在領獎期限內)，可在本公司台灣地區門市兌換等值商品(不找零)，或與其他支付工具併同支付門市商品金額，或兌換等額餘額卡/icash2.0/icash Pay電子支付帳戶/悠遊卡/一卡通/零錢包/開心卡儲值金(不找零)，或兌換等額現金(限09:00~23:00)。 2.五獎(1000元)中獎發票需代扣4元印花稅、800元雲端發票專屬獎需代扣3元印花稅、500元雲端發票專屬獎需代扣2元印花稅，上述金額將於獎金中內進行扣除。 3.活動期間內，發票獎金全額限兌換門市商品/icash2.0、icash Pay 儲值金/餘額卡/零錢包儲值金時，始享有優惠： (1) 兌換門市等值商品時，a.以當筆交易最終結帳金額為準，當筆交易最多可兌換中獎發票獎金加碼10%後之等值商品，中獎發票獎金如需扣稅者，則以稅額扣除前之發票中獎金額加計10%作為加碼之總額，惟兌換商品時，需以扣除稅額後之金額進行(例如您有中200元發票，消費金額超過220元，立折20元；中500元發票，消費金額超過548元，立折50元；中800元發票，消費金額超過877元，立折80元；中1,000元發票，消費金額超過1,096元，立折100元)。 b. 菸品、受託代銷商品、行動隨時取商品、開心卡、隨取卡、零錢包不納入中獎發票兌換門市等值商品加碼活動金額之計算，然菸品、受託代銷商品、行動隨時取商品、開心卡、隨取卡、零錢包仍可作為中獎發票兌換之商品，也就是兌換商品中如有菸品、受託代銷商品、行動隨時取商品、開心卡、隨取卡、零錢包，該筆中獎發票就無法享有加碼。 c.兌換門市等值商品時，請將發票中獎獎金數額一次兌換完畢，發票中獎獎金數額(含加碼後之金額)如有不足者，請搭配門市可接受的支付工具支付餘額。持中獎發票兌換門市等值商品時，恕無法支付代收/代售等不開立發票之商品/服務。中獎發票與其他支付工具合併支付商品金額時，其他支付工具如有優惠活動，中獎發票獎金(含加碼金額)數額不列入該支付工具之滿額贈、滿額折、加贈OPEN POINT點數之優惠活動金額計算。 (2)發票中獎獎金全額儲值零錢包時，可享活動加碼金。六獎發票送20元活動加碼金、500元雲端發票專屬獎送50元活動加碼金、800元雲端發票專屬獎送80元活動加碼金、五獎發票送100元活動加碼金。零錢包適用於本公司台灣地區門市，可支付門市內開立統一發票之商品/服務，恕無法支付代收/代售等不開立發票之商品/服務，活動加碼金不可支付購買香菸，亦不可結清退費。相關零錢包規範請洽官網說明 7-ELEVEN 零錢包 。 (3)發票中獎獎金全額儲值餘額卡時，可享餘額卡加碼儲值金。六獎發票送10元儲值金、500元雲端發票專屬獎送25元儲值金、800元雲端發票專屬獎送40元儲值金、五獎發票送50元儲值金。餘額卡適用於本公司台灣地區門市，可支付門市內開立統一發票之商品/服務，恕無法支付代收/代售等不開立發票之商品/服務、不可兌換現金及依法不提供使用餘額卡購買菸品之服務。 (4)中獎發票獎金全額儲值icash2.0/icash Pay電子支付帳戶時，當筆加贈OPEN POINT點數。200元六獎發票送10點、500元雲端發票專屬獎送25點、800元雲端發票專屬獎送40點、1,000元五獎發票送50點。 4.中獎發票兌獎相關問題，請洽財金客服(02)412-8282。餘額卡相關問題，請洽餘額卡客服0800-886-711。 icash2.0/icash Pay電子支付帳戶相關問題，請洽愛金卡客服0800-233-888。悠遊卡相關問題，請洽悠遊卡客服(02)412-8880。一卡通相關問題，請洽一卡通客服(07)791-2000。零錢包問題請洽OPENPOINT APP客服0800-711-177。本公司保留隨時終止、取消、變更活動與換贈品之權利，本活動若有任何變動(包含但不限於活動期間、活動內容等)，悉依本公司相關規定或解釋辦理，若有其他未盡事宜者亦同。參加本活動即表示同意接受本活動條款。如有調整，本公司將於門市張貼POP方式進行公告，且本活動不得與門市其他優惠同時併行。",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 71
+          "officialOrder": 72
         },
         {
           "title": "支付工具優惠活動",
@@ -11099,7 +11055,7 @@
           "rawText": "7-ELEVEN支援不同支付工具，提供您更多元便利的支付管道！；官方活動詳情：全部活動 全部支付工具 信用卡 銀聯卡 國外卡；官方頁額滿狀態：12月名額已額滿",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 72
+          "officialOrder": 73
         },
         {
           "title": "OPENPOINT點數聰明折抵！",
@@ -11122,7 +11078,7 @@
           "rawText": "OPENPOINT點數於7-ELEVEN門市櫃台水費、電費、瓦斯費、一般消費點點都能立即聰明折抵，1點折抵1元超便利！",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 73
+          "officialOrder": 74
         },
         {
           "title": "OPENPOINT點數加贈活動說明",
@@ -11149,7 +11105,7 @@
           "rawText": "【注意事項】 1.活動期間會員只需報手機號碼、結帳時出示會員條碼，或以已綁定會員之icash2.0二代卡(含聯名卡)或OPEN錢包(含icash Pay)單筆全額支付活動指定品項，即可享OPENPOINT點數加贈，加贈點數計算方式與入點時間，依活動辦法公告說明為準(注意：插卡式icash(一代卡)恕不享上述活動優惠)。 2.交易後如消費者執行退貨，贈點機會一經使用無法恢復，且系統即自動將該筆交易贈送之點數回收(含消費基本點及活動加贈點)，若點數不足者將扣除相對應金額。 3.點數加贈活動不適用隨取卡、咖啡卡、商品卡、提貨卡、雲端開心卡、零錢包、點數折抵、商品兌換券、折價券、行動隨時取兌杯、i禮贈、退空瓶、自帶杯折扣及其他支付PAY(工具)的折抵金。 4.各檔期活動贈送的OPENPOINT點數皆有使用之期限，當期限屆滿時，未使用的點數將於到期當日23:59自動失效，失效的點數恕不提供展延服務。合作特約機構門市之累積與兌換點數活動方式以現場公告為準，不另行通知。另OPENPOINT 1點折抵1元，折抵時將從即將到期之OPENPOINT優先進行折抵。 5.各檔期點數加贈活動僅限統一超商門市交易(不含X-STORE及特殊店)，i預購/i划算/外送服務/行動隨時取/7-ELEVEN線上購物中心/智FUN機均不列入活動範圍。 6.會員贈點及消費記錄由統一超商系統紀錄為主；詳細活動辦法依本公司公告為主。您參與各檔期點數加贈活動，即已知悉並接受該活動注意事項及相關規定，您亦明白防疫優先，若因活動造成人潮聚集、或有其他不符合防疫原則的情形發生，本公司有可隨時修正、暫停或終止活動之權利，若有未盡事宜，將依本公司之相關公告辦理；本公司保留最終解釋及決定權利。",
           "startsAt": "20230202",
           "endsAt": "20261231",
-          "officialOrder": 74
+          "officialOrder": 75
         },
         {
           "title": "OPEN iECO循環杯服務",
@@ -11173,7 +11129,7 @@
           "rawText": "OPEN iECO循環杯租借服務新上線！歡迎使用循環杯服務 一起i循環，永續愛地球！ 【OPEN iECO循環杯租借歸還流程】 登記借杯： 加入uniopen會員，進入首頁【服務】→【循環杯】→【登記借杯】，完成借杯流程，產生【兌換條碼】。 租借費用：循環杯租杯預付款項50元，於7個日曆天至指定地點完成歸還，該筆預付款項將於7-10個日曆天內退還至您支付該筆金額所使用之行動支付或電子支付帳戶（如您以行動支付或電子支付帳戶綁定信用卡交易者，將退還至您所綁定之信用卡帳單）。 兌換取杯： 【兌換條碼】→門市刷讀取杯。 還杯作業： 【還杯前清空杯內飲品】→進入OPENPOINT首頁【服務】→ 【循環杯】→【還杯】→ 選擇【還杯機還杯】或【櫃台還杯】。 櫃台還杯 : 【掃碼還杯】還杯條碼門市刷讀→【歸還杯子給店員】→完成還杯。 還杯機還杯 : 【掃碼還杯】至還杯機台掃描處掃描識別碼 →【投入杯蓋】→ 【掃描循環杯杯身QRCODE】→【機台還杯孔投杯】→ 完成還杯。 【補充&注意事項】 1.經行政院環境部審查符合「循環(外借)杯良好服務指引」。統一超商為第一家通過「循環（外借）杯良好服務指引」申請核可的企業。符合6大面向規範：材質及標示、借用及歸還、清洗、檢驗、環保理念溝通、良好服務標誌等。 2.委由專業清洗廠進行循環杯清洗作業流程。 3.【OPEN iECO循環杯: PP材質、耐熱120度c】 4.【OPEN iECO循環杯】租借服務限指定門市提供，還杯不限原借杯門市歸還。 循環杯清洗作業流程說明~請點我 OPEN iECO循環杯租借服務限指定門市~請點我 循環杯相關檢驗報告~請點我",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 75
+          "officialOrder": 76
         },
         {
           "title": "數網快收-單次滿50件免費到府收件",
@@ -11195,7 +11151,7 @@
           "rawText": "快收便線上申請達50件即可免費到府收件，免加收服務手續費~",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 76
+          "officialOrder": 77
         },
         {
           "title": "賣貨便上線",
@@ -11217,7 +11173,7 @@
           "rawText": "全新服務平台，整合個人賣場的上架、發貨、收款。買家可以在超商取貨付款，快速又便利~；官方活動詳情：公告事項 【停航公告】因天候影響，2026/12/16至2026/12/23期間，本島往返澎湖航班正常、本島往返金門航班12/20停航、本島往返馬祖航班12/16-12/20停航。停航期間暫停交貨便寄件及取件服務，後續將視天候狀況滾動調整並更新公告，造成不便敬請見諒。其餘離島地區將依實際航班情形彈性調整配送時間。 【重要法規】為防治動物傳染病，境外動物或動物產品等應施檢疫物輸入我國，應符合動物傳染病防治條例等規定，並依規定申請檢疫。擅自輸入應施檢疫物者最高可處7年以下有期徒刑，得併科新臺幣300萬元以下罰金。未依規定申請檢疫者，將課以新臺幣100萬元以下罰鍰，並得按次處罰。 最新消息 幫助中心 功能教學 用戶中心 全方位物流支援 賣貨便提供透明、流暢的物流方案。凡具備賣家資格即可免費申請，從門市交寄到大宗寄倉，所有物流需求「一站搞定」！同時提供買家安心、有保障的退貨管道，讓交易無後顧之憂。 賣家適用 常溫/冷凍 個人門市交寄 大宗寄倉 賣家專區 | 寄件超省力 多元寄件： 支援門市寄件(C2C)與大宗寄倉(B2C) 包裝規範： 完整規範避免包裹受損 逆物流方案： 未取包裹取回作業 了解賣家寄件流程 買家適用 流程全解 進度透明 退貨指南 | 買賣雙方必讀 B2C 退貨申請： 買家線上輕鬆啟動退貨 C2C 協議機制： 雙方合意，退貨更有保障 狀態追蹤： 即時掌握退貨路徑，安心有感 查看完整退貨流程 手機也能輕鬆出貨、看貨態 國民經濟生活圈 常溫食品 居家生活 服飾配件 美妝保健 母嬰優選 萌寵好物 家常料理 麵點滋味 海鮮肉品 甜品烘培 防颱防災 樂齡照護 看更多 賣貨便社群 e 學院 賣家故事 功能教學 想開店接單卻苦無客源? 打了廣告客戶卻不上門? 一人接單耗時費力? 賣貨便透過專訪多位賣家，分享如何經營社群帶入客源， 運用賣貨便各項整單接單工具，讓作業省時省力，幫助每位賣家都能輕鬆踏出成功創業路 祥濱辦桌：傳統辦桌文化擁抱電商，重要的是透過電商讓辦桌味道走得更遠 民國75年在高雄市林園成立祥濱海鮮餐廳，擴大服務至全省各地，至今已有破萬場的外燴服務實戰經驗。為滿足消費者，積極發展真空冷凍食品，食材同辦桌1：1的比例！ 閱讀更多 疫情前創業、解封後重來，「豆林午茶時光」走出屬於自己的品牌路! 相較於一般甜點品牌只強調產品口味，豆林在味覺之外也更重視整體品牌定位在精品甜點，希望讓消費者從走進店裡的那一刻開始，就能感受到豆林所傳遞的溫度質感。 閱讀更多 不只賣魚丸，更想讓人看見花蓮漁港 林家賢接班打造林記魚丸新樣貌 當一個在地產業逐漸被年輕人遺忘，下一代能不能讓更多人認識花蓮漁港？答案，是從實體走向網路，再從「魚丸」走向「文化」。對第三代負責人林家賢而言，這不只是家族生意 閱讀更多 看更多賣家成功案例 賣貨便YT頻道 看更多頻道影片分享 新手教學，開店超級簡單 賣貨便 · 四步驟輕鬆上架 加入會員 選擇賣場 檢視賣場 一鍵分享 Step1 加入會員 成為賣家第一步，馬上行動 註冊 會員 填寫手機、生日、密碼快速註冊 填寫賣貨便會員資料 個人資料管理>填寫姓名、同意條款、mail驗證 綁定銀行帳戶 綁定銀行帳戶>帳戶資料管理>填寫銀行帳戶、電子發票設定 Step2 選擇賣場 設定賣場資料及上架商品 設定賣場 一般賣場 – 詳細的圖文賣場 快速結帳 – 談妥交易快速開立 便利自填單 – 團購首選自行填寫 訂單匯入 – 外部接單代客下單 上架商品 商品、介紹、款式、數量、定價設定運費及付款配送方式 Step3 檢視賣場 確認上架訊息設定 檢視賣場 確認上架訊息設定 Step4 一鍵分享 社團、粉絲團、好友群組 一鍵分享賣場 Facebook社團、粉絲團、直播、LINE群組、Telegram群組快速輕鬆分享 賣貨便・功能特色 四大優勢，社群買賣結帳更安心！ 直覺設計，開立賣場最容易 一目瞭然的商品管理、庫存系統 綁定會員，經認證風險低 開立賣場，無上限 支援桌機及手機使用 企業級標準的 SSL 安全憑證服務 買家下單容易，購物體驗佳 簡易操作，贏得更多訂單機會 系統自動發信通知買賣訊息 提供買家訂單管理查詢 包裹到店2次領取簡訊提醒 出貨串聯App，一鍵列印高效率 整筆列印出貨，省時省力 寄件運費60元(離島費用依官網公告) 賣家寄件不須先代墊運費(訂單58元以上) 串聯OPEN POINT APP，一鍵列印寄件服務單 寄取件貨態清楚追蹤 收款快速，每筆帳務清楚條列 每週2結自動撥款，賣家資金運用有彈性 超商貨款代收最安心 每週兩結，最快3個工作日收款 帳務狀態明細、報表匯出，方便管理 免費開啟你第一個賣場 你賣貨我買單大比拼 了解更多",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 77
+          "officialOrder": 78
         },
         {
           "title": "2026年ibon票券優惠",
@@ -11243,7 +11199,7 @@
           "rawText": "ibon票券最新優惠在這裡！憑2026年度ibon票券可享CITY CAFE、CITY PEARL等多項優惠，千萬別錯過！ 優惠說明： 憑單張【2026年販售之ibon票券存根聯】即可享有下列優惠「各」一次 每券限兌換一次，影印無效 ·Mister Donut 買現做飲品送蜜糖波堤 (現做飲品不包含罐裝飲品，優惠商品限贈蜜糖波堤，可補價差換購價高商品。限Mister Donut門市兌換，7-ELEVEN門市內販售之甜甜圈不適用。) ·統一夢時代購物中心摩天輪 2人同行1人免費優惠 (每次僅限購買一組，亦不得與其他優惠活動併用。僅限購買摩天輪票價150元使用，出票方式依現場公告為準。) ·COLD STONE 小杯經典冰淇淋優惠價99元 (活動限優惠一客，不含脆餅。限酷聖石直營門市兌換。) ·21風味館 21品牌日享香草烤雞、香草烤半雞單日限定優惠 (21品牌日(每月1、11、21、31日)享香草烤雞、香草烤半雞單日限定優惠。優惠依官網及門市公告為主。) ibon機台購取票每筆贈送一筆商品優惠券，兌換享下列7-ELEVEN門市商品折扣(2026/04/01-2026/06/30) 此區折扣優惠須於7-ELEVEN門市使用。每券限兌換一次，影印無效。 ·COLD STONE 3oz冰淇淋89元品項/酷聖霜59元品項 同價位買1送1 ·特大杯思樂冰 45元指定品項(可口可樂/果漾蘋果風味蘇打) 買1送1 ·雪淋霜49元品項 買1送1 (口味依門市販售為準) ·CITY CAFE 厚乳拿鐵-特大杯(熱/冰)、CITY CAFE濃萃美式-特大杯(熱/冰) 同品項買1送1 ·CITY PRIMA大杯馥芮白(熱/冰) 第2杯5折 ·CITY PEARL珍珠焙火烏龍奶茶(熱/冰) 第2杯5折 * CITY CAFE / CITY PEARL / CITY PRIMA系列優惠，提供自帶杯飲料優惠5元。 注意事項： ibon票券存根聯每券限兌換一次Mister Donut/21風味館/COLD STONE/統一夢時代優惠，票券須為正本方享有優惠，影印、無效作廢票券 (蓋上作廢章或以任何形式顯示作廢)及其他各式ibon購票證明 (例如：小白單或購票信封…等非正本票券)無法享有優惠。 7-ELEVEN/Mister Donut/21風味館/COLD STONE/統一夢時代保留活動變更之權利。 ibon機台購取票之商品優惠券，若於領取票券時存入uniopen會員，則需在OPENPOINT APP中開啟條碼兌換。 為提升更優質優惠服務，提醒您：自2026年1月1日起，歡迎依2026年優惠兌換辦法兌換優惠服務，詳細優惠注意事項請詳閱說明。 詳情優惠請上ibon售票系統網站 https://ticket.ibon.com.tw/NewsInfo/Details/2368",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 78
+          "officialOrder": 79
         },
         {
           "title": "OPEN CHARGE 服務門市查詢",
@@ -11265,7 +11221,7 @@
           "rawText": "電動車隨時隨地優雅出行、便利快速的充電好鄰居！ 充電門市據點： 桃園｜江園門市(120kw)｜地址：桃園市大園區中正東路三段620號 新竹｜騰達門市(7kw) ｜地址：新竹縣橫山鄉中豐路二段211號【維護中】 新竹｜冠亨門市(120kw)｜地址：新竹市北區南寮里東大路四段123號 苗栗｜東館門市(180kw)｜地址：苗栗縣公館鄉71之1號 1樓 台中｜建日門市(120kw)｜地址：台中市烏日區建國路419號 台中｜成功嶺門市(120kw)｜地址：台中市烏日區榮和路230號 南投｜竹秀門市(120kw)｜地址：南投縣竹山鎮集山路二段58號 雲林｜保庄門市(120kw)｜地址：雲林縣斗六市明德北路三段285號 台南｜亞萬門市(120kw)｜地址：台南市安平區永華路二段812號1樓 高雄｜得富門市(120kw)｜地址：高雄市仁武區八卦里八德西路246號 台東｜卑南門市(180kw)｜地址：台東縣台東市南榮里更生路1267號 屏東｜欣昌隆門市(180kw)｜地址：屏東縣佳冬鄉昌隆村大豐路680號 更多據點即將啟用，敬請期待！",
           "startsAt": "20170913",
           "endsAt": "20261231",
-          "officialOrder": 79
+          "officialOrder": 80
         },
         {
           "title": "OPEN錢包綁 中信銀行｜7-ELEVEN 回饋",
@@ -11328,7 +11284,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://cardpromote.taipeifubon.com.tw/promotion/Detail?sn=D000040",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 momo卡12月店內活動 2026.12.10~2026.12.31 分期最高回饋1,800 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 J卡LINE Pay優惠 2026.12.01~2026.12.15 【已額滿】指定通路消費享5%回饋",
+          "rawText": "支付工具：OPEN錢包綁 富邦銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋20萬點) (12月名額已額滿)；官方活動詳情：回上頁 回上頁 OPEN錢包消費享10% 統一集團指定通路消費享10%回饋 2026/07/01~2026/12/31 OPEN錢包綁定富邦信用卡，單筆消費滿200元享10%OPENPOINT回饋。 OPEN錢包優惠說明 (7-11.com.tw) 注意事項 1.活動期間：2026/7/1 00:00起至2026/12/31 23:59；每OPEN錢包帳號每月回饋上限50點，每月總回饋上限20萬點，若回饋點數贈完，則當月回饋加碼活動即提前結束，活動額滿公告以OPENPOINT APP或OPEN錢包活動網頁公告為準。 2.本活動限透過OPENPOINT APP中之『OPEN錢包』綁定富邦信用卡至統一集團指定通路，如：統一超商門市、行動隨時取線上、公益捐線上、i預購線上、i划算線上、博客來等通路消費。 3.單筆結帳金額扣除OPENPOINT點數折抵之金額後，須以OPEN錢包綁定富邦信用卡支付全額且不得與其他付款方式合併計算。電子票證消費、第三方支付APP不適用。 4.本活動不列入消費金額計算:購買雲端開心卡、隨取卡及統一超商公告不適用之品項，包含：菸品、濾嘴、代收代付(例如：雙北垃圾袋、環保兩用袋、郵票、電話卡等)及受託代銷類商品(例如：遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、21世紀複合店等)，不列入活動消費金額計算，餘不適用品項依各通路現場及依OPEN錢包官網公告為準。 5.符合活動資格之點數將於消費確認後匯入消費卡片所綁定之OPENPOINT APP帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 6.台北富邦銀行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 7.本活動以實際刷卡之消費總金額達消費門檻，始具獲贈資格。若付款失敗、訂單取消、退貨，該筆訂單不列入回饋範圍，本行保留取消或追回回饋之權利。 8.除法律或法令另有規定外，台北富邦銀行與統一超商保留隨時於網站上公告變更、修改或終止本活動之權利。 你可能也喜歡 momo卡12月店內活動 2026.12.10~2026.12.31 分期最高回饋1,800 3C家電滿額回饋 2026.12.01~2026.12.31 指定3C家電分期滿額最高送3500元 Honda分期送好禮 2026.12.01~2027.02.20 保養維修分期滿額送好禮",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 41
@@ -11779,7 +11735,7 @@
       "logo": "/logos/taiwan-pay.png",
       "color": "#b22637",
       "focus": "台灣 Pay、TWQR 與銀行合作通路回饋。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "【台灣行動支付APP】手機門號就是帳號，「號」運連連抽 888！",
@@ -12685,28 +12641,6 @@
           "officialOrder": 40
         },
         {
-          "title": "三峽 X 八里攜手趴趴走 揪用台灣Pay享20%大回饋",
-          "category": "金融／綁卡回饋",
-          "stores": [
-            "官方支付服務"
-          ],
-          "paymentMethods": [
-            "台灣 Pay"
-          ],
-          "audience": "not-stated",
-          "rate": 0.2,
-          "cap": 1000,
-          "rewardLabel": "最高 20%／上限 1,000 點／元",
-          "status": "2026/06/16–2026/12/15",
-          "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712153043",
-          "image": "",
-          "rawText": "2026年06月16日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年6月16日起至115年12月15日止。\n 活動地點：三峽老街商圈及八里渡船頭商圈指定店家。(參與本活動之店家據點詳彰化銀行官網，惟用戶於實際交易時，仍應以該活動店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣 Pay」QR Code掃碼支付成功者，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，活動期間每一金融卡號/帳戶最高回饋以1,000元為限，本活動回饋總金額上限50萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 三峽 X 八里攜手趴趴走_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 三峽八里攜手趴趴走揪用台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
-          "startsAt": "20260616",
-          "endsAt": "20261215",
-          "publishedAt": "",
-          "officialOrder": 41
-        },
-        {
           "title": "清涼一夏．台灣PAY喝小仁泉享20%回饋！",
           "category": "金融／綁卡回饋",
           "stores": [
@@ -12726,7 +12660,7 @@
           "startsAt": "20260615",
           "endsAt": "20270630",
           "publishedAt": "",
-          "officialOrder": 42
+          "officialOrder": 41
         },
         {
           "title": "Focus百貨放鬆購 台灣Pay享20%回饋",
@@ -12748,7 +12682,7 @@
           "startsAt": "20260605",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 43
+          "officialOrder": 42
         },
         {
           "title": "微風集團【TWQR限定5%超回饋】",
@@ -12770,7 +12704,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 44
+          "officialOrder": 43
         },
         {
           "title": "TWQR今夜留給我，高雄兩大夜市消費最高享15%回饋",
@@ -12792,7 +12726,7 @@
           "startsAt": "20260501",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 45
+          "officialOrder": 44
         },
         {
           "title": "十大商圈掃全支付TWQR單筆不限金額享10%回饋",
@@ -12814,7 +12748,7 @@
           "startsAt": "20260415",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 46
+          "officialOrder": 45
         },
         {
           "title": "長春商圈X台灣Pay消費20%回饋",
@@ -12836,7 +12770,7 @@
           "startsAt": "20260316",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 47
+          "officialOrder": 46
         },
         {
           "title": "來逛樂華夜市樂享10%回饋",
@@ -12858,7 +12792,7 @@
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 48
+          "officialOrder": 47
         },
         {
           "title": "漫遊苗栗南庄老街，台灣Pay給你20%驚喜回饋！",
@@ -12880,7 +12814,7 @@
           "startsAt": "20260119",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 49
+          "officialOrder": 48
         },
         {
           "title": "筆筆台灣Pay 消費享1.5%回饋",
@@ -12902,7 +12836,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 50
+          "officialOrder": 49
         }
       ]
     },
@@ -12911,7 +12845,7 @@
       "logo": "/logos/gama-pay.png",
       "color": "#f58220",
       "focus": "橘子支付官方活動、公告與服務異動。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "📢 台中市 | 智慧停車無紙化，綁定橘子支付繳費享6折優惠 🚗",
@@ -13320,7 +13254,7 @@
       "logo": "/logos/opay-icon.png",
       "color": "#1388c9",
       "focus": "歐付寶 O'Pay 官方好康活動與合作通路。",
-      "freshness": "官方來源檢查 2026/12/15；依官方更新順序排列",
+      "freshness": "官方來源檢查 2026/12/16；依官方更新順序排列",
       "campaigns": [
         {
           "title": "活動專區 - 歐付寶O'Pay第三方支付",
