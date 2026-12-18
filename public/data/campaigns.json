@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:00:22.046Z",
+  "updatedAt": "2026-12-18T03:56:57.378Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -3884,7 +3884,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "街口支付",
@@ -3894,7 +3894,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "悠遊付",
@@ -3904,7 +3904,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3914,7 +3914,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "icash Pay",
@@ -3924,7 +3924,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3934,7 +3934,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "全盈+PAY",
@@ -3944,7 +3944,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "OPEN錢包",
@@ -3954,7 +3954,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "7-ELEVEN",
@@ -3964,7 +3964,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "台灣 Pay",
@@ -3974,7 +3974,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "全支付",
@@ -3984,7 +3984,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "橘子支付",
@@ -3994,7 +3994,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -4004,7 +4004,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -4014,7 +4014,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     }
   ],
   "source": {
@@ -4023,7 +4023,7 @@
     "officialSite": "https://www.7-11.com.tw/index.aspx",
     "counts": {
       "一般回饋": 24,
-      "金融／綁卡回饋": 80,
+      "金融／綁卡回饋": 81,
       "交通／旅遊回饋": 20,
       "超商回饋": 10,
       "新戶優惠": 30,
@@ -4056,7 +4056,7 @@
       "status": "ok",
       "detailPagesChecked": 34,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-17T23:59:44.769Z"
+      "checkedAt": "2026-12-18T03:56:16.307Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -4066,17 +4066,17 @@
       "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 4,
-      "checkedAt": "2026-12-17T23:59:44.769Z"
+      "checkedAt": "2026-12-18T03:56:16.307Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "status": "partial",
-      "note": "2 筆活動明細無法讀取，保留官方列表資料。",
+      "note": "5 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 42,
-      "detailPagesFailed": 2,
-      "checkedAt": "2026-12-18T00:00:22.022Z"
+      "detailPagesFailed": 5,
+      "checkedAt": "2026-12-18T03:56:57.356Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -4085,7 +4085,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-18T00:00:21.291Z"
+      "checkedAt": "2026-12-18T03:56:56.760Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4093,7 +4093,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 83,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4101,7 +4101,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 83,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4109,7 +4109,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 83,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4117,7 +4117,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 83,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4125,7 +4125,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 83,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4147,7 +4147,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 92,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4155,7 +4155,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4170,7 +4170,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4178,7 +4178,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4186,7 +4186,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4194,7 +4194,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4202,7 +4202,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4210,7 +4210,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4218,7 +4218,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4226,7 +4226,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4234,7 +4234,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4242,7 +4242,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4250,7 +4250,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4259,7 +4259,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4275,7 +4275,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4290,7 +4290,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 14,
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4298,7 +4298,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4306,7 +4306,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-18T00:00:22.046Z"
+      "checkedAt": "2026-12-18T03:56:57.378Z"
     }
   ],
   "payments": [
@@ -5166,13 +5166,13 @@
           "rate": 0.25,
           "cap": 666,
           "rewardLabel": "最高 25%／上限 666 點／元",
-          "status": "活動期間 2024/06/10–依官方公告；官方更新 2026/10/20",
+          "status": "活動期間 2024/06/10–依官方公告；官方更新 2026/12/18",
           "sourceUrl": "https://web-tw-pay.line.me/svc/event/display2/4b3ab0fd-a403-47da-b12d-2c059015b0be",
           "image": "https://linepaytw-cms.line-scdn.net/v0/b9be7425c14a0d2217218c160908b005603d87facab9f1364c80cc3da9f50a33.png",
           "rawText": "優惠總覽\n 品牌總覽\n 「吃喝補給」適用店家清單 「旅遊購物」適用店家清單 \n 點數回饋\n 回饋詳情及上限 「遊韓專區」看更多韓國優惠 查看任務進度 \n 加碼優惠\n 領取優惠券 \n 加碼優惠說明\n ① LINE Pay 付款教學\n ＊如您已允許 LINE App 取用位置，且已開啟 LINE Pay 主頁設定中的\n「定位服務」，系統將對應您的所在位置，自動切換成韓國版付款條碼。\n ② 韓國優惠券下載及使用\n 請更新 LINE app / LINE Pay app 至最新版本。\n 優惠券滿額門檻為美元(USD)，計算方式以各品牌門市公告之韓元兌美金匯率為主。\n 新羅免稅店各分店優惠券活動門檻及折抵面額不同，詳閱優惠券說明。\n ③ 活動點數回饋計算說明\n 請參考以下說明：\n LINE Pay 點數回饋計算公式說明\n 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n 點數回饋計算範例\n Step1: LINE Pay 點數回饋計算公式說明\n Step 2: 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n ※點數回饋計算範例※\n 範例案型：韓國新羅免稅店仁川機場享LINE POINTS 20%回饋\n [優惠一] 使用LINE Pay筆筆享10%回饋\n [優惠二] 使用LINE Pay綁定富邦J卡再享10%回饋(包含原卡權益3%+活動加碼7%)\n 範例情境：熊大在2024年6月10日，於韓國新羅免稅店仁川機場店實際交易KRW 31,544元。\n 熊大將可獲得LINE Pay活動點數回饋LINE POINTS 126點，以及富邦J卡提供3%海外刷卡回饋。（※海外交易手續費計算詳洽原發卡銀行）\n Q1: 主頁裡找不到「遊韓專區」 / 已下載的韓國優惠券？\n Q2: 如何知道哪些店家可以使用LINE Pay付款？\n Q3: 在韓國使用LINE Pay付款的海外交易手續費如何計算？\n Q4: 在韓國付款可以使用LINE POINTS折抵嗎？\n Q5: 在此次韓國行銷活動獲得的LINE POINTS會於何時發放？\n Q6: 活動開跑時間是韓國當地時間？\n 更多問答 \n 貼心提醒\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態\n 點數回饋\n 領優惠券\n 付款教學\n 回饋算法\n 問與答",
           "startsAt": "20240610",
           "endsAt": "",
-          "publishedAt": "20261020",
+          "publishedAt": "20261218",
           "officialOrder": 40
         },
         {
@@ -6345,6 +6345,28 @@
           "officialOrder": 0
         },
         {
+          "title": "【新光三越】悠遊付新上線 滿額最高贈1200點",
+          "category": "新戶優惠",
+          "stores": [
+            "新光三越"
+          ],
+          "paymentMethods": [
+            "悠遊付"
+          ],
+          "audience": "new-user",
+          "rate": 0.02,
+          "cap": 1200,
+          "rewardLabel": "最高 2%／上限 1,200 點／元",
+          "status": "2026/12/18–2027/01/03",
+          "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1796263367",
+          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
+          "rawText": "活動內容\n  首筆消費禮     活動 期間於 新光三越百貨 使用 悠遊付 消費當日 單筆滿100元 贈 100點skm points  1份，每戶限贈1份，全台總限量20,000份。 \n  滿額酬賓禮    活動 期間 於 新光三越百貨 使用 悠遊付 消費 當日 單筆 滿1,888元 贈 1,000點skm points  1份 ，每戶限贈1份，全台總限量5,000份。 \n  新會員禮    活動期間 新加入新光三越會員 ，並輸入 指定序號【easy2026】 ，即可獲得 100點 skm points 1份 ，每新光三越新會員限贈1份， 全台限量1,000份 。 \n 上述各活動贈品皆採限量提供，數量有限，贈完為止，未盡事宜以新光三越店內公告為主 。 \n ★ 本活動可與「 週五會員日2% 」活動疊加，活動期間週五 於 新光三越消費再享2%現金回饋。 \n 【號外好康】 \n ★ 悠遊付新會員 註冊即享$50 > 點看詳情 \n 點我下載悠遊付 \n 注意事項\n 活動參加人於參加本活動之時，即同意接受本活動之活動辦法及注意事項，如有違反，主辦單位得取消其參加或回饋資格。活動期間於新光三越使用悠遊付消費滿額之人，視同參加本活動，為活動參加人。 \n 本活動回饋計算範圍僅限可使用悠遊付付款之新光三越百貨(包含：台北南西店、台北站前店、台北天母店、DIAMOND TOWERS、台北信義新天地、桃園站前店、台中中港店、嘉義垂楊店、台南新天地、台南小北門店、高雄三多店、高雄左營店)，適用門市如有異動以新光三越官網活動公告為準，並依實際以悠遊付支付成功之金額判定，該支付金額不含新光三越(電子)商品禮券、(電子)贈品禮券、電子抵用金、skm points折抵及各類行銷折抵或退貨之退款，始判定回饋資格。透過悠遊付使用悠遊付錢包、綁定銀行帳戶或信用卡扣款皆計入回饋計算。 本活動依悠遊付交易扣款時間排序回饋，先扣款先得回饋，額滿即止，額滿於新光三越現場公告。提醒您妥善利用悠遊付相關服務理性消費。 \n 首筆消費禮及滿額酬賓禮點數兌換方式：活動期間持新光三越貴賓卡/金卡/銀卡/新光三越APP過卡並使用悠遊付支付， 當日當店消費達指定門檻，即可至當店贈品處出示新光三越會員卡/新光三越APP兌換「指定skm points」乙份。 \n 新會員禮兌換方式：活動期間新加入新光三越會員並開啟新光三越APP「序號兌換」專區，輸入本次活動序號【easy2026】即可獲得skm points 100點，數量有限，以成功輸入序號核銷做為回饋順序依據。 \n 本活動名稱最高贈1,200點skm points，係指悠遊付會員於活動期間首次新加入新光三越會員並首次於新光三越以悠遊付單筆消費滿1,888元可獲得「本活動」首筆消費禮100點skm points、滿額酬賓禮1,000點skm points以及新會員禮100點skm points計算之回饋率。各項回饋均有個別資格條件及上限，需同時符合方可達到最高回饋率，實際回饋依各活動條件與資格而異。 \n 當年度累積之新光三越會員權益點數有效期限至次年度1月31日止，逾期點數自動失效。 \n 若活動參加人因任何理由取消交易，或因帳務爭議、虛偽交易，或其他違反誠信原則之方法取得上述活動資格者，悠遊卡公司將逕予以取消活動符合資格，且不另行通知。 \n 若活動參加人於獲得本活動之回饋後，有任何交易失敗、退貨、取消訂單等未使用或無法使用悠遊付交易之情事發生，悠遊卡公司將取消其活動符合資格，並通知活動參加人返還本活動之回饋，活動參加人須於收到通知之隔日起算30天內，依悠遊卡公司提供之方式返還，若逾期未返還，悠遊卡公司將依法追回本活動回饋，並得於其後行銷活動等值回饋中抵銷。 \n 本活動如有任何因電腦、網路、電話、技術或不可歸責於悠遊卡公司之事由，而致悠遊付用戶之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，悠遊卡公司不負任何法律責任且不負通知義務，活動參加人不得因此異議。 \n 悠遊卡公司及新光三越為本活動主辦單位，相關活動辦法及注意事項，如有疑義或爭議，主辦單位有最終解釋權及決定權，且保留對本活動之參加資格、回饋、贈送資格等最後審核權。本活動辦法及注意事項如有未盡事宜，主辦單位得隨時補充、修正或變更，且以主辦單位官網最新公告為主。 \n 活動參加人同意，如因不可抗力或特殊事由致活動辦法或注意事項無法執行，悠遊卡公司有權隨時取消、終止、修改或暫停本活動。 \n 活動參加人如對本活動有任何疑問，歡迎洽 24小時智能客服小幫手嗶寶 (每日09:00~18:00提供真人文字客服)，我們將竭誠為您服務。",
+          "startsAt": "20261218",
+          "endsAt": "20270103",
+          "publishedAt": "",
+          "officialOrder": 1
+        },
+        {
           "title": "捷安特新上線 試乘體驗悠遊付掃碼領200元現金回饋券",
           "category": "金融／綁卡回饋",
           "stores": [
@@ -6364,7 +6386,7 @@
           "startsAt": "20261207",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 1
+          "officialOrder": 2
         },
         {
           "title": "元大悠遊聯名卡首次自動加值享最高20%回饋刷卡金",
@@ -6386,7 +6408,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 2
+          "officialOrder": 3
         },
         {
           "title": "【大樹藥局】悠遊付錢包/帳戶滿額享5%回饋",
@@ -6408,7 +6430,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 3
+          "officialOrder": 4
         },
         {
           "title": "基北北桃我的減碳存摺2.0",
@@ -6430,7 +6452,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 4
+          "officialOrder": 5
         },
         {
           "title": "樂天新戶綁定悠遊付好禮NT$ 1,000",
@@ -6452,7 +6474,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 5
+          "officialOrder": 6
         },
         {
           "title": "「減塑 Easy Life｜集集樂挑戰賽」",
@@ -6474,7 +6496,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 6
+          "officialOrder": 7
         },
         {
           "title": "會員任務｜首次自動儲值送$50回饋券",
@@ -6496,7 +6518,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 7
+          "officialOrder": 8
         },
         {
           "title": "金級會員專屬｜首次生活繳費送$50回饋券",
@@ -6518,7 +6540,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 8
+          "officialOrder": 9
         },
         {
           "title": "月級挑戰｜銀級會員筆筆回饋2%",
@@ -6540,7 +6562,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 9
+          "officialOrder": 10
         },
         {
           "title": "月級挑戰｜金級會員筆筆回饋2.5%",
@@ -6562,7 +6584,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 10
+          "officialOrder": 11
         },
         {
           "title": "月級挑戰｜白金級會員筆筆回饋3%",
@@ -6584,7 +6606,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 11
+          "officialOrder": 12
         },
         {
           "title": "會員任務｜首次自動儲值送$50回饋券",
@@ -6606,7 +6628,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 12
+          "officialOrder": 13
         },
         {
           "title": "金級會員專屬｜首次生活繳費送$50回饋券",
@@ -6628,7 +6650,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 13
+          "officialOrder": 14
         },
         {
           "title": "白金級會員專屬｜停車／加油筆筆加碼3%",
@@ -6650,7 +6672,7 @@
           "startsAt": "20261001",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 14
+          "officialOrder": 15
         },
         {
           "title": "臺灣警專加碼活動-滿百送美食券 新會員再領$50",
@@ -6672,7 +6694,7 @@
           "startsAt": "20261118",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 15
+          "officialOrder": 16
         },
         {
           "title": "2026悠遊捷客年末感謝祭 筆筆最高享15%回饋!!",
@@ -6694,7 +6716,7 @@
           "startsAt": "20261019",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 16
+          "officialOrder": 17
         },
         {
           "title": "7-ELEVEN悠遊付錢包/帳戶筆筆4% 滿額加贈券最高回饋12%",
@@ -6716,7 +6738,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 17
+          "officialOrder": 18
         },
         {
           "title": "元大銀行悠遊聯名卡暨悠遊付活動專區",
@@ -6738,7 +6760,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 18
+          "officialOrder": 19
         },
         {
           "title": "台湾でTWQR対応のお店でPayPayが使えます！ 「PayPay」でお支払い、または、「指定の悠遊カード」のご提示で、 対象店舗で特典GET！",
@@ -6760,7 +6782,7 @@
           "startsAt": "20260427",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 19
+          "officialOrder": 20
         },
         {
           "title": "悠遊聯名卡自動加值活動大禮包",
@@ -6786,7 +6808,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 20
+          "officialOrder": 21
         },
         {
           "title": "銀行帳戶連結悠遊付 享最高$2120元回饋",
@@ -6808,7 +6830,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 21
+          "officialOrder": 22
         },
         {
           "title": "玉山碳員專屬任務 抽悠遊付回饋金活動",
@@ -6830,7 +6852,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 22
+          "officialOrder": 23
         },
         {
           "title": "韓國旅遊｜悠遊付現金回饋最高12%",
@@ -6852,7 +6874,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 23
+          "officialOrder": 24
         },
         {
           "title": "悠遊付綁定永豐現金回饋Green卡最高享5%現金回饋",
@@ -6874,7 +6896,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 24
+          "officialOrder": 25
         },
         {
           "title": "悠遊付四大便利服務與新會員優惠",
@@ -6896,7 +6918,7 @@
           "startsAt": "20261101",
           "endsAt": "20270101",
           "publishedAt": "",
-          "officialOrder": 25
+          "officialOrder": 26
         },
         {
           "title": "悠遊付新會員註冊立即領$50禮包",
@@ -6918,7 +6940,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 26
+          "officialOrder": 27
         },
         {
           "title": "跟Richart一起快樂悠遊付 完成指定任務享用戶禮回饋",
@@ -6940,7 +6962,7 @@
           "startsAt": "20260112",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 27
+          "officialOrder": 28
         },
         {
           "title": "悠遊卡生活購物嗶計畫 消費滿額享最高回饋8%",
@@ -6963,7 +6985,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 28
+          "officialOrder": 29
         },
         {
           "title": "悠遊卡生活購物嗶計畫 美廉社天天消費滿額享最高回饋10%",
@@ -6985,7 +7007,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 29
+          "officialOrder": 30
         },
         {
           "title": "嗶Xiaomi Watch S5 41mm完成任務送500元加值金",
@@ -7007,7 +7029,7 @@
           "startsAt": "20261125",
           "endsAt": "20261224",
           "publishedAt": "",
-          "officialOrder": 30
+          "officialOrder": 31
         },
         {
           "title": "悠遊卡生活購物嗶計畫 週五六日萬家福/樂家康/Mia Cbon消費滿額享最高回饋8%",
@@ -7029,7 +7051,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 31
+          "officialOrder": 32
         },
         {
           "title": "悠遊付逢1生活繳費享筆筆加碼2%回饋",
@@ -7051,7 +7073,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 32
+          "officialOrder": 33
         },
         {
           "title": "全家便利商店 悠遊付錢包帳戶滿額最高回饋16% 首次消費加贈20%回饋券",
@@ -7074,7 +7096,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 33
+          "officialOrder": 34
         },
         {
           "title": "悠遊付綁定元大信用卡消費單筆滿168元享5%刷卡金",
@@ -7096,7 +7118,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 34
+          "officialOrder": 35
         },
         {
           "title": "喜美超市悠遊付 消費滿額享最高回饋8%，新會員輸入專屬推薦碼註冊悠遊付 最高領100元",
@@ -7118,7 +7140,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 35
+          "officialOrder": 36
         },
         {
           "title": "王道新戶綁悠遊付消費扣款3筆送500元 指定行動支付最高12.8%現金回饋",
@@ -7140,7 +7162,7 @@
           "startsAt": "20261101",
           "endsAt": "20261230",
           "publishedAt": "",
-          "officialOrder": 36
+          "officialOrder": 37
         },
         {
           "title": "【指定餐廳】 悠遊付週週領券最高回饋13%",
@@ -7162,7 +7184,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 37
+          "officialOrder": 38
         },
         {
           "title": "【第一銀行 X 悠遊付】跟著小粉獅「悠遊」享回饋",
@@ -7184,7 +7206,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 38
+          "officialOrder": 39
         },
         {
           "title": "歡慶上線！台中銀行 x 悠遊付 首綁消費扣款享回饋",
@@ -7205,28 +7227,6 @@
           "rawText": "活動內容\n 【數位存款帳戶禮】 \n活動期間使用悠遊付綁定台中銀行「Lolly Bank數位存款帳戶」，並以該帳戶直接扣款消費單筆新臺幣(以下同)200元(含)以上，享150元悠遊付回饋金。(限額1,500名，額滿為止)\n 【一般存款帳戶禮】 \n活動期間使用悠遊付綁定台中銀行「一般存款帳戶」，並以該帳戶直接扣款消費單筆200元(含)以上，享100元悠遊付回饋金。(限額1,000名，額滿為止)\n 注意事項\n 活動詳情及注意事項請見 台中銀行活動網頁",
           "startsAt": "20260803",
           "endsAt": "20261231",
-          "publishedAt": "",
-          "officialOrder": 39
-        },
-        {
-          "title": "【新光三越】悠遊付新上線 滿額最高贈1200點",
-          "category": "新戶優惠",
-          "stores": [
-            "新光三越"
-          ],
-          "paymentMethods": [
-            "悠遊付"
-          ],
-          "audience": "new-user",
-          "rate": 0.02,
-          "cap": 1200,
-          "rewardLabel": "最高 2%／上限 1,200 點／元",
-          "status": "2026/12/18–2027/01/03",
-          "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1796263367",
-          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
-          "rawText": "活動內容\n  首筆消費禮     活動 期間於 新光三越百貨 使用 悠遊付 消費當日 單筆滿100元 贈 100點skm points  1份，每戶限贈1份，全台總限量20,000份。 \n  滿額酬賓禮    活動 期間 於 新光三越百貨 使用 悠遊付 消費 當日 單筆 滿1,888元 贈 1,000點skm points  1份 ，每戶限贈1份，全台總限量5,000份。 \n  新會員禮    活動期間 新加入新光三越會員 ，並輸入 指定序號【easy2026】 ，即可獲得 100點 skm points 1份 ，每新光三越新會員限贈1份， 全台限量1,000份 。 \n 上述各活動贈品皆採限量提供，數量有限，贈完為止，未盡事宜以新光三越店內公告為主 。 \n ★ 本活動可與「 週五會員日2% 」活動疊加，活動期間週五 於 新光三越消費再享2%現金回饋。 \n 【號外好康】 \n ★ 悠遊付新會員 註冊即享$50 > 點看詳情 \n 點我下載悠遊付 \n 注意事項\n 活動參加人於參加本活動之時，即同意接受本活動之活動辦法及注意事項，如有違反，主辦單位得取消其參加或回饋資格。活動期間於新光三越使用悠遊付消費滿額之人，視同參加本活動，為活動參加人。 \n 本活動回饋計算範圍僅限可使用悠遊付付款之新光三越百貨(包含：台北南西店、台北站前店、台北天母店、DIAMOND TOWERS、台北信義新天地、桃園站前店、台中中港店、嘉義垂楊店、台南新天地、台南小北門店、高雄三多店、高雄左營店)，適用門市如有異動以新光三越官網活動公告為準，並依實際以悠遊付支付成功之金額判定，該支付金額不含新光三越(電子)商品禮券、(電子)贈品禮券、電子抵用金、skm points折抵及各類行銷折抵或退貨之退款，始判定回饋資格。透過悠遊付使用悠遊付錢包、綁定銀行帳戶或信用卡扣款皆計入回饋計算。 本活動依悠遊付交易扣款時間排序回饋，先扣款先得回饋，額滿即止，額滿於新光三越現場公告。提醒您妥善利用悠遊付相關服務理性消費。 \n 首筆消費禮及滿額酬賓禮點數兌換方式：活動期間持新光三越貴賓卡/金卡/銀卡/新光三越APP過卡並使用悠遊付支付， 當日當店消費達指定門檻，即可至當店贈品處出示新光三越會員卡/新光三越APP兌換「指定skm points」乙份。 \n 新會員禮兌換方式：活動期間新加入新光三越會員並開啟新光三越APP「序號兌換」專區，輸入本次活動序號【easy2026】即可獲得skm points 100點，數量有限，以成功輸入序號核銷做為回饋順序依據。 \n 本活動名稱最高贈1,200點skm points，係指悠遊付會員於活動期間首次新加入新光三越會員並首次於新光三越以悠遊付單筆消費滿1,888元可獲得「本活動」首筆消費禮100點skm points、滿額酬賓禮1,000點skm points以及新會員禮100點skm points計算之回饋率。各項回饋均有個別資格條件及上限，需同時符合方可達到最高回饋率，實際回饋依各活動條件與資格而異。 \n 當年度累積之新光三越會員權益點數有效期限至次年度1月31日止，逾期點數自動失效。 \n 若活動參加人因任何理由取消交易，或因帳務爭議、虛偽交易，或其他違反誠信原則之方法取得上述活動資格者，悠遊卡公司將逕予以取消活動符合資格，且不另行通知。 \n 若活動參加人於獲得本活動之回饋後，有任何交易失敗、退貨、取消訂單等未使用或無法使用悠遊付交易之情事發生，悠遊卡公司將取消其活動符合資格，並通知活動參加人返還本活動之回饋，活動參加人須於收到通知之隔日起算30天內，依悠遊卡公司提供之方式返還，若逾期未返還，悠遊卡公司將依法追回本活動回饋，並得於其後行銷活動等值回饋中抵銷。 \n 本活動如有任何因電腦、網路、電話、技術或不可歸責於悠遊卡公司之事由，而致悠遊付用戶之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，悠遊卡公司不負任何法律責任且不負通知義務，活動參加人不得因此異議。 \n 悠遊卡公司及新光三越為本活動主辦單位，相關活動辦法及注意事項，如有疑義或爭議，主辦單位有最終解釋權及決定權，且保留對本活動之參加資格、回饋、贈送資格等最後審核權。本活動辦法及注意事項如有未盡事宜，主辦單位得隨時補充、修正或變更，且以主辦單位官網最新公告為主。 \n 活動參加人同意，如因不可抗力或特殊事由致活動辦法或注意事項無法執行，悠遊卡公司有權隨時取消、終止、修改或暫停本活動。 \n 活動參加人如對本活動有任何疑問，歡迎洽 24小時智能客服小幫手嗶寶 (每日09:00~18:00提供真人文字客服)，我們將竭誠為您服務。",
-          "startsAt": "20261218",
-          "endsAt": "20270103",
           "publishedAt": "",
           "officialOrder": 40
         },
@@ -8884,13 +8884,13 @@
             "iPASS MONEY"
           ],
           "audience": "not-stated",
-          "rate": 0.3,
-          "cap": 2500,
+          "rate": 0,
+          "cap": 0,
           "status": "2025/1/14 (二) - 2028/1/1 (六)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMYDOMA4GJKLI64IzNdo",
           "officialId": "GMYDOMA4GJKLI64IzNdo",
           "image": "",
-          "rawText": "【115 年度 TPASS 2.0 回饋金領取期程說明】 115 年度 TPASS 2.0 常客優惠 (包含年滿 70 歲以上自願繳回駕照 TPASS 乘車回饋)，原定 115 年 2 月 25 日起領取 115 年 1 月回饋金，因年度預算尚在審議程序，交通部公路局將另行公布 115 年回饋金領取時程，民眾每月乘車回饋情形將持續計算，權益不會受到影響。 活動日期 114年2月1日起至交通部公路局官網公告結束日期 活動辦法 電子票證 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 綁定方式及規則 持一卡通電子票證（儲值卡）至一卡通公司網站完成記名， 且至 TPASS 2.0+ 公共運輸常客優惠回饋網頁 登錄卡號， 即可參加 TPASS2.0+ 公運常客優惠活動， 每人最多可同時登錄 5 張電子票證。 二種方法進入綁定頁面 iPASS MONEY APP首頁 -> 錢包帳戶頁面 (交通服務) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 iPASS MONEY APP首頁 -> 乘車碼頁面 (下方按鈕) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 活動辦法 記名完成且登入卡號者，單月持登錄參與回饋之電子票證卡號（儲值卡） 搭乘公共運輸達 11 次以上，即可享有常客優惠回饋！ 手機APP上進行 電支帳號 綁定TPASS 2.0+常客優惠， 綁定成功後，次日生效開始累積。 使用iPASS MONEY乘車碼搭乘公共運輸達11次以上，即可享有常客回饋！ 註1：臺鐵目前無法使用iPASS MONEY乘車碼 註2：電支綁定無早鳥加碼回饋 常客優惠回饋條件及計算方式 每月計算期間：每月 1 日至月底 回饋項目及條件： 回饋項目 電子票證 電子支付帳戶 (使用 iPASS MONEY 乘車碼搭乘) 備註 回饋條件 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 符合早鳥資格 再加碼10% 活動截止日請參考交通部公路局官網 中長途公路運輸 中長途國道客運 2~3 次 15% 中長途國道客運 2~3 次 15% 4次以上 30% 4次以上 30% 短途公路運輸 短途國道客運 一般公路客運 市區公車 11~30次 15% 短途國道客運 一般公路客運 市區公車 11~30次 15% 31次以上 30% 31次以上 30% 軌道 回饋 臺鐵 11 次以上 2% 臺鐵 不適用 各運具 分開計算 臺北捷運 11 次以上 2% 臺北捷運 11 次以上 2% 新北捷運 11 次以上 2% 新北捷運 11 次以上 2% 早鳥專屬 行政院加碼回饋 1.購買 TPASS 2.0 票卡（常客）一卡通 ，並於 114 年 3 月 31 日前完成登錄參與回饋 2.持登錄參與回饋之TPASS 2.0+ 電子票證搭乘公共運輸，並達成基本回饋或軌道加碼回饋條件者 加碼10% 不適用 備註： 搭乘環狀線紀錄（含次數及金額）納入與臺北捷運併同計算。 新北捷運僅計算淡海輕軌及安坑輕軌搭乘次數及金額。 回饋金額計算方式 電子票證綁定 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 回饋金計算方式 1.114 年 2 月 1 日起，搭乘紀錄 自完成登錄次日 起算，並以單張電子票證認定。 2.回饋金額採： 各回饋項目「當月份搭乘總金額&times;回饋比例」方式計算 ；如遇小數位數，採無條件進位至整數方式計算。 3.前揭搭乘金額以電子錢包實際交易扣款金額認定（如遇轉乘或其他優惠，則以優惠後金額納入計算）。 4. 使用 TPASS 月票搭乘紀錄（含次數及金額），皆不會納入常客優惠回饋條件計算。 5.每張卡每個月總回饋金上限：2,500 元 1. iPASS MONEY 電支支付帳戶可於 114年12月1日起 開始綁定TPASS 2.0+常客優惠，綁定成功後，次日生效使用 2.回饋金額採： 各回饋項目「各別運具分別計算&times;回饋比例」 方式計算；如遇小數位數，採無條件進位至整數方式計算。 3. 前揭搭乘金額以iPASS MONEY乘車碼實際交易扣款金額認定。 4. 每電支帳戶每個月總回饋金上限：2,500 元 備註：國道客運購買票時，會先在運具業者官網或APP先訂位，付款的時候跳轉至",
+          "rawText": "活動期間：2025/1/14 (二) - 2028/1/1 (六)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20250114",
           "endsAt": "20280101",
           "officialOrder": 38
@@ -8910,7 +8910,7 @@
           "status": "2026/8/1 (六) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSMIHZAX2I64Cw4rE",
           "officialId": "GMZTSMIHZAX2I64Cw4rE",
-          "image": "https://static01-ipass.cdn.hinet.net/ep/ipass-money-thumbnail.png?v=1",
+          "image": "",
           "rawText": "活動期間：2026/8/1 (六) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260801",
           "endsAt": "20261231",
@@ -8953,7 +8953,7 @@
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTMNQWERQDL64mh9Ji",
           "officialId": "GMZTMNQWERQDL64mh9Ji",
           "image": "",
-          "rawText": "注意事項 活動期間：2026.01.01 - 2026.12.31（除業者自行公告，則以業者公告為準；若優惠另行標註優惠期間，則以另行標註之時間為準）。 一卡通聯名卡加碼之「大眾運輸回饋」詳洽各發卡銀行公告，需使用聯名卡之一卡通功能方可享有，惟不適用臺灣高鐵。 若使用信用卡／簽帳卡功能支付車資，與一卡通功能無涉故不回饋。 各優惠若有異動不另行告知，依營運業者或主管單位公告為準。 如因故遭大眾運輸業者鎖卡，解卡時不給予優惠。 以上皆以普通卡計費之折扣，學生卡額外優惠請詳見「學生卡總覽」。 社福卡因已半票計算車資，故優惠依各優惠細則為準，不另行告知。 如不同意一卡通公司之商業行銷，可透過 客服中心 辦理。 各優惠內容、詳細規定依各營運業者或主管單位為準，一卡通公司保有解釋、異動權利。 上一則 --> 回到一覽表 下一則 -->",
+          "rawText": "活動期間：2026/6/25 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260625",
           "endsAt": "20261231",
           "officialOrder": 41
@@ -11077,6 +11077,28 @@
           "officialOrder": 3
         },
         {
+          "title": "動力主義Pay你動 20%回饋加碼送！",
+          "category": "金融／綁卡回饋",
+          "stores": [
+            "官方支付服務"
+          ],
+          "paymentMethods": [
+            "台灣 Pay"
+          ],
+          "audience": "not-stated",
+          "rate": 0.2,
+          "cap": 1000,
+          "rewardLabel": "最高 20%／上限 1,000 點／元",
+          "status": "2026/12/01–2027/05/31",
+          "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714715107",
+          "image": "",
+          "rawText": "2026年12月01日\n 活動對象：使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)至活動地點消費，以「台灣 Pay」QR Code 掃碼支付(限金融卡/帳戶)之用戶。\n 活動期間：115年12月1日起至116年5月31日。\n 活動地點：動力主義受理「台灣 Pay」交易之指定門市（參與本活動之門市資訊詳見附表，如有更新以臺灣銀行官網公告為準，恕不另行通知)。\n 活動內容：活動期間於活動地點以「台灣 Pay」QR Code 掃碼支付，單筆消費不限金額可享20%現金回饋(非即時回饋，小數點後四捨五入)， 每一金融卡號/帳戶於活動期間最高回饋新臺幣(以下同)1,000 元為限，本活動回饋總金額上限 115 萬元，額滿為止，並公告於臺灣銀行官網。 \n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 動力主義Pay你動_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 動力主義 Pay 你動 20%回饋加碼送活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "startsAt": "20261201",
+          "endsAt": "20270531",
+          "publishedAt": "",
+          "officialOrder": 4
+        },
+        {
           "title": "來一銀領客家幣，數位券加碼送",
           "category": "金融／綁卡回饋",
           "stores": [
@@ -11096,7 +11118,7 @@
           "startsAt": "20261215",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 4
+          "officialOrder": 5
         },
         {
           "title": "新樂點智販機 台灣Pay購優惠",
@@ -11118,7 +11140,7 @@
           "startsAt": "20261116",
           "endsAt": "20270430",
           "publishedAt": "",
-          "officialOrder": 5
+          "officialOrder": 6
         },
         {
           "title": "豐原太平洋百貨刷台灣Pay 滿5,000元回饋500元",
@@ -11140,7 +11162,7 @@
           "startsAt": "20261112",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 6
+          "officialOrder": 7
         },
         {
           "title": "橡木桶刷台灣Pay 滿1,500元送300元回饋",
@@ -11162,7 +11184,7 @@
           "startsAt": "20261110",
           "endsAt": "20270210",
           "publishedAt": "",
-          "officialOrder": 7
+          "officialOrder": 8
         },
         {
           "title": "來摩曼頓升級運動Pay備，立享折扣好優惠！",
@@ -11184,7 +11206,7 @@
           "startsAt": "20261109",
           "endsAt": "20270228",
           "publishedAt": "",
-          "officialOrder": 8
+          "officialOrder": 9
         },
         {
           "title": "台灣Pay × PChome 24h購物，最高享10%P幣歡樂送",
@@ -11207,7 +11229,7 @@
           "startsAt": "20261106",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 9
+          "officialOrder": 10
         },
         {
           "title": "食在有感 築間餐飲集團台灣Pay回饋20%",
@@ -11229,7 +11251,7 @@
           "startsAt": "20261101",
           "endsAt": "20270430",
           "publishedAt": "",
-          "officialOrder": 10
+          "officialOrder": 11
         },
         {
           "title": "東森購物刷台灣Pay回饋加倍享20%",
@@ -11251,7 +11273,7 @@
           "startsAt": "20261101",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 11
+          "officialOrder": 12
         },
         {
           "title": "阿爾法集美味 台灣Pay享15%回饋",
@@ -11273,7 +11295,7 @@
           "startsAt": "20261101",
           "endsAt": "20270430",
           "publishedAt": "",
-          "officialOrder": 12
+          "officialOrder": 13
         },
         {
           "title": "桃園市復興區 TWQR 10% 任一Pay回饋",
@@ -11295,7 +11317,7 @@
           "startsAt": "20261101",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 13
+          "officialOrder": 14
         },
         {
           "title": "花蓮縣秀林鄉、萬榮鄉及卓溪鄉 TWQR 10% 任一Pay回饋",
@@ -11317,7 +11339,7 @@
           "startsAt": "20261101",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 14
+          "officialOrder": 15
         },
         {
           "title": "GREEN & SAFE真食物專賣店，用台灣Pay享優惠",
@@ -11339,7 +11361,7 @@
           "startsAt": "20261020",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 15
+          "officialOrder": 16
         },
         {
           "title": "藝遊三鶯，台灣Pay暢享20%回饋",
@@ -11361,7 +11383,7 @@
           "startsAt": "20261019",
           "endsAt": "20270531",
           "publishedAt": "",
-          "officialOrder": 16
+          "officialOrder": 17
         },
         {
           "title": "相揪汐止買菜趣 TWQR 獨享 20%回饋",
@@ -11383,7 +11405,7 @@
           "startsAt": "20261008",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 17
+          "officialOrder": 18
         },
         {
           "title": "台灣Pay x MyCard Pay你一起玩遊戲，享最高 5% 回饋",
@@ -11405,7 +11427,7 @@
           "startsAt": "20261008",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 18
+          "officialOrder": 19
         },
         {
           "title": "艋舺夜市超給利 台灣Pay單筆享20%現金回饋你",
@@ -11427,7 +11449,7 @@
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 19
+          "officialOrder": 20
         },
         {
           "title": "頂上加碼 掃 TWQR 享 10% 回饋",
@@ -11449,7 +11471,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 20
+          "officialOrder": 21
         },
         {
           "title": "福懋台灣Pay 加油享回饋",
@@ -11471,7 +11493,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 21
+          "officialOrder": 22
         },
         {
           "title": "It’s「米」Time！刷台灣Pay享20%回饋",
@@ -11493,7 +11515,7 @@
           "startsAt": "20260925",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 22
+          "officialOrder": 23
         },
         {
           "title": "Apple Rewards Store Pay你換新機 享10%回饋",
@@ -11515,7 +11537,7 @@
           "startsAt": "20260921",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 23
+          "officialOrder": 24
         },
         {
           "title": "老少咸宜作伙台灣Pay！華西街×師大商圈享20%回饋",
@@ -11537,7 +11559,7 @@
           "startsAt": "20260915",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 24
+          "officialOrder": 25
         },
         {
           "title": "傑昇愛用台灣Pay 獨享10%回饋",
@@ -11559,7 +11581,7 @@
           "startsAt": "20260909",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 25
+          "officialOrder": 26
         },
         {
           "title": "暢遊馬祖享回饋，TWQR馬上Pay",
@@ -11581,7 +11603,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 26
+          "officialOrder": 27
         },
         {
           "title": "CITYLINK消費購划算，台灣Pay享20%回饋",
@@ -11603,7 +11625,7 @@
           "startsAt": "20260901",
           "endsAt": "20270228",
           "publishedAt": "",
-          "officialOrder": 27
+          "officialOrder": 28
         },
         {
           "title": "TWQR玩澎湖，10%加碼帶回家",
@@ -11625,7 +11647,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 28
+          "officialOrder": 29
         },
         {
           "title": "台灣Pay在漢神洲際強棒出擊滿2000送200元電子商品券",
@@ -11647,7 +11669,7 @@
           "startsAt": "20260901",
           "endsAt": "20270630",
           "publishedAt": "",
-          "officialOrder": 29
+          "officialOrder": 30
         },
         {
           "title": "走入雲林好厝邊用TWQR消費享優惠",
@@ -11669,7 +11691,7 @@
           "startsAt": "20260831",
           "endsAt": "20270430",
           "publishedAt": "",
-          "officialOrder": 30
+          "officialOrder": 31
         },
         {
           "title": "微碧愛點餐X台灣Pay 餐餐美味、樂享回饋",
@@ -11691,7 +11713,7 @@
           "startsAt": "20260817",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 31
+          "officialOrder": 32
         },
         {
           "title": "迺延三夜市就用TWQR『台灣Pay』樂享20%回饋",
@@ -11713,7 +11735,7 @@
           "startsAt": "20260813",
           "endsAt": "20270131",
           "publishedAt": "",
-          "officialOrder": 32
+          "officialOrder": 33
         },
         {
           "title": "漫遊員山鄉 TWQR輕鬆付享10%回饋",
@@ -11735,7 +11757,7 @@
           "startsAt": "20260801",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 33
+          "officialOrder": 34
         },
         {
           "title": "前進仁愛鄉TWQR輕鬆付享10%回饋",
@@ -11757,7 +11779,7 @@
           "startsAt": "20260801",
           "endsAt": "20270331",
           "publishedAt": "",
-          "officialOrder": 34
+          "officialOrder": 35
         },
         {
           "title": "寧夏夜市愛逮玩 台灣Pay享20%回饋",
@@ -11779,7 +11801,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 35
+          "officialOrder": 36
         },
         {
           "title": "耐斯購物Pay你享回饋",
@@ -11801,7 +11823,7 @@
           "startsAt": "20260701",
           "endsAt": "20261227",
           "publishedAt": "",
-          "officialOrder": 36
+          "officialOrder": 37
         },
         {
           "title": "臨江街觀光夜市超給利 台灣Pay單筆享20%現金回饋",
@@ -11823,7 +11845,7 @@
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 37
+          "officialOrder": 38
         },
         {
           "title": "Autopass麻吉神助攻 用台灣Pay加油停車享20%回饋",
@@ -11845,7 +11867,7 @@
           "startsAt": "20260629",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 38
+          "officialOrder": 39
         },
         {
           "title": "福容大飯店度假絕Pay 不限金額享20%回饋",
@@ -11867,7 +11889,7 @@
           "startsAt": "20260618",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 39
+          "officialOrder": 40
         },
         {
           "title": "清涼一夏．台灣PAY喝小仁泉享20%回饋！",
@@ -11889,7 +11911,7 @@
           "startsAt": "20260615",
           "endsAt": "20270630",
           "publishedAt": "",
-          "officialOrder": 40
+          "officialOrder": 41
         },
         {
           "title": "Focus百貨放鬆購 台灣Pay享20%回饋",
@@ -11911,7 +11933,7 @@
           "startsAt": "20260605",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 41
+          "officialOrder": 42
         },
         {
           "title": "微風集團【TWQR限定5%超回饋】",
@@ -11933,7 +11955,7 @@
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 42
+          "officialOrder": 43
         },
         {
           "title": "TWQR今夜留給我，高雄兩大夜市消費最高享15%回饋",
@@ -11955,7 +11977,7 @@
           "startsAt": "20260501",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 43
+          "officialOrder": 44
         },
         {
           "title": "十大商圈掃全支付TWQR單筆不限金額享10%回饋",
@@ -11977,7 +11999,7 @@
           "startsAt": "20260415",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 44
+          "officialOrder": 45
         },
         {
           "title": "長春商圈X台灣Pay消費20%回饋",
@@ -11999,7 +12021,7 @@
           "startsAt": "20260316",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 45
+          "officialOrder": 46
         },
         {
           "title": "來逛樂華夜市樂享10%回饋",
@@ -12021,7 +12043,7 @@
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 46
+          "officialOrder": 47
         },
         {
           "title": "漫遊苗栗南庄老街，台灣Pay給你20%驚喜回饋！",
@@ -12043,7 +12065,7 @@
           "startsAt": "20260119",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 47
+          "officialOrder": 48
         },
         {
           "title": "筆筆台灣Pay 消費享1.5%回饋",
@@ -12065,7 +12087,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 48
+          "officialOrder": 49
         }
       ]
     },
