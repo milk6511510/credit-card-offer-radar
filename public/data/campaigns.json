@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:24:49.592Z",
+  "updatedAt": "2026-12-19T22:38:43.052Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -3933,7 +3933,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "街口支付",
@@ -3943,7 +3943,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "悠遊付",
@@ -3953,7 +3953,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "iPASS MONEY",
@@ -3963,7 +3963,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "icash Pay",
@@ -3973,7 +3973,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -3983,7 +3983,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "全盈+PAY",
@@ -3993,7 +3993,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "OPEN錢包",
@@ -4003,7 +4003,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "7-ELEVEN",
@@ -4013,7 +4013,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "台灣 Pay",
@@ -4023,7 +4023,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "全支付",
@@ -4033,7 +4033,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "橘子支付",
@@ -4043,7 +4043,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -4053,7 +4053,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -4063,7 +4063,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     }
   ],
   "source": {
@@ -4105,27 +4105,27 @@
       "status": "ok",
       "detailPagesChecked": 34,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-19T19:24:09.342Z"
+      "checkedAt": "2026-12-19T22:37:59.420Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
       "url": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "status": "partial",
-      "note": "6 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
+      "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
-      "detailPagesFailed": 6,
-      "checkedAt": "2026-12-19T19:24:09.342Z"
+      "detailPagesFailed": 4,
+      "checkedAt": "2026-12-19T22:37:59.420Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "status": "partial",
-      "note": "4 筆活動明細無法讀取，保留官方列表資料。",
+      "note": "5 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 42,
-      "detailPagesFailed": 4,
-      "checkedAt": "2026-12-19T19:24:49.570Z"
+      "detailPagesFailed": 5,
+      "checkedAt": "2026-12-19T22:38:43.034Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -4134,7 +4134,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-19T19:24:49.519Z"
+      "checkedAt": "2026-12-19T22:38:42.267Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4142,7 +4142,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 105,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4150,7 +4150,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 105,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4158,7 +4158,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 105,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4166,7 +4166,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 105,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4174,7 +4174,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 105,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4196,7 +4196,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 92,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4204,7 +4204,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4219,7 +4219,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4227,7 +4227,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4235,7 +4235,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4243,7 +4243,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4251,7 +4251,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4259,7 +4259,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4267,7 +4267,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4275,7 +4275,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4283,7 +4283,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4291,7 +4291,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 512,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4299,7 +4299,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4308,7 +4308,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4324,7 +4324,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4339,7 +4339,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 14,
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4347,7 +4347,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4355,7 +4355,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-19T19:24:49.592Z"
+      "checkedAt": "2026-12-19T22:38:43.052Z"
     }
   ],
   "payments": [
@@ -8958,7 +8958,7 @@
           "status": "2026/7/1 (三) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTONQ2BJSWC64ic2dQ",
           "officialId": "GMZTONQ2BJSWC64ic2dQ",
-          "image": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/images/index.jpg",
+          "image": "",
           "rawText": "活動期間：2026/7/1 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260701",
           "endsAt": "20261231",
@@ -9542,7 +9542,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopinfo?sno=8019",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：玉山銀行 E.SUN BANK - 網站暫停服務公告 玉山銀行暫停服務公告 親愛的顧客您好 配合本行系統例行變更維護，暫停相關服務，不便之處，尚請見諒。 玉山銀行敬上 24小時服務專線 0800-30-1313 手機請撥 (02)2182-1313 E.SUN BANK",
+          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢；12月活動點數已兌換完畢",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 42
@@ -9586,7 +9586,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.megabank.com.tw/personal/credit-card/event/overview/115h2open",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點) (12月名額已額滿)",
+          "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點) (12月名額已額滿)；官方活動詳情：::: 首頁 個人金融 信用卡/支付 刷卡優惠 優惠總覽 OPEN錢包綁定兆豐卡最高10%回饋 展開社群列表 分享至Facebook 分享至Line OPEN錢包綁定兆豐卡最高10%回饋 活動期間：115/7/1~12/31 #行動支付 #全區 更多優惠 優惠內容 兆豐卡綁定OPEN錢包於7-ELEVEN實體門市單筆消費滿200元享 10% OPEN POINT點數回饋。 ※每OPEN POINT會員帳戶每月回饋上限OPEN POINT點數50點。 ※每月總回饋上限33,000點，額滿活動即提前結束，詳OPEN錢包官網公告。 ※11月活動已於115/11/6 PM6:48:23滿額。 注意事項 本活動需使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市消費方符合 OPEN POINT 回饋資格，不適用本行政府網路採購卡。部分門市不適用 OPEN POINT App 綁卡交易，請依各門市現場與統一超商官網說明為準。活動期間每 OPEN POINT 會員帳戶每月回饋上限 OPEN POINT 點數 50 點，活動回饋上限不含原統一超商之基本 0.33% 點數回饋。 活動期間每月總回饋上限為 OPEN POINT 點數 33,000 點，如達當月回饋總上限，即停止優惠，提前結束當月活動。 OPEN POINT 為統一超商發行之紅利點數業務， OPEN POINT 點數之累積與使用說明，請參閱 OPEN POINT 網站。 OPEN POINT 10% 回饋計算方式：四捨五入至小數點後二位；符合活動資格之點數將於消費確認後匯入消費卡片所綁定之 OPEN POINT APP 帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 OPEN POINT 恕無法指定入點時間、轉讓、折現或兌換其他商品。回饋當下符合條件之兆豐信用卡 ( 含 VISA 金融卡 ) 須為有效卡。 本活動回饋消費計算以活動期間內「消費日」為準且限於活動結束後次月 10 日前請款。信用卡一次付清或分期交易皆以交易日為準，採單筆計算回饋，幣別以新臺幣計 ( 以元為單位，元以下尾數採四捨五入 ) ，分期交易以該筆交易總額計算。 本活動每月之定義為當月 1 日起至當月最後一天。 除另行公告之消費活動外，使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市之消費，不享信用卡紅利點數、現金回饋及各產品各項消費回饋。 消費金額排除菸品、濾嘴、代收代付 ( 如雙北垃圾袋、環保兩用袋、郵票、電話卡等 ) 及受託代銷類商品 ( 如 : 遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、 21 世紀複合店等 ) 交易，其餘不適用品項請依各通路現場與統一超商官網公告為準。 參與本活動應使用具備 Android 作業系統 5.0 以上或 iOS 作業系統 12.0 以上的手機，並請將 OPEN POINT APP 應用程式及手機內建瀏覽器更新至最新版本。 本活動以實際成功交易計算，若因付款失敗、交易取消、退貨，該筆交易將不列入計算範圍。 詳細 OPEN POINT 使用方式及注意事項依 OPEN POINT 網站公告為準，本行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商店提供之商品或服務內容有任何爭議，請逕與統一超商尋求協助。 本行並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽特約商店尋求解決，如無法解決，得要求本行就該筆交易以『帳款疑義之處理程序』辦理，不得因此拒付信用卡款項。 本行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 本行及統一超商保留解釋、變更、及終止本活動的權利。 您可能有興趣 活動期間：115/7/1~12/31 icash Pay 最高11%回饋 活動期間：115/1/1~12/31 Trip.com&#183;機票/訂房最高現折7% 活動期間：115/7/1~12/31 每週三 出發期間：115/7/1~116/6/30 易遊網&#183;週三機票狂歡日滿額現折800元 活動期間：115/1/1~12/31 AsiaYo&#183;最高現折NT$800 優惠總覽 謹慎理財 信用至上 循環利率依本行「新臺幣一年期定期儲蓄存款固定利率」加碼年息1%~15%，上限15%，基準日：114/1/1。預借現金手續費：預借金額X3%+NT$150/等值之約定外幣；網路申辦：預借金額X3%，最低NT$100計。其他費用依本行網站公告。；官方頁額滿狀態：11月活動已於115/11/6 PM6:48:23滿額",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 44
@@ -10584,7 +10584,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopinfo?sno=8019",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：玉山銀行 E.SUN BANK - 網站暫停服務公告 玉山銀行暫停服務公告 親愛的顧客您好 配合本行系統例行變更維護，暫停相關服務，不便之處，尚請見諒。 玉山銀行敬上 24小時服務專線 0800-30-1313 手機請撥 (02)2182-1313 E.SUN BANK",
+          "rawText": "支付工具：OPEN錢包綁 玉山銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$300，享OPENPOINT10%回饋，每人每月回饋上限60點。(每月總回饋5萬點) (12月名額已額滿)；官方活動詳情：::: 個人金融 企業/商家 私銀/亞資 ESG 永續金融 關於玉山；官方頁額滿狀態：10月活動點數已兌換完畢；11月活動點數已兌換完畢；12月活動點數已兌換完畢",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 42
@@ -10628,7 +10628,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.megabank.com.tw/personal/credit-card/event/overview/115h2open",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點) (12月名額已額滿)",
+          "rawText": "支付工具：OPEN錢包綁 兆豐銀行；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：單筆消費滿$200，享OPENPOINT10%回饋，每人每月回饋上限50點。(每月總回饋3.3萬點) (12月名額已額滿)；官方活動詳情：::: 首頁 個人金融 信用卡/支付 刷卡優惠 優惠總覽 OPEN錢包綁定兆豐卡最高10%回饋 展開社群列表 分享至Facebook 分享至Line OPEN錢包綁定兆豐卡最高10%回饋 活動期間：115/7/1~12/31 #行動支付 #全區 更多優惠 優惠內容 兆豐卡綁定OPEN錢包於7-ELEVEN實體門市單筆消費滿200元享 10% OPEN POINT點數回饋。 ※每OPEN POINT會員帳戶每月回饋上限OPEN POINT點數50點。 ※每月總回饋上限33,000點，額滿活動即提前結束，詳OPEN錢包官網公告。 ※11月活動已於115/11/6 PM6:48:23滿額。 注意事項 本活動需使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市消費方符合 OPEN POINT 回饋資格，不適用本行政府網路採購卡。部分門市不適用 OPEN POINT App 綁卡交易，請依各門市現場與統一超商官網說明為準。活動期間每 OPEN POINT 會員帳戶每月回饋上限 OPEN POINT 點數 50 點，活動回饋上限不含原統一超商之基本 0.33% 點數回饋。 活動期間每月總回饋上限為 OPEN POINT 點數 33,000 點，如達當月回饋總上限，即停止優惠，提前結束當月活動。 OPEN POINT 為統一超商發行之紅利點數業務， OPEN POINT 點數之累積與使用說明，請參閱 OPEN POINT 網站。 OPEN POINT 10% 回饋計算方式：四捨五入至小數點後二位；符合活動資格之點數將於消費確認後匯入消費卡片所綁定之 OPEN POINT APP 帳戶，在回饋前解除綁定、重新綁定、更換綁定卡片或註銷會員，恕無法回饋。 OPEN POINT 恕無法指定入點時間、轉讓、折現或兌換其他商品。回饋當下符合條件之兆豐信用卡 ( 含 VISA 金融卡 ) 須為有效卡。 本活動回饋消費計算以活動期間內「消費日」為準且限於活動結束後次月 10 日前請款。信用卡一次付清或分期交易皆以交易日為準，採單筆計算回饋，幣別以新臺幣計 ( 以元為單位，元以下尾數採四捨五入 ) ，分期交易以該筆交易總額計算。 本活動每月之定義為當月 1 日起至當月最後一天。 除另行公告之消費活動外，使用 OPEN 錢包綁定兆豐信用卡 ( 含 VISA 金融卡 ) 於 7-ELEVEN 實體門市之消費，不享信用卡紅利點數、現金回饋及各產品各項消費回饋。 消費金額排除菸品、濾嘴、代收代付 ( 如雙北垃圾袋、環保兩用袋、郵票、電話卡等 ) 及受託代銷類商品 ( 如 : 遊戲點數、通訊商品、加值卡、宅急便、離島交貨便、達美樂複合店、 21 世紀複合店等 ) 交易，其餘不適用品項請依各通路現場與統一超商官網公告為準。 參與本活動應使用具備 Android 作業系統 5.0 以上或 iOS 作業系統 12.0 以上的手機，並請將 OPEN POINT APP 應用程式及手機內建瀏覽器更新至最新版本。 本活動以實際成功交易計算，若因付款失敗、交易取消、退貨，該筆交易將不列入計算範圍。 詳細 OPEN POINT 使用方式及注意事項依 OPEN POINT 網站公告為準，本行僅提供各項優惠訊息，並非商品或服務之出售人，持卡人對於商店提供之商品或服務內容有任何爭議，請逕與統一超商尋求協助。 本行並未介入商品之交付或商品瑕疵等買賣之實體關係，相關商品退貨或服務取消之退款事宜，持卡人應先洽特約商店尋求解決，如無法解決，得要求本行就該筆交易以『帳款疑義之處理程序』辦理，不得因此拒付信用卡款項。 本行有權檢視各交易行為是否涉嫌人為操作，對於蓄意偽造、異常多筆交易、違反本行信用卡約定條款、詐欺或以任何其他不正當的方式意圖以進行不實或虛偽交易，或持卡人係特約商店負責人、員工、或其他共謀之人收受客戶買受商品或服務之價款後自行刷卡，持卡人因此或因其以任何其他違反誠信原則之方法所獲得之回饋，本行有權取消並保留相關法律追訴權，獲贈人並應返還獎項或其採購價額。 本行及統一超商保留解釋、變更、及終止本活動的權利。 您可能有興趣 活動期間：115/7/1~12/31 icash Pay 最高11%回饋 活動期間：115/1/1~12/31 Trip.com&#183;機票/訂房最高現折7% 活動期間：115/7/1~12/31 每週三 出發期間：115/7/1~116/6/30 易遊網&#183;週三機票狂歡日滿額現折800元 活動期間：115/1/1~12/31 AsiaYo&#183;最高現折NT$800 優惠總覽 謹慎理財 信用至上 循環利率依本行「新臺幣一年期定期儲蓄存款固定利率」加碼年息1%~15%，上限15%，基準日：114/1/1。預借現金手續費：預借金額X3%+NT$150/等值之約定外幣；網路申辦：預借金額X3%，最低NT$100計。其他費用依本行網站公告。；官方頁額滿狀態：11月活動已於115/11/6 PM6:48:23滿額",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 44
