@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:52:31.447Z",
+  "updatedAt": "2026-12-24T11:01:40.187Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -813,6 +813,22 @@
       "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZDSNALO3OM764nIIXY",
       "source": "official",
       "id": "iPASS MONEY|https://www.i-pass.com.tw/Preferential/Detail/GMZDSNALO3OM764nIIXY|2026-12||2026-12-23|09:00"
+    },
+    {
+      "platform": "LINE Pay",
+      "month": "2026-12",
+      "campaignTitle": "【指定商圈】用LINE Pay付款就送總價值50元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！",
+      "rewardLabel": "活動回饋",
+      "cap": 555,
+      "exhaustedAt": "2026-12-24T17:35:00+08:00",
+      "exhaustedDate": "2026-12-24",
+      "exhaustedTime": "17:35",
+      "exhaustionType": "quota-full",
+      "confidence": "exact",
+      "evidence": "【指定商圈】用LINE Pay付款就送總價值50元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！ [額滿公告] 優惠ㄧ：活動名額已於2026/12/24 17:35額滿 [額滿公告] 優惠ㄧ：活動名額已於2026/11/23 11:30額滿 天天LINE Pay 優惠券 任一付款方法 【指定商圈】用LINE Pay付",
+      "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/3dcf0d52-b3b3-4c21-b30d-478aa2aeedf0",
+      "source": "official",
+      "id": "LINE Pay|https://web-tw-pay.line.me/cms/event/template1.3/3dcf0d52-b3b3-4c21-b30d-478aa2aeedf0|2026-12||2026-12-24|17:35"
     },
     {
       "platform": "icash Pay",
@@ -4030,7 +4046,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "街口支付",
@@ -4040,7 +4056,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "悠遊付",
@@ -4050,7 +4066,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "iPASS MONEY",
@@ -4060,7 +4076,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "icash Pay",
@@ -4070,7 +4086,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -4080,7 +4096,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "全盈+PAY",
@@ -4090,7 +4106,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "OPEN錢包",
@@ -4100,7 +4116,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "7-ELEVEN",
@@ -4110,7 +4126,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "台灣 Pay",
@@ -4120,7 +4136,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "全支付",
@@ -4130,7 +4146,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "橘子支付",
@@ -4140,7 +4156,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -4150,7 +4166,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -4160,7 +4176,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     }
   ],
   "source": {
@@ -4179,8 +4195,8 @@
       "最新資訊": 20,
       "會員回饋": 8,
       "生活服務": 1,
-      "金融回饋": 16,
-      "交通活動": 23,
+      "金融回饋": 17,
+      "交通活動": 22,
       "iPASS MONEY 活動": 3,
       "指定通路": 1,
       "便利生活": 13,
@@ -4202,7 +4218,7 @@
       "status": "ok",
       "detailPagesChecked": 34,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-24T03:52:05.426Z"
+      "checkedAt": "2026-12-24T11:00:54.999Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -4212,17 +4228,17 @@
       "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 4,
-      "checkedAt": "2026-12-24T03:52:05.426Z"
+      "checkedAt": "2026-12-24T11:00:54.999Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "status": "partial",
-      "note": "2 筆活動明細無法讀取，保留官方列表資料。",
+      "note": "10 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 44,
-      "detailPagesFailed": 2,
-      "checkedAt": "2026-12-24T03:52:31.425Z"
+      "detailPagesFailed": 10,
+      "checkedAt": "2026-12-24T11:01:40.168Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -4231,7 +4247,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-24T03:52:31.420Z"
+      "checkedAt": "2026-12-24T11:01:40.132Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4239,7 +4255,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 104,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4247,7 +4263,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 104,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4255,7 +4271,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 104,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4263,7 +4279,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 104,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4271,7 +4287,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 104,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4292,8 +4308,8 @@
       "url": "https://mkt.jkopay.com/sitemap.xml",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
-      "detailPagesChecked": 92,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "detailPagesChecked": 93,
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4301,7 +4317,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 74,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4316,7 +4332,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4324,7 +4340,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4332,7 +4348,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4340,7 +4356,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4348,7 +4364,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4356,7 +4372,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4364,7 +4380,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4372,23 +4388,23 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "全盈+PAY 官方活動",
       "url": "https://event2023.pluspay.com.tw/",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 524,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "detailPagesChecked": 530,
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "全盈+PAY 官方活動",
       "url": "https://event2023.pluspay.com.tw/api/weba/v3/site/publish/event2023.pluspay.com.tw",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
-      "detailPagesChecked": 524,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "detailPagesChecked": 530,
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4396,7 +4412,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 74,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4405,7 +4421,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4421,7 +4437,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4436,7 +4452,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 14,
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4444,7 +4460,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4452,7 +4468,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-24T03:52:31.447Z"
+      "checkedAt": "2026-12-24T11:01:40.187Z"
     }
   ],
   "payments": [
@@ -5806,7 +5822,7 @@
           "status": "活動期間 2026/10/01–2026/12/31；官方發布 2026年9月30日16:00 GMT+00",
           "sourceUrl": "https://web-tw-pay.line.me/cms/event/template1.3/3dcf0d52-b3b3-4c21-b30d-478aa2aeedf0",
           "image": "https://linepaytw-cms.line-scdn.net/v0/a98eadbf7587200fe34a9661eae3350f12bc0fd709e2e079f4061474e4fa6156.png",
-          "rawText": "[額滿公告] 優惠ㄧ：活動名額已於2026/11/23 11:30額滿\n 天天LINE Pay\n 優惠券\n 任一付款方法\n 【指定商圈】用LINE Pay付款就送總價值50元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！\n 發布日期：2026年9月30日16:00 GMT+00\n 活動日期\n 2026/9/30 16:00 -\n 2026/12/31 15:59 (GMT+00)\n 活動店家\n 指定商圈精選店家現場\n 查看附近商圈\n 適用店家清單(可直接搜尋店家名稱查看)\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間已註冊LINE Pay的用戶於指定商圈店家現場消費，結帳時透過LINE Pay條碼或掃描付款，且單筆交易實際支付金額滿新台幣1元(LINE POINTS及優惠券折抵金額不計入)，可享以下優惠：\n 優惠一：送總價值50元優惠券！\n 優惠二：每月使用已綁定的永豐DAWAY卡付款，單筆消費滿100元累計達5筆，享幸運轉轉樂一次，抽最高555點！\n [適用店家清單]\n ※活動店家的部份商品可能因內部或法規規定而無法使用優惠券，請以店家系統判斷為主。\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money餘額付款同享回饋。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 🌟 綁定永豐DAWAY卡付款可參與 【永豐DAWAY卡】指定夜市及商圈用LINE Pay綁定永豐DAWAY卡付款，單筆滿100元且單月累計5筆享幸運轉轉樂機會，抽最高555點！ 活動。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
+          "rawText": "[額滿公告] 優惠ㄧ：活動名額已於2026/12/24 17:35額滿\n [額滿公告] 優惠ㄧ：活動名額已於2026/11/23 11:30額滿\n 天天LINE Pay\n 優惠券\n 任一付款方法\n 【指定商圈】用LINE Pay付款就送總價值50元優惠券！每月於指定夜市及商圈綁永豐DAWAY卡消費滿額累計5筆，再抽最高LINE POINTS 555點！\n 發布日期：2026年9月30日16:00 GMT+00\n 活動日期\n 2026/9/30 16:00 -\n 2026/12/31 15:59 (GMT+00)\n 活動店家\n 指定商圈精選店家現場\n 查看附近商圈\n 適用店家清單(可直接搜尋店家名稱查看)\n 活動提醒\n 參加活動前請務必先進入LINE\n Pay，依序點選「設定」＞「服務條款」＞「行銷資訊提供政策」，確認頁面上方是否已勾選同意，未同意將不符活動資格。\n 付款前請務必再次留意選擇的付款方式是否正確；若選擇錯誤，後續能否取消再重新交易將依店家規定為準。\n 活動內容\n 活動期間已註冊LINE Pay的用戶於指定商圈店家現場消費，結帳時透過LINE Pay條碼或掃描付款，且單筆交易實際支付金額滿新台幣1元(LINE POINTS及優惠券折抵金額不計入)，可享以下優惠：\n 優惠一：送總價值50元優惠券！\n 優惠二：每月使用已綁定的永豐DAWAY卡付款，單筆消費滿100元累計達5筆，享幸運轉轉樂一次，抽最高555點！\n [適用店家清單]\n ※活動店家的部份商品可能因內部或法規規定而無法使用優惠券，請以店家系統判斷為主。\n ※若商店及活動參加者皆已開通LINE Pay Money，則選用LINE Pay Money餘額付款同享回饋。\n ※自行了解LINE Pay付款操作方式及活動內容為活動參加者的義務，參加活動視同同意本活動規則，不因個人認知、星座生肖、宗教信仰、身分地位、疾病、威脅等而有特例，LINE Pay保有對本活動所有事宜做出最終解釋及決定的權利。\n 🌟 綁定永豐DAWAY卡付款可參與 【永豐DAWAY卡】指定夜市及商圈用LINE Pay綁定永豐DAWAY卡付款，單筆滿100元且單月累計5筆享幸運轉轉樂機會，抽最高555點！ 活動。\n 活動注意事項\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "20260930",
@@ -6425,28 +6441,6 @@
       "freshness": "官方來源檢查 2026/12/24；依官方更新順序排列",
       "campaigns": [
         {
-          "title": "7-ELEVEN 嗶悠遊卡結帳滿$500現折$50",
-          "category": "新戶優惠",
-          "stores": [
-            "7-ELEVEN"
-          ],
-          "paymentMethods": [
-            "悠遊付"
-          ],
-          "audience": "new-user",
-          "rate": 0,
-          "cap": 100,
-          "rewardLabel": "最高 100 點／元",
-          "status": "2026/10/23–2026/12/31",
-          "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1788682579",
-          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
-          "rawText": "活動內容\n 一、活動期間：10/23-10/31、11/25-11/30、12/18-12/31\n二、活動內容：活動期間持悠遊卡/悠遊聯名卡於7-ELEVEN門市，單筆結帳金額滿500元享現折50元優惠(單筆不累折)。每月限量2萬份，送完為止。\n#本活動10月份限量回饋2萬份於10/29(四)18:00已額滿。12月份限量回饋2萬份於12/22(二)14:00已額滿。實際額滿請依超商POS為主。謝謝您的支持! \n ✦  同享好康：悠遊聯名卡於7-ELEVEN首次自動加值贈50元悠遊付現金回饋券，最高享100元回饋>> 活動詳情 \n ✦ 悠遊卡綁定uniopen會員，嗶卡消費同時累點超方便>> 我要綁定 \n 簡單3步驟完成綁定\n1. OPENPOINT APP首頁點選會員中心\n2. 點選交通票證，選擇綁定【悠遊卡】\n3. 輸入悠遊卡卡號/驗證碼，完成!\n 注意事項\n 1.本活動參加人於參加本活動之時，即同意接受本活動之活動辦法及注意事項，如有違反，主辦單位得取消其參加或回饋資格。(活動期間使用悠遊卡於7-ELEVEN消費之人，視同參加本活動，為活動參加人。)\n2.本活動於全台7-ELEVEN實體門市消費，不含以下商品或服務：開心卡/隨取卡/菸/i珍食及即期折扣商品/i預購/i划算/InComm點數卡/虛擬商品/行動隨時取&外送服務&7-ELEVEN線上購物中心/受託代銷商品/代收售業務/自有通訊產品/顧客服務/ ibon販售遊戲點數、影音串流儲值卡及預付門號儲值卡/通訊預購及精品預購(精品類商品，包括但不限手機、黃金等商品)。系統會先扣除上述商品及折抵工具金額後，視剩餘結帳金額計算是否達滿額門檻，再給予現折優惠。\n3.本活動結帳金額以新臺幣計算，購買指定商品單筆結帳金額滿500元現折50元需使用悠遊卡單筆全額支付交易方享滿額立折優惠，遇商品折扣以最終結帳金額為準。結帳前請先洽詢門市人員，以保障您的權益，提醒您妥善利用悠遊卡相關服務理性消費，謹慎理財信用至上。\n4.本活動悠遊卡單筆結帳金額滿500元現折50元優惠，單筆不累折，每月總限量回饋20,000份，如活動提前額滿則活動提前結束，且額滿之公告時間並不等同活動實際額滿之時間，實際額滿依超商POS為主，結帳前請先向門市人員確認是否尚有回饋名額，以確保您的權益。活動額滿於悠遊卡公司APP及官網公告。\n5.本活動由悠遊卡公司主辦，相關注意事項，如有疑義或爭議，主辦單位有最終解釋權及決定權，且保留對本活動之參加資格、回饋資格等最後審核權。本活動辦法及注意事項如有未盡事宜，主辦單位得隨時補充、修正或更新之，且以主辦單位官網最新公告為主。\n6.活動參加人同意，如因不可抗力或特殊事由致活動辦法或注意事項無法執行，主辦單位有權隨時取消、終止、修改或暫停本活動。\n7.活動參加人如對本活動有任何疑問，歡迎洽 24小時智能客服小幫手嗶寶 (每日09:00~18:00提供真人文字客服)，我們將竭誠為您服務。",
-          "startsAt": "20261023",
-          "endsAt": "20261231",
-          "publishedAt": "",
-          "officialOrder": 0
-        },
-        {
           "title": "聖誕跨年慶 悠遊付全通路錢包/帳戶滿百享2%回饋",
           "category": "交通／旅遊回饋",
           "stores": [
@@ -6466,7 +6460,7 @@
           "startsAt": "20261222",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 1
+          "officialOrder": 0
         },
         {
           "title": "【新光三越】悠遊付新上線 滿額最高贈1200點",
@@ -6488,7 +6482,7 @@
           "startsAt": "20261218",
           "endsAt": "20270103",
           "publishedAt": "",
-          "officialOrder": 2
+          "officialOrder": 1
         },
         {
           "title": "捷安特新上線 試乘體驗悠遊付掃碼領200元現金回饋券",
@@ -6510,7 +6504,7 @@
           "startsAt": "20261207",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 3
+          "officialOrder": 2
         },
         {
           "title": "元大悠遊聯名卡首次自動加值享最高20%回饋刷卡金",
@@ -6532,7 +6526,7 @@
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 4
+          "officialOrder": 3
         },
         {
           "title": "【大樹藥局】悠遊付錢包/帳戶滿額享5%回饋",
@@ -6554,7 +6548,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 5
+          "officialOrder": 4
         },
         {
           "title": "基北北桃我的減碳存摺2.0",
@@ -6576,7 +6570,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 6
+          "officialOrder": 5
         },
         {
           "title": "樂天新戶綁定悠遊付好禮NT$ 1,000",
@@ -6598,7 +6592,7 @@
           "startsAt": "20261101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 7
+          "officialOrder": 6
         },
         {
           "title": "「減塑 Easy Life｜集集樂挑戰賽」",
@@ -6620,7 +6614,7 @@
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 8
+          "officialOrder": 7
         },
         {
           "title": "會員任務｜首次自動儲值送$50回饋券",
@@ -6642,7 +6636,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 9
+          "officialOrder": 8
         },
         {
           "title": "金級會員專屬｜首次生活繳費送$50回饋券",
@@ -6664,7 +6658,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 10
+          "officialOrder": 9
         },
         {
           "title": "2026白金榮耀・年度感謝禮",
@@ -6684,6 +6678,28 @@
           "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
           "rawText": "活動內容\n 一、活動對象 \n2026年1月至12月間任一月份曾取得悠遊付白金級會員資格之會員，不限回饋券提供當下會員等級，均符合本活動資格。\n 二、活動內容 \n感謝白金級會員2026年一路以來對悠遊付的支持，凡符合本活動資格之會員，即可獲得2張專屬現金回饋券。\n 三、回饋券發送及使用期限 \n符合本活動資格之會員，將於2026/12/22統一獲贈2張現金回饋券，回饋券將發送至悠遊付APP>優惠券，請自行登入查詢，各張回饋券之回饋金額、使用條件及使用期限等事項，請依個別回饋券上所載內容為準。\n 注意事項\n 本活動每位符合資格之會員限獲贈2張現金回饋券，不因取得白金級資格之月份數而重複贈送。\n 本活動現金回饋券將於2026/12/22統一發送，請於各券指定使用期限內使用，逾期即失效，恕不展延或補發。\n 本活動回饋券限符合資格之會員本人使用，不得轉讓或兌換現金。\n 悠遊卡公司保留因不可抗力或其他必要事由，調整、暫停或終止本活動之權利；如有異動，將公告於悠遊卡公司官方網站，並以該公告為準。",
           "startsAt": "20261222",
+          "endsAt": "20261231",
+          "publishedAt": "",
+          "officialOrder": 10
+        },
+        {
+          "title": "7-ELEVEN 嗶悠遊卡結帳滿$500現折$50",
+          "category": "新戶優惠",
+          "stores": [
+            "7-ELEVEN"
+          ],
+          "paymentMethods": [
+            "悠遊付"
+          ],
+          "audience": "new-user",
+          "rate": 0,
+          "cap": 100,
+          "rewardLabel": "最高 100 點／元",
+          "status": "2026/10/23–2026/12/31",
+          "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1788682579",
+          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
+          "rawText": "活動內容\n 一、活動期間：10/23-10/31、11/25-11/30、12/18-12/31\n二、活動內容：活動期間持悠遊卡/悠遊聯名卡於7-ELEVEN門市，單筆結帳金額滿500元享現折50元優惠(單筆不累折)。每月限量2萬份，送完為止。\n#本活動10月份限量回饋2萬份於10/29(四)18:00已額滿。12月份限量回饋2萬份於12/22(二)14:00已額滿。實際額滿請依超商POS為主。謝謝您的支持! \n ✦  同享好康：悠遊聯名卡於7-ELEVEN首次自動加值贈50元悠遊付現金回饋券，最高享100元回饋>> 活動詳情 \n ✦ 悠遊卡綁定uniopen會員，嗶卡消費同時累點超方便>> 我要綁定 \n 簡單3步驟完成綁定\n1. OPENPOINT APP首頁點選會員中心\n2. 點選交通票證，選擇綁定【悠遊卡】\n3. 輸入悠遊卡卡號/驗證碼，完成!\n 注意事項\n 1.本活動參加人於參加本活動之時，即同意接受本活動之活動辦法及注意事項，如有違反，主辦單位得取消其參加或回饋資格。(活動期間使用悠遊卡於7-ELEVEN消費之人，視同參加本活動，為活動參加人。)\n2.本活動於全台7-ELEVEN實體門市消費，不含以下商品或服務：開心卡/隨取卡/菸/i珍食及即期折扣商品/i預購/i划算/InComm點數卡/虛擬商品/行動隨時取&外送服務&7-ELEVEN線上購物中心/受託代銷商品/代收售業務/自有通訊產品/顧客服務/ ibon販售遊戲點數、影音串流儲值卡及預付門號儲值卡/通訊預購及精品預購(精品類商品，包括但不限手機、黃金等商品)。系統會先扣除上述商品及折抵工具金額後，視剩餘結帳金額計算是否達滿額門檻，再給予現折優惠。\n3.本活動結帳金額以新臺幣計算，購買指定商品單筆結帳金額滿500元現折50元需使用悠遊卡單筆全額支付交易方享滿額立折優惠，遇商品折扣以最終結帳金額為準。結帳前請先洽詢門市人員，以保障您的權益，提醒您妥善利用悠遊卡相關服務理性消費，謹慎理財信用至上。\n4.本活動悠遊卡單筆結帳金額滿500元現折50元優惠，單筆不累折，每月總限量回饋20,000份，如活動提前額滿則活動提前結束，且額滿之公告時間並不等同活動實際額滿之時間，實際額滿依超商POS為主，結帳前請先向門市人員確認是否尚有回饋名額，以確保您的權益。活動額滿於悠遊卡公司APP及官網公告。\n5.本活動由悠遊卡公司主辦，相關注意事項，如有疑義或爭議，主辦單位有最終解釋權及決定權，且保留對本活動之參加資格、回饋資格等最後審核權。本活動辦法及注意事項如有未盡事宜，主辦單位得隨時補充、修正或更新之，且以主辦單位官網最新公告為主。\n6.活動參加人同意，如因不可抗力或特殊事由致活動辦法或注意事項無法執行，主辦單位有權隨時取消、終止、修改或暫停本活動。\n7.活動參加人如對本活動有任何疑問，歡迎洽 24小時智能客服小幫手嗶寶 (每日09:00~18:00提供真人文字客服)，我們將竭誠為您服務。",
+          "startsAt": "20261023",
           "endsAt": "20261231",
           "publishedAt": "",
           "officialOrder": 11
@@ -8758,7 +8774,7 @@
           "status": "2026/7/1 (三) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTONIJWBVR264oJzBi",
           "officialId": "GMZTONIJWBVR264oJzBi",
-          "image": "https://newnewbank.com.tw/images/ipassGift2026.gif",
+          "image": "",
           "rawText": "活動期間：2026/7/1 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260701",
           "endsAt": "20261231",
@@ -9008,13 +9024,13 @@
             "iPASS MONEY"
           ],
           "audience": "not-stated",
-          "rate": 0.33,
-          "cap": 50,
+          "rate": 0,
+          "cap": 0,
           "status": "2026/8/6 (四) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSOAMUKTSP64TBhdr",
           "officialId": "GMZTSOAMUKTSP64TBhdr",
           "image": "",
-          "rawText": "TPASS2.0 綠色運輸平台： 綠色運輸服務平臺 活動日期： 115 年 7 月 1 日起，依照交通部公告為主 活動辦法： 原本 TPASS2.0 常客優惠，現金回饋再加碼！註冊綠色運輸服務平台會員，根據註冊時間可獲得額外加碼回饋： 方案/期程 第 1 波早鳥註冊 115/7/1 - 115/12/31 第 2 波早鳥註冊 116/1/1 - 116/6/30 常態加碼 116/7/1 起 TPASS 2.0 常客方案 加碼回饋率 +3% 加碼至 116/6/30，後續調整為 1% 總回饋 18-33% +2% 加碼至 116/6/30，後續調整為 1% 總回饋 17-32% +1% 總回饋 16-31% TPASS 定期票方案 加碼回饋金 第 1 波早鳥 50 元 首購回饋 第 2 波早鳥 30 元 首購回饋 常態方案 年度獎勵 50 元 每年購買 6 次定期票 如未註冊綠色運輸服務平台會員，則比照原先 TPASS2.0 常客回饋計算回饋金，無加碼，詳情可參考： TPASS 2.0+ 公共運輸常客優惠回饋 常見問題： 如何參加公共運輸常客回饋？ A：電子票證：至一卡通網站公共運輸常客回饋專區完成記名及登錄參與常客優惠，並同意個資使用聲明後，即可符合常客回饋資格。點選下方連結完成記名及登錄申請程序： 一卡通 TPASS2.0+ 公共運輸常客優惠 電子支付：可下載 iPASS MONEY APP 完成註冊會員，並點選加入常客優惠及同意個資使用聲明後，即可符合常客回饋資格。 使用 iPASS MONEY APP： 安卓系統 、 蘋果系統 已有完成記名的電子票證，還要記名登錄才能參與 TPASS 2.0 公共運輸常客回饋嗎？ A：曾記名的電子票證仍需在綠色運輸服務平臺-公共運輸常客回饋專區完成登錄才能參與回饋，但記名過程中如勾選「同意移轉記名資料」選項，系統將自動帶入先前記名資料。 已有完成 TPASS 2.0 記名登錄，這次還要再重新登錄才能參與 TPASS 2.0+ 常客回饋嗎? A：曾於票證公司完成 TPASS 2.0 記名登錄者，不需再登錄即可接續享有 TPASS 2.0+ 常客回饋資格。 可以同時登錄多張電子票證或電子支付參與公共運輸常客優惠嗎？ A：可以，每人於每票證公司最多可同時登錄 5 張電子票證及 1 個電子支付帳戶，但每張電子票證及電子帳戶均個別累計搭乘次數及計算回饋金。 上一則 --> 回到一覽表 下一則 -->",
+          "rawText": "活動期間：2026/8/6 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260806",
           "endsAt": "20261231",
           "officialOrder": 38
@@ -9029,20 +9045,20 @@
             "iPASS MONEY"
           ],
           "audience": "not-stated",
-          "rate": 0.3,
-          "cap": 2500,
+          "rate": 0,
+          "cap": 0,
           "status": "2025/1/14 (二) - 2028/1/1 (六)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMYDOMA4GJKLI64IzNdo",
           "officialId": "GMYDOMA4GJKLI64IzNdo",
           "image": "",
-          "rawText": "【115 年度 TPASS 2.0 回饋金領取期程說明】 115 年度 TPASS 2.0 常客優惠 (包含年滿 70 歲以上自願繳回駕照 TPASS 乘車回饋)，原定 115 年 2 月 25 日起領取 115 年 1 月回饋金，因年度預算尚在審議程序，交通部公路局將另行公布 115 年回饋金領取時程，民眾每月乘車回饋情形將持續計算，權益不會受到影響。 活動日期 114年2月1日起至交通部公路局官網公告結束日期 活動辦法 電子票證 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 綁定方式及規則 持一卡通電子票證（儲值卡）至一卡通公司網站完成記名， 且至 TPASS 2.0+ 公共運輸常客優惠回饋網頁 登錄卡號， 即可參加 TPASS2.0+ 公運常客優惠活動， 每人最多可同時登錄 5 張電子票證。 二種方法進入綁定頁面 iPASS MONEY APP首頁 -> 錢包帳戶頁面 (交通服務) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 iPASS MONEY APP首頁 -> 乘車碼頁面 (下方按鈕) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 活動辦法 記名完成且登入卡號者，單月持登錄參與回饋之電子票證卡號（儲值卡） 搭乘公共運輸達 11 次以上，即可享有常客優惠回饋！ 手機APP上進行 電支帳號 綁定TPASS 2.0+常客優惠， 綁定成功後，次日生效開始累積。 使用iPASS MONEY乘車碼搭乘公共運輸達11次以上，即可享有常客回饋！ 註1：臺鐵目前無法使用iPASS MONEY乘車碼 註2：電支綁定無早鳥加碼回饋 常客優惠回饋條件及計算方式 每月計算期間：每月 1 日至月底 回饋項目及條件： 回饋項目 電子票證 電子支付帳戶 (使用 iPASS MONEY 乘車碼搭乘) 備註 回饋條件 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 符合早鳥資格 再加碼10% 活動截止日請參考交通部公路局官網 中長途公路運輸 中長途國道客運 2~3 次 15% 中長途國道客運 2~3 次 15% 4次以上 30% 4次以上 30% 短途公路運輸 短途國道客運 一般公路客運 市區公車 11~30次 15% 短途國道客運 一般公路客運 市區公車 11~30次 15% 31次以上 30% 31次以上 30% 軌道 回饋 臺鐵 11 次以上 2% 臺鐵 不適用 各運具 分開計算 臺北捷運 11 次以上 2% 臺北捷運 11 次以上 2% 新北捷運 11 次以上 2% 新北捷運 11 次以上 2% 早鳥專屬 行政院加碼回饋 1.購買 TPASS 2.0 票卡（常客）一卡通 ，並於 114 年 3 月 31 日前完成登錄參與回饋 2.持登錄參與回饋之TPASS 2.0+ 電子票證搭乘公共運輸，並達成基本回饋或軌道加碼回饋條件者 加碼10% 不適用 備註： 搭乘環狀線紀錄（含次數及金額）納入與臺北捷運併同計算。 新北捷運僅計算淡海輕軌及安坑輕軌搭乘次數及金額。 回饋金額計算方式 電子票證綁定 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 回饋金計算方式 1.114 年 2 月 1 日起，搭乘紀錄 自完成登錄次日 起算，並以單張電子票證認定。 2.回饋金額採： 各回饋項目「當月份搭乘總金額&times;回饋比例」方式計算 ；如遇小數位數，採無條件進位至整數方式計算。 3.前揭搭乘金額以電子錢包實際交易扣款金額認定（如遇轉乘或其他優惠，則以優惠後金額納入計算）。 4. 使用 TPASS 月票搭乘紀錄（含次數及金額），皆不會納入常客優惠回饋條件計算。 5.每張卡每個月總回饋金上限：2,500 元 1. iPASS MONEY 電支支付帳戶可於 114年12月1日起 開始綁定TPASS 2.0+常客優惠，綁定成功後，次日生效使用 2.回饋金額採： 各回饋項目「各別運具分別計算&times;回饋比例」 方式計算；如遇小數位數，採無條件進位至整數方式計算。 3. 前揭搭乘金額以iPASS MONEY乘車碼實際交易扣款金額認定。 4. 每電支帳戶每個月總回饋金上限：2,500 元 備註：國道客運購買票時，會先在運具業者官網或APP先訂位，付款的時候跳轉至",
+          "rawText": "活動期間：2025/1/14 (二) - 2028/1/1 (六)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20250114",
           "endsAt": "20280101",
           "officialOrder": 39
         },
         {
           "title": "【星城】到全家用iPASS MONEY買「遊e卡」，完成指定任務享一卡通綠點5%回饋！",
-          "category": "交通活動",
+          "category": "金融回饋",
           "stores": [
             "iPASS MONEY 官方活動"
           ],
@@ -9051,12 +9067,12 @@
           ],
           "audience": "not-stated",
           "rate": 0.05,
-          "cap": 500,
+          "cap": 0,
           "status": "2026/12/23 (三) - 2027/1/19 (二)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GM2DKOAHWVBP364ChTeV",
           "officialId": "GM2DKOAHWVBP364ChTeV",
           "image": "",
-          "rawText": "活動期間： 2026/12/23 - 2027/1/19 活動內容： 活動期間「星城玩家」使用 iPASS MONEY，樂享以下優惠： 【優惠一】到全家買遊 e 卡於活動頁面儲值與登錄享一卡通綠點 5% 回饋 活動期間於全家便利商店使用 iPASS MONEY APP 購買遊 e 卡，並成功於星城官網儲值且於活動網頁完成登錄，遊 e 卡儲值金額享一卡通綠點 5% 回饋（每人回饋上限 300 點，活動總限量 5 萬點）。 購買、儲值與登錄說明： 步驟1：於全家便利商店使用 iPASS MONEY APP 購買遊 e 卡商品。 步驟2：至 星城官方網站 成功儲值。 步驟3：於 活動網頁 完成登錄，需輸入購買遊 e 卡的 iPASS MONEY 帳號、交易序號與交易日期。（須於全家購買遊 e 卡且完成儲值之金額）。 步驟4：於全家購買遊 e 卡且完成儲值與登錄之金額，享一卡通綠點 5% 回饋。 符合資格者回饋之一卡通綠點，將於活動結束後次月底前回饋至本人 iPASS MONEY APP 中，敬請耐心等候。 【優惠二】星城免費虛寶大放送 活動期間於 星城活動網頁 登入遊戲帳號並輸入虛寶序號【STAR77】，即可領取【100 萬銅幣】虛寶一份，每個手機門號限兌換一次 注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，如有取消交易或退貨之交易金額將不納入計算，請先下載一卡通iPASS MONEY APP且將APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 【優惠一】回饋項目為一卡通綠點，請至遲於儲值當月底 點此同意 加入一卡通綠點計畫，或至一卡通 iPASS MONEY APP 首頁右上角「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。若未同意加入一卡通綠點計畫，視為放棄獲點資格 【優惠一】活動條件說明 本活動限於全家使用iPASS MONEY購買遊e卡且於星城官網成功儲值且登錄者，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 本活動期間內於全家使用 iPASS MONEY 購買遊e卡且於星城官網成功儲值且登錄者，即符合活動回饋資格。回饋之一卡通綠點以「活動期間購買之遊e卡且成功儲值並登錄金額 x5%」計算，小數點後四捨五入。如用戶於 2026/12/25 使用 iPASS MONEY 於全家購買遊 e 卡 1,000 元，於 12/28 於星城官網使用遊 e 卡序號成功儲值500元並於活動網頁完成登錄，則回饋總點數以 500 元X 5% 計算，小數點後四捨五入，所獲得之點數將於 2027/2 月底前回饋至 iPASS MONEY 帳戶中(用戶須於12月底前同意加入一卡通綠點回饋）。 本活動總回饋上限5萬點，額滿將公告於此活動網頁。如遇本活動提前額滿，則用戶之消費與儲值金額僅計算至公告額滿時間為止，例如本活動於 2027/1/15 15:00 提前額滿，則符合回饋資格者之消費計算期間均計算至 2027/1/15 15:00 為止，於 1/15 15:00 後於星城官網登錄金額即不納入回饋計算。 一卡通綠點使用注意事項： 累積之一卡通綠點可 點此快速查看 ，或至一卡通 iPASS MONEY APP＞點擊右上角「一卡通綠點」，即可查看已累積一卡通綠點。 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡/ iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納生活繳費、三大超商、里仁及美廉社之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。每筆交易限以一卡通綠點事後折抵一次，折抵後便無法使用任何優惠券或點數再次兌換回饋或折抵。一卡通綠點進行事後折抵完成後，不得要求取消。 於本活動獲得之一卡通綠點，可使用期限為得到點數後隔月起算 3 個",
+          "rawText": "活動期間：2026/12/23 (三) - 2027/1/19 (二)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20261223",
           "endsAt": "20270119",
           "officialOrder": 40
@@ -9076,7 +9092,7 @@
           "status": "2026/8/1 (六) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSMIHZAX2I64Cw4rE",
           "officialId": "GMZTSMIHZAX2I64Cw4rE",
-          "image": "https://static01-ipass.cdn.hinet.net/ep/ipass-money-thumbnail.png?v=1",
+          "image": "",
           "rawText": "活動期間：2026/8/1 (六) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260801",
           "endsAt": "20261231",
@@ -9119,7 +9135,7 @@
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTMNQWERQDL64mh9Ji",
           "officialId": "GMZTMNQWERQDL64mh9Ji",
           "image": "",
-          "rawText": "注意事項 活動期間：2026.01.01 - 2026.12.31（除業者自行公告，則以業者公告為準；若優惠另行標註優惠期間，則以另行標註之時間為準）。 一卡通聯名卡加碼之「大眾運輸回饋」詳洽各發卡銀行公告，需使用聯名卡之一卡通功能方可享有，惟不適用臺灣高鐵。 若使用信用卡／簽帳卡功能支付車資，與一卡通功能無涉故不回饋。 各優惠若有異動不另行告知，依營運業者或主管單位公告為準。 如因故遭大眾運輸業者鎖卡，解卡時不給予優惠。 以上皆以普通卡計費之折扣，學生卡額外優惠請詳見「學生卡總覽」。 社福卡因已半票計算車資，故優惠依各優惠細則為準，不另行告知。 如不同意一卡通公司之商業行銷，可透過 客服中心 辦理。 各優惠內容、詳細規定依各營運業者或主管單位為準，一卡通公司保有解釋、異動權利。 上一則 --> 回到一覽表 下一則 -->",
+          "rawText": "活動期間：2026/6/25 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260625",
           "endsAt": "20261231",
           "officialOrder": 43
@@ -9230,7 +9246,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 52
+          "officialOrder": 53
         },
         {
           "title": "通路活動",
@@ -9252,7 +9268,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 53
+          "officialOrder": 54
         },
         {
           "title": "了解山隆加油站 加油優惠👉",
@@ -9274,7 +9290,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 55
+          "officialOrder": 56
         },
         {
           "title": "了解星舟快充 充電優惠👉",
@@ -9296,7 +9312,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 56
+          "officialOrder": 57
         },
         {
           "title": "了解猩動力 充電優惠👉",
@@ -9318,7 +9334,7 @@
           "startsAt": "20261115",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 57
+          "officialOrder": 58
         },
         {
           "title": "通路活動",
@@ -9340,7 +9356,7 @@
           "startsAt": "20261116",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 58
+          "officialOrder": 59
         },
         {
           "title": "單月全家累積消費",
@@ -9362,7 +9378,7 @@
           "startsAt": "20261113",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 75
+          "officialOrder": 76
         },
         {
           "title": "26_Q4_ENMRT",
@@ -9384,7 +9400,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 84
+          "officialOrder": 85
         },
         {
           "title": "26_Q4_VETMRT",
@@ -9406,7 +9422,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 85
+          "officialOrder": 86
         },
         {
           "title": "26_Q4_INMRT",
@@ -9428,7 +9444,7 @@
           "startsAt": "20261201",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 86
+          "officialOrder": 87
         },
         {
           "title": "1. 回饋方式：符合活動條件，每月1日至當月月底成功推薦會員註冊，將於次月25日(含)前收到推薦禮50元全盈儲值金。",
@@ -9450,7 +9466,7 @@
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 300
+          "officialOrder": 304
         },
         {
           "title": "1. 全盈儲值金發放：當月消費於次月25日前發放至交易當下所綁定之 全盈+PAY 電支帳戶。 例，7/1-7/31符合活動資格的訂單，於 8/25前發放。",
@@ -9472,7 +9488,7 @@
           "startsAt": "20260612",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 327
+          "officialOrder": 331
         },
         {
           "title": "點擊領取店家優惠券，於結帳時出示優惠條碼並使用全盈+PAY透過PayPay完成付款，即可享優惠。",
@@ -9494,7 +9510,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 452
+          "officialOrder": 458
         },
         {
           "title": "PayPay綁定國泰世華銀行 消費最高享15%回饋",
@@ -9516,7 +9532,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 472
+          "officialOrder": 478
         },
         {
           "title": "綁定玉山銀行，國內/外支付 筆筆回饋13%",
@@ -9538,7 +9554,7 @@
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
-          "officialOrder": 481
+          "officialOrder": 487
         }
       ]
     },
@@ -9933,7 +9949,7 @@
           "sourceUrl": "https://www.7-11.com.tw/special/article_new.aspx?item=Event_E034",
           "officialId": "Event_E034",
           "image": "https://www.7-11.com.tw/2week/260722/2026/260720open.jpg",
-          "rawText": "最新、最熱門的卡通週邊商品都在OPEN!卡通專區 肖像用品新品 20261225 寶可夢保溫杯 點我看商品DM 點我看販售門市清單 20261225 咖波籤筒吊飾-雪人達摩/咖波絨毛甜點吊飾小物套 點我看商品DM 點我看販售門市清單 20261223 咒術迴戰死滅迴游-黑閃徽章 點我看商品DM 點我看販售門市清單 20261223 花小兔丹寧好日子提袋 點我看商品DM 點我看販售門市清單 20261223 雙子偶像系列玩偶吊飾-美樂蒂/酷洛米 點我看商品DM 點我看販售門市清單 20261223 三麗鷗 絨絨派對 掛飾零錢包 點我看商品DM 點我看販售門市清單 20261223 壓克力鑰匙圈-Hello Kitty/美樂蒂/酷洛米 點我看商品DM 點我看販售門市清單 20261223 壓克力鑰匙圈-布丁狗/帕恰狗/酷企鵝/雙星仙子 點我看商品DM 點我看販售門市清單 20261216 【Miffy】隨行手機掛繩盲盒 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 活力滿格 三折化妝包 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 歡樂隨行 抽拉式票卡夾 點我看商品DM 點我看販售門市清單 20261209 花小兔 零錢包/束口袋/短夾 點我看商品DM 點我看販售門市清單 20261209 史努比帆布提袋 點我看商品DM 點我看販售門市清單 20261202 波波冰狗室可愛小物 點我看商品DM 點我看販售門市清單 20261202 特：史努比校車收納盒/雪人/束口袋 點我看商品DM 點我看販售門市清單 20261202 特：Care Bears搖擺花 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌抱掛飾包(盲袋) 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌趣手錶系列-星願童話 點我看商品DM 點我看販售門市清單 20261125 自由輕彩兩用彎月包吉伊卡哇 點我看商品DM 點我看販售門市清單 20261125 三麗鷗雙飲隨行杯 點我看商品DM 點我看販售門市清單 20261121 卡通聯盟桌曆、文具包 點我看商品DM 點我看販售門市清單 20261118 葬送的芙莉蓮轉印水晶貼紙 點我看商品DM 點我看販售門市清單 20261118 心悅啟程絨布手機斜背包_吉伊卡哇 點我看商品DM 點我看販售門市清單 20261118 三麗鷗 帆布手提袋(盲袋) 點我看商品DM 點我看販售門市清單 20261111 DINOTAENG方塊印章盲盒 點我看商品DM 點我看販售門市清單 20261111 Hello Kitty彩虹夢遊記戒指手錶 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-童趣時光 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-春野來信 點我看商品DM 點我看販售門市清單 20261111 歡聚時刻 絨布斜背化妝包 點我看商品DM 點我看販售門市清單 20261111 高光時刻絨布雙面零錢包 點我看商品DM 點我看販售門市清單 20261104 史努比好心情迷你托特包 點我看商品DM 點我看販售門市清單 20261021 元氣應援-貼心收納包 點我看商品DM 點我看販售門市清單 20261014【MIFFY】雨衣款鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 【MIFFY】米飛萬聖節鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 懶洋洋 粉萌豹紋長夾 吉伊卡哇 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮彩窗徽章 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮白瓷徽章 點我看商品DM 點我看販售門市清單 20261007 三麗鷗夏日度假帆布袋 點我看商品DM 點我看販售門市清單 肖像卡牌 20261204 超級進化擴充包「波導探求者」 點我看商品DM 點我看商品DM 點我看販售門市清單 20261128 ONE PIECE 神的支配 點我看商品DM 點我看販售門市清單 20261024 超人力霸王卡牌-BP09 強化包 點我看商品DM 點我看販售門市清單 20261013 火影忍者 傳承典藏卡 地球之卷1 點我看商品DM 點我看販售門市清單 20261013 KPOP獵魔女團收藏卡經典版1 點我看商品DM 點我看販售門市清單 20260922 WS NIKKE Vol.2_擴充包 點我看商品DM 點我看販售門市清單 20260916 寶可夢30th卡牌 點我看商品DM 卡框鑰匙圈組合｜255元 /組(內含特典卡、擴充包及卡框鑰匙圈) 點我看販售門市清單 特別卡組｜540元 /組(內含「最初的夥伴」特典卡牌及4包擴充包) 點我看販售門市清單 擴充包「30th CELEBRATION」｜99元／包(限定門市實體販售) 點我看販售門市清單 20260906 布丁狗30th珍藏卡 點我看商品DM 點我看販售門市清單 20260906 酷洛米第二彈珍藏卡 點我看商品DM 點我看販售門市清單 肖像抽抽樂 20261209 JINART賞 《哥布林也想談戀愛》 點我看商品DM 點我看販售門市清單 20261203 一番賞 進擊的巨人 獻出心臟吧 點我看商品DM 點我看販售門市清單 20261202 一番賞史迪奇Every Day With You 點我看商品DM 點我看販售門市清單 20261125 聖鬥士星矢－在娑羅雙樹下之卷 點我看商品DM 點我看販售門市清單 20261119 一番賞七龍珠賽亞人之魂 點我看商品DM 點我看販售門市清單 20261118 PARADE吉伊卡哇抽賞 點我看商品DM 點我看販售門市清單 20261029 另物賞-咒術迴戰 夜遊系列 點我看商品DM 點我看販售門市清單 20261015 一番賞 我的英雄學院 成為最棒的英雄前的故事 點我看商品DM 點我看販售門市清單 20261014 JINART賞 Ver.16 海綿寶寶 點我看商品DM 點我看販售門市清單 20261008 一番賞 HOLOLIVE RPG Style 點我看商品DM 點我看販售門市清單 20261007 物賞_史迪奇-大家一起來露營 點我看商品DM 點我看販售門市清單 肖像玩具新品 20261223 寶可夢/哆啦A夢紅包袋 點我看商品DM 點我看商品DM 點我看販售門市清單 20261223 獵人坐坐系列盲盒 點我看商品DM 點我看販售門市清單 20261223 療癒捏捏樂-吐司寶寶 點我看商品DM 點我看販售門市清單 20261223 動物方城市ART第二彈 點我看商品DM 點我看販售門市清單 20261223 海綿寶寶水母群發光絨毛盲盒 點我看商品DM 點我看販售門市清單 20261223 盲盒鑰匙圈附鏡-蘋果格紋 點我看商品DM 點我看販售門市清單 20261223 卡皮巴拉吊飾 點我看商品DM 點我看販售門市清單 20261223 手腕彈力球-炫彩(混色) 點我看商品DM 點我看販售門市清單 20261223 KIKAIKOUBOU鋼彈系列盲盒VOL.1 點我看商品DM 點我看販售門市清單 20261222 港式點心盲盒 點我看商品DM 點我看販售門市清單 20261222 海綿寶寶比奇堡居民情緒零錢 點我看商品DM 點我看販售門市清單 20261222 BALLERS NBA 90年代球員公仔 點我看商品DM 點我看販售門市清單 20261216 KT街頭潮變系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT小熊圖冊系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT色彩玩家系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT款蘋安星願系列絨毛吊飾 點我看商品DM 點我看販售門市清單 20261216 盲盒造型吊飾三麗鷗家族XMAS26 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇相框磁鐵 點我看商品DM 點我看販售門市清單 20261216 線條小狗-閃閃小狗盲盒 點我看商品DM 點我看販售門市清單 20261216 三麗鷗與好朋友公仔5 點我看商品DM 點我看販售門市清單 20261216 ORB復古娛樂機小吊飾驚喜盒 點我看商品DM 點我看販售門市清單 20261216 Miffy晶透鑰匙圈系列 點我看商品DM 點我看販售門市清單 20261216 寶可夢快樂瞬間磁吸絨毛 點我看商品DM 點我看販售門市清單 20261216 復古口袋經典遊戲機 點我看商品DM 點我看販售門市清單 20261216 DINOTAENG冬季可可系列吊飾盲盒 點我看商品DM 點我看販售門市清單 20261216 OPEN_LOVEEZ金箔紅包袋 點我看商品DM 點我看販售門市清單 20261217 QMSV迷你神燃燒宗師鋼彈系列盲盒 點我看商品DM 點我看販售門市清單 20261217 哥吉拉宇宙 哥吉拉(2026) 點我看商品DM 點我看販售門市清單 20261217 無限拔拔皮克敏LITE版透明款盲盒 點我看商品DM 點我看販售門市清單 20261218 Slimy-閃耀亮片收藏瓶 點我看商品DM 點我看販售門市清單 20261209 MMEA-009 鋼鐵人裝甲盲袋 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 炸蝦絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 飯捲造型絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗男團 布丁狗造型絨毛 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇放鬆時刻系列 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇販賣機遊戲組 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇滑道遊戲組 點我看商品DM 點我看販售門市清單 20261209 風火輪小汽車-5入組(F1) 點我看商品DM 點我看販售門市清單 20261209 蠟筆小新轉印水晶貼 點我看商品DM 點我看販售門市清單 20261209 Sticker Therapy彩虹熊場景貼紙 點我看商品DM 點我看販售門市清單 20261209 小鳥芋圓先有鳥還是先有蛋 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶魚樂無窮毛絨盲袋掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶無情比耶鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶腦袋空空鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶精緻粉紅人鮮釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版三角飯糰 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版肉包 點我看商品DM 點我看販售門市清單 20261202 三麗鷗迷你串串玩偶-3吋 點我看商品DM 點我看販售門市清單 20261202 牙齒怪醜萌迷你背包 點我看商品DM 點我看販售門市清單 20261202 狼人殺-復仇狼王版 點我看商品DM 點我看販售門市清單 20261202 迷你撲克牌-黃金版 點我看商品DM 點我看販售門市清單 20261202 森林家族嬰兒魔法變裝抽抽包 點我看商品DM 點我看販售門市清單 20261202 TOMICA TUNES-布丁狗小車 點我看商品DM 點我看販售門市清單 20261125 貓的抱抱_娃娃版2 點我看商品DM 點我看販售門市清單 20261125 1 1鋼彈模型君DX套組 點我看商品DM 點我看販售門市清單 20261125 FUGGLER牙齒怪-3.5吋尖叫怪寶寶 點我看商品DM 點我看販售門市清單 20261125 三麗鷗躲貓貓公仔 點我看商品DM 點我看販售門市清單 20261125 日系捏捏樂軟萌麵包熊熊_磁吸絨毛鑰匙圈_Yell 圓眼站姿娃娃 點我看商品DM 點我看商品DM 點我看販售門市清單 2026112 5布丁狗烘焙屋系列-絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261125 吉伊卡哇寶石公仔吊飾 點我看商品DM 點我看販售門市清單 20261125 盲盒怪獸電力公司倚肩公仔 點我看商品DM 點我看販售門市清單 20261125 海綿寶寶魚生如戲合金公仔第二彈 點我看商品DM 點我看販售門市清單 20261125 富酷貓-萌寵時光掛件 點我看商品DM 點我看販售門市清單 20261125 寶可夢系列多玩法小擺件 點我看商品DM 點我看販售門市清單 20261125 紅包袋系列 點我看商品DM 點我看販售門市清單 20261125 馴龍高手紅包袋 點我看商品DM 點我看販售門市清單 2026118 No.67造型法棍掛件 點我看商品DM 點我看販售門市清單 20261118 小萌貓絨毛驚喜盲球 點我看商品DM 點我看販售門市清單 20261118 SDEX 001 RX-78-2 鋼彈 點我看商品DM 點我看販售門市清單 20261118 Huggy Cat 點我看商品DM 點我看販售門市清單 20261118 三麗鷗好朋友一起慶祝聖誕節盲包 點我看商品DM 點我看販售門市清單 20261117 美樂蒂與酷洛米倚肩公仔 點我看商品DM 點我看販售門市清單 20261117 盲盒動物方程式倚肩公仔 點我看商品DM 點我看販售門市清單 20261117三麗鷗曬黑泳裝絨毛-男孩/女孩 點我看商品DM 點我看販售門市清單 點我看販售門市清單 20261117 瑪利歐公仔吊飾2 點我看商品DM 點我看販售門市清單 20261111 海綿寶寶卡通比奇堡胖胖魚系列 點我看商品DM 點我看販售門市清單 20261111 三麗鷗轉印水晶貼 點我看商品DM 點我看販售門市清單 20261111 WUONG-可愛貓貓絨毛 點我看商品DM 點我看販售門市清單 20261110 玩偶附沐浴鹽-三麗鷗家族夥伴 點我看商品DM 點我看販售門市清單 20261110 侏儸紀世界驚奇版第四彈 點我看商品DM 點我看販售門市清單 20261110 三麗鷗積木直排輪系列 點我看商品DM 點我看販售門市清單 20261110 三麗鷗Cube元氣購物小車盲盒 點我看商品DM 點我看販售門市清單 20261104 吊飾公仔slime-萌萌動物(混款)美人魚(混款) 點我看商品DM 點我看販售門市清單 20261104 DINOTAENG 旅遊系列絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261104 聖誕夜驚魂1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261104 TOMICA TUNES-史迪奇小車盲盒 點我看商品DM 點我看販售門市清單 20261104 DT164-瑪利歐.耀西小車 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-實車系列 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-道路系列 點我看商品DM 點我看販售門市清單 20261104 美捷輪小汽車-新特別車款 點我看商品DM 點我看販售門市清單 20261104 正版授權合金名車-Lamborghini 點我看商品DM 點我看販售門市清單 20261104 盲盒造型吊鍊-三麗鷗家族-網球 點我看商品DM 點我看販售門市清單 20261104 三麗鷗包裝盒型吊鍊系列 點我看商品DM 點我看販售門市清單 20261030 進擊的巨人迷你娃娃 點我看商品DM 點我看販售門市清單 20261030 Ultraman-曙光英雄 點我看商品DM 點我看販售門市清單 2026102 9楓之谷玩具城vol.1盲盒 點我看商品DM 點我看販售門市清單 20261029 海綿寶寶比奇堡美食派對鑰匙圈 點我看商品DM 點我看販售門市清單 20261029 Domo君- 3吋植絨掛飾驚喜盒 點我看商品DM 點我看販售門市清單 20261028 盲盒手機吊飾-三麗鷗家族-古銅色 點我看商品DM 點我看販售門市清單 20261028 寶可夢小小奇遇-最初的夥伴盲盒 點我看商品DM 點我看販售門市清單 20261028 線條小狗盲袋-萌力全開小劇場 點我看商品DM 點我看販售門市清單 20261021 海綿寶寶卡通迷你時裝秀系列掛飾 點我看商品DM 點我看販售門市清單 20261021 星際大戰 1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 放克牙寶鑰匙圈-聖誕系列 點我看商品DM 點我看販售門市清單 20261021 可愛鬼怪聯萌-恐怖公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 WUONG-方塊貓貓吊飾 點我看商品DM 點我看販售門市清單 20261021 MMEA-010 聖誕夜驚魂盲袋 點我看商品DM 點我看販售門市清單 20261020 蠟筆小新懶洋洋公仔2 點我看商品DM 點我看販售門市清單 20261020 寶可夢30週年公仔3 點我看商品DM 點我看販售門市清單 20261020 立方小伴Mini-食物系列 點我看商品DM 點我看販售門市清單 20261020 三麗鷗水果造型植絨公仔 點我看商品DM 點我看販售門市清單 20261014 (特)變種吉娃娃盲盒 點我看商品DM 點我看販售門市清單 20261014_67 幸運毛絨掛件 點我看商品DM 點我看販售門市清單 20261014 Yell圓眼動物系列吊飾 點我看商品DM 點我看販售門市清單 20261014 QMSV 迷你異端鋼彈盲盒 點我看商品DM 點我看販售門市清單 20261014 葬送的芙利蓮花語系列盲盒 點我看商品DM 點我看販售門市清單 20261014 驚喜拚拚公仔玩具總動員 點我看商品DM 點我看販售門市清單 20261014 寶可夢快組版29小火焰猴 點我看商品DM 點我看販售門市清單 20261014 療癒捏捏樂-萌萌水豚 點我看商品DM 點我看販售門市清單 20261014 仿真飲水機-柴犬 點我看商品DM 點我看販售門市清單 20261014 天線寶寶-台灣日常絨毛盒玩(盲抽) 點我看商品DM 點我看販售門市清單 20261013 盲盒造型擺飾-花小兔-緞帶 點我看商品DM 點我看販售門市清單 20261013 盲盒造型吊鍊-三麗鷗家族-禮物 點我看商品DM 點我看販售門市清單 注意事項: 圖片僅供示意參考。本活動不得與其他優惠併用，商品數量以各門市實際可預購數量為準。詳細活動辦法依本公司公告為主。凡參與本活動，即視同承認及接受本活動注意事項及相關規定，本公司保有隨時修正、暫停或終止本活動之權利，若有未盡事宜，悉依本公司之相關公告辦理；本公司保留最終解釋及決定權利",
+          "rawText": "最新、最熱門的卡通週邊商品都在OPEN!卡通專區 肖像用品新品 20261225 寶可夢保溫杯 點我看商品DM 點我看販售門市清單 20261225 咖波籤筒吊飾-雪人達摩/咖波絨毛甜點吊飾小物套 點我看商品DM 點我看販售門市清單 20261223 咒術迴戰死滅迴游-黑閃徽章 點我看商品DM 點我看販售門市清單 20261223 花小兔丹寧好日子提袋 點我看商品DM 點我看販售門市清單 20261223 雙子偶像系列玩偶吊飾-美樂蒂/酷洛米 點我看商品DM 點我看販售門市清單 20261223 三麗鷗 絨絨派對 掛飾零錢包 點我看商品DM 點我看販售門市清單 20261223 壓克力鑰匙圈-Hello Kitty/美樂蒂/酷洛米 點我看商品DM 點我看販售門市清單 20261223 壓克力鑰匙圈-布丁狗/帕恰狗/酷企鵝/雙星仙子 點我看商品DM 點我看販售門市清單 20261216 【Miffy】隨行手機掛繩盲盒 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 活力滿格 三折化妝包 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇 歡樂隨行 抽拉式票卡夾 點我看商品DM 點我看販售門市清單 20261209 花小兔 零錢包/束口袋/短夾 點我看商品DM 點我看販售門市清單 20261209 史努比帆布提袋 點我看商品DM 點我看販售門市清單 20261202 波波冰狗室可愛小物 點我看商品DM 點我看販售門市清單 20261202 特：史努比校車收納盒/雪人/束口袋 點我看商品DM 點我看販售門市清單 20261202 特：Care Bears搖擺花 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌抱掛飾包(盲袋) 點我看商品DM 點我看販售門市清單 20261202 三麗鷗萌趣手錶系列-星願童話 點我看商品DM 點我看販售門市清單 20261125 自由輕彩兩用彎月包吉伊卡哇 點我看商品DM 點我看販售門市清單 20261125 三麗鷗雙飲隨行杯 點我看商品DM 點我看販售門市清單 20261121 卡通聯盟桌曆、文具包 點我看商品DM 點我看販售門市清單 20261118 葬送的芙莉蓮轉印水晶貼紙 點我看商品DM 點我看販售門市清單 20261118 心悅啟程絨布手機斜背包_吉伊卡哇 點我看商品DM 點我看販售門市清單 20261118 三麗鷗 帆布手提袋(盲袋) 點我看商品DM 點我看販售門市清單 20261111 DINOTAENG方塊印章盲盒 點我看商品DM 點我看販售門市清單 20261111 Hello Kitty彩虹夢遊記戒指手錶 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-童趣時光 點我看商品DM 點我看販售門市清單 20261111 三麗鷗萌趣手錶系列-春野來信 點我看商品DM 點我看販售門市清單 20261111 歡聚時刻 絨布斜背化妝包 點我看商品DM 點我看販售門市清單 20261111 高光時刻絨布雙面零錢包 點我看商品DM 點我看販售門市清單 20261104 史努比好心情迷你托特包 點我看商品DM 點我看販售門市清單 20261021 元氣應援-貼心收納包 點我看商品DM 點我看販售門市清單 20261014【MIFFY】雨衣款鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 【MIFFY】米飛萬聖節鑰匙圈盲盒 點我看商品DM 點我看販售門市清單 20261014 懶洋洋 粉萌豹紋長夾 吉伊卡哇 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮彩窗徽章 點我看商品DM 點我看販售門市清單 20261014 葬送的芙莉蓮白瓷徽章 點我看商品DM 點我看販售門市清單 20261007 三麗鷗夏日度假帆布袋 點我看商品DM 點我看販售門市清單 肖像卡牌 20261204 超級進化擴充包「波導探求者」 點我看商品DM 點我看商品DM 點我看販售門市清單 20261128 ONE PIECE 神的支配 點我看商品DM 點我看販售門市清單 20261024 超人力霸王卡牌-BP09 強化包 點我看商品DM 點我看販售門市清單 20261013 火影忍者 傳承典藏卡 地球之卷1 點我看商品DM 點我看販售門市清單 20261013 KPOP獵魔女團收藏卡經典版1 點我看商品DM 點我看販售門市清單 20260922 WS NIKKE Vol.2_擴充包 點我看商品DM 點我看販售門市清單 20260916 寶可夢30th卡牌 點我看商品DM 卡框鑰匙圈組合｜255元 /組(內含特典卡、擴充包及卡框鑰匙圈) 點我看販售門市清單 特別卡組｜540元 /組(內含「最初的夥伴」特典卡牌及4包擴充包) 點我看販售門市清單 擴充包「30th CELEBRATION」｜99元／包(限定門市實體販售) 點我看販售門市清單 20260906 布丁狗30th珍藏卡 點我看商品DM 點我看販售門市清單 20260906 酷洛米第二彈珍藏卡 點我看商品DM 點我看販售門市清單 肖像抽抽樂 20261209 JINART賞 《哥布林也想談戀愛》 點我看商品DM 點我看販售門市清單 20261203 一番賞 進擊的巨人 獻出心臟吧 點我看商品DM 點我看販售門市清單 20261202 一番賞史迪奇Every Day With You 點我看商品DM 點我看販售門市清單 20261125 聖鬥士星矢－在娑羅雙樹下之卷 點我看商品DM 點我看販售門市清單 20261119 一番賞七龍珠賽亞人之魂 點我看商品DM 點我看販售門市清單 20261118 PARADE吉伊卡哇抽賞 點我看商品DM 點我看販售門市清單 20261029 另物賞-咒術迴戰 夜遊系列 點我看商品DM 點我看販售門市清單 20261015 一番賞 我的英雄學院 成為最棒的英雄前的故事 點我看商品DM 點我看販售門市清單 20261014 JINART賞 Ver.16 海綿寶寶 點我看商品DM 點我看販售門市清單 20261008 一番賞 HOLOLIVE RPG Style 點我看商品DM 點我看販售門市清單 20261007 物賞_史迪奇-大家一起來露營 點我看商品DM 點我看販售門市清單 肖像玩具新品 20261223 寶可夢/哆啦A夢紅包袋 點我看商品DM 點我看商品DM 點我看販售門市清單 20261223 獵人坐坐系列盲盒 點我看商品DM 點我看販售門市清單 20261223 療癒捏捏樂-吐司寶寶 點我看商品DM 點我看販售門市清單 20261223 動物方城市ART第二彈 點我看商品DM 點我看販售門市清單 20261223 海綿寶寶水母群發光絨毛盲盒 點我看商品DM 點我看販售門市清單 20261223 盲盒鑰匙圈附鏡-蘋果格紋 點我看商品DM 點我看販售門市清單 20261223 卡皮巴拉吊飾 點我看商品DM 點我看販售門市清單 20261223 手腕彈力球-炫彩(混色) 點我看商品DM 點我看販售門市清單 20261223 KIKAIKOUBOU鋼彈系列盲盒VOL.1 點我看商品DM 點我看販售門市清單 20261222 港式點心盲盒 點我看商品DM 點我看販售門市清單 20261222 海綿寶寶比奇堡居民情緒零錢 點我看商品DM 點我看販售門市清單 20261222 BALLERS NBA 90年代球員公仔 點我看商品DM 點我看販售門市清單 20261216 KT街頭潮變系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT小熊圖冊系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT色彩玩家系列毛絨捏捏樂 點我看商品DM 點我看販售門市清單 20261216 KT款蘋安星願系列絨毛吊飾 點我看商品DM 點我看販售門市清單 20261216 盲盒造型吊飾三麗鷗家族XMAS26 點我看商品DM 點我看販售門市清單 20261216 吉伊卡哇相框磁鐵 點我看商品DM 點我看販售門市清單 20261216 線條小狗-閃閃小狗盲盒 點我看商品DM 點我看販售門市清單 20261216 三麗鷗與好朋友公仔5 點我看商品DM 點我看販售門市清單 20261216 ORB復古娛樂機小吊飾驚喜盒 點我看商品DM 點我看販售門市清單 20261216 Miffy晶透鑰匙圈系列 點我看商品DM 點我看販售門市清單 20261216 寶可夢快樂瞬間磁吸絨毛 點我看商品DM 點我看販售門市清單 20261216 復古口袋經典遊戲機 點我看商品DM 點我看販售門市清單 20261216 DINOTAENG冬季可可系列吊飾盲盒 點我看商品DM 點我看販售門市清單 20261216 OPEN_LOVEEZ金箔紅包袋 點我看商品DM 點我看商品DM 點我看販售門市清單 20261217 QMSV迷你神燃燒宗師鋼彈系列盲盒 點我看商品DM 點我看販售門市清單 20261217 哥吉拉宇宙 哥吉拉(2026) 點我看商品DM 點我看販售門市清單 20261217 無限拔拔皮克敏LITE版透明款盲盒 點我看商品DM 點我看販售門市清單 20261218 Slimy-閃耀亮片收藏瓶 點我看商品DM 點我看販售門市清單 20261209 MMEA-009 鋼鐵人裝甲盲袋 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 炸蝦絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗 飯捲造型絨毛 點我看商品DM 點我看販售門市清單 20261209 三麗鷗男團 布丁狗造型絨毛 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇放鬆時刻系列 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇販賣機遊戲組 點我看商品DM 點我看販售門市清單 20261209 吉伊卡哇滑道遊戲組 點我看商品DM 點我看販售門市清單 20261209 風火輪小汽車-5入組(F1) 點我看商品DM 點我看販售門市清單 20261209 蠟筆小新轉印水晶貼 點我看商品DM 點我看販售門市清單 20261209 Sticker Therapy彩虹熊場景貼紙 點我看商品DM 點我看販售門市清單 20261209 小鳥芋圓先有鳥還是先有蛋 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶魚樂無窮毛絨盲袋掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶無情比耶鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶腦袋空空鮮活釣釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 海綿寶寶精緻粉紅人鮮釣魚掛件 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版三角飯糰 點我看商品DM 點我看販售門市清單 20261209 趣味拼圖LITE版肉包 點我看商品DM 點我看販售門市清單 20261202 三麗鷗迷你串串玩偶-3吋 點我看商品DM 點我看販售門市清單 20261202 牙齒怪醜萌迷你背包 點我看商品DM 點我看販售門市清單 20261202 狼人殺-復仇狼王版 點我看商品DM 點我看販售門市清單 20261202 迷你撲克牌-黃金版 點我看商品DM 點我看販售門市清單 20261202 森林家族嬰兒魔法變裝抽抽包 點我看商品DM 點我看販售門市清單 20261202 TOMICA TUNES-布丁狗小車 點我看商品DM 點我看販售門市清單 20261125 貓的抱抱_娃娃版2 點我看商品DM 點我看販售門市清單 20261125 1 1鋼彈模型君DX套組 點我看商品DM 點我看販售門市清單 20261125 FUGGLER牙齒怪-3.5吋尖叫怪寶寶 點我看商品DM 點我看販售門市清單 20261125 三麗鷗躲貓貓公仔 點我看商品DM 點我看販售門市清單 20261125 日系捏捏樂軟萌麵包熊熊_磁吸絨毛鑰匙圈_Yell 圓眼站姿娃娃 點我看商品DM 點我看商品DM 點我看販售門市清單 2026112 5布丁狗烘焙屋系列-絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261125 吉伊卡哇寶石公仔吊飾 點我看商品DM 點我看販售門市清單 20261125 盲盒怪獸電力公司倚肩公仔 點我看商品DM 點我看販售門市清單 20261125 海綿寶寶魚生如戲合金公仔第二彈 點我看商品DM 點我看販售門市清單 20261125 富酷貓-萌寵時光掛件 點我看商品DM 點我看販售門市清單 20261125 寶可夢系列多玩法小擺件 點我看商品DM 點我看販售門市清單 20261125 紅包袋系列 點我看商品DM 點我看販售門市清單 20261125 馴龍高手紅包袋 點我看商品DM 點我看販售門市清單 2026118 No.67造型法棍掛件 點我看商品DM 點我看販售門市清單 20261118 小萌貓絨毛驚喜盲球 點我看商品DM 點我看販售門市清單 20261118 SDEX 001 RX-78-2 鋼彈 點我看商品DM 點我看販售門市清單 20261118 Huggy Cat 點我看商品DM 點我看販售門市清單 20261118 三麗鷗好朋友一起慶祝聖誕節盲包 點我看商品DM 點我看販售門市清單 20261117 美樂蒂與酷洛米倚肩公仔 點我看商品DM 點我看販售門市清單 20261117 盲盒動物方程式倚肩公仔 點我看商品DM 點我看販售門市清單 20261117三麗鷗曬黑泳裝絨毛-男孩/女孩 點我看商品DM 點我看販售門市清單 點我看販售門市清單 20261117 瑪利歐公仔吊飾2 點我看商品DM 點我看販售門市清單 20261111 海綿寶寶卡通比奇堡胖胖魚系列 點我看商品DM 點我看販售門市清單 20261111 三麗鷗轉印水晶貼 點我看商品DM 點我看販售門市清單 20261111 WUONG-可愛貓貓絨毛 點我看商品DM 點我看販售門市清單 20261110 玩偶附沐浴鹽-三麗鷗家族夥伴 點我看商品DM 點我看販售門市清單 20261110 侏儸紀世界驚奇版第四彈 點我看商品DM 點我看販售門市清單 20261110 三麗鷗積木直排輪系列 點我看商品DM 點我看販售門市清單 20261110 三麗鷗Cube元氣購物小車盲盒 點我看商品DM 點我看販售門市清單 20261104 吊飾公仔slime-萌萌動物(混款)美人魚(混款) 點我看商品DM 點我看販售門市清單 20261104 DINOTAENG 旅遊系列絨毛吊飾盲盒 點我看商品DM 點我看販售門市清單 20261104 聖誕夜驚魂1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261104 TOMICA TUNES-史迪奇小車盲盒 點我看商品DM 點我看販售門市清單 20261104 DT164-瑪利歐.耀西小車 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-實車系列 點我看商品DM 點我看販售門市清單 20261104 風火輪小汽車-道路系列 點我看商品DM 點我看販售門市清單 20261104 美捷輪小汽車-新特別車款 點我看商品DM 點我看販售門市清單 20261104 正版授權合金名車-Lamborghini 點我看商品DM 點我看販售門市清單 20261104 盲盒造型吊鍊-三麗鷗家族-網球 點我看商品DM 點我看販售門市清單 20261104 三麗鷗包裝盒型吊鍊系列 點我看商品DM 點我看販售門市清單 20261030 進擊的巨人迷你娃娃 點我看商品DM 點我看販售門市清單 20261030 Ultraman-曙光英雄 點我看商品DM 點我看販售門市清單 2026102 9楓之谷玩具城vol.1盲盒 點我看商品DM 點我看販售門市清單 20261029 海綿寶寶比奇堡美食派對鑰匙圈 點我看商品DM 點我看販售門市清單 20261029 Domo君- 3吋植絨掛飾驚喜盒 點我看商品DM 點我看販售門市清單 20261028 盲盒手機吊飾-三麗鷗家族-古銅色 點我看商品DM 點我看販售門市清單 20261028 寶可夢小小奇遇-最初的夥伴盲盒 點我看商品DM 點我看販售門市清單 20261028 線條小狗盲袋-萌力全開小劇場 點我看商品DM 點我看販售門市清單 20261021 海綿寶寶卡通迷你時裝秀系列掛飾 點我看商品DM 點我看販售門市清單 20261021 星際大戰 1.65吋合金公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 放克牙寶鑰匙圈-聖誕系列 點我看商品DM 點我看販售門市清單 20261021 可愛鬼怪聯萌-恐怖公仔驚喜包 點我看商品DM 點我看販售門市清單 20261021 WUONG-方塊貓貓吊飾 點我看商品DM 點我看販售門市清單 20261021 MMEA-010 聖誕夜驚魂盲袋 點我看商品DM 點我看販售門市清單 20261020 蠟筆小新懶洋洋公仔2 點我看商品DM 點我看販售門市清單 20261020 寶可夢30週年公仔3 點我看商品DM 點我看販售門市清單 20261020 立方小伴Mini-食物系列 點我看商品DM 點我看販售門市清單 20261020 三麗鷗水果造型植絨公仔 點我看商品DM 點我看販售門市清單 20261014 (特)變種吉娃娃盲盒 點我看商品DM 點我看販售門市清單 20261014_67 幸運毛絨掛件 點我看商品DM 點我看販售門市清單 20261014 Yell圓眼動物系列吊飾 點我看商品DM 點我看販售門市清單 20261014 QMSV 迷你異端鋼彈盲盒 點我看商品DM 點我看販售門市清單 20261014 葬送的芙利蓮花語系列盲盒 點我看商品DM 點我看販售門市清單 20261014 驚喜拚拚公仔玩具總動員 點我看商品DM 點我看販售門市清單 20261014 寶可夢快組版29小火焰猴 點我看商品DM 點我看販售門市清單 20261014 療癒捏捏樂-萌萌水豚 點我看商品DM 點我看販售門市清單 20261014 仿真飲水機-柴犬 點我看商品DM 點我看販售門市清單 20261014 天線寶寶-台灣日常絨毛盒玩(盲抽) 點我看商品DM 點我看販售門市清單 20261013 盲盒造型擺飾-花小兔-緞帶 點我看商品DM 點我看販售門市清單 20261013 盲盒造型吊鍊-三麗鷗家族-禮物 點我看商品DM 點我看販售門市清單 注意事項: 圖片僅供示意參考。本活動不得與其他優惠併用，商品數量以各門市實際可預購數量為準。詳細活動辦法依本公司公告為主。凡參與本活動，即視同承認及接受本活動注意事項及相關規定，本公司保有隨時修正、暫停或終止本活動之權利，若有未盡事宜，悉依本公司之相關公告辦理；本公司保留最終解釋及決定權利",
           "startsAt": "20170913",
           "endsAt": "20261231",
           "officialOrder": 42
@@ -11170,7 +11186,7 @@
           "status": "2026/12/03–2027/02/02",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714628227",
           "image": "",
-          "rawText": "2026年12月03日\n 活動對象：於活動地點使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP，以下同)消費，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之寶雅會員(以下簡稱用戶)。\n 活動期間：115 年 12 月 3 日起至 116 年 2 月 2 日。\n 活動地點：寶雅受理「台灣 Pay」之指定實體門市(參與本活動門市以寶雅官網公告為準)。\n 活動內容： \n 用戶於活動期間至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，「單筆交易結帳金額」滿新臺幣(以下同)699元(含)以上，可享寶雅會員點數30,000點(價值100元)回饋(非即時回饋，消費金額不得拆付)。\n 單筆消費限回饋1次，活動期間每用戶限回饋5次(價值共500元)。\n 本活動回饋總金額上限115萬元，額滿為止，並公告於華南銀行及寶雅官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 寶雅POYA購物x台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 寶雅POYA購物 台灣Pay享萬點回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年12月03日\n 活動對象：於活動地點使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP，以下同)消費，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之寶雅會員(以下簡稱用戶)。\n 活動期間：115 年 12 月 3 日起至 116 年 2 月 2 日。\n 活動地點：寶雅受理「台灣 Pay」之指定實體門市(參與本活動門市以寶雅官網公告為準)。\n 活動內容： \n 用戶於活動期間至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，「單筆交易結帳金額」滿新臺幣(以下同)699元(含)以上，可享寶雅會員點數30,000點(價值100元)回饋(非即時回饋，消費金額不得拆付)。\n 單筆消費限回饋1次，活動期間每用戶限回饋5次(價值共500元)。\n 本活動回饋總金額上限115萬元，額滿為止，並公告於華南銀行及寶雅官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 寶雅POYA購物x台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 寶雅POYA購物 台灣Pay享萬點回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261203",
           "endsAt": "20270202",
           "publishedAt": "",
@@ -11192,7 +11208,7 @@
           "status": "2026/12/01–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714635620",
           "image": "",
-          "rawText": "2026年12月01日\n 活動對象：於活動地點使用TWQR之參與機構進行掃碼支付消費之用戶。(TWQR 之參與機構即已加入 TWQR 之「台灣 Pay」(行動銀行/台灣行動支付 APP，限金融卡/帳戶)、街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通iPASS MONEY、悠遊付與簡單付之電子支付機構 APP。)\n 活動期間：自民國115年12月1日起至116年3月31日止。\n 活動地點：台北市條通商圈指定店家，並於指定店家掃 描華南銀行TWQR立牌，如掃描非華南銀行之TWQR立牌即不符合回饋資格。(指定店家以華南銀行官網公告為準。用戶於實際交易時，亦應以各店家得受理支付之方式或狀態為準。)\n 活動內容：用戶於活動地點之指定店家進行掃碼支付，單筆消費不限金額20%回饋現金或點數(非即時回饋，小數點後四捨五入)。回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶每月最高回饋新臺幣(以下同)1,000元等值點數或現金。本活動回饋總金額上限20萬元，額滿為止，並公告於華南銀行官網。相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 條通齊聚樂饗Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 條通齊聚樂饗PayTWQR回饋迎新年活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年12月01日\n 活動對象：於活動地點使用TWQR之參與機構進行掃碼支付消費之用戶。(TWQR 之參與機構即已加入 TWQR 之「台灣 Pay」(行動銀行/台灣行動支付 APP，限金融卡/帳戶)、街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通iPASS MONEY、悠遊付與簡單付之電子支付機構 APP。)\n 活動期間：自民國115年12月1日起至116年3月31日止。\n 活動地點：台北市條通商圈指定店家，並於指定店家掃 描華南銀行TWQR立牌，如掃描非華南銀行之TWQR立牌即不符合回饋資格。(指定店家以華南銀行官網公告為準。用戶於實際交易時，亦應以各店家得受理支付之方式或狀態為準。)\n 活動內容：用戶於活動地點之指定店家進行掃碼支付，單筆消費不限金額20%回饋現金或點數(非即時回饋，小數點後四捨五入)。回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶每月最高回饋新臺幣(以下同)1,000元等值點數或現金。本活動回饋總金額上限20萬元，額滿為止，並公告於華南銀行官網。相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 條通齊聚樂饗Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 條通齊聚樂饗PayTWQR回饋迎新年活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261201",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11214,7 +11230,7 @@
           "status": "2026/12/01–2027/05/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714715505",
           "image": "",
-          "rawText": "2026年12月01日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)至活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)之用戶。\n 活動期間：自115年12月1日起至116年5月31日止。\n 活動地點：公有水源市場受理「台灣Pay」交易之指定門市（如有更新以臺灣銀行官網公告為準，恕不另行通知)。\n 活動內容：活動期間於活動地點以「台灣Pay」QR&ensp;Code掃碼支付，單筆消費不限金額可享20%現金回饋(非即時回饋，小數點後四捨五入)，每一金融卡號/帳戶於活動期間最高回饋新臺幣(以下同)1,000元為限，本活動回饋總金額上限50萬元，額滿為止，並公告於臺灣銀行官網。相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 台灣Pay逛水源_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay逛水源回饋樂翻天活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年12月01日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)至活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)之用戶。\n 活動期間：自115年12月1日起至116年5月31日止。\n 活動地點：公有水源市場受理「台灣Pay」交易之指定門市（如有更新以臺灣銀行官網公告為準，恕不另行通知)。\n 活動內容：活動期間於活動地點以「台灣Pay」QR&ensp;Code掃碼支付，單筆消費不限金額可享20%現金回饋(非即時回饋，小數點後四捨五入)，每一金融卡號/帳戶於活動期間最高回饋新臺幣(以下同)1,000元為限，本活動回饋總金額上限50萬元，額滿為止，並公告於臺灣銀行官網。相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 台灣Pay逛水源_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay逛水源回饋樂翻天活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261201",
           "endsAt": "20270531",
           "publishedAt": "",
@@ -11236,7 +11252,7 @@
           "status": "2026/12/01–2027/05/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714715107",
           "image": "",
-          "rawText": "2026年12月01日\n 活動對象：使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)至活動地點消費，以「台灣 Pay」QR Code 掃碼支付(限金融卡/帳戶)之用戶。\n 活動期間：115年12月1日起至116年5月31日。\n 活動地點：動力主義受理「台灣 Pay」交易之指定門市（參與本活動之門市資訊詳見附表，如有更新以臺灣銀行官網公告為準，恕不另行通知)。\n 活動內容：活動期間於活動地點以「台灣 Pay」QR Code 掃碼支付，單筆消費不限金額可享20%現金回饋(非即時回饋，小數點後四捨五入)， 每一金融卡號/帳戶於活動期間最高回饋新臺幣(以下同)1,000 元為限，本活動回饋總金額上限 115 萬元，額滿為止，並公告於臺灣銀行官網。 \n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 動力主義Pay你動_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 動力主義 Pay 你動 20%回饋加碼送活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年12月01日\n 活動對象：使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)至活動地點消費，以「台灣 Pay」QR Code 掃碼支付(限金融卡/帳戶)之用戶。\n 活動期間：115年12月1日起至116年5月31日。\n 活動地點：動力主義受理「台灣 Pay」交易之指定門市（參與本活動之門市資訊詳見附表，如有更新以臺灣銀行官網公告為準，恕不另行通知)。\n 活動內容：活動期間於活動地點以「台灣 Pay」QR Code 掃碼支付，單筆消費不限金額可享20%現金回饋(非即時回饋，小數點後四捨五入)， 每一金融卡號/帳戶於活動期間最高回饋新臺幣(以下同)1,000 元為限，本活動回饋總金額上限 115 萬元，額滿為止，並公告於臺灣銀行官網。 \n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 動力主義Pay你動_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 動力主義 Pay 你動 20%回饋加碼送活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261201",
           "endsAt": "20270531",
           "publishedAt": "",
@@ -11258,7 +11274,7 @@
           "status": "2026/12/15–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714371895",
           "image": "",
-          "rawText": "2026年12月01日\n 活動對象：第一銀行(下稱本行)本國自然人存款戶(下稱存戶)。 \n 活動期間：自民國2026年12月15日起至2027年3月31日止。\n 活動內容： \n 存戶於活動期間使用「台灣行動支付」APP，選擇「第一銀行數位券券匣(錢包)服務」完成領取客家委員會(下稱客委會)發放之客家幣，且於116年3月31日23:59前「使用完畢」者，即符合「一銀客家幣加碼數位券」(價值新臺幣50元，下稱加碼數位券)之抽獎資格。。\n 本行將於116年5月31日前以電腦隨機抽出「加碼數位券」中獎者，並116年6月30日前存入中獎者(即存戶)於「台灣行動支付」APP之「第一銀行數位券券匣(錢包)」，限量1,000名 (若符合本活動抽獎資格用戶未達 1,000 名，則將以符合抽獎資格之用戶依序發放)。\n 活動相關注意事項請務必詳閱「來一銀領客家幣，數位券加碼送」活動辦法。\n 來一銀領客家幣，數位券加碼送_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 來一銀領客家幣 數位券加碼送活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年12月01日\n 活動對象：第一銀行(下稱本行)本國自然人存款戶(下稱存戶)。 \n 活動期間：自民國2026年12月15日起至2027年3月31日止。\n 活動內容： \n 存戶於活動期間使用「台灣行動支付」APP，選擇「第一銀行數位券券匣(錢包)服務」完成領取客家委員會(下稱客委會)發放之客家幣，且於116年3月31日23:59前「使用完畢」者，即符合「一銀客家幣加碼數位券」(價值新臺幣50元，下稱加碼數位券)之抽獎資格。。\n 本行將於116年5月31日前以電腦隨機抽出「加碼數位券」中獎者，並116年6月30日前存入中獎者(即存戶)於「台灣行動支付」APP之「第一銀行數位券券匣(錢包)」，限量1,000名 (若符合本活動抽獎資格用戶未達 1,000 名，則將以符合抽獎資格之用戶依序發放)。\n 活動相關注意事項請務必詳閱「來一銀領客家幣，數位券加碼送」活動辦法。\n 來一銀領客家幣，數位券加碼送_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 來一銀領客家幣 數位券加碼送活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261215",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11280,7 +11296,7 @@
           "status": "2026/11/16–2027/04/30",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714537338",
           "image": "",
-          "rawText": "2026年11月16日\n 活動對象：於活動地點使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP，以下同)消費，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115 年 11 月 16 日起至 116 年 4 月 30 日。\n 活動地點：全台新樂點受理「台灣Pay」智能販賣機台(詳細據點如附表及活動機台上之活動標示，以彰化銀行官網，惟用戶於實際交易時，仍應以該活動攤商得受理支付之方式或狀態為準)。\n 活動內容：活動期間至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費不限金額可享20%之即時現金回饋(小數點後四捨五入)，本活動回饋總金額上限115萬元，如達總回饋金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 新樂點智販機_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 新樂點智販機 台灣Pay購優惠活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月16日\n 活動對象：於活動地點使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP，以下同)消費，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115 年 11 月 16 日起至 116 年 4 月 30 日。\n 活動地點：全台新樂點受理「台灣Pay」智能販賣機台(詳細據點如附表及活動機台上之活動標示，以彰化銀行官網，惟用戶於實際交易時，仍應以該活動攤商得受理支付之方式或狀態為準)。\n 活動內容：活動期間至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費不限金額可享20%之即時現金回饋(小數點後四捨五入)，本活動回饋總金額上限115萬元，如達總回饋金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 新樂點智販機_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 新樂點智販機 台灣Pay購優惠活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261116",
           "endsAt": "20270430",
           "publishedAt": "",
@@ -11302,7 +11318,7 @@
           "status": "2026/11/12–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714480863",
           "image": "",
-          "rawText": "2026年11月12日\n 活動對象：於活動地點使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP，以下同)消費，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之豐原太平洋百貨會員。\n 活動期間：115 年 11 月 12 日起至 115 年 12 月 31 日。\n 活動地點：豐原太平洋百貨(臺中市豐原區復興路 2 號)指定櫃位(參與櫃位 詳豐原太平洋百貨官網)。未參與本活動之豐原太平洋百貨櫃位如下：1F-星 巴克、3F-UNIQLO、10F-紅帽象、B2-藏壽司、B3-停車場。(如有更新，以豐原太平洋百貨官網公告為準)\n 活動內容： \n 用戶於活動期間至活動地點出示「台灣 Pay」付款條碼(金融卡/帳戶/ 信用卡)進行支付，並使用「太平洋百貨豐原店」APP 或「吉利卡」（實體會員卡），當日全館消費累計滿新臺幣(以下同)5,000 元，即送「500 元太平洋百貨贈品禮券」乙份（每份為1張面額500元之無實體贈品禮券，自動存入百貨APP或吉利卡內）。\n 活動期間每一會員限兌換乙份，限量2,200份，如達回饋份數上限，活動即終止且停止兌換，並公告於豐原太平洋百貨及土地銀行官網。\n 相關活動限制及注意事項請詳閱台灣Pay官網。\n 豐原太平洋百貨刷台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 豐原太平洋百貨刷台灣Pay 滿5,000元回饋500元活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月12日\n 活動對象：於活動地點使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP，以下同)消費，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之豐原太平洋百貨會員。\n 活動期間：115 年 11 月 12 日起至 115 年 12 月 31 日。\n 活動地點：豐原太平洋百貨(臺中市豐原區復興路 2 號)指定櫃位(參與櫃位 詳豐原太平洋百貨官網)。未參與本活動之豐原太平洋百貨櫃位如下：1F-星 巴克、3F-UNIQLO、10F-紅帽象、B2-藏壽司、B3-停車場。(如有更新，以豐原太平洋百貨官網公告為準)\n 活動內容： \n 用戶於活動期間至活動地點出示「台灣 Pay」付款條碼(金融卡/帳戶/ 信用卡)進行支付，並使用「太平洋百貨豐原店」APP 或「吉利卡」（實體會員卡），當日全館消費累計滿新臺幣(以下同)5,000 元，即送「500 元太平洋百貨贈品禮券」乙份（每份為1張面額500元之無實體贈品禮券，自動存入百貨APP或吉利卡內）。\n 活動期間每一會員限兌換乙份，限量2,200份，如達回饋份數上限，活動即終止且停止兌換，並公告於豐原太平洋百貨及土地銀行官網。\n 相關活動限制及注意事項請詳閱台灣Pay官網。\n 豐原太平洋百貨刷台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 豐原太平洋百貨刷台灣Pay 滿5,000元回饋500元活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261112",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11324,7 +11340,7 @@
           "status": "2026/11/10–2027/02/10",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714521390",
           "image": "",
-          "rawText": "2026年11月10日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP或「台灣行動支付」APP) 於活動地點消費，並出示「台灣Pay」付款條碼 (限金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：自民國115年11月10日起至116年2月10日止。\n 活動地點：橡木桶指定門市(參與店家詳土地銀行官網)。\n 活動內容：用戶於活動期間至活動地點消費，出示「台灣Pay」付款條碼進行支付，單筆交易結帳金額每滿新臺幣(以下同)1,500元以上(含)送300元，滿3,000元送600元，以此類推。每金融卡/帳戶/信用卡回饋上限為900元，本活動非即時回饋，消費金額不得拆付，本活動回饋總金額上限55萬元，如達本活動回饋總金額上限，即停止回饋，並公告於土地銀行官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 橡木桶刷台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 橡木桶刷台灣Pay滿送回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月10日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP或「台灣行動支付」APP) 於活動地點消費，並出示「台灣Pay」付款條碼 (限金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：自民國115年11月10日起至116年2月10日止。\n 活動地點：橡木桶指定門市(參與店家詳土地銀行官網)。\n 活動內容：用戶於活動期間至活動地點消費，出示「台灣Pay」付款條碼進行支付，單筆交易結帳金額每滿新臺幣(以下同)1,500元以上(含)送300元，滿3,000元送600元，以此類推。每金融卡/帳戶/信用卡回饋上限為900元，本活動非即時回饋，消費金額不得拆付，本活動回饋總金額上限55萬元，如達本活動回饋總金額上限，即停止回饋，並公告於土地銀行官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 橡木桶刷台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 橡木桶刷台灣Pay滿送回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261110",
           "endsAt": "20270210",
           "publishedAt": "",
@@ -11346,7 +11362,7 @@
           "status": "2026/11/09–2027/02/28",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714415063",
           "image": "",
-          "rawText": "2026年11月09日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP或「台灣行動支付」APP) 至活動地點消費，並出示「台灣Pay」付款條碼 (金融卡/帳戶/信用卡)進行支付之用戶(以下簡稱用戶)。\n 活動期間：115年11月9日起至116年2月28日止。\n 活動地點：摩曼頓全臺指定門市【僅限街邊店，不適用百貨公司及賣場門市】。\n 活動內容：用於活動期間至活動地點消費，出示「台灣Pay」付款條碼（金融卡 /帳戶/信用卡）進行支付，單筆交易金額滿新臺幣(以下同)2,000元(含)，即享結帳金額現折200元，滿4,000元(含)，即享現折400元，以此類推，每筆交易折扣上限600元，且單筆交易金額不得拆付，本活動回饋總金額上限共110萬元，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 來摩曼頓升級運動Pay備_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 來摩曼頓升級運動Pay備活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月09日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP或「台灣行動支付」APP) 至活動地點消費，並出示「台灣Pay」付款條碼 (金融卡/帳戶/信用卡)進行支付之用戶(以下簡稱用戶)。\n 活動期間：115年11月9日起至116年2月28日止。\n 活動地點：摩曼頓全臺指定門市【僅限街邊店，不適用百貨公司及賣場門市】。\n 活動內容：用於活動期間至活動地點消費，出示「台灣Pay」付款條碼（金融卡 /帳戶/信用卡）進行支付，單筆交易金額滿新臺幣(以下同)2,000元(含)，即享結帳金額現折200元，滿4,000元(含)，即享現折400元，以此類推，每筆交易折扣上限600元，且單筆交易金額不得拆付，本活動回饋總金額上限共110萬元，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 來摩曼頓升級運動Pay備_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 來摩曼頓升級運動Pay備活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261109",
           "endsAt": "20270228",
           "publishedAt": "",
@@ -11369,7 +11385,7 @@
           "status": "2026/11/06–2027/01/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714413627",
           "image": "",
-          "rawText": "2026年11月09日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)於PChome24h購物網站消費，使用QR Code掃碼付款(限金融卡/帳戶)；或於 PChome24h購物APP消費，使用「台灣Pay」付款(限金融卡/帳戶)之PChome24h會員。\n 活動期間：115年11月6日起至116年1月31日。\n 活動地點：PChome24h購物網站或PChome24h購物APP\n 活動內容： \n (一) 活動期間內用戶於PChome24h購物網站或以PChome24h購物APP消費，使用「台灣Pay」(限金融卡/帳戶)成功付款且單筆消費滿新臺幣(以下同)1,000元(含)以上（如遇商品折扣，以最終折扣後結帳金額為準）可享回饋100 PChome P幣，每一PChome帳戶每月最高回饋100P幣為限，活動期間最高回饋300P幣，回饋名額依訂單時間排序。（1P幣=1元，燈箱活動即時回饋）\n (二) 活動回饋之P幣將於完成訂單並使用「台灣Pay」(限金融卡/帳戶)付款成功後撥付至交易用戶之PChome帳戶，效期1年，P幣使用規則及說明悉依PChome24h購物網站公告為準；本活動回饋總P幣數量上限 72 萬P幣，額滿為止，並公告於上海商銀官網、PChome24h購物網站，不另行通知。 \n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 台灣Pay-PChome購物_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay × PChome 24h購物，最高享10%P幣歡樂送活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月09日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)於PChome24h購物網站消費，使用QR Code掃碼付款(限金融卡/帳戶)；或於 PChome24h購物APP消費，使用「台灣Pay」付款(限金融卡/帳戶)之PChome24h會員。\n 活動期間：115年11月6日起至116年1月31日。\n 活動地點：PChome24h購物網站或PChome24h購物APP\n 活動內容： \n (一) 活動期間內用戶於PChome24h購物網站或以PChome24h購物APP消費，使用「台灣Pay」(限金融卡/帳戶)成功付款且單筆消費滿新臺幣(以下同)1,000元(含)以上（如遇商品折扣，以最終折扣後結帳金額為準）可享回饋100 PChome P幣，每一PChome帳戶每月最高回饋100P幣為限，活動期間最高回饋300P幣，回饋名額依訂單時間排序。（1P幣=1元，燈箱活動即時回饋）\n (二) 活動回饋之P幣將於完成訂單並使用「台灣Pay」(限金融卡/帳戶)付款成功後撥付至交易用戶之PChome帳戶，效期1年，P幣使用規則及說明悉依PChome24h購物網站公告為準；本活動回饋總P幣數量上限 72 萬P幣，額滿為止，並公告於上海商銀官網、PChome24h購物網站，不另行通知。 \n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 台灣Pay-PChome購物_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay × PChome 24h購物，最高享10%P幣歡樂送活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261106",
           "endsAt": "20270131",
           "publishedAt": "",
@@ -11391,7 +11407,7 @@
           "status": "2026/11/01–2027/04/30",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714334575",
           "image": "",
-          "rawText": "2026年11月01日\n 活動對象： 使用「台灣Pay」透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP )消費， 並出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之漢神APP數位會員。\n 活動期間：115年11月1日起至116年4月30日止。\n 活動地點：築間餐飲集團受理「台灣 Pay」之指定實體門市(參與本活動之門市詳如附表，如有更新將以第一銀行官網、築間餐飲集團官網公告為準，恕不另行通知)。\n 活動內容：用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆結帳不限金額享20%回饋，每金融卡/帳戶/信用卡於活動期間回饋上限新臺幣(以下同)500元。本活動非即時回饋，小數點後四捨五入，消費金額不得拆付，回饋總金額上限110萬元，額滿為止，並公告於第一銀行官網及築間餐飲集團官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 築間餐飲集團台灣Pay回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 築間集團活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月01日\n 活動對象： 使用「台灣Pay」透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP )消費， 並出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之漢神APP數位會員。\n 活動期間：115年11月1日起至116年4月30日止。\n 活動地點：築間餐飲集團受理「台灣 Pay」之指定實體門市(參與本活動之門市詳如附表，如有更新將以第一銀行官網、築間餐飲集團官網公告為準，恕不另行通知)。\n 活動內容：用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆結帳不限金額享20%回饋，每金融卡/帳戶/信用卡於活動期間回饋上限新臺幣(以下同)500元。本活動非即時回饋，小數點後四捨五入，消費金額不得拆付，回饋總金額上限110萬元，額滿為止，並公告於第一銀行官網及築間餐飲集團官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 築間餐飲集團台灣Pay回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 築間集團活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261101",
           "endsAt": "20270430",
           "publishedAt": "",
@@ -11413,7 +11429,7 @@
           "status": "2026/11/01–2027/01/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714348965",
           "image": "",
-          "rawText": "2026年11月01日\n 活動對象：透過參與金融機構「行動銀行APP」或「台灣行動支付APP」於活動地點消費，使用「台灣Pay」付款 （金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年11月1日起至116年1月31日止。\n 活動地點：東森購物網(https://www.etmall.com.tw)及東森購物APP。\n 活動內容：活動期間至活動地點使用「台灣Pay」(限金融卡/帳戶/信用卡)進行消費，單筆消費不限金額享20%現金回饋(非即時回饋，回饋金計算採單筆小數點後無條件捨去，單筆交易金額不得拆刷)，單筆交易最高回饋新臺幣(以下同)1,000元。本活動回饋總金額55萬元為上限，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 東森購物刷台灣Pay回饋加倍享_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 東森購物刷台灣Pay回饋加倍享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月01日\n 活動對象：透過參與金融機構「行動銀行APP」或「台灣行動支付APP」於活動地點消費，使用「台灣Pay」付款 （金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年11月1日起至116年1月31日止。\n 活動地點：東森購物網(https://www.etmall.com.tw)及東森購物APP。\n 活動內容：活動期間至活動地點使用「台灣Pay」(限金融卡/帳戶/信用卡)進行消費，單筆消費不限金額享20%現金回饋(非即時回饋，回饋金計算採單筆小數點後無條件捨去，單筆交易金額不得拆刷)，單筆交易最高回饋新臺幣(以下同)1,000元。本活動回饋總金額55萬元為上限，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 東森購物刷台灣Pay回饋加倍享_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 東森購物刷台灣Pay回饋加倍享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261101",
           "endsAt": "20270131",
           "publishedAt": "",
@@ -11435,7 +11451,7 @@
           "status": "2026/11/01–2027/04/30",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714399838",
           "image": "",
-          "rawText": "2026年11月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年11月1日起至116年4月30日止。\n 活動地點：雞湯大叔、雞湯桑、賴山嶼受理「台灣Pay」之指定門市(參與門市詳臺灣企銀官網公告，用戶於實際付款時仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣Pay」QR Code掃碼支付成功者，單筆消費不限金額可享15%現金回饋(小數點後四捨五入，非即時回饋)，每一金融卡/帳戶/信用卡回饋上限新臺幣(以下同)1,000元，本活動回饋總金額上限110萬元整，如達回饋總金額上限，即停止回饋，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 阿爾法集美味台灣Pay享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 阿爾法集美味 台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年11月1日起至116年4月30日止。\n 活動地點：雞湯大叔、雞湯桑、賴山嶼受理「台灣Pay」之指定門市(參與門市詳臺灣企銀官網公告，用戶於實際付款時仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣Pay」QR Code掃碼支付成功者，單筆消費不限金額可享15%現金回饋(小數點後四捨五入，非即時回饋)，每一金融卡/帳戶/信用卡回饋上限新臺幣(以下同)1,000元，本活動回饋總金額上限110萬元整，如達回饋總金額上限，即停止回饋，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 阿爾法集美味台灣Pay享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 阿爾法集美味 台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261101",
           "endsAt": "20270430",
           "publishedAt": "",
@@ -11457,7 +11473,7 @@
           "status": "2026/11/01–2027/01/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714397492",
           "image": "",
-          "rawText": "2026年11月01日\n 活動對象：使用參與機構，即已加入TWQR之「台灣Pay」(行動銀行/ 台灣行動支付APP，限金融卡/帳戶)、全支付、全盈+PAY、 悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付之電子支付機構APP，於活動地點 消費，並進行掃碼支付之用戶。\n 活動期間：115年11月1日至116年1月31日。\n 活動地點：桃園市復興區標示TWQR之店家(用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動地點掃碼支付，參與機構單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣(以下同)1,000元等值點數或現金。本活動回饋總金額上限10萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月01日\n 活動對象：使用參與機構，即已加入TWQR之「台灣Pay」(行動銀行/ 台灣行動支付APP，限金融卡/帳戶)、全支付、全盈+PAY、 悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付之電子支付機構APP，於活動地點 消費，並進行掃碼支付之用戶。\n 活動期間：115年11月1日至116年1月31日。\n 活動地點：桃園市復興區標示TWQR之店家(用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動地點掃碼支付，參與機構單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣(以下同)1,000元等值點數或現金。本活動回饋總金額上限10萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261101",
           "endsAt": "20270131",
           "publishedAt": "",
@@ -11479,7 +11495,7 @@
           "status": "2026/11/01–2027/01/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714397190",
           "image": "",
-          "rawText": "2026年11月01日\n 活動對象：使用參與機構，即已加入TWQR之「台灣 Pay」(行動銀行/ 台灣行動支付APP，限金融卡/帳戶)、全支付、全盈+PAY、 悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街 口支付、歐付寶及簡單付之電子支付機構APP，於活動地點 消費，並進行掃碼支付之用戶。\n 活動期間：115年11月1日至116年1月31日。\n 活動地點：花蓮縣秀林鄉、萬榮鄉及卓溪鄉地區標示TWQR店家(用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動地點掃碼支付，參與機構單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋1,000元等值點數或現金。本活動回饋總金額上限15萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 花蓮縣秀林鄉、萬榮鄉及卓溪鄉 TWQR_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 花蓮縣秀林鄉、萬榮鄉及卓溪鄉TWQR任一Pay回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年11月01日\n 活動對象：使用參與機構，即已加入TWQR之「台灣 Pay」(行動銀行/ 台灣行動支付APP，限金融卡/帳戶)、全支付、全盈+PAY、 悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街 口支付、歐付寶及簡單付之電子支付機構APP，於活動地點 消費，並進行掃碼支付之用戶。\n 活動期間：115年11月1日至116年1月31日。\n 活動地點：花蓮縣秀林鄉、萬榮鄉及卓溪鄉地區標示TWQR店家(用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動地點掃碼支付，參與機構單筆消費不限金額10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋1,000元等值點數或現金。本活動回饋總金額上限15萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 花蓮縣秀林鄉、萬榮鄉及卓溪鄉 TWQR_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 花蓮縣秀林鄉、萬榮鄉及卓溪鄉TWQR任一Pay回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261101",
           "endsAt": "20270131",
           "publishedAt": "",
@@ -11501,7 +11517,7 @@
           "status": "2026/10/20–2027/01/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714291675",
           "image": "",
-          "rawText": "2026年10月20日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年10月20日起至116年1月31日止。\n 活動地點：GREEN & SAFE永豐餘生技受理「台灣Pay」之指定實體門市(參與本活動之門市資訊請詳附表，如有更新以臺灣銀行官網 公告為準，惟用戶於實際交易時，仍應以各店家得受理支付 之方式或狀態為準)。\n 活動內容：活動期間至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費金額滿新臺幣（以下同）1,500元(含)以上，即享現折300元優惠(單筆不得拆單、 不累折)。本活動回饋總金額上限55萬元，如達該總額上限即 終止回饋，並公告於臺灣銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n GREEN & SAFE真食物專賣店_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n GREEN & SAFE真食物專賣店用台灣Pay享優惠活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月20日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年10月20日起至116年1月31日止。\n 活動地點：GREEN & SAFE永豐餘生技受理「台灣Pay」之指定實體門市(參與本活動之門市資訊請詳附表，如有更新以臺灣銀行官網 公告為準，惟用戶於實際交易時，仍應以各店家得受理支付 之方式或狀態為準)。\n 活動內容：活動期間至活動地點消費，出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費金額滿新臺幣（以下同）1,500元(含)以上，即享現折300元優惠(單筆不得拆單、 不累折)。本活動回饋總金額上限55萬元，如達該總額上限即 終止回饋，並公告於臺灣銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n GREEN & SAFE真食物專賣店_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n GREEN & SAFE真食物專賣店用台灣Pay享優惠活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261020",
           "endsAt": "20270131",
           "publishedAt": "",
@@ -11523,7 +11539,7 @@
           "status": "2026/10/19–2027/05/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714290684",
           "image": "",
-          "rawText": "2026年10月19日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP或「台灣行動支付」APP) 至活動地點消費並以「台灣Pay」QR Code掃碼進行支付 (限金融卡/帳戶)之用戶。\n 活動期間：115年10月19日起至116年5月31日止。\n 活動地點：三峽鶯歌商圈內受理「台灣Pay」交易之指定攤商店家，攤商店家資訊以合作金庫官網公告為準。\n 活動內容：活動期間至活動地點消費，使用「台灣 Pay」(限金融卡/帳戶)，以 QR Code 掃碼進行支付，單筆消費不限金額可享20%回饋(非即時回饋，小數點後四捨五入)，單筆交易回饋金上限新臺幣(以下同) 1,000元，活動期間每一金融卡號/帳戶最高回饋1,000元為限。本活動總回饋金額以47萬元為上限，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 藝遊三鶯_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 藝遊三鶯，台灣Pay暢享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月19日\n 活動對象：使用「台灣Pay」(透過參與金融機構「行動銀行」APP或「台灣行動支付」APP) 至活動地點消費並以「台灣Pay」QR Code掃碼進行支付 (限金融卡/帳戶)之用戶。\n 活動期間：115年10月19日起至116年5月31日止。\n 活動地點：三峽鶯歌商圈內受理「台灣Pay」交易之指定攤商店家，攤商店家資訊以合作金庫官網公告為準。\n 活動內容：活動期間至活動地點消費，使用「台灣 Pay」(限金融卡/帳戶)，以 QR Code 掃碼進行支付，單筆消費不限金額可享20%回饋(非即時回饋，小數點後四捨五入)，單筆交易回饋金上限新臺幣(以下同) 1,000元，活動期間每一金融卡號/帳戶最高回饋1,000元為限。本活動總回饋金額以47萬元為上限，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 藝遊三鶯_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 藝遊三鶯，台灣Pay暢享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261019",
           "endsAt": "20270531",
           "publishedAt": "",
@@ -11545,7 +11561,7 @@
           "status": "2026/10/08–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714152351",
           "image": "",
-          "rawText": "2026年10月08日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年10月8日起至115年12月31日止。\n 活動地點：新北市汐止區秀豐市場、金龍市場、厚德市場、林森市場、\n 汐止觀光夜市，及汐止區農會受理已加入「TWQR」之指定店家(參與本活\n 動之店家詳見附表，如有更新以汐止區農會官網公告為準)。\n 活動內容：於活動期間至活動地點以「台灣 Pay」QR Code 掃碼支付，單筆消費不限金額可享 20%現金回饋(非即時回饋，小數點後四捨五入)，每一金融卡號/帳戶活動期間最高回饋新臺幣(以下同)300 元為限，本活動回饋總金額上限 435,000 元，額滿為止，並公告於汐止區農會官方網頁。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 相揪汐止買菜趣_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 相揪汐止買菜趣TWQR獨享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月08日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年10月8日起至115年12月31日止。\n 活動地點：新北市汐止區秀豐市場、金龍市場、厚德市場、林森市場、\n 汐止觀光夜市，及汐止區農會受理已加入「TWQR」之指定店家(參與本活\n 動之店家詳見附表，如有更新以汐止區農會官網公告為準)。\n 活動內容：於活動期間至活動地點以「台灣 Pay」QR Code 掃碼支付，單筆消費不限金額可享 20%現金回饋(非即時回饋，小數點後四捨五入)，每一金融卡號/帳戶活動期間最高回饋新臺幣(以下同)300 元為限，本活動回饋總金額上限 435,000 元，額滿為止，並公告於汐止區農會官方網頁。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 相揪汐止買菜趣_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 相揪汐止買菜趣TWQR獨享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261008",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11567,7 +11583,7 @@
           "status": "2026/10/08–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714189403",
           "image": "",
-          "rawText": "2026年10月08日\n 活動對象：使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)於MyCard網站消費，以 QR Code 掃碼進行支付(限金融卡/帳戶)或於MyCard APP消費，使用「台灣 Pay」付款之用戶。\n 活動期間：115年10月8日起至115年12月31日止。\n 活動地點：MyCard網站或MyCard APP。\n 活動內容：活動期間內用戶於MyCard網站或MyCard APP，使用「台灣 Pay」(限金融卡/帳戶)付款，單筆消費滿新臺幣(以下同)1,000元(含)以上，可享5%現金回饋(非即時回饋，小數點後四捨五入)，活動期間每一金融卡號/帳戶最高回饋50元。本活動回饋總金額上限40萬元，如達回饋總金額上限，即停止回饋，並公告於上海商銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n MyCard Pay你一起玩遊戲_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay x MyCard Pay你一起玩遊戲享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月08日\n 活動對象：使用「台灣 Pay」(透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP)於MyCard網站消費，以 QR Code 掃碼進行支付(限金融卡/帳戶)或於MyCard APP消費，使用「台灣 Pay」付款之用戶。\n 活動期間：115年10月8日起至115年12月31日止。\n 活動地點：MyCard網站或MyCard APP。\n 活動內容：活動期間內用戶於MyCard網站或MyCard APP，使用「台灣 Pay」(限金融卡/帳戶)付款，單筆消費滿新臺幣(以下同)1,000元(含)以上，可享5%現金回饋(非即時回饋，小數點後四捨五入)，活動期間每一金融卡號/帳戶最高回饋50元。本活動回饋總金額上限40萬元，如達回饋總金額上限，即停止回饋，並公告於上海商銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n MyCard Pay你一起玩遊戲_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay x MyCard Pay你一起玩遊戲享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261008",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11589,7 +11605,7 @@
           "status": "2026/10/08–2027/01/15",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714150918",
           "image": "",
-          "rawText": "2026年10月08日\n 活動對象： 使用「台灣Pay」透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP )消費， 並出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之漢神APP數位會員。\n 活動期間：115年10月8日起至116年1月15日止。\n 活動地點：漢神巨蛋購物廣場(高雄市左營區博愛二路 777號)指定櫃位(不參加之櫃位詳附表，如有更新以土地 銀行及漢神巨蛋購物廣場官網公告為準)。\n 活動內容：用戶於活動期間至活動地點以台灣Pay付款， 當日消費單筆滿新臺幣(以下同)2,000元(含)以上者，即可憑漢神APP會員條碼、當日發票及交易明細至「贈品處」兌換「200元漢神巨蛋商品券」乙份，活動期間每一會員限兌換「200元漢神巨蛋商品券」2份，單筆不累送，本活動之商品券回饋上限為5,750份，如達回饋上限，即停止兌換，並公告於土地銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 漢神巨蛋就愛台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 漢神巨蛋就愛台灣Pay 漢神巨蛋商品券活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月08日\n 活動對象： 使用「台灣Pay」透過參與金融機構「行動銀行」APP 或「台灣行動支付」APP )消費， 並出示「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之漢神APP數位會員。\n 活動期間：115年10月8日起至116年1月15日止。\n 活動地點：漢神巨蛋購物廣場(高雄市左營區博愛二路 777號)指定櫃位(不參加之櫃位詳附表，如有更新以土地 銀行及漢神巨蛋購物廣場官網公告為準)。\n 活動內容：用戶於活動期間至活動地點以台灣Pay付款， 當日消費單筆滿新臺幣(以下同)2,000元(含)以上者，即可憑漢神APP會員條碼、當日發票及交易明細至「贈品處」兌換「200元漢神巨蛋商品券」乙份，活動期間每一會員限兌換「200元漢神巨蛋商品券」2份，單筆不累送，本活動之商品券回饋上限為5,750份，如達回饋上限，即停止兌換，並公告於土地銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 漢神巨蛋就愛台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 漢神巨蛋就愛台灣Pay 漢神巨蛋商品券活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261008",
           "endsAt": "20270115",
           "publishedAt": "",
@@ -11611,7 +11627,7 @@
           "status": "2026/10/01–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713890840",
           "image": "",
-          "rawText": "2026年10月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年10月1日起至116年3月31日止。\n 活動地點：艋舺夜市等商圈受理「台灣Pay」交易之店家(店家資訊詳臺灣企銀官網，惟實際交易受理依現場狀況為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣 Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋(小數點後四捨五入，非即時回饋)，單筆交易回饋金上限新臺幣(以下同)300元，於活動期間每一金融卡號/帳戶最高回饋上限1,000元，本活動回饋總金額上限47萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 艋舺夜市超給利_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 艋舺夜市超給利 台灣Pay單筆享現金回饋你活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年10月1日起至116年3月31日止。\n 活動地點：艋舺夜市等商圈受理「台灣Pay」交易之店家(店家資訊詳臺灣企銀官網，惟實際交易受理依現場狀況為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣 Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋(小數點後四捨五入，非即時回饋)，單筆交易回饋金上限新臺幣(以下同)300元，於活動期間每一金融卡號/帳戶最高回饋上限1,000元，本活動回饋總金額上限47萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 艋舺夜市超給利_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 艋舺夜市超給利 台灣Pay單筆享現金回饋你活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11633,7 +11649,7 @@
           "status": "2026/10/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565714151922",
           "image": "",
-          "rawText": "2026年10月01日\n 活動對象： 使用已加入 TWQR 之「電子支付機構APP（街口支付/全盈支付/全支付/悠遊付/一卡通iPASS MONEY/icash Pay/橘子支付/歐付寶/簡單付）」或「台灣Pay（行動銀行/台灣行動支付APP，限金融卡/帳戶）」於活動地點消費，以QR Code掃碼進行支付之用戶（以下簡稱用戶）。\n 活動期間：115年10月1日起至115年12月31止。\n 活動地點：漢神中野安全帽全台實體門市。(參與本活動之指定門市詳附表，如有異動以 TWQR 及台灣Pay網站活動網頁公告為準，不另行通知。）\n 活動內容：用戶於活動地點消費，使用台灣 Pay 以QRCode掃碼支付成功（限金融卡/帳戶)或電子支付機構APP以QR Code掃碼支付成功，若使用街口支付APP付款單筆消費不限金額可享 10% 回饋街口幣（即時回饋，小數點後四捨五入），其他電子支付機構或金融機構支付APP付款單筆消費不限金額亦可享10%現金回饋或等值紅利點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各機構規定辦理，每一帳戶於活動期間最高回饋等值新臺幣(以下同)500元為限，且單筆交易金額不得拆付，本活動回饋總金額上限為30萬元整，額滿為止，並公告於TWQR 及 台灣Pay 網站活動網頁。相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 頂上加碼_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 頂上加碼 掃 TWQR 享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月01日\n 活動對象： 使用已加入 TWQR 之「電子支付機構APP（街口支付/全盈支付/全支付/悠遊付/一卡通iPASS MONEY/icash Pay/橘子支付/歐付寶/簡單付）」或「台灣Pay（行動銀行/台灣行動支付APP，限金融卡/帳戶）」於活動地點消費，以QR Code掃碼進行支付之用戶（以下簡稱用戶）。\n 活動期間：115年10月1日起至115年12月31止。\n 活動地點：漢神中野安全帽全台實體門市。(參與本活動之指定門市詳附表，如有異動以 TWQR 及台灣Pay網站活動網頁公告為準，不另行通知。）\n 活動內容：用戶於活動地點消費，使用台灣 Pay 以QRCode掃碼支付成功（限金融卡/帳戶)或電子支付機構APP以QR Code掃碼支付成功，若使用街口支付APP付款單筆消費不限金額可享 10% 回饋街口幣（即時回饋，小數點後四捨五入），其他電子支付機構或金融機構支付APP付款單筆消費不限金額亦可享10%現金回饋或等值紅利點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各機構規定辦理，每一帳戶於活動期間最高回饋等值新臺幣(以下同)500元為限，且單筆交易金額不得拆付，本活動回饋總金額上限為30萬元整，額滿為止，並公告於TWQR 及 台灣Pay 網站活動網頁。相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 頂上加碼_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 頂上加碼 掃 TWQR 享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11655,7 +11671,7 @@
           "status": "2026/10/01–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713914733",
           "image": "",
-          "rawText": "2026年10月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年10月1日起至116年3月31日止。\n 活動地點：受理「台灣Pay」之福懋人工加油站(參與本活動之加油站據點以福懋加油站官網公告為準)。\n 活動內容：用戶於活動期間內至活動地點進行人工加油服務，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費汽油 1 公升(含)以上，即享有每公升現折新臺幣(以下同) 0.7 元優惠。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 福懋台灣Pay 加油享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 福懋台灣Pay加油享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年10月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年10月1日起至116年3月31日止。\n 活動地點：受理「台灣Pay」之福懋人工加油站(參與本活動之加油站據點以福懋加油站官網公告為準)。\n 活動內容：用戶於活動期間內至活動地點進行人工加油服務，並出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆消費汽油 1 公升(含)以上，即享有每公升現折新臺幣(以下同) 0.7 元優惠。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 福懋台灣Pay 加油享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 福懋台灣Pay加油享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20261001",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11677,7 +11693,7 @@
           "status": "2026/09/25–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713870687",
           "image": "",
-          "rawText": "2026年09月25日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年9月25日起至116年3月31日止。\n 活動地點：米炭火燒肉品牌受理「台灣Pay」之指定門市(指定門市詳臺灣企銀官網公告為準)。\n 活動內容：用戶於活動地點單筆消費不限金額可享20%現金回饋(非即時回饋，金額小數點後四捨五入)，每一金融卡/帳戶於活動期間內回饋最高以新臺幣(以下同)1,000元為限，本活動回饋總金額上限60萬元。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Its米Time刷台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n It’s米Time刷台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月25日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年9月25日起至116年3月31日止。\n 活動地點：米炭火燒肉品牌受理「台灣Pay」之指定門市(指定門市詳臺灣企銀官網公告為準)。\n 活動內容：用戶於活動地點單筆消費不限金額可享20%現金回饋(非即時回饋，金額小數點後四捨五入)，每一金融卡/帳戶於活動期間內回饋最高以新臺幣(以下同)1,000元為限，本活動回饋總金額上限60萬元。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Its米Time刷台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n It’s米Time刷台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260925",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11699,7 +11715,7 @@
           "status": "2026/09/21–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713914362",
           "image": "",
-          "rawText": "2026年09月21日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於Apple Rewards Store電商平台消費，以「台灣Pay」(金融卡/帳戶)進行支付之用戶。\n 活動期間：115年9月21日起至115年12月31日止。\n 活動地點：Apple Rewards Store電商平台。\n 活動內容：活動期間用戶至Apple Rewards Store電商平台以「台灣 Pay」（限金融卡/帳戶）進行消費，可享單筆交易不限金額10%現金回饋（非即時回饋，小數點後四捨五入），每帳戶回饋上限新臺幣500元，本活動回饋總金額上限30萬元，額滿為止。並公告於元大銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Apple Rewards Store Pay你換新機_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n Apple Rewards Store Pay你換新機 享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月21日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於Apple Rewards Store電商平台消費，以「台灣Pay」(金融卡/帳戶)進行支付之用戶。\n 活動期間：115年9月21日起至115年12月31日止。\n 活動地點：Apple Rewards Store電商平台。\n 活動內容：活動期間用戶至Apple Rewards Store電商平台以「台灣 Pay」（限金融卡/帳戶）進行消費，可享單筆交易不限金額10%現金回饋（非即時回饋，小數點後四捨五入），每帳戶回饋上限新臺幣500元，本活動回饋總金額上限30萬元，額滿為止。並公告於元大銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Apple Rewards Store Pay你換新機_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n Apple Rewards Store Pay你換新機 享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260921",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11721,7 +11737,7 @@
           "status": "2026/09/15–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713834130",
           "image": "",
-          "rawText": "2026年09月15日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年9月15日起至115年12月31日止。\n 活動地點：臺北市華西街商圈、臺北市師大龍泉商圈內受理「台灣Pay」之攤商店家，攤商店家資訊詳如本活動辦法附表，如有異動以兆豐銀行官網公告為主，惟用戶於實際交易時，仍應以該活動攤商得受理支付之方式或狀態為準。\n 活動內容：活動期間至活動地點消費，使用「台灣Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋(非即時回饋，小數點後無條件捨去)，單筆交易回饋金上限新臺幣(以下同)300元。本活動回饋總金額47萬元為上限，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 華西街×師大商圈享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 老少咸宜作伙台灣Pay華西街×師大商圈享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月15日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年9月15日起至115年12月31日止。\n 活動地點：臺北市華西街商圈、臺北市師大龍泉商圈內受理「台灣Pay」之攤商店家，攤商店家資訊詳如本活動辦法附表，如有異動以兆豐銀行官網公告為主，惟用戶於實際交易時，仍應以該活動攤商得受理支付之方式或狀態為準。\n 活動內容：活動期間至活動地點消費，使用「台灣Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋(非即時回饋，小數點後無條件捨去)，單筆交易回饋金上限新臺幣(以下同)300元。本活動回饋總金額47萬元為上限，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 華西街×師大商圈享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 老少咸宜作伙台灣Pay華西街×師大商圈享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260915",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11743,7 +11759,7 @@
           "status": "2026/09/09–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713592747",
           "image": "",
-          "rawText": "2026年09月09日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年9月9日起至116年3月31日止。\n 活動地點：傑昇通信受理「台灣 Pay」之指定實體門市(參與本活動之門市詳如附表，如有更新將以第一銀行官網、傑昇通信官網公告為準，恕不另行通知)。\n 活動內容：用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆交易結帳金額滿新臺幣(下同)1,000元(含)以上，即享現折100元優惠，滿2,000元(含)以上，即享現折200元優惠，以此類推（單筆現折最高以1,000元為限，消費金額不得拆付）。本活動回饋總金額上限125萬元整，如達該總金額上限即停止回饋，並公告於第一銀行官網、傑昇通信官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 傑昇愛用台灣Pay 獨享10趴回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 傑昇愛用台灣Pay 獨享10%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月09日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年9月9日起至116年3月31日止。\n 活動地點：傑昇通信受理「台灣 Pay」之指定實體門市(參與本活動之門市詳如附表，如有更新將以第一銀行官網、傑昇通信官網公告為準，恕不另行通知)。\n 活動內容：用戶於活動期間至活動地點消費，出示「台灣 Pay」付款條碼(金融卡/帳戶/信用卡)進行支付，單筆交易結帳金額滿新臺幣(下同)1,000元(含)以上，即享現折100元優惠，滿2,000元(含)以上，即享現折200元優惠，以此類推（單筆現折最高以1,000元為限，消費金額不得拆付）。本活動回饋總金額上限125萬元整，如達該總金額上限即停止回饋，並公告於第一銀行官網、傑昇通信官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 傑昇愛用台灣Pay 獨享10趴回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 傑昇愛用台灣Pay 獨享10%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260909",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11765,7 +11781,7 @@
           "status": "2026/09/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713699095",
           "image": "",
-          "rawText": "2026年09月01日\n 活動對象：透過本行「第e行動」、「iLEO」、「台灣行動支付」APP 之「台灣Pay」(限金融卡/帳戶)，或以街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通 iPASS MONEY、悠遊付與簡單付之電子支付機構APP至活動地點掃碼進行支付之用戶。\n 活動期間：115年9月1日起至115年12月31日止。\n 活動地點：連江縣(馬祖)地區標示TWQR店家(惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點掃碼支付，單筆消費不限金額享10%現金回饋或點數回饋(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣(以下同)500元現金或等值點數，本活動回饋總金額上限30萬元，額滿為止，並公告於臺灣銀行官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 暢遊馬祖享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 「暢遊馬祖享回饋，TWQR馬上Pay」活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月01日\n 活動對象：透過本行「第e行動」、「iLEO」、「台灣行動支付」APP 之「台灣Pay」(限金融卡/帳戶)，或以街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通 iPASS MONEY、悠遊付與簡單付之電子支付機構APP至活動地點掃碼進行支付之用戶。\n 活動期間：115年9月1日起至115年12月31日止。\n 活動地點：連江縣(馬祖)地區標示TWQR店家(惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點掃碼支付，單筆消費不限金額享10%現金回饋或點數回饋(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣(以下同)500元現金或等值點數，本活動回饋總金額上限30萬元，額滿為止，並公告於臺灣銀行官網，不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 暢遊馬祖享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 「暢遊馬祖享回饋，TWQR馬上Pay」活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11787,7 +11803,7 @@
           "status": "2026/09/01–2027/02/28",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713698687",
           "image": "",
-          "rawText": "2026年09月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年9月1日起至116年2月28日止。\n 活動地點：CITYLINK南港店、松山壹號店、內湖店、三重店內受理「台灣Pay」之櫃位，不參加之櫃位資訊詳如本活動辦法附表，如有異動以兆豐銀行官網公告為準。\n 活動內容：活動期間至活動地點消費出示「台灣Pay」付款碼(信用卡/金融卡/帳戶)進行支付(即被掃交易)，單筆消費不限金額享20%現金回饋（非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付）。每一信用卡/金融卡/帳戶於活動期間最高回饋新臺幣1,000元為限，本活動回饋總金額上限57.5萬元，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n CITYLINK消費購划算台灣Pay享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n CITYLINK消費購划算台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年9月1日起至116年2月28日止。\n 活動地點：CITYLINK南港店、松山壹號店、內湖店、三重店內受理「台灣Pay」之櫃位，不參加之櫃位資訊詳如本活動辦法附表，如有異動以兆豐銀行官網公告為準。\n 活動內容：活動期間至活動地點消費出示「台灣Pay」付款碼(信用卡/金融卡/帳戶)進行支付(即被掃交易)，單筆消費不限金額享20%現金回饋（非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付）。每一信用卡/金融卡/帳戶於活動期間最高回饋新臺幣1,000元為限，本活動回饋總金額上限57.5萬元，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n CITYLINK消費購划算台灣Pay享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n CITYLINK消費購划算台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260901",
           "endsAt": "20270228",
           "publishedAt": "",
@@ -11809,7 +11825,7 @@
           "status": "2026/09/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713812308",
           "image": "",
-          "rawText": "2026年09月01日\n 活動對象：透過本行「第e行動」、「iLEO」、「台灣行動支付」APP 之「台灣Pay」(限金融卡/帳戶)，或以街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通 iPASS MONEY、悠遊付與簡單付之電子支付機構APP至活動地點掃碼進行支付之用戶。\n 活動期間：115年9月1日起至115年12月31日止。\n 活動地點：澎湖地區標示TWQR店家(惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點掃碼支付，單筆消費不限金額享10%回饋現金或點數回饋(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣(以下同)500元等值點數或現金，本活動回饋總金額上限10萬元，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n TWQR玩澎湖加碼帶回家_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n TWQR玩澎湖加碼帶回家行銷活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月01日\n 活動對象：透過本行「第e行動」、「iLEO」、「台灣行動支付」APP 之「台灣Pay」(限金融卡/帳戶)，或以街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通 iPASS MONEY、悠遊付與簡單付之電子支付機構APP至活動地點掃碼進行支付之用戶。\n 活動期間：115年9月1日起至115年12月31日止。\n 活動地點：澎湖地區標示TWQR店家(惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點掃碼支付，單筆消費不限金額享10%回饋現金或點數回饋(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋新臺幣(以下同)500元等值點數或現金，本活動回饋總金額上限10萬元，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n TWQR玩澎湖加碼帶回家_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n TWQR玩澎湖加碼帶回家行銷活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260901",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11831,7 +11847,7 @@
           "status": "2026/09/01–2027/06/30",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713775731",
           "image": "",
-          "rawText": "2026年09月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年9月1日起至116年6月30日止。\n 活動地點：漢神洲際購物廣場(台中市北屯區崇德路三段865號)，配合專櫃依館內公告為準。\n 活動內容：用戶於活動期間於活動地點出示漢神Plus APP會員條碼消費集點且使用台灣Pay付款條碼支付，單筆滿新臺幣（以下同）2,000元（含）以上，即可獲得「200元漢神洲際電子商品券」乙份（單筆不累贈），每會員於活動期間限兌換2份。本活動限量5,750份，贈完為止，並於活動地點現場及漢神洲際官網公告。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 台灣Pay在漢神洲際強棒出擊_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay在漢神洲際強棒出擊滿2000送200元電子商品券活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年09月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」付款條碼(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年9月1日起至116年6月30日止。\n 活動地點：漢神洲際購物廣場(台中市北屯區崇德路三段865號)，配合專櫃依館內公告為準。\n 活動內容：用戶於活動期間於活動地點出示漢神Plus APP會員條碼消費集點且使用台灣Pay付款條碼支付，單筆滿新臺幣（以下同）2,000元（含）以上，即可獲得「200元漢神洲際電子商品券」乙份（單筆不累贈），每會員於活動期間限兌換2份。本活動限量5,750份，贈完為止，並於活動地點現場及漢神洲際官網公告。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 台灣Pay在漢神洲際強棒出擊_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 台灣Pay在漢神洲際強棒出擊滿2000送200元電子商品券活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260901",
           "endsAt": "20270630",
           "publishedAt": "",
@@ -11853,7 +11869,7 @@
           "status": "2026/08/31–2027/04/30",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713812792",
           "image": "",
-          "rawText": "2026年08月31日\n 活動對象：透過本行「第e行動」、「iLEO」、「台灣行動支付」APP 之「台灣Pay」(限金融卡/帳戶)，或以街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通 iPASS MONEY、悠遊付與簡單付之電子支付機構APP至活動地點掃碼進行支付之用戶。\n 活動期間：115年8月31日起至116年4月30日止。\n 活動地點：雲林縣大埤鄉、褒忠鄉、東勢鄉、古坑鄉、莿桐鄉、二崙鄉、元長鄉標示TWQR店家(用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動地點使用掃碼支付，單筆消費不限金額可享10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋500元等值點數或現金。本活動回饋總金額上限5萬元，額滿為止，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 走入雲林好厝邊用TWQR消費享優惠_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 走入雲林好厝邊用TWQR消費享優惠活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年08月31日\n 活動對象：透過本行「第e行動」、「iLEO」、「台灣行動支付」APP 之「台灣Pay」(限金融卡/帳戶)，或以街口支付、歐付寶、橘子支付、全盈+PAY、全支付、icash Pay、一卡通 iPASS MONEY、悠遊付與簡單付之電子支付機構APP至活動地點掃碼進行支付之用戶。\n 活動期間：115年8月31日起至116年4月30日止。\n 活動地點：雲林縣大埤鄉、褒忠鄉、東勢鄉、古坑鄉、莿桐鄉、二崙鄉、元長鄉標示TWQR店家(用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動地點使用掃碼支付，單筆消費不限金額可享10%回饋現金或點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每一金融卡/帳戶、電子支付帳戶最高回饋500元等值點數或現金。本活動回饋總金額上限5萬元，額滿為止，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 走入雲林好厝邊用TWQR消費享優惠_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 走入雲林好厝邊用TWQR消費享優惠活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260831",
           "endsAt": "20270430",
           "publishedAt": "",
@@ -11875,7 +11891,7 @@
           "status": "2026/08/17–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713650832",
           "image": "",
-          "rawText": "2026年08月17日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年8月17日起至115年12月31日止。\n 活動地點及說明： \n 線上: 微碧愛點餐網站(https://iding.tw/)及微碧愛點餐 APP 之指定店家\n 線下: 使用「微碧智慧店面」POS 系統掃碼盒子支付之指定實體店家(商家提供之台灣 Pay QR CODE 收款碼不適用此活動）。\n 參與本活動之店家據點詳彰化銀行官網，惟用戶於實際交易時，仍應以該活動店家得受理支付之方式或狀態為準。\n 活動內容：用戶於活動期間至活動地點使用「台灣 Pay」(金融卡/帳戶/信用卡)進行支付成功，單筆交易金額滿新臺幣(以下同)125元(含)以上，可享25元回饋(非即時回饋)，單筆不累折。本活動回饋總金額上限為15萬元，如達回饋總金額上限，即停止回饋，並公告於彰銀及微碧愛點餐官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 微碧愛點餐X台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 微碧愛點餐X台灣Pay 餐餐美味樂享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年08月17日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年8月17日起至115年12月31日止。\n 活動地點及說明： \n 線上: 微碧愛點餐網站(https://iding.tw/)及微碧愛點餐 APP 之指定店家\n 線下: 使用「微碧智慧店面」POS 系統掃碼盒子支付之指定實體店家(商家提供之台灣 Pay QR CODE 收款碼不適用此活動）。\n 參與本活動之店家據點詳彰化銀行官網，惟用戶於實際交易時，仍應以該活動店家得受理支付之方式或狀態為準。\n 活動內容：用戶於活動期間至活動地點使用「台灣 Pay」(金融卡/帳戶/信用卡)進行支付成功，單筆交易金額滿新臺幣(以下同)125元(含)以上，可享25元回饋(非即時回饋)，單筆不累折。本活動回饋總金額上限為15萬元，如達回饋總金額上限，即停止回饋，並公告於彰銀及微碧愛點餐官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 微碧愛點餐X台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 微碧愛點餐X台灣Pay 餐餐美味樂享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260817",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11897,7 +11913,7 @@
           "status": "2026/08/13–2027/01/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713580723",
           "image": "",
-          "rawText": "2026年08月13日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年8月13日起至116年1月31日止。\n 活動地點：大橋頭延三商圈受理「台灣Pay」交易之店家(參與本活動之店家據點以彰化銀行官網為準，惟用戶於實際交易時，仍應以該活動攤商得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣Pay」QR Code掃碼支付成功者，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，活動期間內每金融卡/帳戶最高回饋以500元為限，本活動回饋總金額上限30萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 迺延三夜市就用TWQR台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 迺延三夜市就用TWQR台灣Pay樂享回饋\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年08月13日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年8月13日起至116年1月31日止。\n 活動地點：大橋頭延三商圈受理「台灣Pay」交易之店家(參與本活動之店家據點以彰化銀行官網為準，惟用戶於實際交易時，仍應以該活動攤商得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣Pay」QR Code掃碼支付成功者，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，活動期間內每金融卡/帳戶最高回饋以500元為限，本活動回饋總金額上限30萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 迺延三夜市就用TWQR台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 迺延三夜市就用TWQR台灣Pay樂享回饋\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260813",
           "endsAt": "20270131",
           "publishedAt": "",
@@ -11919,7 +11935,7 @@
           "status": "2026/08/01–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713512095",
           "image": "",
-          "rawText": "2026年08月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP、全支付、全盈+PAY、悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付之電子支付機構APP，於活動地點消費，以QR Code掃碼支付(金融卡/帳戶)之用戶。\n 活動期間：115年8月1日起至116年3月31日止。\n 活動地點：宜蘭縣員山鄉標示TWQR之店家。\n 活動內容：活動期間至活動地點以QR Code掃碼支付成功，單筆消費不限金額享10%回饋現金或點數(非即時回饋，小數點後無條件捨去)，回饋形式與細節依各參與機構規定辦理，單筆交易回饋金上限新臺幣(以下同)500元。活動期間每月每帳戶合計最高回饋500元現金或等值點數。本活動回饋總金額上限5萬元，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 漫遊員山鄉 TWQR輕鬆付_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 漫遊員山鄉 TWQR輕鬆付享10%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年08月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP、全支付、全盈+PAY、悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付之電子支付機構APP，於活動地點消費，以QR Code掃碼支付(金融卡/帳戶)之用戶。\n 活動期間：115年8月1日起至116年3月31日止。\n 活動地點：宜蘭縣員山鄉標示TWQR之店家。\n 活動內容：活動期間至活動地點以QR Code掃碼支付成功，單筆消費不限金額享10%回饋現金或點數(非即時回饋，小數點後無條件捨去)，回饋形式與細節依各參與機構規定辦理，單筆交易回饋金上限新臺幣(以下同)500元。活動期間每月每帳戶合計最高回饋500元現金或等值點數。本活動回饋總金額上限5萬元，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 漫遊員山鄉 TWQR輕鬆付_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 漫遊員山鄉 TWQR輕鬆付享10%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260801",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11941,7 +11957,7 @@
           "status": "2026/08/01–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565713511118",
           "image": "",
-          "rawText": "2026年08月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP、全支付、全盈+PAY、悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付之電子支付機構APP，於活動地點消費，以QR Code掃碼支付(金融卡/帳戶)之用戶。\n 活動期間：115年8月1日起至116年3月31日止。\n 活動地點：南投縣仁愛鄉標示TWQR之店家。\n 活動內容：活動期間至活動地點以QR Code掃碼支付成功，單筆消費不限金額享10%回饋現金或點數(非即時回饋，小數點後無條件捨去)，回饋形式與細節依各參與機構規定辦理，單筆交易回饋金上限新臺幣(以下同)500元。活動期間每月每帳戶合計最高回饋500元現金或等值點數。本活動回饋總金額上限5萬元，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 前進仁愛鄉TWQR輕鬆付_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 前進仁愛鄉TWQR輕鬆付享10%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年08月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP、全支付、全盈+PAY、悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付之電子支付機構APP，於活動地點消費，以QR Code掃碼支付(金融卡/帳戶)之用戶。\n 活動期間：115年8月1日起至116年3月31日止。\n 活動地點：南投縣仁愛鄉標示TWQR之店家。\n 活動內容：活動期間至活動地點以QR Code掃碼支付成功，單筆消費不限金額享10%回饋現金或點數(非即時回饋，小數點後無條件捨去)，回饋形式與細節依各參與機構規定辦理，單筆交易回饋金上限新臺幣(以下同)500元。活動期間每月每帳戶合計最高回饋500元現金或等值點數。本活動回饋總金額上限5萬元，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 前進仁愛鄉TWQR輕鬆付_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 前進仁愛鄉TWQR輕鬆付享10%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260801",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -11963,7 +11979,7 @@
           "status": "2026/07/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712400123",
           "image": "",
-          "rawText": "2026年07月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年7月1日起至115年12月31日止。\n 活動地點：台北寧夏觀光夜市指定店家。(參與本活動之店家據點詳彰化銀行官網，惟用戶於實際交易時，仍應以該活動店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣 Pay」QR Code掃碼支付成功者，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，活動期間每一金融卡號/帳戶最高回饋500元為限，本活動回饋總金額上限30萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 寧夏夜市愛逮玩_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 寧夏夜市愛逮玩 台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年07月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年7月1日起至115年12月31日止。\n 活動地點：台北寧夏觀光夜市指定店家。(參與本活動之店家據點詳彰化銀行官網，惟用戶於實際交易時，仍應以該活動店家得受理支付之方式或狀態為準)。\n 活動內容：用戶於活動期間至活動地點消費，使用「台灣 Pay」QR Code掃碼支付成功者，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，活動期間每一金融卡號/帳戶最高回饋500元為限，本活動回饋總金額上限30萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 寧夏夜市愛逮玩_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 寧夏夜市愛逮玩 台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260701",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -11985,7 +12001,7 @@
           "status": "2026/07/01–2027/03/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712600151",
           "image": "",
-          "rawText": "2026年07月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年7月1日起至116年3月31日止。\n 活動地點：耐斯廣場購物中心(嘉義市東區忠孝路600號)指定櫃位。未參與本活動之耐斯廣場購物中心櫃位有3F-藏壽司、5F-湯姆熊。(如有更新，以耐斯廣場購物中心公布為準)。\n 活動內容：用戶於活動期間至活動地點消費，並出示「台灣Pay」付款條碼(信用卡/金融卡/帳戶)進行支付，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，每信用卡/金融卡/帳戶於活動期間以1,000元為回饋上限，本活動回饋總金額上限110萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 耐斯購物Pay你享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 耐斯購物Pay你享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年07月01日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年7月1日起至116年3月31日止。\n 活動地點：耐斯廣場購物中心(嘉義市東區忠孝路600號)指定櫃位。未參與本活動之耐斯廣場購物中心櫃位有3F-藏壽司、5F-湯姆熊。(如有更新，以耐斯廣場購物中心公布為準)。\n 活動內容：用戶於活動期間至活動地點消費，並出示「台灣Pay」付款條碼(信用卡/金融卡/帳戶)進行支付，單筆消費不限金額可享20%之現金回饋(小數點後四捨五入，非即時回饋)，每信用卡/金融卡/帳戶於活動期間以1,000元為回饋上限，本活動回饋總金額上限110萬元，如達回饋總金額上限，即停止回饋，並公告於彰化銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 耐斯購物Pay你享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 耐斯購物Pay你享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260701",
           "endsAt": "20270331",
           "publishedAt": "",
@@ -12007,7 +12023,7 @@
           "status": "2026/06/30–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712599175",
           "image": "",
-          "rawText": "2026年06月30日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年6月30日起至115年12月31日止。\n 活動地點：臨江街觀光夜市商圈內受理「台灣Pay」交易之店家(店家資訊詳臺灣企銀官網，惟實際交易受理依現場狀況為準)。\n 活動內容：用戶於活動期間至活動地點使用「台灣 Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋(小數點後四捨五入，非即時回饋)，單筆交易回饋金上限新臺幣(以下同)300元，於活動期間每一金融卡號/帳戶最高回饋上限1,000元，本活動回饋總金額上限47萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 臨江街觀光夜市超給利_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 臨江街觀光夜市超給利 台灣Pay單筆享現金回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年06月30日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年6月30日起至115年12月31日止。\n 活動地點：臨江街觀光夜市商圈內受理「台灣Pay」交易之店家(店家資訊詳臺灣企銀官網，惟實際交易受理依現場狀況為準)。\n 活動內容：用戶於活動期間至活動地點使用「台灣 Pay」(限金融卡/帳戶)以QR Code掃碼支付成功，單筆消費不限金額享20%現金回饋(小數點後四捨五入，非即時回饋)，單筆交易回饋金上限新臺幣(以下同)300元，於活動期間每一金融卡號/帳戶最高回饋上限1,000元，本活動回饋總金額上限47萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 臨江街觀光夜市超給利_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 臨江街觀光夜市超給利 台灣Pay單筆享現金回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260630",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12029,7 +12045,7 @@
           "status": "2026/06/29–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712402060",
           "image": "",
-          "rawText": "2026年06月29日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年6月29日起至115年12月31日止。\n 活動地點：指定Autopass合作之加油站與停車場，參與本活動之據點請以Autopass及臺灣企銀官網活動網頁公告為準。\n 活動內容：用戶於活動期間至活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)進行支付，單筆消費不限金額享20%回饋，單筆交易回饋金上限800元(非即時回饋，小數點後四捨五入) ，本活動回饋總金額上限110萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Autopass麻吉神助攻_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n Autopass麻吉神助攻 用台灣Pay加油停車享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年06月29日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年6月29日起至115年12月31日止。\n 活動地點：指定Autopass合作之加油站與停車場，參與本活動之據點請以Autopass及臺灣企銀官網活動網頁公告為準。\n 活動內容：用戶於活動期間至活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)進行支付，單筆消費不限金額享20%回饋，單筆交易回饋金上限800元(非即時回饋，小數點後四捨五入) ，本活動回饋總金額上限110萬元，額滿為止，並公告於臺灣企銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Autopass麻吉神助攻_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n Autopass麻吉神助攻 用台灣Pay加油停車享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260629",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12051,7 +12067,7 @@
           "status": "2026/06/18–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712175082",
           "image": "",
-          "rawText": "2026年06月18日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年6月18日起至115年12月31日止。\n 活動地點：福容大飯店內受理「台灣 Pay」之指定據點(含住宿、指定餐飲)，指定據點詳附表。\n 活動內容：活動期間至活動地點使用「台灣 Pay」(金融卡/帳戶/信用卡) 消費，並以 QR Code 掃碼進行支付，消費不限金額享20%現金回饋(非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付)，於活動期間內每一信用卡/金融卡/帳戶回饋金上限新臺幣1,500 元為限。本活動回饋總金額上限55萬元整，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 福容大飯店度假絕Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 福容大飯店度假絕Pay不限金額享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年06月18日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶/信用卡)之用戶。\n 活動期間：115年6月18日起至115年12月31日止。\n 活動地點：福容大飯店內受理「台灣 Pay」之指定據點(含住宿、指定餐飲)，指定據點詳附表。\n 活動內容：活動期間至活動地點使用「台灣 Pay」(金融卡/帳戶/信用卡) 消費，並以 QR Code 掃碼進行支付，消費不限金額享20%現金回饋(非即時回饋，回饋金計算採小數點後無條件捨去，單筆交易金額不得拆付)，於活動期間內每一信用卡/金融卡/帳戶回饋金上限新臺幣1,500 元為限。本活動回饋總金額上限55萬元整，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 福容大飯店度假絕Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 福容大飯店度假絕Pay不限金額享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260618",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12073,7 +12089,7 @@
           "status": "2026/06/15–2027/06/30",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712174811",
           "image": "",
-          "rawText": "2026年06月15日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年6月15日起至116年6月30日止。\n 活動地點：小仁泉極品豆漿受理「台灣 Pay」之指定店家(參與本活動之門市資訊詳附表，若有異動以小仁泉極品豆漿官網公告為準，恕不另行通知)。\n 活動內容：用戶於活動地點消費，出示台灣 Pay 付款條碼(信用卡/金融卡/帳戶)進行支付，單筆消費不限金額可享20%回饋(即時回饋，小數點後四捨五入)，單筆交易回饋金上限新臺幣1,000 元。本活動總回饋金額以 107 萬元為上限，如達回饋總金額上限即停止回饋，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 清涼一夏台灣PAY喝小仁泉_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 清涼一夏台灣PAY喝小仁泉享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年06月15日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年6月15日起至116年6月30日止。\n 活動地點：小仁泉極品豆漿受理「台灣 Pay」之指定店家(參與本活動之門市資訊詳附表，若有異動以小仁泉極品豆漿官網公告為準，恕不另行通知)。\n 活動內容：用戶於活動地點消費，出示台灣 Pay 付款條碼(信用卡/金融卡/帳戶)進行支付，單筆消費不限金額可享20%回饋(即時回饋，小數點後四捨五入)，單筆交易回饋金上限新臺幣1,000 元。本活動總回饋金額以 107 萬元為上限，如達回饋總金額上限即停止回饋，並公告於合作金庫官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 清涼一夏台灣PAY喝小仁泉_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 清涼一夏台灣PAY喝小仁泉享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260615",
           "endsAt": "20270630",
           "publishedAt": "",
@@ -12095,7 +12111,7 @@
           "status": "2026/06/05–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565711904744",
           "image": "",
-          "rawText": "2026年06月05日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年6月5日起至115年12月31日止。\n 活動地點： \n Focus時尚流行館內受理「台灣Pay」之櫃位。(不含海底撈、藏壽司、威秀影城、湯姆熊，其他未參與本活動之櫃位請依Focus時尚流行館現場公告或說明為準)。\n Focus 13珊瑚廣場受理「台灣Pay」之櫃位。(不含ZO&FRIENDS POP-UP 快閃櫃，其他未參與本活動之櫃位請依Focus 13珊瑚廣場現場公告或說明為準)\n 林百貨受理「台灣Pay」之櫃位。(未參與本活動之櫃位請依林百貨現場公告或說明為準)\n 活動內容：活動期間至活動地點出示「台灣Pay」付款碼(金融卡/帳戶/信用卡)進行消費，單筆消費金額滿新臺幣500元(含)以上可享20%現金回饋(非即時回饋，小數點後無條件捨去)，單筆交易回饋金最高以400元為限。本活動回饋總金額以55萬元為上限，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Focus百貨放鬆購_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n Focus百貨放鬆購 台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年06月05日\n 活動對象：使用「台灣Pay」透過參與金融機構「行動銀行」APP或「台灣行動支付」APP)於活動地點消費，以「台灣Pay」(金融卡/帳戶/信用卡)進行支付之用戶。\n 活動期間：115年6月5日起至115年12月31日止。\n 活動地點： \n Focus時尚流行館內受理「台灣Pay」之櫃位。(不含海底撈、藏壽司、威秀影城、湯姆熊，其他未參與本活動之櫃位請依Focus時尚流行館現場公告或說明為準)。\n Focus 13珊瑚廣場受理「台灣Pay」之櫃位。(不含ZO&FRIENDS POP-UP 快閃櫃，其他未參與本活動之櫃位請依Focus 13珊瑚廣場現場公告或說明為準)\n 林百貨受理「台灣Pay」之櫃位。(未參與本活動之櫃位請依林百貨現場公告或說明為準)\n 活動內容：活動期間至活動地點出示「台灣Pay」付款碼(金融卡/帳戶/信用卡)進行消費，單筆消費金額滿新臺幣500元(含)以上可享20%現金回饋(非即時回饋，小數點後無條件捨去)，單筆交易回饋金最高以400元為限。本活動回饋總金額以55萬元為上限，額滿為止，並公告於兆豐銀行官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n Focus百貨放鬆購_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n Focus百貨放鬆購 台灣Pay享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260605",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12117,7 +12133,7 @@
           "status": "2026/06/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565712030376",
           "image": "",
-          "rawText": "2026年06月01日\n 活動對象：使用「iPASS MONEY」、「台灣Pay」及過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點出示付款條碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年6月1日起至115年12月31日止。\n 活動地點：微風南山、微風信義、微風廣場、微風南京、微風松高、微風台北車站、微風臺大醫院、微風中研院受理「iPASS MONEY」及「台灣Pay」交易之櫃位（不適用櫃位詳見附錄，如有異動以微風集團各館公告為準）。\n 活動內容：微風會員於活動期間在活動地點消費，出示「iPASS MONEY」或「台灣Pay」付款條碼進行支付，單筆消費滿2,000元(含)以上即贈【100元微風電子酬賓券】乙份(可累贈)，每筆交易回饋上限5份，每日每會員限回饋乙次(不可拆付)。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 微風集團頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n TWQR限定超回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年06月01日\n 活動對象：使用「iPASS MONEY」、「台灣Pay」及過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點出示付款條碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年6月1日起至115年12月31日止。\n 活動地點：微風南山、微風信義、微風廣場、微風南京、微風松高、微風台北車站、微風臺大醫院、微風中研院受理「iPASS MONEY」及「台灣Pay」交易之櫃位（不適用櫃位詳見附錄，如有異動以微風集團各館公告為準）。\n 活動內容：微風會員於活動期間在活動地點消費，出示「iPASS MONEY」或「台灣Pay」付款條碼進行支付，單筆消費滿2,000元(含)以上即贈【100元微風電子酬賓券】乙份(可累贈)，每筆交易回饋上限5份，每日每會員限回饋乙次(不可拆付)。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 微風集團頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n TWQR限定超回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260601",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12139,7 +12155,7 @@
           "status": "2026/05/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565711470340",
           "image": "",
-          "rawText": "2026年05月01日\n 活動對象：使用已加入 TWQR 之「電子支付機構APP(iPASS MONEY、歐付寶、橘子支付、全盈+Pay、全支付、icash Pay、街口支付、簡單付、悠遊付)」及過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點掃描「一卡通TWQR立牌」進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年5月1日起至115年12月31日止。\n 活動地點： https://i-pass.co/8wakd7 \n 活動內容：活動期間於高雄六合夜市與瑞豐夜市指定TWQR店家消費，掃描「一卡通TWQR立牌」付款，樂享以下優惠： \n 優惠一：掃「一卡通TWQR立牌」付款享10%回饋！ \n 活動期間於高雄六合夜市與瑞豐夜市指定TWQR店家消費，使用支援TWQR交易之金融機構支付工具，包含「台灣Pay」(行動銀行/台灣行動支付APP) (限金融卡/帳戶)、電子支付機構APP(下稱指定電支機構APP)掃描「一卡通TWQR立牌」付款，消費金額享10% 現金回饋。 \n 每人每帳戶每月回饋上限200元，優惠一115年5月至115年11月期間，每月總回饋上限16萬元，115年12月回饋上限23萬，每月贈完為止，並公告於一卡通官網活動頁，恕不另行通知。\n 參與機構：指定電支機構APP，包含iPASS MONEY、歐付寶、橘子支付、全盈+Pay、全支付、icash Pay、街口支付、簡單付、悠遊付，如有更新則以一卡通官網活動頁公告為主，不再另行通知。\n 優惠二：iPASS MONEY消費加碼享5%回饋 \n 活動期間於高雄六合夜市與瑞豐夜市指定店家消費，使用iPASS MONEY APP掃描「一卡通TWQR立牌」付款，消費金額加碼享一卡通綠點5%回饋。一卡通綠點1點價值新台幣1元，每人每月回饋上限50點，優惠二每月總回饋上限2萬點，每月贈完為止，並公告於一卡通官網活動頁，恕不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 高雄兩大夜市消費最高享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n TWQR今夜留給我高雄兩大夜市消費最高享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年05月01日\n 活動對象：使用已加入 TWQR 之「電子支付機構APP(iPASS MONEY、歐付寶、橘子支付、全盈+Pay、全支付、icash Pay、街口支付、簡單付、悠遊付)」及過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點掃描「一卡通TWQR立牌」進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年5月1日起至115年12月31日止。\n 活動地點： https://i-pass.co/8wakd7 \n 活動內容：活動期間於高雄六合夜市與瑞豐夜市指定TWQR店家消費，掃描「一卡通TWQR立牌」付款，樂享以下優惠： \n 優惠一：掃「一卡通TWQR立牌」付款享10%回饋！ \n 活動期間於高雄六合夜市與瑞豐夜市指定TWQR店家消費，使用支援TWQR交易之金融機構支付工具，包含「台灣Pay」(行動銀行/台灣行動支付APP) (限金融卡/帳戶)、電子支付機構APP(下稱指定電支機構APP)掃描「一卡通TWQR立牌」付款，消費金額享10% 現金回饋。 \n 每人每帳戶每月回饋上限200元，優惠一115年5月至115年11月期間，每月總回饋上限16萬元，115年12月回饋上限23萬，每月贈完為止，並公告於一卡通官網活動頁，恕不另行通知。\n 參與機構：指定電支機構APP，包含iPASS MONEY、歐付寶、橘子支付、全盈+Pay、全支付、icash Pay、街口支付、簡單付、悠遊付，如有更新則以一卡通官網活動頁公告為主，不再另行通知。\n 優惠二：iPASS MONEY消費加碼享5%回饋 \n 活動期間於高雄六合夜市與瑞豐夜市指定店家消費，使用iPASS MONEY APP掃描「一卡通TWQR立牌」付款，消費金額加碼享一卡通綠點5%回饋。一卡通綠點1點價值新台幣1元，每人每月回饋上限50點，優惠二每月總回饋上限2萬點，每月贈完為止，並公告於一卡通官網活動頁，恕不另行通知。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 高雄兩大夜市消費最高享回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n TWQR今夜留給我高雄兩大夜市消費最高享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260501",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12161,7 +12177,7 @@
           "status": "2026/04/15–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565711402709",
           "image": "",
-          "rawText": "2026年04月15日\n 活動對象：使用已加入 TWQR 之「電子支付機構APP(全支付、全盈+PAY、悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付)」及過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」付款碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年4月15日起至115年12月31日止。\n 活動地點：10大指定商圈(西門町、永康商圈、淡水老街、士林夜市、逢甲夜市、基隆廟口、迪化街、一中街夜市、羅東夜市、九份老街)全支付標示TWQR之指定店家(參與本活動之店家據點詳全支付官網公告；惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準，如有異動恕不另行通知)。\n 活動內容：用戶於活動地點掃碼支付，除全支付可享單筆消費不限金額10%全點回饋外，其他參與機構支付採單筆消費不限金額10%回饋現金或等值點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每月每帳戶合計最高回饋新臺幣50元現金或等值點數。本活動回饋總金額上限300萬元(4月：20萬、5-12月：每月各35萬)，額滿為止，並公告於全支付APP右上角「最新消息(小鈴鐺圖示)」。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 十大商圈掃全支付頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 十大商圈掃全支付活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年04月15日\n 活動對象：使用已加入 TWQR 之「電子支付機構APP(全支付、全盈+PAY、悠遊付、一卡通iPASS MONEY、icash Pay、橘子支付、街口支付、歐付寶及簡單付)」及過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」付款碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年4月15日起至115年12月31日止。\n 活動地點：10大指定商圈(西門町、永康商圈、淡水老街、士林夜市、逢甲夜市、基隆廟口、迪化街、一中街夜市、羅東夜市、九份老街)全支付標示TWQR之指定店家(參與本活動之店家據點詳全支付官網公告；惟用戶於實際交易時，仍應以各店家得受理支付之方式或狀態為準，如有異動恕不另行通知)。\n 活動內容：用戶於活動地點掃碼支付，除全支付可享單筆消費不限金額10%全點回饋外，其他參與機構支付採單筆消費不限金額10%回饋現金或等值點數(非即時回饋，小數點後四捨五入)，回饋形式與細節依各參與機構規定辦理，活動期間每月每帳戶合計最高回饋新臺幣50元現金或等值點數。本活動回饋總金額上限300萬元(4月：20萬、5-12月：每月各35萬)，額滿為止，並公告於全支付APP右上角「最新消息(小鈴鐺圖示)」。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 十大商圈掃全支付頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 十大商圈掃全支付活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260415",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12183,7 +12199,7 @@
           "status": "2026/03/16–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565711087687",
           "image": "",
-          "rawText": "2026年03月16日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年3月16日起至115年12月31日止。\n 活動地點：台北市長春市場及鄰近路、街、道受理「台灣Pay」交易支付之指定店家(以華南銀行官網公告為準，實際情況仍應以該活動攤商得受理支付之方式或狀態)。\n 活動內容：用戶於活動期間至活動地點消費，以「台灣 Pay」QR Code 掃碼支付 (限金融卡/帳戶)，單筆不限消費金額可享20%現金回饋(非即時回饋，小數點後四捨五入)，於活動期間每一金融卡號/帳戶最高回饋上限新臺幣1,000元，本活動回饋總金額上限47萬元，如達回饋總金額上限，即停止回饋，並公告於華南銀行官網。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 長春商圈X台灣Pay消費20回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 長春商圈X台灣Pay消20%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年03月16日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年3月16日起至115年12月31日止。\n 活動地點：台北市長春市場及鄰近路、街、道受理「台灣Pay」交易支付之指定店家(以華南銀行官網公告為準，實際情況仍應以該活動攤商得受理支付之方式或狀態)。\n 活動內容：用戶於活動期間至活動地點消費，以「台灣 Pay」QR Code 掃碼支付 (限金融卡/帳戶)，單筆不限消費金額可享20%現金回饋(非即時回饋，小數點後四捨五入)，於活動期間每一金融卡號/帳戶最高回饋上限新臺幣1,000元，本活動回饋總金額上限47萬元，如達回饋總金額上限，即停止回饋，並公告於華南銀行官網。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 長春商圈X台灣Pay消費20回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 長春商圈X台灣Pay消20%回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260316",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12205,7 +12221,7 @@
           "status": "2026/02/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565710774094",
           "image": "",
-          "rawText": "2026年02月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年2月1日起至115年12月31日止。\n 活動地點：新北市「樂華夜市商圈」受理「台灣Pay」交易之指定店家，指定店家詳上海商銀活動官網，如有異動以上海商銀官網頁面公告為準，不另行通知。\n 活動內容：用戶於活動期間於活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)，單筆消費不限金額可享10%現金回饋(非即時回饋，小數點後四捨五入)，單筆消費回饋上限新台幣300元(單筆交易金額不得拆付)，本活動回饋總金額上限30萬元，如達回饋金額上限，即停止回饋，並公告於上海商銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 來逛樂華夜市樂_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 來逛樂華夜市樂享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年02月01日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年2月1日起至115年12月31日止。\n 活動地點：新北市「樂華夜市商圈」受理「台灣Pay」交易之指定店家，指定店家詳上海商銀活動官網，如有異動以上海商銀官網頁面公告為準，不另行通知。\n 活動內容：用戶於活動期間於活動地點消費，以「台灣Pay」QR Code掃碼支付(限金融卡/帳戶)，單筆消費不限金額可享10%現金回饋(非即時回饋，小數點後四捨五入)，單筆消費回饋上限新台幣300元(單筆交易金額不得拆付)，本活動回饋總金額上限30萬元，如達回饋金額上限，即停止回饋，並公告於上海商銀官網。\n 相關活動限制及注意事項請詳閱 台灣Pay官網 。\n 來逛樂華夜市樂_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 來逛樂華夜市樂享回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260201",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12227,7 +12243,7 @@
           "status": "2026/01/19–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565710645637",
           "image": "",
-          "rawText": "2026年01月19日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年1月19日起至115年12月31日止。\n 活動地點：苗栗南庄商圈內受理「台灣Pay」交易之指定攤商店家，攤商店家資訊詳如活動辦法附表，如有異動以合作金庫官網公告為準。\n 活動內容：活動期間至活動地點使用「台灣 Pay」(限金融卡/帳戶)，以 QR Code 掃碼進行支付，單筆消費不限金額可享20%回饋(非即時回饋，小數點後四捨五入)，單筆交易回饋金上限新臺幣1,000元，活動期間每一金融卡號/帳戶最高回饋金以2,000元為限。本活動總回饋金額以47萬元為上限，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 漫遊苗栗南庄老街台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 漫遊苗栗南庄老街，台灣Pay給你20%驚喜回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年01月19日\n 活動對象：透過本行「第e行動」、「iLEO」或「台灣行動支付」APP至活動地點以「台灣Pay」QR Code掃碼進行支付(金融卡/帳戶)之用戶。\n 活動期間：115年1月19日起至115年12月31日止。\n 活動地點：苗栗南庄商圈內受理「台灣Pay」交易之指定攤商店家，攤商店家資訊詳如活動辦法附表，如有異動以合作金庫官網公告為準。\n 活動內容：活動期間至活動地點使用「台灣 Pay」(限金融卡/帳戶)，以 QR Code 掃碼進行支付，單筆消費不限金額可享20%回饋(非即時回饋，小數點後四捨五入)，單筆交易回饋金上限新臺幣1,000元，活動期間每一金融卡號/帳戶最高回饋金以2,000元為限。本活動總回饋金額以47萬元為上限，額滿為止，並公告於合作金庫官網。\n 相關活動限制及注意事項 請詳閱台灣Pay官網 。\n 漫遊苗栗南庄老街台灣Pay_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 漫遊苗栗南庄老街，台灣Pay給你20%驚喜回饋活動辦法\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260119",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -12249,7 +12265,7 @@
           "status": "2026/01/01–2026/12/31",
           "sourceUrl": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565710313373",
           "image": "",
-          "rawText": "2026年01月01日\n 活動對象：使用本行「第e行動 一銀行動支付」、「iLEO 台灣Pay」或「台灣行動支付」銀行帳戶/金融卡雲支付之本國自然人存款戶。\n 活動期間：自民國115年1月1日起至115年12月31日止。\n 活動內容：活動期間內，每筆「台灣Pay」帳戶扣款/金融卡掃碼之消費交易(不包括NFC感應支付或轉帳消費)即享1.5%等值紅利點數回饋，每月每一存戶(以ID歸戶)回饋紅利點數上限1,000點。\n 回饋方式：活動回饋紅利點數以實際成功消費扣款之金額核算，且當次消費所獲得的紅利點數不得折抵當次該筆消費金額，若回饋紅利點數有小數點時，將無條件捨去至整數，由系統立即回饋，本行不另行通知。\n 注意事項： \n 每10點紅利點數可折抵新臺幣1元，可用於台灣Pay之「消費購物」交易時做折抵，亦可用於兌換本行粉獅幣，詳細兌換粉獅幣之方式請詳閱《台灣Pay紅利積(兌)點辦法》及《粉獅幣平台使用規則與條款》。\n 存戶不得要求本行將紅利點數折算現金或為其他與本活動無關之給付或轉讓他人，並同意遵守本活動回饋相關之紅利點數使用條款及其他相關規定(如：本行《台灣Pay紅利積(兌)點辦法》及《粉獅幣集點平台使用規則與條款》，依本行官方網站公告為準)。\n 存戶使用台灣Pay之掃碼付款或出示付款碼掃碼消費時，可選擇使用台灣Pay紅利點數折抵，付款時將由系統自動扣除紅利點數，免自行選擇輸入折抵紅利點數或金額。\n 存戶同意所留存或產生之任何參與活動的資料及紀錄，一律以本行資訊系統所載紀錄為準。如有任何因電腦、網路、電話、技術或其他不可歸責於本行之事由，致資料有延遲、遺失、錯誤、無法辨識或毀損之情況，本行不負任何法律責任，存戶不得因此異議。\n 本行保留隨時修改、暫停或終止本活動之權利，亦有權對本活動之所有事項做出最終解釋及認定；本活動相關資訊均以第一銀行官網最新公告內容為準，不另行通知。\n 相關注意事項請詳閱2026年「筆筆台灣Pay 消費享1.5%回饋」活動辦法。\n 筆筆台灣Pay 消費享1.5回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 筆筆台灣Pay 消費享1.5%回饋活動辦法\n PDF \n 「台灣Pay紅利積(兌)點辦法」2026\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank ©2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
+          "rawText": "2026年01月01日\n 活動對象：使用本行「第e行動 一銀行動支付」、「iLEO 台灣Pay」或「台灣行動支付」銀行帳戶/金融卡雲支付之本國自然人存款戶。\n 活動期間：自民國115年1月1日起至115年12月31日止。\n 活動內容：活動期間內，每筆「台灣Pay」帳戶扣款/金融卡掃碼之消費交易(不包括NFC感應支付或轉帳消費)即享1.5%等值紅利點數回饋，每月每一存戶(以ID歸戶)回饋紅利點數上限1,000點。\n 回饋方式：活動回饋紅利點數以實際成功消費扣款之金額核算，且當次消費所獲得的紅利點數不得折抵當次該筆消費金額，若回饋紅利點數有小數點時，將無條件捨去至整數，由系統立即回饋，本行不另行通知。\n 注意事項： \n 每10點紅利點數可折抵新臺幣1元，可用於台灣Pay之「消費購物」交易時做折抵，亦可用於兌換本行粉獅幣，詳細兌換粉獅幣之方式請詳閱《台灣Pay紅利積(兌)點辦法》及《粉獅幣平台使用規則與條款》。\n 存戶不得要求本行將紅利點數折算現金或為其他與本活動無關之給付或轉讓他人，並同意遵守本活動回饋相關之紅利點數使用條款及其他相關規定(如：本行《台灣Pay紅利積(兌)點辦法》及《粉獅幣集點平台使用規則與條款》，依本行官方網站公告為準)。\n 存戶使用台灣Pay之掃碼付款或出示付款碼掃碼消費時，可選擇使用台灣Pay紅利點數折抵，付款時將由系統自動扣除紅利點數，免自行選擇輸入折抵紅利點數或金額。\n 存戶同意所留存或產生之任何參與活動的資料及紀錄，一律以本行資訊系統所載紀錄為準。如有任何因電腦、網路、電話、技術或其他不可歸責於本行之事由，致資料有延遲、遺失、錯誤、無法辨識或毀損之情況，本行不負任何法律責任，存戶不得因此異議。\n 本行保留隨時修改、暫停或終止本活動之權利，亦有權對本活動之所有事項做出最終解釋及認定；本活動相關資訊均以第一銀行官網最新公告內容為準，不另行通知。\n 相關注意事項請詳閱2026年「筆筆台灣Pay 消費享1.5%回饋」活動辦法。\n 筆筆台灣Pay 消費享1.5回饋_熱門優惠頁面相關檔案下載表格 \n 檔案名稱 \n 下載 \n 筆筆台灣Pay 消費享1.5%回饋活動辦法\n PDF \n 「台灣Pay紅利積(兌)點辦法」2026\n PDF \n 附件為 PDF 格式之檔案，若您尚未安裝 PDF 檔案閱讀軟體 Adobe Reader 請至 http://get.adobe.com/tw/reader/ 下載安裝。\n ::: \n 第一商業銀行股份有限公司\n First Commercial Bank c2020\n 台北市重慶南路一段30號\n 營業人：第一商業銀行股份有限公司\n 營利事業統一編號：05052322",
           "startsAt": "20260101",
           "endsAt": "20261231",
           "publishedAt": "",
