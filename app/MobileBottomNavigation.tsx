@@ -1,6 +1,7 @@
 "use client";
 
 import { useLayoutEffect, useRef } from "react";
+import { text, useLocale } from "./locale";
 
 type AppView = "latest" | "favorites" | "history";
 
@@ -18,6 +19,7 @@ function NavigationIcon({ name }: { name: (typeof items)[number]["icon"] }) {
 }
 
 export function MobileBottomNavigation({ activeView, favoriteCount }: { activeView: AppView; favoriteCount: number }) {
+  const { locale } = useLocale();
   const navRef = useRef<HTMLElement>(null);
   const indicatorRef = useRef<HTMLSpanElement>(null);
   const itemRefs = useRef<(HTMLAnchorElement | null)[]>([]);
@@ -110,11 +112,12 @@ export function MobileBottomNavigation({ activeView, favoriteCount }: { activeVi
   }, [activeView]);
 
   return (
-    <nav ref={navRef} className="mobile-tabbar liquid-tab-bar" aria-label="手機版快速導覽">
+    <nav ref={navRef} className="mobile-tabbar liquid-tab-bar" aria-label={text(locale, "手機版快速導覽", "Quick navigation")}>
       <span ref={indicatorRef} className="mobile-tabbar-indicator liquid-tab-highlight" aria-hidden="true" />
       {items.map((item, index) => {
         const selected = activeView === item.view;
-        const label = item.view === "favorites" && favoriteCount ? `最愛 ${favoriteCount}` : item.label;
+        const baseLabel = item.view === "latest" ? text(locale, "活動", "Offers") : item.view === "favorites" ? text(locale, "最愛", "Favorites") : text(locale, "歷史", "History");
+        const label = item.view === "favorites" && favoriteCount ? text(locale, `最愛 ${favoriteCount}`, `Favorites ${favoriteCount}`) : baseLabel;
         return (
           <a
             key={item.view}

@@ -8394,3 +8394,83 @@ body {
     text-align: left;
   }
 }
+
+/* Bilingual control and readable state labels. */
+.locale-toggle {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  border: 1px solid rgba(65, 119, 87, 0.2);
+  border-radius: 13px;
+  color: #24583a;
+  background: rgba(255, 255, 255, 0.62);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.82), 0 5px 14px rgba(30, 72, 46, 0.08);
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1;
+  white-space: nowrap;
+  touch-action: manipulation;
+}
+
+.locale-toggle:hover {
+  border-color: rgba(54, 127, 78, 0.5);
+  color: #133e25;
+  background: rgba(240, 255, 232, 0.9);
+}
+
+.locale-toggle:focus-visible {
+  outline: 2px solid #429667;
+  outline-offset: 3px;
+}
+
+.topbar-status,
+.light-theme .topbar-status,
+.directory-status,
+.platform-status,
+.history-topic-status,
+.history-status-legend,
+.account-status-label,
+.account-google-status,
+.account-save-state,
+.account-metric-status,
+.account-sync-summary,
+.local-save-badge,
+.offer-bar-period,
+.offer-audience-chip,
+.offer-bar-source,
+.account-google-connected,
+.history-watch-count,
+.history-trail-empty,
+.account-inline-notice,
+.auth-form-message {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.account-page .account-metric > .account-metric-status {
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .topbar-actions {
+    gap: 6px;
+  }
+
+  .locale-toggle {
+    min-width: 40px;
+    min-height: 40px;
+    padding-inline: 7px;
+    border-radius: 12px;
+  }
+
+  .light-theme .topbar-status {
+    font-size: 13px;
+  }
+
+  .light-theme .topbar-inner > .topbar-actions > .topbar-status {
+    display: none;
+  }
+}

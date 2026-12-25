@@ -59,6 +59,18 @@ user-scoped table with row-level access control. The current local keys keep the
 front-end contract small so that migration can happen without changing the
 activity data model.
 
+## Language and Source Content
+
+The dashboard, account page, and sign-in flows support Traditional Chinese and
+English. The language switch is available in the header and is saved locally
+under the paymentrader:locale key; when no choice is saved, the browser's
+preferred language selects English or Traditional Chinese.
+
+Offer titles, merchant names, reward text, evidence, and official terms stay in
+the language published by their source. The English interface translates
+navigation, controls, status labels, dates, and locally generated summaries;
+users should open the source link to confirm official terms.
+
 ## Workspace Auth Headers
 
 OpenAI workspace sites can read the current user's email from

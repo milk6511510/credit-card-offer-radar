@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import test from "node:test";
 
 async function render(path = "/") {
@@ -48,4 +49,23 @@ test("server-renders sign-in and password recovery routes", async () => {
 
   assert.equal(resetPassword.status, 200);
   assert.match(await resetPassword.text(), /設定新密碼/);
+});
+
+test("renders a bilingual language switch on the dashboard and sign-in route", async () => {
+  const dashboard = await render("/");
+  const signIn = await render("/auth/sign-in");
+  const dashboardHtml = await dashboard.text();
+  const signInHtml = await signIn.text();
+
+  assert.match(dashboardHtml, /class="locale-toggle"/);
+  assert.match(signInHtml, /class="locale-toggle"/);
+  assert.match(dashboardHtml, /切換為 English/);
+  assert.match(dashboardHtml, /活動標題與條款保留官方原文/);
+});
+
+test("sets readable minimum type for visible state labels", async () => {
+  const css = await readFile(new URL("../app/globals.css", import.meta.url), "utf8");
+  const stateRules = css.slice(css.lastIndexOf("/* Bilingual control and readable state labels. */"));
+  assert.match(stateRules, /\.topbar-status,[\s\S]*?font-size:\s*13px;/);
+  assert.match(css, /\.account-page \.account-metric > \.account-metric-status\s*\{\s*font-size:\s*13px;/);
 });

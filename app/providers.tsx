@@ -1,7 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { LocaleProvider } from "./locale";
 
 export function Providers({ children }: { children: ReactNode }) {
-  return children;
+  return <LocaleProvider>{children}</LocaleProvider>;
 }
