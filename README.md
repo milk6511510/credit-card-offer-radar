@@ -71,6 +71,15 @@ the language published by their source. The English interface translates
 navigation, controls, status labels, dates, and locally generated summaries;
 users should open the source link to confirm official terms.
 
+## Cross-Border Commercial Gate
+
+The current dataset is Taiwan payment promotions. An English interface does not
+make the product ready for the U.S. card market: the commercial review compares
+Taiwan and U.S. alternatives, public price anchors, and the missing data and
+distribution prerequisites in
+[`docs/cross-border-market-gate-2026-12-25.md`](docs/cross-border-market-gate-2026-12-25.md).
+The review adds no customer, conversion, commission, or revenue claim.
+
 ## Workspace Auth Headers
 
 OpenAI workspace sites can read the current user's email from
