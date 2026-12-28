@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:38:47.101Z",
+  "updatedAt": "2026-12-28T01:47:09.213Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -4078,7 +4078,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "街口支付",
@@ -4088,7 +4088,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "悠遊付",
@@ -4098,7 +4098,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "iPASS MONEY",
@@ -4108,7 +4108,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "icash Pay",
@@ -4118,7 +4118,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -4128,7 +4128,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "全盈+PAY",
@@ -4138,7 +4138,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "OPEN錢包",
@@ -4148,7 +4148,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "7-ELEVEN",
@@ -4158,7 +4158,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "台灣 Pay",
@@ -4168,7 +4168,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "全支付",
@@ -4178,7 +4178,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "橘子支付",
@@ -4188,7 +4188,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -4198,7 +4198,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -4208,7 +4208,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     }
   ],
   "source": {
@@ -4228,9 +4228,9 @@
       "會員回饋": 8,
       "生活服務": 1,
       "金融回饋": 16,
-      "交通活動": 23,
+      "交通活動": 22,
+      "指定通路": 2,
       "iPASS MONEY 活動": 1,
-      "指定通路": 1,
       "便利生活": 13,
       "OPEN錢包回饋": 14,
       "主題活動": 16,
@@ -4250,7 +4250,7 @@
       "status": "ok",
       "detailPagesChecked": 33,
       "detailPagesFailed": 0,
-      "checkedAt": "2026-12-27T21:38:21.129Z"
+      "checkedAt": "2026-12-28T01:46:18.862Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -4260,17 +4260,17 @@
       "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 4,
-      "checkedAt": "2026-12-27T21:38:21.130Z"
+      "checkedAt": "2026-12-28T01:46:18.862Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
       "url": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "status": "partial",
-      "note": "2 筆活動明細無法讀取，保留官方列表資料。",
+      "note": "8 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 42,
-      "detailPagesFailed": 2,
-      "checkedAt": "2026-12-27T21:38:47.085Z"
+      "detailPagesFailed": 8,
+      "checkedAt": "2026-12-28T01:47:09.191Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -4279,7 +4279,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-27T21:38:47.032Z"
+      "checkedAt": "2026-12-28T01:47:09.170Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4287,7 +4287,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 101,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4295,7 +4295,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 101,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4303,7 +4303,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 101,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4311,7 +4311,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 101,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4333,7 +4333,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 93,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4341,7 +4341,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4356,7 +4356,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4364,7 +4364,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4372,7 +4372,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4380,7 +4380,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4388,7 +4388,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4396,7 +4396,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4404,7 +4404,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4412,7 +4412,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4420,7 +4420,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 530,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4428,7 +4428,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 530,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4436,7 +4436,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 74,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4445,7 +4445,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4461,7 +4461,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4476,7 +4476,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 14,
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4484,7 +4484,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4492,7 +4492,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-27T21:38:47.101Z"
+      "checkedAt": "2026-12-28T01:47:09.213Z"
     }
   ],
   "payments": [
@@ -8730,7 +8730,7 @@
         },
         {
           "title": "微風集團【 TWQR 限定 5% 超回饋】活動辦法",
-          "category": "金融回饋",
+          "category": "指定通路",
           "stores": [
             "微風集團",
             "TWQR"
@@ -8740,12 +8740,12 @@
           ],
           "audience": "not-stated",
           "rate": 0.05,
-          "cap": 100,
+          "cap": 0,
           "status": "2026/6/1 (一) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTINYWBREUA64ayotP",
           "officialId": "GMZTINYWBREUA64ayotP",
           "image": "",
-          "rawText": "活動期間： 115 年 6 月 1 日 (一) ~ 115 年 12 月 31 日 (四) 活動名稱： 微風集團【 TWQR 限定 5% 超回饋】活動辦法 活動地點： 微風南山、微風信義、微風廣場、微風南京、微風松高、微風臺大醫院、微風中研院受理「iPASS MONEY」及「台灣Pay」交易之櫃位（不適用櫃位詳見附錄，如有異動以微風集團各館公告為準）。 活動對象： 使用「iPASS MONEY」、「台灣Pay」(透過參與金融機構「行動銀行APP」或「台灣行動支付 APP」)至活動地點消費，出示付款條碼(即被掃交易，限金融卡/帳戶)進行支付之用戶(以下簡稱用戶)。 活動內容： 微風會員於活動期間在活動地點消費，出示「iPASS MONEY」或「台灣Pay」付款條碼進行支付，單筆消費滿 2,000 元(含)以上即贈【100 元微風電子酬賓券】乙份(可累贈)，每筆交易回饋上限 5 份，每日每會員限回饋乙次(不可拆付)。 參與金融機構： 「台灣Pay」參與機構(金融卡/帳戶)：透過「行動銀行」APP 或「台灣行動支付」APP 之參與機構如下，如有更新則以「台灣Pay」 官網 為準，不另行通知。 (一)「行動銀行」APP 之參與機構： 臺灣銀行、土地銀行、合作金庫、第一銀行、華南銀行、彰化銀行、上海銀行、台北富邦(Fubon+)、高雄銀行、兆豐銀行、全國農業金庫、臺灣企銀、台中銀行、京城銀行、華泰銀行、陽信銀行、板信銀行、淡水一信、台中二信、三信銀行、農金資訊「農漁行動達人」、中華郵政、元大銀行、永豐銀行(大咖DACARD)、玉山銀行(玉山Wallet)、台新銀行(Richart Life)及將來銀行，計 27 家金融機構。 (二)「台灣行動支付」APP 之參與機構： 臺灣銀行、土地銀行、合作金庫、第一銀行、華南銀行、彰化銀行、上海商銀、兆豐銀行、臺灣企銀、基隆一信、基隆二信、淡水一信、新竹一信、新竹三信、彰化六信、高雄三信、花蓮一信、花蓮二信、農金資訊、中華郵政、南農中心及南資中心，計 22 家金融卡發卡機構。 活動限制及兌領方式： (一)本活動用戶消費金額，以活動指定櫃位計算金額為準，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 (二) 每位微風會員每日限獲得乙份【100 元微風電子酬賓券】，每筆交易回饋上限5份。 (三) 微風電子酬賓券領取方式：需下載「微風積點禮遇會員」，當日單筆消費達 2,000 元(含)以上，符合活動資格之用戶將由系統將自動發送【100 元微風電子酬賓券】至用戶之會員中。 (四) 微風電子酬賓券效期說明：當月份獲得禮券效期至次月月底。 不適用本活動之櫃位 館別 櫃位名稱 微風廣場 卡氏汽車美容、摩斯漢堡(免稅)、SAOBAO自動膜膜機器人 微風台大醫院商場 誠和快照、金石堂、欣豐 微風松高 H&M、卡氏汽車美容、JORDAN限量鞋、lululemon 微風信義 S&WGRILL、SAOBAO 微風南山 i-Ride無飛行事務局、和牛47(訂金)、KXPilates、海底撈、KMONSTAR&middot;7-11、SAMSUNG中島、分分鐘手機包膜、The North Face、圈粉鋪子 *如有異動以微風集團各館公告為準 ⁠注意事項 各參與金融機構與財金資訊股份有限公司並未介入商品、服務之提供或交付、或商品服務買賣等實體法律關係，不負擔任何瑕疵擔保或賠償責任，相關商品退換貨或瑕疵擔保所衍生之爭議事宜，用戶請洽活動櫃位處理。 主辦單位就用戶之資格、交易成功與否等，保有審查之權利，經查核若有不符本活動之規定者，主辦單位得取消其參加資格，追回贈品，若有損失，並得請求損害賠償。 iPASS MONEY 使用注意事項： 限已註冊 iPASS MONEY 帳戶且透過 iPASS MONEY APP 付款，請先下載一卡通 iPASS MONEY APP 且將 APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 限透過 iPASS MONEY APP 完成付款，如有取消交易或退貨之交易金額將不納入計算。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 ",
+          "rawText": "活動期間：2026/6/1 (一) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260601",
           "endsAt": "20261231",
           "officialOrder": 32
@@ -8824,13 +8824,13 @@
             "iPASS MONEY"
           ],
           "audience": "not-stated",
-          "rate": 0.33,
-          "cap": 50,
+          "rate": 0,
+          "cap": 0,
           "status": "2026/8/6 (四) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTSOAMUKTSP64TBhdr",
           "officialId": "GMZTSOAMUKTSP64TBhdr",
           "image": "",
-          "rawText": "TPASS2.0 綠色運輸平台： 綠色運輸服務平臺 活動日期： 115 年 7 月 1 日起，依照交通部公告為主 活動辦法： 原本 TPASS2.0 常客優惠，現金回饋再加碼！註冊綠色運輸服務平台會員，根據註冊時間可獲得額外加碼回饋： 方案/期程 第 1 波早鳥註冊 115/7/1 - 115/12/31 第 2 波早鳥註冊 116/1/1 - 116/6/30 常態加碼 116/7/1 起 TPASS 2.0 常客方案 加碼回饋率 +3% 加碼至 116/6/30，後續調整為 1% 總回饋 18-33% +2% 加碼至 116/6/30，後續調整為 1% 總回饋 17-32% +1% 總回饋 16-31% TPASS 定期票方案 加碼回饋金 第 1 波早鳥 50 元 首購回饋 第 2 波早鳥 30 元 首購回饋 常態方案 年度獎勵 50 元 每年購買 6 次定期票 如未註冊綠色運輸服務平台會員，則比照原先 TPASS2.0 常客回饋計算回饋金，無加碼，詳情可參考： TPASS 2.0+ 公共運輸常客優惠回饋 常見問題： 如何參加公共運輸常客回饋？ A：電子票證：至一卡通網站公共運輸常客回饋專區完成記名及登錄參與常客優惠，並同意個資使用聲明後，即可符合常客回饋資格。點選下方連結完成記名及登錄申請程序： 一卡通 TPASS2.0+ 公共運輸常客優惠 電子支付：可下載 iPASS MONEY APP 完成註冊會員，並點選加入常客優惠及同意個資使用聲明後，即可符合常客回饋資格。 使用 iPASS MONEY APP： 安卓系統 、 蘋果系統 已有完成記名的電子票證，還要記名登錄才能參與 TPASS 2.0 公共運輸常客回饋嗎？ A：曾記名的電子票證仍需在綠色運輸服務平臺-公共運輸常客回饋專區完成登錄才能參與回饋，但記名過程中如勾選「同意移轉記名資料」選項，系統將自動帶入先前記名資料。 已有完成 TPASS 2.0 記名登錄，這次還要再重新登錄才能參與 TPASS 2.0+ 常客回饋嗎? A：曾於票證公司完成 TPASS 2.0 記名登錄者，不需再登錄即可接續享有 TPASS 2.0+ 常客回饋資格。 可以同時登錄多張電子票證或電子支付參與公共運輸常客優惠嗎？ A：可以，每人於每票證公司最多可同時登錄 5 張電子票證及 1 個電子支付帳戶，但每張電子票證及電子帳戶均個別累計搭乘次數及計算回饋金。 上一則 --> 回到一覽表 下一則 -->",
+          "rawText": "活動期間：2026/8/6 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260806",
           "endsAt": "20261231",
           "officialOrder": 36
@@ -8845,20 +8845,20 @@
             "iPASS MONEY"
           ],
           "audience": "not-stated",
-          "rate": 0.3,
-          "cap": 2500,
+          "rate": 0,
+          "cap": 0,
           "status": "2025/1/14 (二) - 2028/1/1 (六)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMYDOMA4GJKLI64IzNdo",
           "officialId": "GMYDOMA4GJKLI64IzNdo",
           "image": "",
-          "rawText": "【115 年度 TPASS 2.0 回饋金領取期程說明】 115 年度 TPASS 2.0 常客優惠 (包含年滿 70 歲以上自願繳回駕照 TPASS 乘車回饋)，原定 115 年 2 月 25 日起領取 115 年 1 月回饋金，因年度預算尚在審議程序，交通部公路局將另行公布 115 年回饋金領取時程，民眾每月乘車回饋情形將持續計算，權益不會受到影響。 活動日期 114年2月1日起至交通部公路局官網公告結束日期 活動辦法 電子票證 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 綁定方式及規則 持一卡通電子票證（儲值卡）至一卡通公司網站完成記名， 且至 TPASS 2.0+ 公共運輸常客優惠回饋網頁 登錄卡號， 即可參加 TPASS2.0+ 公運常客優惠活動， 每人最多可同時登錄 5 張電子票證。 二種方法進入綁定頁面 iPASS MONEY APP首頁 -> 錢包帳戶頁面 (交通服務) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 iPASS MONEY APP首頁 -> 乘車碼頁面 (下方按鈕) ->> TPASS 2.0+ 乘車碼常客優惠頁面 ->> 常客優惠綁定 活動辦法 記名完成且登入卡號者，單月持登錄參與回饋之電子票證卡號（儲值卡） 搭乘公共運輸達 11 次以上，即可享有常客優惠回饋！ 手機APP上進行 電支帳號 綁定TPASS 2.0+常客優惠， 綁定成功後，次日生效開始累積。 使用iPASS MONEY乘車碼搭乘公共運輸達11次以上，即可享有常客回饋！ 註1：臺鐵目前無法使用iPASS MONEY乘車碼 註2：電支綁定無早鳥加碼回饋 常客優惠回饋條件及計算方式 每月計算期間：每月 1 日至月底 回饋項目及條件： 回饋項目 電子票證 電子支付帳戶 (使用 iPASS MONEY 乘車碼搭乘) 備註 回饋條件 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 搭乘運具 回饋條件 (單月搭乘次數) 回饋比例 符合早鳥資格 再加碼10% 活動截止日請參考交通部公路局官網 中長途公路運輸 中長途國道客運 2~3 次 15% 中長途國道客運 2~3 次 15% 4次以上 30% 4次以上 30% 短途公路運輸 短途國道客運 一般公路客運 市區公車 11~30次 15% 短途國道客運 一般公路客運 市區公車 11~30次 15% 31次以上 30% 31次以上 30% 軌道 回饋 臺鐵 11 次以上 2% 臺鐵 不適用 各運具 分開計算 臺北捷運 11 次以上 2% 臺北捷運 11 次以上 2% 新北捷運 11 次以上 2% 新北捷運 11 次以上 2% 早鳥專屬 行政院加碼回饋 1.購買 TPASS 2.0 票卡（常客）一卡通 ，並於 114 年 3 月 31 日前完成登錄參與回饋 2.持登錄參與回饋之TPASS 2.0+ 電子票證搭乘公共運輸，並達成基本回饋或軌道加碼回饋條件者 加碼10% 不適用 備註： 搭乘環狀線紀錄（含次數及金額）納入與臺北捷運併同計算。 新北捷運僅計算淡海輕軌及安坑輕軌搭乘次數及金額。 回饋金額計算方式 電子票證綁定 電子支付帳戶(使用iPASS MONEY乘車碼搭乘) 回饋金計算方式 1.114 年 2 月 1 日起，搭乘紀錄 自完成登錄次日 起算，並以單張電子票證認定。 2.回饋金額採： 各回饋項目「當月份搭乘總金額&times;回饋比例」方式計算 ；如遇小數位數，採無條件進位至整數方式計算。 3.前揭搭乘金額以電子錢包實際交易扣款金額認定（如遇轉乘或其他優惠，則以優惠後金額納入計算）。 4. 使用 TPASS 月票搭乘紀錄（含次數及金額），皆不會納入常客優惠回饋條件計算。 5.每張卡每個月總回饋金上限：2,500 元 1. iPASS MONEY 電支支付帳戶可於 114年12月1日起 開始綁定TPASS 2.0+常客優惠，綁定成功後，次日生效使用 2.回饋金額採： 各回饋項目「各別運具分別計算&times;回饋比例」 方式計算；如遇小數位數，採無條件進位至整數方式計算。 3. 前揭搭乘金額以iPASS MONEY乘車碼實際交易扣款金額認定。 4. 每電支帳戶每個月總回饋金上限：2,500 元 備註：國道客運購買票時，會先在運具業者官網或APP先訂位，付款的時候跳轉至",
+          "rawText": "活動期間：2025/1/14 (二) - 2028/1/1 (六)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20250114",
           "endsAt": "20280101",
           "officialOrder": 37
         },
         {
           "title": "【星城】到全家用iPASS MONEY買「遊e卡」，完成指定任務享一卡通綠點5%回饋！",
-          "category": "交通活動",
+          "category": "金融回饋",
           "stores": [
             "iPASS MONEY 官方活動"
           ],
@@ -8867,12 +8867,12 @@
           ],
           "audience": "not-stated",
           "rate": 0.05,
-          "cap": 500,
+          "cap": 0,
           "status": "2026/12/23 (三) - 2027/1/19 (二)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GM2DKOAHWVBP364ChTeV",
           "officialId": "GM2DKOAHWVBP364ChTeV",
           "image": "",
-          "rawText": "活動期間： 2026/12/23 - 2027/1/19 活動內容： 活動期間「星城玩家」使用 iPASS MONEY，樂享以下優惠： 【優惠一】到全家買遊 e 卡於活動頁面儲值與登錄享一卡通綠點 5% 回饋 活動期間於全家便利商店使用 iPASS MONEY APP 購買遊 e 卡，並成功於星城官網儲值且於活動網頁完成登錄，遊 e 卡儲值金額享一卡通綠點 5% 回饋（每人回饋上限 300 點，活動總限量 5 萬點）。 購買、儲值與登錄說明： 步驟1：於全家便利商店使用 iPASS MONEY APP 購買遊 e 卡商品。 步驟2：至 星城官方網站 成功儲值。 步驟3：於 活動網頁 完成登錄，需輸入購買遊 e 卡的 iPASS MONEY 帳號、交易序號與交易日期。（須於全家購買遊 e 卡且完成儲值之金額）。 步驟4：於全家購買遊 e 卡且完成儲值與登錄之金額，享一卡通綠點 5% 回饋。 符合資格者回饋之一卡通綠點，將於活動結束後次月底前回饋至本人 iPASS MONEY APP 中，敬請耐心等候。 【優惠二】星城免費虛寶大放送 活動期間於 星城活動網頁 登入遊戲帳號並輸入虛寶序號【STAR77】，即可領取【100 萬銅幣】虛寶一份，每個手機門號限兌換一次 注意事項 參加活動資格： 限已註冊 iPASS MONEY 帳戶且透過一卡通 iPASS MONEY APP 付款，如有取消交易或退貨之交易金額將不納入計算，請先下載一卡通iPASS MONEY APP且將APP 更新到最新版本，若未符合或因手機經系統判斷安全性不足而無法開啟時，將無法參加活動，亦不得要求賠償。 必須維持 iPASS MONEY 帳戶為正常使用狀態，若暫停使用、關閉帳戶或其他異常狀態或於回饋前不符合任一條件，將不符合活動資格。 【優惠一】回饋項目為一卡通綠點，請至遲於儲值當月底 點此同意 加入一卡通綠點計畫，或至一卡通 iPASS MONEY APP 首頁右上角「一卡通綠點」專區 ＞ 登入 iPASS MONEY 帳戶 ＞ 同意加入一卡通綠點回饋，須先同意加入一卡通綠點回饋後，方可開始累積及獲得一卡通綠點。若未同意加入一卡通綠點計畫，視為放棄獲點資格 【優惠一】活動條件說明 本活動限於全家使用iPASS MONEY購買遊e卡且於星城官網成功儲值且登錄者，若付款失敗、交易取消、退貨或其他原因退還交易款項時，該筆交易金額將不列入回饋計算範圍。 本活動期間內於全家使用 iPASS MONEY 購買遊e卡且於星城官網成功儲值且登錄者，即符合活動回饋資格。回饋之一卡通綠點以「活動期間購買之遊e卡且成功儲值並登錄金額 x5%」計算，小數點後四捨五入。如用戶於 2026/12/25 使用 iPASS MONEY 於全家購買遊 e 卡 1,000 元，於 12/28 於星城官網使用遊 e 卡序號成功儲值500元並於活動網頁完成登錄，則回饋總點數以 500 元X 5% 計算，小數點後四捨五入，所獲得之點數將於 2027/2 月底前回饋至 iPASS MONEY 帳戶中(用戶須於12月底前同意加入一卡通綠點回饋）。 本活動總回饋上限5萬點，額滿將公告於此活動網頁。如遇本活動提前額滿，則用戶之消費與儲值金額僅計算至公告額滿時間為止，例如本活動於 2027/1/15 15:00 提前額滿，則符合回饋資格者之消費計算期間均計算至 2027/1/15 15:00 為止，於 1/15 15:00 後於星城官網登錄金額即不納入回饋計算。 一卡通綠點使用注意事項： 累積之一卡通綠點可 點此快速查看 ，或至一卡通 iPASS MONEY APP＞點擊右上角「一卡通綠點」，即可查看已累積一卡通綠點。 一卡通綠點之可事後折抵清單包含近 30 日內使用一卡通記名卡/ iPASS MONEY 乘車碼搭乘的大眾運輸交易，以及使用 iPASS MONEY 繳納生活繳費、三大超商、里仁及美廉社之交易。可事後折抵之交易以顯示於清單之交易為準。 一卡通綠點 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。每筆交易限以一卡通綠點事後折抵一次，折抵後便無法使用任何優惠券或點數再次兌換回饋或折抵。一卡通綠點進行事後折抵完成後，不得要求取消。 於本活動獲得之一卡通綠點，可使用期限為得到點數後隔月起算 3 個",
+          "rawText": "活動期間：2026/12/23 (三) - 2027/1/19 (二)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20261223",
           "endsAt": "20270119",
           "officialOrder": 38
@@ -8913,7 +8913,7 @@
           "status": "2026/7/1 (三) - 2026/12/31 (四)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTONQ2BJSWC64ic2dQ",
           "officialId": "GMZTONQ2BJSWC64ic2dQ",
-          "image": "https://activity.ubot.com.tw/aws_act/2026/2026ipassmoney/images/index.jpg",
+          "image": "",
           "rawText": "活動期間：2026/7/1 (三) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260701",
           "endsAt": "20261231",
@@ -8935,7 +8935,7 @@
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GMZTMNQWERQDL64mh9Ji",
           "officialId": "GMZTMNQWERQDL64mh9Ji",
           "image": "",
-          "rawText": "注意事項 活動期間：2026.01.01 - 2026.12.31（除業者自行公告，則以業者公告為準；若優惠另行標註優惠期間，則以另行標註之時間為準）。 一卡通聯名卡加碼之「大眾運輸回饋」詳洽各發卡銀行公告，需使用聯名卡之一卡通功能方可享有，惟不適用臺灣高鐵。 若使用信用卡／簽帳卡功能支付車資，與一卡通功能無涉故不回饋。 各優惠若有異動不另行告知，依營運業者或主管單位公告為準。 如因故遭大眾運輸業者鎖卡，解卡時不給予優惠。 以上皆以普通卡計費之折扣，學生卡額外優惠請詳見「學生卡總覽」。 社福卡因已半票計算車資，故優惠依各優惠細則為準，不另行告知。 如不同意一卡通公司之商業行銷，可透過 客服中心 辦理。 各優惠內容、詳細規定依各營運業者或主管單位為準，一卡通公司保有解釋、異動權利。 上一則 --> 回到一覽表 下一則 -->",
+          "rawText": "活動期間：2026/6/25 (四) - 2026/12/31 (四)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
           "startsAt": "20260625",
           "endsAt": "20261231",
           "officialOrder": 41
