@@ -6006,6 +6006,37 @@ body {
   }
 }
 
+/* Shared language control and readable status labels for the Glass UI. */
+:root {
+  --paymentrader-status-text-size: 14px;
+}
+
+.locale-switcher {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid rgba(86, 135, 107, 0.28);
+  border-radius: 14px;
+  color: #183b2b;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(229, 244, 234, 0.68));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 8px 22px rgba(31, 83, 54, 0.1);
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  font-size: 14px;
+  font-weight: 750;
+  letter-spacing: 0.01em;
+}
+
+.locale-switcher:hover {
+  border-color: rgba(53, 133, 83, 0.54);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.98), rgba(218, 241, 224, 0.88));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 10px 25px rgba(31, 83, 54, 0.16);
+}
+
 @media (max-width: 380px) {
   .light-theme .content-column {
     padding-inline: 11px;
@@ -8392,5 +8423,131 @@ body {
 
   .account-favorite-row > small {
     text-align: left;
+  }
+}
+
+/* Keep glass surfaces and operational states consistent after responsive rules. */
+.light-theme .glass-panel,
+.light-theme .glass-card {
+  border-color: rgba(61, 105, 82, 0.17);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.84), rgba(241, 250, 244, 0.72));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 22px 64px rgba(38, 72, 57, 0.11);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+}
+
+.account-page {
+  background:
+    radial-gradient(ellipse at 10% 5%, rgba(196, 237, 207, 0.52), transparent 38%),
+    radial-gradient(ellipse at 90% 88%, rgba(220, 235, 248, 0.46), transparent 36%),
+    linear-gradient(145deg, #f5fbf6 0%, #ffffff 56%, #f2faf4 100%);
+}
+
+.account-gate,
+.account-profile,
+.account-metrics,
+.account-preview-grid article,
+.account-section,
+.account-favorites-overview,
+.account-notification-row,
+.account-security-row {
+  border: 1px solid rgba(66, 115, 88, 0.18);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(240, 250, 243, 0.7));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 18px 42px rgba(44, 89, 62, 0.08);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+}
+
+.account-profile,
+.account-favorites-overview,
+.account-notification-row,
+.account-security-row {
+  padding: 18px;
+}
+
+.account-metrics {
+  overflow: hidden;
+}
+
+.account-section {
+  padding: 18px;
+}
+
+.account-notification-row,
+.account-security-row {
+  gap: 16px;
+}
+
+.account-home-link {
+  border-color: rgba(86, 135, 107, 0.25);
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 8px 18px rgba(31, 83, 54, 0.07);
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+}
+
+.light-theme .topbar-status,
+.light-theme .topbar-status time,
+.light-theme .directory-status,
+.light-theme .offer-bar-period,
+.light-theme .offer-bar-source,
+.light-theme .source-badge,
+.light-theme .favorites-notification,
+.light-theme .offer-audience-chip,
+.light-theme .active-filter-summary,
+.light-theme .account-status-label,
+.light-theme .account-sync-summary,
+.light-theme .account-save-state,
+.light-theme .account-google-status,
+.light-theme .account-google-connected,
+.light-theme .account-metric > .account-metric-status,
+.light-theme .history-status-legend span,
+.light-theme .history-watch-count,
+.light-theme .history-track-count,
+.light-theme .history-record-time > span,
+.light-theme .history-record-time > small,
+.light-theme .history-record-heading > span,
+.light-theme .auth-form-message,
+.light-theme .account-inline-notice,
+.light-theme [role="status"],
+.light-theme [role="alert"] {
+  font-size: var(--paymentrader-status-text-size, 14px);
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  .locale-switcher {
+    min-width: 44px;
+    padding-inline: 9px;
+  }
+
+  .light-theme .account-profile,
+  .light-theme .account-favorites-overview,
+  .light-theme .account-notification-row,
+  .light-theme .account-security-row,
+  .light-theme .account-section {
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .locale-switcher {
+    transition: none;
+  }
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .light-theme .glass-panel,
+  .light-theme .glass-card,
+  .account-gate,
+  .account-profile,
+  .account-metrics,
+  .account-preview-grid article,
+  .account-section,
+  .account-favorites-overview,
+  .account-notification-row,
+  .account-security-row {
+    background-color: rgba(255, 255, 255, 0.96);
   }
 }

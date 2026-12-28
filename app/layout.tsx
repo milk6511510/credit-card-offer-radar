@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "paymentrader｜支付優惠情報",
-  description: "paymentrader 集中整理各大支付平台官方活動，依回饋與個人偏好快速找到值得先看的優惠。",
+  title: "paymentrader｜支付優惠情報 · Payment Offers",
+  description: "paymentrader 集中整理各大支付平台官方活動，依回饋與個人偏好快速找到值得先看的優惠。 | Compare official payment offers, rewards, and terms in one place.",
   applicationName: "paymentrader",
   manifest: "/site.webmanifest",
   icons: {
@@ -26,15 +26,15 @@ export const metadata: Metadata = {
     apple: [{ url: paymentraderIcon, type: "image/png", sizes: "512x512" }],
   },
   openGraph: {
-    title: "paymentrader｜支付優惠情報",
-    description: "paymentrader 集中整理各大支付平台官方活動，依回饋與個人偏好快速找到值得先看的優惠。",
+    title: "paymentrader｜支付優惠情報 · Payment Offers",
+    description: "paymentrader 集中整理各大支付平台官方活動，依回饋與個人偏好快速找到值得先看的優惠。 | Compare official payment offers, rewards, and terms in one place.",
     type: "website",
     images: [{ url: paymentraderIcon, width: 512, height: 512, alt: "paymentrader Logo" }],
   },
   twitter: {
     card: "summary",
-    title: "paymentrader｜支付優惠情報",
-    description: "paymentrader 集中整理各大支付平台官方活動，依回饋與個人偏好快速找到值得先看的優惠。",
+    title: "paymentrader｜支付優惠情報 · Payment Offers",
+    description: "paymentrader 集中整理各大支付平台官方活動，依回饋與個人偏好快速找到值得先看的優惠。 | Compare official payment offers, rewards, and terms in one place.",
     images: [paymentraderIcon],
   },
 };

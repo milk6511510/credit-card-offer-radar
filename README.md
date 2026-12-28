@@ -51,7 +51,15 @@ The first release keeps personal state on the current device only:
 
 - saved campaigns are stored in `localStorage` under `paymentrader:favorites`
 - preferred payment platforms are stored under `paymentrader:preferred-platforms`
+- the selected interface language is stored under `paymentrader:locale` (`zh-Hant` or `en-US`)
 - preferred platforms are ranked first after every campaign refresh
+
+The interface includes Traditional Chinese and English labels. Official offer
+titles, terms, and source excerpts stay in the language published by their
+providers, with the source-language behavior called out in the offer list.
+The current campaign catalogue is Taiwan-focused; the English interface does
+not imply US, UK, or other market coverage. Each additional market needs its
+own verified source inventory and offer-field mapping.
 
 Cross-device sync is intentionally not enabled yet. The future account version
 can add Google OAuth or email verification, then move these two records into a

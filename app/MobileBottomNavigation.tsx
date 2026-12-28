@@ -1,6 +1,7 @@
 "use client";
 
 import { useLayoutEffect, useRef } from "react";
+import { LocaleBoundary } from "./LocaleBoundary";
 
 type AppView = "latest" | "favorites" | "history";
 
@@ -110,6 +111,7 @@ export function MobileBottomNavigation({ activeView, favoriteCount }: { activeVi
   }, [activeView]);
 
   return (
+    <LocaleBoundary>
     <nav ref={navRef} className="mobile-tabbar liquid-tab-bar" aria-label="手機版快速導覽">
       <span ref={indicatorRef} className="mobile-tabbar-indicator liquid-tab-highlight" aria-hidden="true" />
       {items.map((item, index) => {
@@ -130,5 +132,6 @@ export function MobileBottomNavigation({ activeView, favoriteCount }: { activeVi
         );
       })}
     </nav>
+    </LocaleBoundary>
   );
 }

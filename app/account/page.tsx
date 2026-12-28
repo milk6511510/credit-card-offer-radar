@@ -4,6 +4,8 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { getAuthClient, getSessionWithTimeout } from "../../lib/auth-client";
+import { LocaleBoundary } from "../LocaleBoundary";
+import { LocaleSwitcher } from "../providers";
 
 type AccountUser = { id: string; name?: string | null; email: string };
 type StoredPreferences = { favoriteIds: string[]; preferredPlatforms: string[]; notificationsEnabled: boolean; updatedAt: string | null };
@@ -188,6 +190,7 @@ export default function AccountPage() {
         : "尚未啟用";
 
   return (
+    <LocaleBoundary>
     <main className="account-page">
       <div className="account-shell">
         <header className="account-header">
@@ -196,6 +199,7 @@ export default function AccountPage() {
             <span>paymentrader</span>
           </Link>
           <Link className="account-home-link" href="/">回活動總覽</Link>
+          <LocaleSwitcher />
         </header>
 
         {isPending ? (
@@ -244,8 +248,8 @@ export default function AccountPage() {
               <span className="account-avatar" aria-hidden="true">{displayName.slice(0, 1).toUpperCase()}</span>
               <div className="account-profile-copy">
                 <span className="account-status-label"><span className="status-light" />帳號已連線</span>
-                <h2>{displayName}</h2>
-                <p>{user.email}</p>
+                <h2 translate="no">{displayName}</h2>
+                <p translate="no">{user.email}</p>
               </div>
               <span className="account-sync-summary">{preferencesError ? "同步暫不可用" : preferences?.updatedAt ? `最近同步 ${formatUpdatedAt(preferences.updatedAt)}` : "偏好尚未同步"}</span>
             </section>
@@ -310,5 +314,6 @@ export default function AccountPage() {
         )}
       </div>
     </main>
+    </LocaleBoundary>
   );
 }

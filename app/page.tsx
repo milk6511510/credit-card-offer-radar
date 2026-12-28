@@ -4,6 +4,8 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import bundledCampaignData from "../public/data/campaigns.json";
 import { getSessionWithTimeout } from "../lib/auth-client";
 import { MobileBottomNavigation } from "./MobileBottomNavigation";
+import { LocaleBoundary } from "./LocaleBoundary";
+import { LocaleSwitcher } from "./providers";
 
 type Audience = "new-user" | "existing-user" | "mixed" | "not-stated";
 
@@ -458,8 +460,8 @@ function getActivityHighlights(offer: Campaign) {
     .map(({ fragment }) => fragment.replace(/^[，,；;：:\s]+|[，,；;：:\s]+$/g, ""));
 
   const unique = Array.from(new Set(usefulFragments));
-  if (unique.length) return unique.slice(0, 2).map((fragment) => (fragment.length > 108 ? `${fragment.slice(0, 108)}…` : fragment));
-  return [`${rewardLabel(offer)}；詳細條件請見官方活動頁`];
+  if (unique.length) return unique.slice(0, 2).map((fragment) => ({ text: fragment.length > 108 ? `${fragment.slice(0, 108)}…` : fragment, isSource: true }));
+  return [{ text: `${rewardLabel(offer)}；詳細條件請見官方活動頁`, isSource: false }];
 }
 
 function compareOffers(a: Campaign, b: Campaign) {
@@ -551,6 +553,7 @@ function CategoryScroller({
   };
 
   return (
+    <LocaleBoundary>
     <div className="category-strip">
       <button
         type="button"
@@ -596,6 +599,7 @@ function CategoryScroller({
         <Icon name="arrow-right" size={14} />
       </button>
     </div>
+    </LocaleBoundary>
   );
 }
 
@@ -610,6 +614,7 @@ function OfferCard({ offer, isFavorite, onToggleFavorite, viewMode }: { offer: O
   const storeSummary = offer.stores.length ? offer.stores.join(" · ") : "以官方活動頁列示通路為準";
 
   return (
+    <LocaleBoundary>
     <article className={`offer-card offer-bar-card glass-card is-${viewMode}`}>
       <div className="offer-bar-main">
         <BrandMark name={paymentName} logo={paymentLogo} color={paymentColor} />
@@ -618,15 +623,15 @@ function OfferCard({ offer, isFavorite, onToggleFavorite, viewMode }: { offer: O
             <span className="offer-type-tag">{offer.category || "一般活動"}</span>
             <span className="offer-platform-label">{paymentName}</span>
           </div>
-          <h3 className="offer-title">{offer.title}</h3>
-          <p className="offer-bar-store"><Icon name="wallet" size={13} />{storeSummary}</p>
+          <h3 className="offer-title" translate="no">{offer.title}</h3>
+          <p className="offer-bar-store"><Icon name="wallet" size={13} />{offer.stores.length ? <span translate="no">{storeSummary}</span> : storeSummary}</p>
         </div>
         <div className="offer-bar-reward">
-          <span className="reward-highlight"><Icon name="spark" size={14} />{rewardLabel(offer)}</span>
-          <span className="offer-bar-period"><Icon name="clock" size={14} />{offer.status}</span>
+          <span className="reward-highlight"><Icon name="spark" size={14} />{offer.rewardLabel ? <span translate="no">{rewardLabel(offer)}</span> : rewardLabel(offer)}</span>
+          <span className="offer-bar-period"><Icon name="clock" size={14} /><span translate="no">{offer.status}</span></span>
         </div>
         <div className="offer-card-actions">
-          <span className="source-badge">官方</span>
+            <span className="source-badge">官方</span>
           <button
             type="button"
             className={`favorite-button${isFavorite ? " is-favorite" : ""}`}
@@ -643,7 +648,7 @@ function OfferCard({ offer, isFavorite, onToggleFavorite, viewMode }: { offer: O
       <div className="offer-bar-summary activity-summary" aria-label="活動精要">
         <div className="offer-bar-summary-label"><span className="data-label">活動精要</span>{isNewUser ? <span className={`offer-audience-chip ${newUserAudience.className}`} title={newUserAudience.description}>新戶優惠</span> : null}</div>
         <ul className="activity-summary-list">
-          {activityHighlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+          {activityHighlights.map((highlight) => <li key={highlight.text} translate={highlight.isSource ? "no" : undefined}>{highlight.text}</li>)}
         </ul>
         {paymentMethods.length ? <div className="offer-payment-list offer-bar-payment-list">{paymentMethods.map((method) => <span className="signal-pill" key={method}>{method}</span>)}</div> : null}
       </div>
@@ -654,7 +659,7 @@ function OfferCard({ offer, isFavorite, onToggleFavorite, viewMode }: { offer: O
           {offer.rawText ? (
             <details className="details-panel offer-bar-details">
               <summary><span className="details-long-label">查看完整條件</span><span className="details-short-label">完整條件</span></summary>
-              <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-white/70">{offer.rawText}</p>
+              <p className="mt-3 whitespace-pre-wrap text-sm leading-7 text-white/70" translate="no">{offer.rawText}</p>
             </details>
           ) : null}
           {offer.sourceUrl ? (
@@ -665,6 +670,7 @@ function OfferCard({ offer, isFavorite, onToggleFavorite, viewMode }: { offer: O
         </div>
       </div>
     </article>
+    </LocaleBoundary>
   );
 }
 
@@ -675,13 +681,14 @@ function HistoryTrackGroupCard({ group, compact = false }: { group: HistoryTrack
   const shouldShowToggle = compact && group.records.length > 5;
 
   return (
+    <LocaleBoundary>
     <article className={`history-track-card${compact ? " is-compact" : ""}`}>
       <div className="history-track-card-top">
         <span className="history-track-platform"><Icon name="clock" size={13} />{group.platform}</span>
         <span className="history-track-count">{group.records.length} 筆</span>
       </div>
-      <h3>{group.campaignTitle}</h3>
-      <p>{[group.merchant, group.rewardLabel].filter(Boolean).join(" · ") || "官方活動回饋"}</p>
+      <h3 translate="no">{group.campaignTitle}</h3>
+      <p translate="no">{[group.merchant, group.rewardLabel].filter(Boolean).join(" · ") || "官方活動回饋"}</p>
       <div className="history-track-bank-list">
         {visibleRecords.map((record) => (
           <span className={`history-track-bank is-exhausted${record.source === "app-report" ? " is-reported" : ""}`} key={record.id} title={formatHistoryDate(record)}>
@@ -703,11 +710,13 @@ function HistoryTrackGroupCard({ group, compact = false }: { group: HistoryTrack
         ) : null}
       </div>
     </article>
+    </LocaleBoundary>
   );
 }
 
 function HistoryMonthSelector({ months, records, selectedMonth, onSelect }: { months: string[]; records: HistoryRecord[]; selectedMonth: string; onSelect: (month: string) => void }) {
   return (
+    <LocaleBoundary>
     <div className="history-month-selector" aria-labelledby="history-month-selector-title">
       <div className="history-month-selector-heading">
         <div className="history-trail-title-wrap">
@@ -740,6 +749,7 @@ function HistoryMonthSelector({ months, records, selectedMonth, onSelect }: { mo
         <span><i className="history-status-light is-muted" aria-hidden="true" />尚未收到官方額滿公告</span>
       </div>
     </div>
+    </LocaleBoundary>
   );
 }
 
@@ -1220,6 +1230,7 @@ export default function Home() {
   const accountSyncLabel = accountSyncStatus === "syncing" ? "同步中" : accountSyncStatus === "offline" ? "待同步" : accountSyncStatus === "synced" ? "已同步" : "僅本機";
 
   return (
+    <LocaleBoundary>
     <main className="app-shell light-theme">
       <header className="topbar">
         <div className="topbar-inner">
@@ -1244,6 +1255,7 @@ export default function Home() {
               <span className="account-chip-icon"><Icon name="user" size={14} /></span>
               <span>{accountUser ? accountLabel : "個人專區"}</span>
             </a>
+            <LocaleSwitcher />
             {!isHistoryView ? (
               <button type="button" className={`topbar-filter-button${filtersOpen ? " is-open" : ""}`} onClick={() => setFiltersOpen((open) => !open)} aria-expanded={filtersOpen} aria-controls="platform-filter-panel">
                 <Icon name="sliders" size={15} />
@@ -1465,7 +1477,7 @@ export default function Home() {
                 )}
               </div>
             </div>
-            <p className="panel-footnote"><Icon name="info" size={14} />活動細項、名額與期限請以各平台、各通路的官方頁面為準。</p>
+            <p className="panel-footnote"><Icon name="info" size={14} />部分官方活動文案會以原始語言顯示；細項、名額與期限請以各平台、各通路的官方頁面為準。</p>
           </section>
 
           <section id="history" className={`history-section${isHistoryView ? " is-standalone" : " app-view-hidden"}`} aria-labelledby="history-trail-preview-title">
@@ -1523,11 +1535,11 @@ export default function Home() {
                   <article className="history-record-card glass-panel" key={record.id}>
                     <div className="history-record-main">
                       <div className="history-record-meta"><span>{formatHistoryMonth(record.month)}</span><span>{record.platform}</span>{record.bank ? <span>{record.bank}</span> : null}</div>
-                      <h4>{record.campaignTitle}</h4>
-                      <p>{[record.merchant, record.rewardLabel].filter(Boolean).join(" · ") || "官方活動回饋"}</p>
+                      <h4 translate="no">{record.campaignTitle}</h4>
+                      <p translate={record.merchant || record.rewardLabel ? "no" : undefined}>{[record.merchant, record.rewardLabel].filter(Boolean).join(" · ") || "官方活動回饋"}</p>
                     </div>
                     <div className="history-record-time"><span>{record.source === "app-report" ? "APP 顯示額滿" : "官方額滿"}</span><strong>{formatHistoryDate(record)}</strong><small>{historyConfidenceLabel(record)}</small></div>
-                    <div className="history-record-evidence"><p>{record.evidence}</p>{record.sourceUrl ? <a href={record.sourceUrl} target="_blank" rel="noreferrer">{record.source === "app-report" ? "看活動條件頁" : "看官方活動頁"} <Icon name="external" size={13} /></a> : null}</div>
+                    <div className="history-record-evidence"><p translate="no">{record.evidence}</p>{record.sourceUrl ? <a href={record.sourceUrl} target="_blank" rel="noreferrer">{record.source === "app-report" ? "看活動條件頁" : "看官方活動頁"} <Icon name="external" size={13} /></a> : null}</div>
                   </article>
                 ))}
                 </div>
@@ -1572,5 +1584,6 @@ export default function Home() {
       </div>
       <MobileBottomNavigation activeView={activeView} favoriteCount={favoriteOfferCount} />
     </main>
+    </LocaleBoundary>
   );
 }

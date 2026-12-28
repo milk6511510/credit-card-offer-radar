@@ -1,4 +1,6 @@
 import { AuthForm } from "../AuthForm";
+import { LocaleBoundary } from "../../LocaleBoundary";
+import { LocaleSwitcher } from "../../providers";
 
 export default async function AuthPage({ params }: { params: Promise<{ path: string }> }) {
   const { path } = await params;
@@ -7,6 +9,7 @@ export default async function AuthPage({ params }: { params: Promise<{ path: str
   const panelHeading = path === "sign-up" ? "建立帳號" : path === "forgot-password" ? "找回密碼" : path === "reset-password" ? "設定新密碼" : "安全登入";
 
   return (
+    <LocaleBoundary>
     <main className="auth-route-shell">
       <section className="auth-route-intro" aria-label="paymentrader 登入資訊">
         <img src="/branding/paymentrader/paymentrader-option-05-final.png" alt="paymentrader" className="auth-route-logo" />
@@ -18,9 +21,11 @@ export default async function AuthPage({ params }: { params: Promise<{ path: str
         <div className="auth-route-panel-heading">
           <span className="auth-route-panel-kicker">paymentrader account</span>
           <strong>{panelHeading}</strong>
+          <LocaleSwitcher />
         </div>
         <AuthForm initialMode={mode} initialView={initialView} />
       </section>
     </main>
+    </LocaleBoundary>
   );
 }

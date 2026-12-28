@@ -4,6 +4,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { getAuthClient, getSessionWithTimeout } from "../../lib/auth-client";
+import { LocaleBoundary } from "../LocaleBoundary";
 
 type AuthMode = "sign-in" | "sign-up";
 type FormView = AuthMode | "verify-email" | "forgot-password" | "reset-password";
@@ -257,6 +258,7 @@ export function AuthForm({ initialMode, initialView }: { initialMode: AuthMode; 
   const isCredentialForm = view === "sign-in" || view === "sign-up";
 
   return (
+    <LocaleBoundary>
     <div className="auth-form-shell">
       <div className="auth-escape-actions">
         {isVerifying || isForgotPassword || isResettingPassword ? (
@@ -320,5 +322,6 @@ export function AuthForm({ initialMode, initialView }: { initialMode: AuthMode; 
       ) : null}
       {!isForgotPassword && !isResettingPassword ? <p className="auth-form-footnote">登入後可同步收藏與平台偏好；註冊需要完成 Email 驗證。</p> : null}
     </div>
+    </LocaleBoundary>
   );
 }
