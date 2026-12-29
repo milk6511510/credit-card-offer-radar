@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:40:49.943Z",
+  "updatedAt": "2026-12-29T10:10:12.029Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -4078,7 +4078,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "街口支付",
@@ -4088,7 +4088,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "悠遊付",
@@ -4098,7 +4098,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "iPASS MONEY",
@@ -4108,7 +4108,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "icash Pay",
@@ -4118,7 +4118,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -4128,7 +4128,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "全盈+PAY",
@@ -4138,7 +4138,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "OPEN錢包",
@@ -4148,7 +4148,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "7-ELEVEN",
@@ -4158,7 +4158,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "台灣 Pay",
@@ -4168,7 +4168,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "全支付",
@@ -4178,7 +4178,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "橘子支付",
@@ -4188,7 +4188,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -4198,7 +4198,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -4208,7 +4208,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     }
   ],
   "source": {
@@ -4216,14 +4216,14 @@
     "url": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
     "officialSite": "https://www.7-11.com.tw/index.aspx",
     "counts": {
-      "一般回饋": 22,
+      "一般回饋": 23,
       "金融／綁卡回饋": 78,
       "交通／旅遊回饋": 20,
       "新戶優惠": 30,
       "超商回饋": 9,
       "餐飲回饋": 18,
       "加油回饋": 6,
-      "購物回饋": 36,
+      "購物回饋": 35,
       "最新資訊": 20,
       "會員回饋": 8,
       "生活服務": 1,
@@ -4249,8 +4249,8 @@
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "status": "ok",
       "detailPagesChecked": 31,
-      "detailPagesFailed": 1,
-      "checkedAt": "2026-12-29T02:40:26.204Z"
+      "detailPagesFailed": 0,
+      "checkedAt": "2026-12-29T10:09:47.218Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -4260,7 +4260,7 @@
       "note": "4 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 14,
       "detailPagesFailed": 4,
-      "checkedAt": "2026-12-29T02:40:26.204Z"
+      "checkedAt": "2026-12-29T10:09:47.218Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
@@ -4270,7 +4270,7 @@
       "note": "2 筆活動明細無法讀取，保留官方列表資料。",
       "detailPagesChecked": 42,
       "detailPagesFailed": 2,
-      "checkedAt": "2026-12-29T02:40:49.922Z"
+      "checkedAt": "2026-12-29T10:10:12.013Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -4279,7 +4279,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-29T02:40:49.898Z"
+      "checkedAt": "2026-12-29T10:10:11.968Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4287,7 +4287,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 100,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4295,7 +4295,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 100,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4303,7 +4303,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 100,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4311,7 +4311,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 100,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4332,8 +4332,8 @@
       "url": "https://mkt.jkopay.com/sitemap.xml",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
-      "detailPagesChecked": 93,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "detailPagesChecked": 102,
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4341,7 +4341,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 73,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4356,7 +4356,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4364,7 +4364,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4372,7 +4372,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4380,7 +4380,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4388,7 +4388,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4396,7 +4396,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4404,7 +4404,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4412,7 +4412,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "ok",
       "detailPagesChecked": 36,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4420,7 +4420,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 530,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4428,7 +4428,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 530,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4436,7 +4436,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 74,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4445,7 +4445,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4461,7 +4461,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4476,7 +4476,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "ok",
       "detailPagesChecked": 14,
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4484,7 +4484,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4492,7 +4492,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2026-12-29T02:40:49.943Z"
+      "checkedAt": "2026-12-29T10:10:12.029Z"
     }
   ],
   "payments": [
@@ -5264,13 +5264,13 @@
           "rate": 0.2,
           "cap": 888,
           "rewardLabel": "最高 20%／上限 888 點／元",
-          "status": "活動期間 2024/06/10–2027/05/31；官方更新 2026/11/24",
+          "status": "活動期間 2024/06/10–2027/12/31；官方更新 2026/12/29",
           "sourceUrl": "https://web-tw-pay.line.me/svc/event/display2/402bce85-be94-435a-ad95-f4ed6a9cb226",
           "image": "https://linepaytw-cms.line-scdn.net/v0/1b33e52d78796fa1ef30f696636e57b3176e35fd4862fc6386b3cbabeec3b416.png",
-          "rawText": "每月抽獎\n 回饋詳情及上限 查看任務進度 \n 加碼優惠\n LINE Pay 付款教學\n ＊如您已允許 LINE App 取用位置，且已開啟 LINE Pay 主頁設定中的\n「定位服務」，系統將對應您的所在位置，自動切換成韓國版付款條碼。\n 活動點數回饋計算說明\n 請參考以下說明：\n LINE Pay 點數回饋計算公式說明\n 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n 點數回饋計算範例\n Step1: LINE Pay 點數回饋計算公式說明\n Step 2: 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n ※點數回饋計算範例※\n 範例案型：韓國新羅免稅店仁川機場享LINE POINTS 20%回饋\n [優惠一] 使用LINE Pay筆筆享10%回饋\n [優惠二] 使用LINE Pay綁定富邦J卡再享10%回饋(包含原卡權益3%+活動加碼7%)\n 範例情境：熊大在2024年6月10日，於韓國新羅免稅店仁川機場店實際交易KRW 31,544元。\n 熊大將可獲得LINE Pay活動點數回饋LINE POINTS 126點，以及富邦J卡提供3%海外刷卡回饋。（※海外交易手續費計算詳洽原發卡銀行）\n Q1: 主頁裡找不到「遊韓專區」 / 已下載的韓國優惠券？\n Q2: 如何知道哪些店家可以使用LINE Pay付款？\n Q3: 在韓國使用LINE Pay付款的海外交易手續費如何計算？\n Q4: 在韓國付款可以使用LINE POINTS折抵嗎？\n Q5: 在此次韓國行銷活動獲得的LINE POINTS會於何時發放？\n Q6: 活動開跑時間是韓國當地時間？\n 更多問答 \n 貼心提醒\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態\n 點數回饋\n 每月抽獎\n 付款教學\n 回饋算法\n 問與答",
+          "rawText": "每月抽獎\n 回饋詳情及上限 查看任務進度 \n 加碼優惠\n LINE Pay 付款教學\n ＊如您已允許 LINE App 取用位置，且已開啟 LINE Pay 主頁設定中的\n「定位服務」，系統將對應您的所在位置，自動切換成韓國版付款條碼。\n 活動點數回饋計算說明\n 請參考以下說明：\n LINE Pay 點數回饋計算公式說明\n 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n 點數回饋計算範例\n Step1: LINE Pay 點數回饋計算公式說明\n Step 2: 「Hana Bank官網公告刷卡日前一日的台幣匯率」查詢步驟\n ※點數回饋計算範例※\n 範例案型：韓國新羅免稅店仁川機場享LINE POINTS 20%回饋\n [優惠一] 使用LINE Pay筆筆享10%回饋\n [優惠二] 使用LINE Pay綁定富邦J卡再享10%回饋(包含原卡權益3%+活動加碼7%)\n 範例情境：熊大在2024年6月10日，於韓國新羅免稅店仁川機場店實際交易KRW 31,544元。\n 熊大將可獲得LINE Pay活動點數回饋LINE POINTS 126點，以及富邦J卡提供3%海外刷卡回饋。（※海外交易手續費計算詳洽原發卡銀行）\n Q1: 主頁裡找不到「遊韓專區」 / 已下載的韓國優惠券？\n Q2: 如何知道哪些店家可以使用LINE Pay付款？\n Q3: 在韓國使用LINE Pay付款的海外交易手續費如何計算？\n Q4: 在韓國付款可以使用LINE POINTS折抵嗎？\n Q5: 在此次韓國行銷活動獲得的LINE POINTS會於何時發放？\n Q6: 活動開跑時間是韓國當地時間？\n 更多問答 \n 貼心提醒\n 立即下載 LINE Pay App\n 追蹤更多 LINE Pay 動態\n 每月抽獎\n 付款教學\n 回饋算法\n 問與答",
           "startsAt": "20240610",
-          "endsAt": "20270531",
-          "publishedAt": "20261124",
+          "endsAt": "20271231",
+          "publishedAt": "20261229",
           "officialOrder": 37
         },
         {
@@ -7484,21 +7484,21 @@
         },
         {
           "title": "【夢時代週四會員日】 悠遊付滿額回饋30",
-          "category": "購物回饋",
+          "category": "一般回饋",
           "stores": [
-            "官方支付服務"
+            "官方指定通路"
           ],
           "paymentMethods": [
             "悠遊付"
           ],
           "audience": "not-stated",
           "rate": 0,
-          "cap": 30,
-          "rewardLabel": "最高 30 點／元",
+          "cap": 0,
+          "rewardLabel": "依官方條件回饋",
           "status": "2026/07/02–2026/12/31",
           "sourceUrl": "https://easywallet.easycard.com.tw/benefit/content.php?id=1780893747",
-          "image": "https://easywallet.easycard.com.tw/images/meta.jpg",
-          "rawText": "活動內容\n 活動期間 每週四 於 夢時代購物中心 / 統一時代百貨高雄店 之指定店櫃使用 悠遊付 扣款 單筆消費滿600元 贈 30元悠遊付現金回饋券 1份，單筆不累贈，每悠遊付用戶每月回饋上限3份，活動回饋上限2,000份。總回饋份數如達上限，則活動提前結束並於悠遊付APP公告。活動公告時間不等於額滿時間，實際額滿時間依系統判定為主。 \n 點我下載註冊悠遊付 \n 注意事項\n 本活動參加人於參加本活動之時，即同意接受本活動辦法及注意事項，如有違反，主辦單位得取消其參加或回饋資格。活動期間內使用悠遊付於夢時代購物中心/統一時代百貨高雄店單筆消費滿額之人，視同參加本活動，亦為活動參加人。提醒您妥善利用悠遊付相關服務理性消費。 \n 本活動限夢時代購物中心/統一時代百貨高雄店可收取悠遊付之指定店櫃(詳參夢時代官網公告)。本活動回饋不包含掃描TWQR立牌之支付交易。 \n 回饋計算：消費金額需排除非悠遊付支付之各類行銷折抵或退貨之退款，依符合活動資格使用者扣款帳號之完成交易時間順序核算名額回饋。回饋份數如額滿，則活動提前結束並於悠遊付APP公告。 \n 回饋時程：活動參加人符合資格及活動門檻者，「悠遊付現金回饋券」將於支付完成後立即回饋至使用者悠遊付會員的優惠券票夾，請於Easy Wallet APP點選「我的」＞「我的優惠券」內查詢，恕不另行通知。 \n 悠遊付現金回饋券使用方式： \n 30元悠遊付現金回饋券限於夢時代購物中心/統一時代百貨高雄店可使用悠遊付付款之指定店櫃單筆消費滿100元(含)以上得使用1張， 使用期限至獲券次月月底止 。 \n 使用者使用悠遊付現金回饋券如有任何交易退貨、取消訂單等情事，視為放棄回饋資格，且已使用之悠遊付現金回饋券不再補發；如回饋金已入帳者，本公司將通知使用者返還回饋金，使用者需於收到通知後次日起算30天內依本公司提供方式返還，若逾期未返還，本公司將依法追回回饋金，並得於其後行銷活動回饋金中抵銷。 \n 詳細內容及注意事項等使用說明，請以實際券上所載為準。悠遊付現金回饋券不得轉讓或兌換其他商品，提醒您於有效期限內使用，逾期則視為放棄，無法補發。 \n 本活動回饋之發送，活動參加人之悠遊付帳戶必須為已註冊開通狀態。若於回饋時，有下列任一情形者，將無法完成本活動回饋發送，活動參加人將視同自動放棄本活動之回饋資格，恕不另行補發： \n 帳戶狀態異常：悠遊付帳戶失效、註銷、停用、警示帳戶(含衍生性管制)等。 \n 綁定支付失效：指定銀行帳戶或信用卡已解除綁定或失效者。 \n 其他違規情事：經悠遊卡公司認定有其他違反本活動辦法或注意事項之情事等。 \n 本活動回饋金發送時，若悠遊付錢包儲值餘額加上本活動回饋金額超出個人悠遊付帳戶儲值額度上限，將無法完成本活動回饋金發送，若於活動結束後90日內仍因超出額度上限無法完成回饋金發送者，將不再發送回饋金。 \n 若活動參加人因任何理由取消交易，或因帳務爭議、虛偽交易，或其他違反誠信原則之方法取得上述活動資格者，悠遊卡公司將逕予以取消活動符合資格，且不另行通知。 \n 若活動參加人於獲得本活動之回饋後，有任何交易失敗、退貨、取消訂單等未使用或無法使用悠遊付交易之情事發生，悠遊卡公司將取消其活動符合資格，並通知活動參加人返還本活動之回饋，活動參加人須於收到通知之隔日起算30天內，依悠遊卡公司提供之方式返還，若逾期未返還，悠遊卡公司將依法追回本活動回饋，並得於其後行銷活動等值回饋中抵銷。 \n 本活動如有任何因電腦、網路、電話、技術或不可歸責於悠遊卡公司之事由，而致悠遊付用戶之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，悠遊卡公司不負任何法律責任且不負通知義務，活動參加人不得因此異議。 \n 悠遊卡公司為本活動主辦單位，相關活動辦法及注意事項，如有疑義或爭議，主辦單位有最終解釋權及決定權，且保留對本活動之交易訂單、參加資格、回饋、贈送資格等最後審核權。本活動辦法及注意事項如有未盡事宜，主辦單位得隨時補充、修正或變更，且以主辦單位官網最新公告為主。 \n 活動參加人同意，如因不可抗力或特殊事由致活動辦法或注意事項無法執行，悠遊卡公司有權隨時取消、終止、修改或暫停本活動。 \n 活動參加人如對本活動有任何疑問，歡迎洽 24小時智能客服小幫手嗶寶 (每日09:00~18:00提供真人文字客服)，我們將竭誠為您服務。",
+          "image": "",
+          "rawText": "【夢時代週四會員日】 悠遊付滿額回饋30",
           "startsAt": "20260702",
           "endsAt": "20261231",
           "publishedAt": "",
@@ -9519,7 +9519,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.linebank.com.tw/notice/events/1192469",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點) (12月名額已額滿)；官方活動詳情：LINE Bank",
+          "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) (12月名額已額滿) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點) (12月名額已額滿)；官方活動詳情：LINE Bank",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 42
@@ -10291,7 +10291,7 @@
           "sourceUrl": "https://myship.7-11.com.tw/Home",
           "officialId": "",
           "image": "https://www.7-11.com.tw/2week/240904/2024/0903sell.jpg",
-          "rawText": "全新服務平台，整合個人賣場的上架、發貨、收款。買家可以在超商取貨付款，快速又便利~",
+          "rawText": "全新服務平台，整合個人賣場的上架、發貨、收款。買家可以在超商取貨付款，快速又便利~；官方活動詳情：公告事項 【停航公告】因天候影響，2026/12/30至2027/1/6期間，本島往返澎湖航班正常、本島往返金門航班1/3停航、本島往返馬祖航班12/30、1/1-1/6停航。停航期間暫停交貨便寄件及取件服務，後續將視天候狀況滾動調整並更新公告，造成不便敬請見諒。其餘離島地區將依實際航班情形彈性調整配送時間。 【重要法規】為防治動物傳染病，境外動物或動物產品等應施檢疫物輸入我國，應符合動物傳染病防治條例等規定，並依規定申請檢疫。擅自輸入應施檢疫物者最高可處7年以下有期徒刑，得併科新臺幣300萬元以下罰金。未依規定申請檢疫者，將課以新臺幣100萬元以下罰鍰，並得按次處罰。 最新消息 幫助中心 功能教學 用戶中心 全方位物流支援 賣貨便提供透明、流暢的物流方案。凡具備賣家資格即可免費申請，從門市交寄到大宗寄倉，所有物流需求「一站搞定」！同時提供買家安心、有保障的退貨管道，讓交易無後顧之憂。 賣家適用 常溫/冷凍 個人門市交寄 大宗寄倉 賣家專區 | 寄件超省力 多元寄件： 支援門市寄件(C2C)與大宗寄倉(B2C) 包裝規範： 完整規範避免包裹受損 逆物流方案： 未取包裹取回作業 了解賣家寄件流程 買家適用 流程全解 進度透明 退貨指南 | 買賣雙方必讀 B2C 退貨申請： 買家線上輕鬆啟動退貨 C2C 協議機制： 雙方合意，退貨更有保障 狀態追蹤： 即時掌握退貨路徑，安心有感 查看完整退貨流程 手機也能輕鬆出貨、看貨態 國民經濟生活圈 常溫食品 居家生活 服飾配件 美妝保健 母嬰優選 萌寵好物 家常料理 麵點滋味 海鮮肉品 甜品烘培 防颱防災 樂齡照護 看更多 賣貨便社群 e 學院 賣家故事 功能教學 想開店接單卻苦無客源? 打了廣告客戶卻不上門? 一人接單耗時費力? 賣貨便透過專訪多位賣家，分享如何經營社群帶入客源， 運用賣貨便各項整單接單工具，讓作業省時省力，幫助每位賣家都能輕鬆踏出成功創業路 祥濱辦桌：傳統辦桌文化擁抱電商，重要的是透過電商讓辦桌味道走得更遠 民國75年在高雄市林園成立祥濱海鮮餐廳，擴大服務至全省各地，至今已有破萬場的外燴服務實戰經驗。為滿足消費者，積極發展真空冷凍食品，食材同辦桌1：1的比例！ 閱讀更多 疫情前創業、解封後重來，「豆林午茶時光」走出屬於自己的品牌路! 相較於一般甜點品牌只強調產品口味，豆林在味覺之外也更重視整體品牌定位在精品甜點，希望讓消費者從走進店裡的那一刻開始，就能感受到豆林所傳遞的溫度質感。 閱讀更多 不只賣魚丸，更想讓人看見花蓮漁港 林家賢接班打造林記魚丸新樣貌 當一個在地產業逐漸被年輕人遺忘，下一代能不能讓更多人認識花蓮漁港？答案，是從實體走向網路，再從「魚丸」走向「文化」。對第三代負責人林家賢而言，這不只是家族生意 閱讀更多 看更多賣家成功案例 賣貨便YT頻道 看更多頻道影片分享 新手教學，開店超級簡單 賣貨便 · 四步驟輕鬆上架 加入會員 選擇賣場 檢視賣場 一鍵分享 Step1 加入會員 成為賣家第一步，馬上行動 註冊 會員 填寫手機、生日、密碼快速註冊 填寫賣貨便會員資料 個人資料管理>填寫姓名、同意條款、mail驗證 綁定銀行帳戶 綁定銀行帳戶>帳戶資料管理>填寫銀行帳戶、電子發票設定 Step2 選擇賣場 設定賣場資料及上架商品 設定賣場 一般賣場 – 詳細的圖文賣場 快速結帳 – 談妥交易快速開立 便利自填單 – 團購首選自行填寫 訂單匯入 – 外部接單代客下單 上架商品 商品、介紹、款式、數量、定價設定運費及付款配送方式 Step3 檢視賣場 確認上架訊息設定 檢視賣場 確認上架訊息設定 Step4 一鍵分享 社團、粉絲團、好友群組 一鍵分享賣場 Facebook社團、粉絲團、直播、LINE群組、Telegram群組快速輕鬆分享 賣貨便・功能特色 四大優勢，社群買賣結帳更安心！ 直覺設計，開立賣場最容易 一目瞭然的商品管理、庫存系統 綁定會員，經認證風險低 開立賣場，無上限 支援桌機及手機使用 企業級標準的 SSL 安全憑證服務 買家下單容易，購物體驗佳 簡易操作，贏得更多訂單機會 系統自動發信通知買賣訊息 提供買家訂單管理查詢 包裹到店2次領取簡訊提醒 出貨串聯App，一鍵列印高效率 整筆列印出貨，省時省力 寄件運費60元(離島費用依官網公告) 賣家寄件不須先代墊運費(訂單58元以上) 串聯OPEN POINT APP，一鍵列印寄件服務單 寄取件貨態清楚追蹤 收款快速，每筆帳務清楚條列 每週2結自動撥款，賣家資金運用有彈性 超商貨款代收最安心 每週兩結，最快3個工作日收款 帳務狀態明細、報表匯出，方便管理 免費開啟你第一個賣場 你賣貨我買單大比拼 了解更多",
           "startsAt": "20170913",
           "endsAt": "20261231",
           "officialOrder": 79
@@ -10493,7 +10493,7 @@
           "status": "2026/10/1-2026/12/31",
           "sourceUrl": "https://www.linebank.com.tw/notice/events/1192469",
           "officialId": "",
-          "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點) (12月名額已額滿)；官方活動詳情：LINE Bank",
+          "rawText": "支付工具：OPEN錢包綁 LINE Bank；活動期間：2026/10/1-2026/12/31；7-ELEVEN 消費：OPEN錢包綁LINE Bank卡 活動1：單筆消費滿$100，享OPENPOINT 10點回饋(不累贈)，每人每月回饋上限30點。(每月總回饋25萬點) (12月名額已額滿) 活動2：單筆消費滿$300，享OPENPOINT 50點回饋，每人每月回饋上限50點。(每月總回饋10萬點) (12月名額已額滿)；官方活動詳情：LINE Bank",
           "startsAt": "20261001",
           "endsAt": "20261231",
           "officialOrder": 42
