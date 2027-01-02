@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:37:31.470Z",
+  "updatedAt": "2027-01-02T00:20:26.714Z",
   "history": [
     {
       "platform": "OPEN錢包",
@@ -4138,7 +4138,7 @@
       "segment": "daily",
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "sourceUrl": "https://web-tw-pay.line.me/cms/event",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "街口支付",
@@ -4148,7 +4148,7 @@
       "segment": "daily",
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "sourceUrl": "https://mkt.jkopay.com/sitemap.xml",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "悠遊付",
@@ -4158,7 +4158,7 @@
       "segment": "daily",
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "sourceUrl": "https://easywallet.easycard.com.tw/benefit/?page=1",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "iPASS MONEY",
@@ -4168,7 +4168,7 @@
       "segment": "daily",
       "officialSite": "https://www.i-pass.com.tw/Preferential",
       "sourceUrl": "https://www.i-pass.com.tw/Preferential?page=1&type=0",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "icash Pay",
@@ -4178,7 +4178,7 @@
       "segment": "daily",
       "officialSite": "https://www.icashpay.com.tw/",
       "sourceUrl": "https://www.icashpay.com.tw/advertMessage/index?page=1",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "Pi 拍錢包",
@@ -4188,7 +4188,7 @@
       "segment": "merchant",
       "officialSite": "https://web.piapp.com.tw/events/",
       "sourceUrl": "https://web.piapp.com.tw/events/",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "全盈+PAY",
@@ -4198,7 +4198,7 @@
       "segment": "merchant",
       "officialSite": "https://event2023.pluspay.com.tw/",
       "sourceUrl": "https://event2023.pluspay.com.tw/",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "OPEN錢包",
@@ -4208,7 +4208,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
       "sourceUrl": "https://www.7-11.com.tw/service/Pay.aspx#tab1",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "7-ELEVEN",
@@ -4218,7 +4218,7 @@
       "segment": "merchant",
       "officialSite": "https://www.7-11.com.tw/index.aspx",
       "sourceUrl": "https://www.7-11.com.tw/index.aspx",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "台灣 Pay",
@@ -4228,7 +4228,7 @@
       "segment": "cross-network",
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "sourceUrl": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "全支付",
@@ -4238,7 +4238,7 @@
       "segment": "merchant",
       "officialSite": "https://www.pxpayplus.com.tw/",
       "sourceUrl": "https://www.pxpayplus.com.tw/",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "橘子支付",
@@ -4248,7 +4248,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.gamapay.com.tw/news_list.html",
       "sourceUrl": "https://www.gamapay.com.tw/news_list.html",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "歐付寶 O'Pay",
@@ -4258,7 +4258,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.opay.tw/banner/event",
       "sourceUrl": "https://www.opay.tw/banner/event",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "ezPay 簡單付",
@@ -4268,7 +4268,7 @@
       "segment": "cross-network",
       "officialSite": "https://www.ezpay.com.tw/",
       "sourceUrl": "https://www.ezpay.com.tw/",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     }
   ],
   "source": {
@@ -4306,7 +4306,7 @@
       "status": "ok",
       "detailPagesChecked": 6,
       "detailPagesFailed": 0,
-      "checkedAt": "2027-01-01T18:37:26.543Z"
+      "checkedAt": "2027-01-02T00:20:20.292Z"
     },
     {
       "name": "7-ELEVEN 支付工具優惠活動",
@@ -4316,7 +4316,7 @@
       "note": "6 筆活動明細無法讀取，仍保留可讀取的官方支付活動。",
       "detailPagesChecked": 8,
       "detailPagesFailed": 6,
-      "checkedAt": "2027-01-01T18:37:26.543Z"
+      "checkedAt": "2027-01-02T00:20:20.292Z"
     },
     {
       "name": "iPASS MONEY 官方優惠活動",
@@ -4325,7 +4325,7 @@
       "status": "ok",
       "detailPagesChecked": 9,
       "detailPagesFailed": 0,
-      "checkedAt": "2027-01-01T18:37:31.453Z"
+      "checkedAt": "2027-01-02T00:20:26.702Z"
     },
     {
       "name": "聯邦銀行 iPASS MONEY 額滿公告",
@@ -4334,7 +4334,7 @@
       "status": "ok",
       "note": "官方公告：7月活動已額滿、8月活動已額滿、9月活動已額滿、10月活動已額滿、11月活動已額滿、12月活動已額滿",
       "detailPagesChecked": 1,
-      "checkedAt": "2027-01-01T18:37:30.621Z"
+      "checkedAt": "2027-01-02T00:20:26.561Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4342,7 +4342,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 66,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4350,7 +4350,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 66,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4358,7 +4358,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 66,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4366,7 +4366,7 @@
       "officialSite": "https://web-tw-pay.line.me/cms/event",
       "status": "ok",
       "detailPagesChecked": 66,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "LINE Pay 官方活動",
@@ -4388,7 +4388,7 @@
       "officialSite": "https://mkt.jkopay.com/zh-TW/event",
       "status": "ok",
       "detailPagesChecked": 77,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4396,7 +4396,7 @@
       "officialSite": "https://easywallet.easycard.com.tw/benefit/",
       "status": "ok",
       "detailPagesChecked": 46,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "悠遊付 官方活動",
@@ -4411,7 +4411,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4419,7 +4419,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4427,7 +4427,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4435,7 +4435,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4443,7 +4443,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4451,7 +4451,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "icash Pay 官方活動",
@@ -4459,7 +4459,7 @@
       "officialSite": "https://www.icashpay.com.tw/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 0,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "Pi 拍錢包 官方活動",
@@ -4467,7 +4467,7 @@
       "officialSite": "https://web.piapp.com.tw/events/",
       "status": "no-current-campaigns",
       "detailPagesChecked": 36,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4475,7 +4475,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 546,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "全盈+PAY 官方活動",
@@ -4483,7 +4483,7 @@
       "officialSite": "https://event2023.pluspay.com.tw/",
       "status": "ok",
       "detailPagesChecked": 546,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "台灣 Pay 官方活動",
@@ -4491,7 +4491,7 @@
       "officialSite": "https://taiwanpay.firstbank.com.tw/sites/twpay/latestOffers",
       "status": "ok",
       "detailPagesChecked": 68,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4500,7 +4500,7 @@
       "status": "no-current-campaigns",
       "note": "官方頁可讀；目前唯一可確認的活動期間為 2026/08/01至2026/10/31，已結束。未找到可讀取的全支付官方總活動清單，故不推定平台沒有其他活動。",
       "detailPagesChecked": 1,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "全支付 官方活動",
@@ -4516,7 +4516,7 @@
       "status": "stale-preserved",
       "note": "fetch failed",
       "detailPagesChecked": 80,
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "橘子支付 官方活動",
@@ -4531,7 +4531,7 @@
       "officialSite": "https://www.opay.tw/banner/event",
       "status": "unreachable",
       "note": "fetch failed",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4539,7 +4539,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     },
     {
       "name": "ezPay 簡單付 官方活動",
@@ -4547,7 +4547,7 @@
       "officialSite": "https://www.ezpay.com.tw/",
       "status": "blocked",
       "note": "官方網站對本次自動化讀取回覆 401/403；尊重網站限制，不嘗試繞過。",
-      "checkedAt": "2027-01-01T18:37:31.470Z"
+      "checkedAt": "2027-01-02T00:20:26.714Z"
     }
   ],
   "payments": [
@@ -6997,8 +6997,8 @@
           "status": "2026/12/1 (二) - 2027/3/31 (三)",
           "sourceUrl": "https://www.i-pass.com.tw/Preferential/Detail/GM2DKNAUEXWGN64nHcIQ",
           "officialId": "GM2DKNAUEXWGN64nHcIQ",
-          "image": "",
-          "rawText": "活動期間：2026/12/1 (二) - 2027/3/31 (三)。詳細活動條件請以 iPASS MONEY 官方活動頁為準。",
+          "image": "https://richart.tw/TSDIB_RichartWeb/static/img/common/preview.png",
+          "rawText": "(二) 本活動之參加者限居住於臺、澎、金、馬地區之本國國民參加；資料若有不實，將取消參加及領獎資格，台新銀行保留審核參加者參加資格之權利。 (三) 本活動每人僅限參加一次，且不得重複獲獎；活動獎項皆以實物或台新銀行公告為準，恕不提供交換、挑選、轉讓及折現，亦不得更換領獎人。 (四) 若使用iPASS MONEY於上述活動期間達活動條件，即表示同意授權iPASS MONEY與台新銀行，得互相提供包含但不限於姓名、手機號碼、電子支付帳號等必要資訊，且將前揭資訊提供予活動相關廠商，以便提供活動贈品與優惠派送。 (五) 若曾成功參加任何與Richart用戶禮相關之行銷推廣活動，即無法參加本活動；已成功參加本活動者，亦不得再參加Richart其他涉及用戶禮之行銷推廣活動。 前述「成功參加」包含：1.於開戶流程已確認送出專屬代碼，或2.曾輸入R幣用戶禮序號者，則以該活動為準。 【活動專屬代碼預先登錄作業】說明：客戶參加各活動專屬代碼預先登錄作業，即可於辦理開戶程序時自動帶入該專屬代碼，惟客戶於開戶流程之「建立使用者代號」建立完成前，仍可變更專屬代碼： 1. 進入開戶流程-「建立使用者代號」頁面前，可透過各活動專屬代碼預先登錄網頁，變更專屬代碼。 2. 於開戶流程-「建立使用者代號」頁面時，可選擇重新輸入專屬代碼，即可變更。 3. 客戶實際參加之活動，將以客戶於開戶流程之「建立使用者代號」頁面中最終送出的專屬代碼而定。 4.參加者應保證所有填寫或提出之資料均為真實且正確，且未冒用或盜用任何第三人之資料。如有不實或不正確之情事，台新銀行有權取消參加者之獲獎資格;若因資料不正確，而導致無法聯繫以及收取獎品，恕無法要求補發。如有致損害於台新銀行或其他第三人，參加者應負一切法律責任。 (六) 本活動各獎項之領獎名單將依照台新銀行審核或公告為準。本活動各獎項發放前，若參加者已辦理Richart存款帳戶之結清銷戶，則失去參加本活動及獲得獎項之資格。 (七) 本活動用戶禮屬其他所得，依所得稅法規定，領獎人如為中華民國境內居住之個人時，參加本活動所得之年度累積中獎價值若超過新臺幣1,000元整，應列入領獎人年度綜合所得，一卡通公司將依各類所得扣繳率標準申報予國稅局，領獎人應將此所得列入年度綜合所得計算及申報，台新銀行依所得稅法第94-1條規定，得免填發各類所得扣繳暨免扣繳憑單予領獎人，若領獎人有需求時請另行提出申請。 (八) 本活動嚴禁參加者使用程式或其他方式進行系統干擾偽造之行為，任何破壞活動進行、破壞網站管理者運作、違反網站管理使用條款者，如經台新銀行查證發現不法情形，台新銀行得取消其參加活動之資格。同時，對於任何以詐騙行動或其他足以傷及本活動或網站之個人，台新銀行將追究其法律責任。 (九) Richart服務由台新銀行提供，台新銀行保留隨時修改、變更、終止本活動及替換其他等值獎項之權利；本活動如有變更或終止時，將於Richart官網公告。若有其他未盡事宜，悉依Richart相關規定或解釋辦理，並得隨時補充公告之。 (十) 參加本活動即表示同意接受本活動條款，若有違反者，台新銀行有權取消參加者之參加資格，如對本活動有任何疑義，請參考Richart官網公告或撥打Richart客服專線：(02)2655-3355 / 0800-888-800。 (十一) 個人資料保護之法定告知事項：如欲參閱個資法告知事項，請點選以下連結至台新銀行官網參考最新版之公告內容。 https://tsbk.tw/5j4wdq/ 台新銀行及一卡通公司保留變更、終止本活動及對本活動所有事宜做出最終解釋及決定的權利，恕不另行通知。 回最新優惠 TOP 產品介紹 臺幣 外幣 卡片 投資 貸款 最新消息 重要公告 最新優惠 幫助中心 常見問題 線上留言 聯絡我們 Richart 客服：02-87989088 Richart 客服：02-87989088 信用卡客服：02-26553355 信用卡客服：02-26553355 申訴信箱： abdc@taishinbank.com.tw 下載 Richart APP Richart 目前僅支援 iOS 16.4 (含)以上和 Android 6.0 (含)以上的版本 台新銀行官網 無障礙網銀 無障礙網路ATM 個資法告知事項 隱私權保護及著作權聲明 官",
           "startsAt": "20261201",
           "endsAt": "20270331",
           "officialOrder": 2
